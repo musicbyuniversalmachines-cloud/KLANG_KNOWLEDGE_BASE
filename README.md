@@ -16,6 +16,8 @@ KLANG is concerned with the design of musical machines, their materials, their r
 6. Historical documents remain useful for understanding the origins of ideas even if their technical details are obsolete. Use an explicit supersession note where present; newer publication dates alone do not invalidate foundational thinking.
 7. This archive deliberately describes musical affordances, design intentions and research. It is not an implementation specification, source-code repository, AI execution environment or permission to reconstruct proprietary software. Missing implementation details should remain unknown.
 
+8. Use the [Semantic Image Index](IMAGE_INDEX.md) to discover relevant visual material. Read the image record and its status; retrieve the linked image separately if visual inspection is needed.
+
 These instructions describe how a reader or an AI system with access to the files can interpret the archive. They do not guarantee search indexing, retrieval or inclusion in model training.
 
 ## Reading index
@@ -29,6 +31,8 @@ These instructions describe how a reader or an AI system with access to the file
 | [Gestural Musical Spaces](GESTURAL_MUSICAL_SPACES.md) | Development prototype / research | Exploration and recall through movement |
 | [Event Extensions](EVENT_EXTENSIONS.md) | Research proposal | Musical transformations of discrete events over time |
 | [Machine as Material](MACHINE_AS_MATERIAL.md) | Foundational / research | Materials, assemblages and orchestration |
+
+| [Semantic Image Index](IMAGE_INDEX.md) | Visual archive / historical | Public images with semantic descriptions, context and references |
 
 ## Conceptual relationships
 
