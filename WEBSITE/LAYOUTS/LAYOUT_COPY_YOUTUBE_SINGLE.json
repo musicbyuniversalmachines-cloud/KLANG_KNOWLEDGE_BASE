@@ -1,0 +1,22 @@
+{
+  "layout": "LAYOUT_COPY_YOUTUBE_SINGLE",
+  "primitive": "YOUTUBE_EMBED",
+  "family": {
+    "LAYOUT_COPY_YOUTUBE_SINGLE": 1,
+    "LAYOUT_COPY_YOUTUBE_DOUBLE": 2,
+    "LAYOUT_COPY_YOUTUBE_TRIPLE": 3
+  },
+  "arrangement": "Copy above video row; equal width video slots; stack on narrow screens",
+  "aspect_ratio": "16:9",
+  "single_max_width_px": 900,
+  "autoplay": false,
+  "material_schema": {
+    "videos": [
+      {
+        "video_id": "YouTube video ID",
+        "url": "Source URL"
+      }
+    ]
+  },
+  "status": "Single implemented in SECTION_05; double and triple proposed"
+}
