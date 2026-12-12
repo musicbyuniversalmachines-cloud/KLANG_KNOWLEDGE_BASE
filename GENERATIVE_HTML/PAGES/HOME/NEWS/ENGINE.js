@@ -21,6 +21,7 @@ export async function mount(root,base){
   if(item.title)add(article,"h2","",item.title);
   if(item.status)add(article,"div","klang-release-status",item.status);
   if(item.intro)add(article,"p","klang-news-intro",item.intro);
+  if(item.image?.url){const u=new URL(item.image.url,base);if(u.protocol==="https:"){const img=add(article,"img","klang-news-image");img.src=u.href;img.alt=item.image.alt||"";const a=add(article,"a","klang-news-image-link","View current cat image on GitHub");const link=new URL(item.image.link||u.href);if(link.protocol==="https:"){a.href=link.href;a.target="_blank";a.rel="noopener noreferrer";}}}
   if(item.heading)add(article,"h3","klang-news-heading",item.heading);
   const grid=add(article,"div","klang-news-grid");
   for(const f of item.features||[]){const card=add(grid,"div","klang-news-feature");add(card,"h4","",f.title);add(card,"p","",f.description);}

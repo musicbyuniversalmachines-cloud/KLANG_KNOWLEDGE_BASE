@@ -45,6 +45,16 @@
         }
       ],
       "footer": "Submitted for review. Version 0.9.5 is not yet announced as available."
+    },
+    {
+      "label": "WEBSITE EXPERIMENT",
+      "title": "Random Cat Experiment",
+      "intro": "An experiment in conversational website construction.",
+      "image": {
+        "url": "https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/IMAGES/EXPERIMENTS/random_cat_experiment.png",
+        "alt": "Childlike crayon drawing of an orange cat",
+        "link": "https://github.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/blob/main/IMAGES/EXPERIMENTS/random_cat_experiment.png"
+      }
     }
   ]
 }
