@@ -34,23 +34,23 @@
 .klang-ai-help {
   width: 100%;
   box-sizing: border-box;
-  background: #0d0d0d;
-  color: #bcbcbc;
+  background: #000;
+  color: #49ed63;
   padding: 55px 24px 65px;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Courier New",Courier,monospace;
   text-align: center;
 }
 .klang-ai-help * { box-sizing: border-box; }
 .klang-ai-help-inner { max-width: 1100px; margin: 0 auto; }
 .klang-ai-help-label {
-  color: #d34a35;
+  color: #49ed63;
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 3px;
   margin-bottom: 16px;
 }
 .klang-ai-help h2 {
-  color: #f0f0f0;
+  color: #49ed63;
   font-size: clamp(30px, 5vw, 42px);
   font-weight: 400;
   letter-spacing: 3px;
@@ -58,7 +58,7 @@
   margin: 0 0 18px;
 }
 .klang-ai-help-subtitle {
-  color: #aaa;
+  color: #49ed63;
   font-size: 14px;
   line-height: 1.8;
   letter-spacing: 0.4px;
@@ -66,22 +66,22 @@
 .klang-ai-help-divider {
   width: 90px;
   height: 1px;
-  background: #444;
+  background: #07150a;
   margin: 28px auto;
 }
 .klang-ai-help p {
-  color: #bcbcbc;
+  color: #49ed63;
   font-size: 15px;
   font-weight: 400;
   line-height: 1.85;
   margin: 0 0 18px;
 }
 .klang-ai-help-lead {
-  color: #eee !important;
+  color: #49ed63 !important;
   font-size: 17px !important;
 }
 .klang-ai-help-note {
-  color: #888;
+  color: #49ed63;
   font-size: 13px;
   line-height: 1.8;
   margin: 28px auto 0;
@@ -94,4 +94,14 @@
   .klang-ai-help-subtitle { font-size: 13px; }
   .klang-ai-help p { font-size: 14px; line-height: 1.75; }
 }
+</style>
+
+<style>
+/* STYLE_001 — GREEN PHOSPHOR TERMINAL */
+.klang-ai-help {background:#000;color:#49ed63;font-family:"Courier New",Courier,monospace;text-align:left;}
+.klang-ai-help h2::before,.klang-ai-help h3::before {content:"> ";}
+.klang-ai-help a {overflow-wrap:anywhere;}
+.klang-ai-help a:focus-visible {outline:2px solid #49ed63;outline-offset:4px;}
+.klang-ai-help p {overflow-wrap:anywhere;}
+.klang-ai-help::after {content:"> _";display:block;max-width:900px;margin:24px auto 0;color:#49ed63;}
 </style>
