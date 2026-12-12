@@ -1,0 +1,3 @@
+# Remote WebGL experiment
+
+GoDaddy embeds only a loader. ENGINE.js, SCENES.json and three GLSL fragment shaders are fetched from this directory at runtime. Choose ALL or an individual study in the panel. Edit display in SCENES.json to set the default selection; edit the shaders to change the graphics themselves. The loader uses a blob module because GitHub raw JavaScript can be served as text/plain. Browser CSP and iframe policies may prevent blob imports. Only execute code from a repository you control; public repository write access is effectively website code execution access. No secrets belong here. The earlier WEBGL/CONFIG.json experiment remains unchanged.

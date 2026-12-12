@@ -1,0 +1,48 @@
+{
+  "title": "KLANG / GRAPHICAL EXPERIMENTS",
+  "subtitle": "Three independent GPU-generated studies",
+  "columns": 3,
+  "display": [
+    "orbit",
+    "field",
+    "interference"
+  ],
+  "scenes": [
+    {
+      "id": "orbit",
+      "title": "01 / ORBIT",
+      "description": "Phase-modulated trajectories",
+      "shader": "ORBIT.glsl",
+      "speed": 0.55,
+      "color": [
+        1,
+        0.47,
+        0.16
+      ]
+    },
+    {
+      "id": "field",
+      "title": "02 / FIELD",
+      "description": "Evolving mathematical lattice",
+      "shader": "FIELD.glsl",
+      "speed": 0.32,
+      "color": [
+        0.25,
+        0.8,
+        0.72
+      ]
+    },
+    {
+      "id": "interference",
+      "title": "03 / INTERFERENCE",
+      "description": "Intersecting wavefronts",
+      "shader": "INTERFERENCE.glsl",
+      "speed": 0.45,
+      "color": [
+        0.73,
+        0.65,
+        1
+      ]
+    }
+  ]
+}
