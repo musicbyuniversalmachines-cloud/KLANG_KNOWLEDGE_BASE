@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-12",
+  "purpose": "Preserve green DOS user guides before minimal reference restyle",
+  "files": [
+    {
+      "source": "WEBSITE/LEARN_MORE/LEARN_MORE_SECTION_1.html",
+      "archive": "WEBSITE/ARCHIVE/LEARN_MORE/2026-12-12_PRE_MINIMAL_REFERENCE/LEARN_MORE_SECTION_1.html",
+      "source_blob": "0ac9cab6e07f834a56247b127e6090f98dcfc8a1"
+    }
+  ]
+}
