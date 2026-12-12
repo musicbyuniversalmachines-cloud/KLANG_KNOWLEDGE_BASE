@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-12",
+  "purpose": "Preserve green DOS live feed composition",
+  "files": [
+    {
+      "source": "WEBSITE/HOME/SECTION_FROM_THE_MACHINES.html",
+      "archive": "WEBSITE/ARCHIVE/HOME/2026-12-12_PRE_LIVE_FEED_FRAME/SECTION_FROM_THE_MACHINES.html",
+      "source_blob": "c4f5096d7ce229ee0d0c283fe9fe321235692a64"
+    }
+  ]
+}
