@@ -6,2671 +6,3120 @@
       "t": 0,
       "note": 79,
       "velocity": 81,
-      "duration": 0.528
+      "duration": 0.528,
+      "source": "computer"
     },
     {
       "t": 0.989,
       "note": 96,
       "velocity": 82,
-      "duration": 0.54
+      "duration": 0.54,
+      "source": "computer"
     },
     {
       "t": 1.821,
       "note": 47,
       "velocity": 105,
-      "duration": 0.413
+      "duration": 0.413,
+      "source": "ufo"
     },
     {
       "t": 2.778,
       "note": 81,
       "velocity": 75,
-      "duration": 0.593
+      "duration": 0.593,
+      "source": "ufo"
     },
     {
       "t": 3.644,
       "note": 62,
       "velocity": 96,
-      "duration": 0.509
+      "duration": 0.509,
+      "source": "computer"
     },
     {
       "t": 4.572,
       "note": 54,
       "velocity": 78,
-      "duration": 0.128
+      "duration": 0.128,
+      "source": "computer"
     },
     {
       "t": 5.41,
       "note": 88,
       "velocity": 108,
-      "duration": 0.178
+      "duration": 0.178,
+      "source": "ufo"
     },
     {
       "t": 6.348,
       "note": 76,
       "velocity": 47,
-      "duration": 0.456
+      "duration": 0.456,
+      "source": "computer"
     },
     {
       "t": 6.376,
       "note": 51,
       "velocity": 89,
-      "duration": 0.552
+      "duration": 0.552,
+      "source": "computer"
     },
     {
       "t": 6.785,
       "note": 55,
       "velocity": 60,
-      "duration": 0.23
+      "duration": 0.23,
+      "source": "computer"
     },
     {
       "t": 6.814,
       "note": 99,
       "velocity": 112,
-      "duration": 0.193
+      "duration": 0.193,
+      "source": "computer"
     },
     {
       "t": 7.265,
       "note": 64,
       "velocity": 115,
-      "duration": 0.245
+      "duration": 0.245,
+      "source": "ufo"
     },
     {
       "t": 7.276,
       "note": 75,
       "velocity": 71,
-      "duration": 0.137
+      "duration": 0.137,
+      "source": "ufo"
     },
     {
       "t": 7.791,
       "note": 76,
       "velocity": 47,
-      "duration": 0.576
+      "duration": 0.576,
+      "source": "ufo"
     },
     {
       "t": 7.796,
       "note": 89,
       "velocity": 66,
-      "duration": 0.336
+      "duration": 0.336,
+      "source": "ufo"
     },
     {
       "t": 8.239,
       "note": 81,
       "velocity": 117,
-      "duration": 0.203
+      "duration": 0.203,
+      "source": "ufo"
     },
     {
       "t": 8.246,
       "note": 63,
       "velocity": 66,
-      "duration": 0.391
+      "duration": 0.391,
+      "source": "ufo"
     },
     {
       "t": 8.735,
       "note": 58,
       "velocity": 96,
-      "duration": 0.201
+      "duration": 0.201,
+      "source": "computer"
     },
     {
       "t": 8.779,
       "note": 82,
       "velocity": 92,
-      "duration": 0.155
+      "duration": 0.155,
+      "source": "computer"
     },
     {
       "t": 9.227,
       "note": 84,
       "velocity": 55,
-      "duration": 0.538
+      "duration": 0.538,
+      "source": "computer"
     },
     {
       "t": 9.246,
       "note": 39,
       "velocity": 88,
-      "duration": 0.524
+      "duration": 0.524,
+      "source": "computer"
     },
     {
       "t": 9.713,
       "note": 65,
       "velocity": 94,
-      "duration": 0.598
+      "duration": 0.598,
+      "source": "computer"
     },
     {
       "t": 9.715,
       "note": 103,
       "velocity": 61,
-      "duration": 0.586
+      "duration": 0.586,
+      "source": "computer"
     },
     {
       "t": 10.22,
       "note": 99,
       "velocity": 52,
-      "duration": 0.53
+      "duration": 0.53,
+      "source": "ufo"
     },
     {
       "t": 10.224,
       "note": 54,
       "velocity": 84,
-      "duration": 0.226
+      "duration": 0.226,
+      "source": "ufo"
     },
     {
       "t": 10.629,
       "note": 63,
       "velocity": 88,
-      "duration": 0.226
+      "duration": 0.226,
+      "source": "ufo"
     },
     {
       "t": 10.652,
       "note": 57,
       "velocity": 57,
-      "duration": 0.376
+      "duration": 0.376,
+      "source": "ufo"
     },
     {
       "t": 11.153,
       "note": 73,
       "velocity": 75,
-      "duration": 0.395
+      "duration": 0.395,
+      "source": "ufo"
     },
     {
       "t": 11.161,
       "note": 60,
       "velocity": 109,
-      "duration": 0.261
+      "duration": 0.261,
+      "source": "ufo"
     },
     {
       "t": 11.615,
       "note": 84,
       "velocity": 93,
-      "duration": 0.439
+      "duration": 0.439,
+      "source": "computer"
     },
     {
       "t": 11.647,
       "note": 74,
       "velocity": 95,
-      "duration": 0.303
+      "duration": 0.303,
+      "source": "computer"
     },
     {
       "t": 12.096,
       "note": 43,
       "velocity": 49,
-      "duration": 0.446
+      "duration": 0.446,
+      "source": "computer"
     },
     {
       "t": 12.116,
       "note": 48,
       "velocity": 115,
-      "duration": 0.511
+      "duration": 0.511,
+      "source": "computer"
     },
     {
       "t": 12.125,
       "note": 107,
       "velocity": 99,
-      "duration": 0.49
+      "duration": 0.49,
+      "source": "computer"
     },
     {
       "t": 12.148,
       "note": 49,
       "velocity": 70,
-      "duration": 0.52
+      "duration": 0.52,
+      "source": "computer"
     },
     {
       "t": 12.369,
       "note": 85,
       "velocity": 110,
-      "duration": 0.229
+      "duration": 0.229,
+      "source": "computer"
     },
     {
       "t": 12.371,
       "note": 99,
       "velocity": 66,
-      "duration": 0.397
+      "duration": 0.397,
+      "source": "computer"
     },
     {
       "t": 12.377,
       "note": 99,
       "velocity": 99,
-      "duration": 0.139
+      "duration": 0.139,
+      "source": "computer"
     },
     {
       "t": 12.387,
       "note": 46,
       "velocity": 65,
-      "duration": 0.432
+      "duration": 0.432,
+      "source": "computer"
     },
     {
       "t": 12.639,
       "note": 80,
       "velocity": 51,
-      "duration": 0.285
+      "duration": 0.285,
+      "source": "ufo"
     },
     {
       "t": 12.646,
       "note": 49,
       "velocity": 95,
-      "duration": 0.319
+      "duration": 0.319,
+      "source": "ufo"
     },
     {
       "t": 12.659,
       "note": 38,
       "velocity": 103,
-      "duration": 0.308
+      "duration": 0.308,
+      "source": "ufo"
     },
     {
       "t": 12.667,
       "note": 80,
       "velocity": 68,
-      "duration": 0.244
+      "duration": 0.244,
+      "source": "ufo"
     },
     {
       "t": 12.901,
       "note": 87,
       "velocity": 65,
-      "duration": 0.139
+      "duration": 0.139,
+      "source": "ufo"
     },
     {
       "t": 12.913,
       "note": 105,
       "velocity": 68,
-      "duration": 0.139
+      "duration": 0.139,
+      "source": "ufo"
     },
     {
       "t": 12.919,
       "note": 78,
       "velocity": 111,
-      "duration": 0.509
+      "duration": 0.509,
+      "source": "ufo"
     },
     {
       "t": 12.928,
       "note": 53,
       "velocity": 98,
-      "duration": 0.45
+      "duration": 0.45,
+      "source": "ufo"
     },
     {
       "t": 13.168,
       "note": 85,
       "velocity": 75,
-      "duration": 0.531
+      "duration": 0.531,
+      "source": "ufo"
     },
     {
       "t": 13.189,
       "note": 105,
       "velocity": 96,
-      "duration": 0.484
+      "duration": 0.484,
+      "source": "ufo"
     },
     {
       "t": 13.195,
       "note": 55,
       "velocity": 105,
-      "duration": 0.123
+      "duration": 0.123,
+      "source": "ufo"
     },
     {
       "t": 13.202,
       "note": 40,
       "velocity": 73,
-      "duration": 0.515
+      "duration": 0.515,
+      "source": "ufo"
     },
     {
       "t": 13.411,
       "note": 86,
       "velocity": 71,
-      "duration": 0.321
+      "duration": 0.321,
+      "source": "ufo"
     },
     {
       "t": 13.438,
       "note": 61,
       "velocity": 69,
-      "duration": 0.447
+      "duration": 0.447,
+      "source": "ufo"
     },
     {
       "t": 13.454,
       "note": 86,
       "velocity": 68,
-      "duration": 0.225
+      "duration": 0.225,
+      "source": "ufo"
     },
     {
       "t": 13.497,
       "note": 68,
       "velocity": 108,
-      "duration": 0.149
+      "duration": 0.149,
+      "source": "ufo"
     },
     {
       "t": 13.706,
       "note": 79,
       "velocity": 82,
-      "duration": 0.542
+      "duration": 0.542,
+      "source": "ufo"
     },
     {
       "t": 13.712,
       "note": 55,
       "velocity": 71,
-      "duration": 0.53
+      "duration": 0.53,
+      "source": "ufo"
     },
     {
       "t": 13.722,
       "note": 83,
       "velocity": 80,
-      "duration": 0.317
+      "duration": 0.317,
+      "source": "ufo"
     },
     {
       "t": 13.763,
       "note": 49,
       "velocity": 109,
-      "duration": 0.512
+      "duration": 0.512,
+      "source": "ufo"
     },
     {
       "t": 13.957,
       "note": 64,
       "velocity": 57,
-      "duration": 0.442
+      "duration": 0.442,
+      "source": "ufo"
     },
     {
       "t": 13.96,
       "note": 103,
       "velocity": 101,
-      "duration": 0.527
+      "duration": 0.527,
+      "source": "ufo"
     },
     {
       "t": 13.963,
       "note": 59,
       "velocity": 106,
-      "duration": 0.414
+      "duration": 0.414,
+      "source": "ufo"
     },
     {
       "t": 13.969,
       "note": 37,
       "velocity": 114,
-      "duration": 0.148
+      "duration": 0.148,
+      "source": "ufo"
     },
     {
       "t": 14.242,
       "note": 69,
       "velocity": 89,
-      "duration": 0.215
+      "duration": 0.215,
+      "source": "computer"
     },
     {
       "t": 14.266,
       "note": 72,
       "velocity": 101,
-      "duration": 0.486
+      "duration": 0.486,
+      "source": "computer"
     },
     {
       "t": 14.299,
       "note": 81,
       "velocity": 105,
-      "duration": 0.342
+      "duration": 0.342,
+      "source": "computer"
     },
     {
       "t": 14.306,
       "note": 61,
       "velocity": 89,
-      "duration": 0.288
+      "duration": 0.288,
+      "source": "computer"
     },
     {
       "t": 14.506,
       "note": 56,
       "velocity": 79,
-      "duration": 0.472
+      "duration": 0.472,
+      "source": "computer"
     },
     {
       "t": 14.539,
       "note": 41,
       "velocity": 57,
-      "duration": 0.565
+      "duration": 0.565,
+      "source": "computer"
     },
     {
       "t": 14.551,
       "note": 58,
       "velocity": 108,
-      "duration": 0.526
+      "duration": 0.526,
+      "source": "computer"
     },
     {
       "t": 14.579,
       "note": 93,
       "velocity": 116,
-      "duration": 0.523
+      "duration": 0.523,
+      "source": "computer"
     },
     {
       "t": 14.783,
       "note": 42,
       "velocity": 60,
-      "duration": 0.502
+      "duration": 0.502,
+      "source": "computer"
     },
     {
       "t": 14.793,
       "note": 97,
       "velocity": 48,
-      "duration": 0.248
+      "duration": 0.248,
+      "source": "computer"
     },
     {
       "t": 14.824,
       "note": 45,
       "velocity": 105,
-      "duration": 0.45
+      "duration": 0.45,
+      "source": "computer"
     },
     {
       "t": 14.849,
       "note": 64,
       "velocity": 71,
-      "duration": 0.599
+      "duration": 0.599,
+      "source": "computer"
     },
     {
       "t": 15.064,
       "note": 65,
       "velocity": 100,
-      "duration": 0.273
+      "duration": 0.273,
+      "source": "ufo"
     },
     {
       "t": 15.069,
       "note": 51,
       "velocity": 112,
-      "duration": 0.275
+      "duration": 0.275,
+      "source": "computer"
     },
     {
       "t": 15.09,
       "note": 71,
       "velocity": 57,
-      "duration": 0.366
+      "duration": 0.366,
+      "source": "ufo"
     },
     {
       "t": 15.094,
       "note": 77,
       "velocity": 81,
-      "duration": 0.169
+      "duration": 0.169,
+      "source": "ufo"
     },
     {
       "t": 15.308,
       "note": 87,
       "velocity": 87,
-      "duration": 0.398
+      "duration": 0.398,
+      "source": "computer"
     },
     {
       "t": 15.317,
       "note": 77,
       "velocity": 113,
-      "duration": 0.493
+      "duration": 0.493,
+      "source": "ufo"
     },
     {
       "t": 15.334,
       "note": 49,
       "velocity": 86,
-      "duration": 0.222
+      "duration": 0.222,
+      "source": "ufo"
     },
     {
       "t": 15.375,
       "note": 50,
       "velocity": 115,
-      "duration": 0.248
+      "duration": 0.248,
+      "source": "computer"
     },
     {
       "t": 15.584,
       "note": 74,
       "velocity": 47,
-      "duration": 0.493
+      "duration": 0.493,
+      "source": "ufo"
     },
     {
       "t": 15.591,
       "note": 87,
       "velocity": 88,
-      "duration": 0.542
+      "duration": 0.542,
+      "source": "ufo"
     },
     {
       "t": 15.596,
       "note": 104,
       "velocity": 116,
-      "duration": 0.192
+      "duration": 0.192,
+      "source": "computer"
     },
     {
       "t": 15.655,
       "note": 93,
       "velocity": 54,
-      "duration": 0.4
+      "duration": 0.4,
+      "source": "ufo"
     },
     {
       "t": 15.865,
       "note": 97,
       "velocity": 69,
-      "duration": 0.508
+      "duration": 0.508,
+      "source": "ufo"
     },
     {
       "t": 15.866,
       "note": 106,
       "velocity": 80,
-      "duration": 0.406
+      "duration": 0.406,
+      "source": "computer"
     },
     {
       "t": 15.9,
       "note": 70,
       "velocity": 114,
-      "duration": 0.199
+      "duration": 0.199,
+      "source": "ufo"
     },
     {
       "t": 15.927,
       "note": 50,
       "velocity": 103,
-      "duration": 0.34
+      "duration": 0.34,
+      "source": "ufo"
     },
     {
       "t": 16.123,
       "note": 43,
       "velocity": 51,
-      "duration": 0.58
+      "duration": 0.58,
+      "source": "computer"
     },
     {
       "t": 16.163,
       "note": 106,
       "velocity": 96,
-      "duration": 0.272
+      "duration": 0.272,
+      "source": "ufo"
     },
     {
       "t": 16.169,
       "note": 45,
       "velocity": 58,
-      "duration": 0.293
+      "duration": 0.293,
+      "source": "ufo"
     },
     {
       "t": 16.184,
       "note": 65,
       "velocity": 77,
-      "duration": 0.429
+      "duration": 0.429,
+      "source": "computer"
     },
     {
       "t": 16.428,
       "note": 56,
       "velocity": 66,
-      "duration": 0.248
+      "duration": 0.248,
+      "source": "ufo"
     },
     {
       "t": 16.431,
       "note": 49,
       "velocity": 105,
-      "duration": 0.442
+      "duration": 0.442,
+      "source": "ufo"
     },
     {
       "t": 16.433,
       "note": 39,
       "velocity": 88,
-      "duration": 0.529
+      "duration": 0.529,
+      "source": "computer"
     },
     {
       "t": 16.439,
       "note": 107,
       "velocity": 103,
-      "duration": 0.406
+      "duration": 0.406,
+      "source": "ufo"
     },
     {
       "t": 16.658,
       "note": 75,
       "velocity": 74,
-      "duration": 0.546
+      "duration": 0.546,
+      "source": "ufo"
     },
     {
       "t": 16.671,
       "note": 77,
       "velocity": 63,
-      "duration": 0.319
+      "duration": 0.319,
+      "source": "computer"
     },
     {
       "t": 16.68,
       "note": 93,
       "velocity": 48,
-      "duration": 0.412
+      "duration": 0.412,
+      "source": "ufo"
     },
     {
       "t": 16.702,
       "note": 68,
       "velocity": 99,
-      "duration": 0.413
+      "duration": 0.413,
+      "source": "ufo"
     },
     {
       "t": 16.934,
       "note": 82,
       "velocity": 74,
-      "duration": 0.233
+      "duration": 0.233,
+      "source": "computer"
     },
     {
       "t": 16.952,
       "note": 55,
       "velocity": 46,
-      "duration": 0.316
+      "duration": 0.316,
+      "source": "ufo"
     },
     {
       "t": 16.969,
       "note": 105,
       "velocity": 80,
-      "duration": 0.302
+      "duration": 0.302,
+      "source": "ufo"
     },
     {
       "t": 16.972,
       "note": 95,
       "velocity": 93,
-      "duration": 0.13
+      "duration": 0.13,
+      "source": "computer"
     },
     {
       "t": 17.192,
       "note": 78,
       "velocity": 86,
-      "duration": 0.292
+      "duration": 0.292,
+      "source": "ufo"
     },
     {
       "t": 17.218,
       "note": 47,
       "velocity": 75,
-      "duration": 0.531
+      "duration": 0.531,
+      "source": "ufo"
     },
     {
       "t": 17.237,
       "note": 49,
       "velocity": 109,
-      "duration": 0.416
+      "duration": 0.416,
+      "source": "computer"
     },
     {
       "t": 17.275,
       "note": 83,
       "velocity": 69,
-      "duration": 0.568
+      "duration": 0.568,
+      "source": "ufo"
     },
     {
       "t": 17.471,
       "note": 45,
       "velocity": 89,
-      "duration": 0.361
+      "duration": 0.361,
+      "source": "ufo"
     },
     {
       "t": 17.53,
       "note": 47,
       "velocity": 73,
-      "duration": 0.574
+      "duration": 0.574,
+      "source": "computer"
     },
     {
       "t": 17.532,
       "note": 96,
       "velocity": 95,
-      "duration": 0.215
+      "duration": 0.215,
+      "source": "ufo"
     },
     {
       "t": 17.544,
       "note": 84,
       "velocity": 53,
-      "duration": 0.377
+      "duration": 0.377,
+      "source": "ufo"
     },
     {
       "t": 17.773,
       "note": 77,
       "velocity": 87,
-      "duration": 0.396
+      "duration": 0.396,
+      "source": "computer"
     },
     {
       "t": 17.782,
       "note": 96,
       "velocity": 82,
-      "duration": 0.193
+      "duration": 0.193,
+      "source": "ufo"
     },
     {
       "t": 17.808,
       "note": 84,
       "velocity": 97,
-      "duration": 0.474
+      "duration": 0.474,
+      "source": "ufo"
     },
     {
       "t": 17.82,
       "note": 43,
       "velocity": 86,
-      "duration": 0.251
+      "duration": 0.251,
+      "source": "computer"
     },
     {
       "t": 18.01,
       "note": 36,
       "velocity": 60,
-      "duration": 0.251
+      "duration": 0.251,
+      "source": "ufo"
     },
     {
       "t": 18.028,
       "note": 38,
       "velocity": 114,
-      "duration": 0.288
+      "duration": 0.288,
+      "source": "ufo"
     },
     {
       "t": 18.032,
       "note": 79,
       "velocity": 113,
-      "duration": 0.287
+      "duration": 0.287,
+      "source": "computer"
     },
     {
       "t": 18.079,
       "note": 56,
       "velocity": 77,
-      "duration": 0.16
+      "duration": 0.16,
+      "source": "ufo"
     },
     {
       "t": 18.272,
       "note": 90,
       "velocity": 57,
-      "duration": 0.565
+      "duration": 0.565,
+      "source": "ufo"
     },
     {
       "t": 18.283,
       "note": 105,
       "velocity": 63,
-      "duration": 0.371
+      "duration": 0.371,
+      "source": "computer"
     },
     {
       "t": 18.295,
       "note": 64,
       "velocity": 79,
-      "duration": 0.413
+      "duration": 0.413,
+      "source": "ufo"
     },
     {
       "t": 18.296,
       "note": 82,
       "velocity": 63,
-      "duration": 0.139
+      "duration": 0.139,
+      "source": "ufo"
     },
     {
       "t": 18.326,
       "note": 37,
       "velocity": 111,
-      "duration": 0.399
+      "duration": 0.399,
+      "source": "computer"
     },
     {
       "t": 18.344,
       "note": 76,
       "velocity": 45,
-      "duration": 0.194
+      "duration": 0.194,
+      "source": "ufo"
     },
     {
       "t": 18.356,
       "note": 68,
       "velocity": 48,
-      "duration": 0.472
+      "duration": 0.472,
+      "source": "ufo"
     },
     {
       "t": 18.359,
       "note": 92,
       "velocity": 58,
-      "duration": 0.419
+      "duration": 0.419,
+      "source": "computer"
     },
     {
       "t": 18.465,
       "note": 87,
       "velocity": 64,
-      "duration": 0.35
+      "duration": 0.35,
+      "source": "ufo"
     },
     {
       "t": 18.466,
       "note": 36,
       "velocity": 81,
-      "duration": 0.562
+      "duration": 0.562,
+      "source": "ufo"
     },
     {
       "t": 18.468,
       "note": 92,
       "velocity": 83,
-      "duration": 0.451
+      "duration": 0.451,
+      "source": "computer"
     },
     {
       "t": 18.471,
       "note": 37,
       "velocity": 57,
-      "duration": 0.336
+      "duration": 0.336,
+      "source": "ufo"
     },
     {
       "t": 18.479,
       "note": 50,
       "velocity": 87,
-      "duration": 0.551
+      "duration": 0.551,
+      "source": "ufo"
     },
     {
       "t": 18.525,
       "note": 56,
       "velocity": 47,
-      "duration": 0.593
+      "duration": 0.593,
+      "source": "computer"
     },
     {
       "t": 18.526,
       "note": 55,
       "velocity": 45,
-      "duration": 0.318
+      "duration": 0.318,
+      "source": "ufo"
     },
     {
       "t": 18.53,
       "note": 94,
       "velocity": 85,
-      "duration": 0.375
+      "duration": 0.375,
+      "source": "ufo"
     },
     {
       "t": 18.633,
       "note": 105,
       "velocity": 110,
-      "duration": 0.13
+      "duration": 0.13,
+      "source": "computer"
     },
     {
       "t": 18.636,
       "note": 94,
       "velocity": 58,
-      "duration": 0.451
+      "duration": 0.451,
+      "source": "ufo"
     },
     {
       "t": 18.642,
       "note": 51,
       "velocity": 64,
-      "duration": 0.214
+      "duration": 0.214,
+      "source": "ufo"
     },
     {
       "t": 18.664,
       "note": 46,
       "velocity": 49,
-      "duration": 0.215
+      "duration": 0.215,
+      "source": "computer"
     },
     {
       "t": 18.673,
       "note": 77,
       "velocity": 71,
-      "duration": 0.211
+      "duration": 0.211,
+      "source": "ufo"
     },
     {
       "t": 18.681,
       "note": 36,
       "velocity": 86,
-      "duration": 0.23
+      "duration": 0.23,
+      "source": "ufo"
     },
     {
       "t": 18.693,
       "note": 40,
       "velocity": 75,
-      "duration": 0.268
+      "duration": 0.268,
+      "source": "computer"
     },
     {
       "t": 18.716,
       "note": 62,
       "velocity": 119,
-      "duration": 0.516
+      "duration": 0.516,
+      "source": "ufo"
     },
     {
       "t": 18.841,
       "note": 65,
       "velocity": 118,
-      "duration": 0.28
+      "duration": 0.28,
+      "source": "ufo"
     },
     {
       "t": 18.851,
       "note": 92,
       "velocity": 55,
-      "duration": 0.235
+      "duration": 0.235,
+      "source": "computer"
     },
     {
       "t": 18.863,
       "note": 91,
       "velocity": 64,
-      "duration": 0.436
+      "duration": 0.436,
+      "source": "ufo"
     },
     {
       "t": 18.879,
       "note": 45,
       "velocity": 92,
-      "duration": 0.19
+      "duration": 0.19,
+      "source": "ufo"
     },
     {
       "t": 18.892,
       "note": 54,
       "velocity": 119,
-      "duration": 0.21
+      "duration": 0.21,
+      "source": "computer"
     },
     {
       "t": 18.893,
       "note": 98,
       "velocity": 55,
-      "duration": 0.201
+      "duration": 0.201,
+      "source": "ufo"
     },
     {
       "t": 18.894,
       "note": 94,
       "velocity": 110,
-      "duration": 0.53
+      "duration": 0.53,
+      "source": "ufo"
     },
     {
       "t": 18.895,
       "note": 60,
       "velocity": 51,
-      "duration": 0.576
+      "duration": 0.576,
+      "source": "computer"
     },
     {
       "t": 19,
       "note": 47,
       "velocity": 90,
-      "duration": 0.393
+      "duration": 0.393,
+      "source": "ufo"
     },
     {
       "t": 19.006,
       "note": 102,
       "velocity": 56,
-      "duration": 0.339
+      "duration": 0.339,
+      "source": "ufo"
     },
     {
       "t": 19.033,
       "note": 74,
       "velocity": 89,
-      "duration": 0.41
+      "duration": 0.41,
+      "source": "computer"
     },
     {
       "t": 19.039,
       "note": 46,
       "velocity": 86,
-      "duration": 0.464
+      "duration": 0.464,
+      "source": "ufo"
     },
     {
       "t": 19.054,
       "note": 68,
       "velocity": 45,
-      "duration": 0.428
+      "duration": 0.428,
+      "source": "ufo"
     },
     {
       "t": 19.065,
       "note": 64,
       "velocity": 48,
-      "duration": 0.257
+      "duration": 0.257,
+      "source": "computer"
     },
     {
       "t": 19.074,
       "note": 46,
       "velocity": 103,
-      "duration": 0.41
+      "duration": 0.41,
+      "source": "ufo"
     },
     {
       "t": 19.076,
       "note": 92,
       "velocity": 63,
-      "duration": 0.466
+      "duration": 0.466,
+      "source": "ufo"
     },
     {
       "t": 19.172,
       "note": 81,
       "velocity": 92,
-      "duration": 0.476
+      "duration": 0.476,
+      "source": "computer"
     },
     {
       "t": 19.183,
       "note": 99,
       "velocity": 74,
-      "duration": 0.279
+      "duration": 0.279,
+      "source": "ufo"
     },
     {
       "t": 19.191,
       "note": 38,
       "velocity": 58,
-      "duration": 0.589
+      "duration": 0.589,
+      "source": "ufo"
     },
     {
       "t": 19.205,
       "note": 98,
       "velocity": 90,
-      "duration": 0.278
+      "duration": 0.278,
+      "source": "computer"
     },
     {
       "t": 19.221,
       "note": 95,
       "velocity": 104,
-      "duration": 0.555
+      "duration": 0.555,
+      "source": "ufo"
     },
     {
       "t": 19.231,
       "note": 36,
       "velocity": 113,
-      "duration": 0.224
+      "duration": 0.224,
+      "source": "ufo"
     },
     {
       "t": 19.251,
       "note": 69,
       "velocity": 56,
-      "duration": 0.535
+      "duration": 0.535,
+      "source": "computer"
     },
     {
       "t": 19.258,
       "note": 90,
       "velocity": 78,
-      "duration": 0.215
+      "duration": 0.215,
+      "source": "ufo"
     },
     {
       "t": 19.376,
       "note": 67,
       "velocity": 90,
-      "duration": 0.12
+      "duration": 0.12,
+      "source": "ufo"
     },
     {
       "t": 19.388,
       "note": 68,
       "velocity": 109,
-      "duration": 0.334
+      "duration": 0.334,
+      "source": "computer"
     },
     {
       "t": 19.398,
       "note": 80,
       "velocity": 51,
-      "duration": 0.378
+      "duration": 0.378,
+      "source": "ufo"
     },
     {
       "t": 19.41,
       "note": 39,
       "velocity": 85,
-      "duration": 0.283
+      "duration": 0.283,
+      "source": "ufo"
     },
     {
       "t": 19.411,
       "note": 50,
       "velocity": 47,
-      "duration": 0.417
+      "duration": 0.417,
+      "source": "computer"
     },
     {
       "t": 19.42,
       "note": 40,
       "velocity": 101,
-      "duration": 0.504
+      "duration": 0.504,
+      "source": "ufo"
     },
     {
       "t": 19.424,
       "note": 48,
       "velocity": 49,
-      "duration": 0.318
+      "duration": 0.318,
+      "source": "ufo"
     },
     {
       "t": 19.431,
       "note": 49,
       "velocity": 118,
-      "duration": 0.178
+      "duration": 0.178,
+      "source": "computer"
     },
     {
       "t": 19.537,
       "note": 72,
       "velocity": 92,
-      "duration": 0.15
+      "duration": 0.15,
+      "source": "ufo"
     },
     {
       "t": 19.538,
       "note": 93,
       "velocity": 80,
-      "duration": 0.5
+      "duration": 0.5,
+      "source": "ufo"
     },
     {
       "t": 19.564,
       "note": 72,
       "velocity": 100,
-      "duration": 0.258
+      "duration": 0.258,
+      "source": "computer"
     },
     {
       "t": 19.564,
       "note": 92,
       "velocity": 84,
-      "duration": 0.523
+      "duration": 0.523,
+      "source": "ufo"
     },
     {
       "t": 19.573,
       "note": 52,
       "velocity": 86,
-      "duration": 0.412
+      "duration": 0.412,
+      "source": "ufo"
     },
     {
       "t": 19.585,
       "note": 99,
       "velocity": 60,
-      "duration": 0.19
+      "duration": 0.19,
+      "source": "computer"
     },
     {
       "t": 19.588,
       "note": 92,
       "velocity": 54,
-      "duration": 0.391
+      "duration": 0.391,
+      "source": "ufo"
     },
     {
       "t": 19.609,
       "note": 56,
       "velocity": 58,
-      "duration": 0.315
+      "duration": 0.315,
+      "source": "ufo"
     },
     {
       "t": 19.727,
       "note": 81,
       "velocity": 98,
-      "duration": 0.182
+      "duration": 0.182,
+      "source": "computer"
     },
     {
       "t": 19.732,
       "note": 47,
       "velocity": 74,
-      "duration": 0.142
+      "duration": 0.142,
+      "source": "ufo"
     },
     {
       "t": 19.748,
       "note": 76,
       "velocity": 61,
-      "duration": 0.402
+      "duration": 0.402,
+      "source": "ufo"
     },
     {
       "t": 19.761,
       "note": 42,
       "velocity": 88,
-      "duration": 0.237
+      "duration": 0.237,
+      "source": "computer"
     },
     {
       "t": 19.763,
       "note": 79,
       "velocity": 88,
-      "duration": 0.463
+      "duration": 0.463,
+      "source": "ufo"
     },
     {
       "t": 19.767,
       "note": 71,
       "velocity": 59,
-      "duration": 0.277
+      "duration": 0.277,
+      "source": "ufo"
     },
     {
       "t": 19.771,
       "note": 94,
       "velocity": 95,
-      "duration": 0.324
+      "duration": 0.324,
+      "source": "computer"
     },
     {
       "t": 19.784,
       "note": 51,
       "velocity": 118,
-      "duration": 0.349
+      "duration": 0.349,
+      "source": "ufo"
     },
     {
       "t": 19.902,
       "note": 69,
       "velocity": 70,
-      "duration": 0.187
+      "duration": 0.187,
+      "source": "ufo"
     },
     {
       "t": 19.914,
       "note": 94,
       "velocity": 59,
-      "duration": 0.361
+      "duration": 0.361,
+      "source": "computer"
     },
     {
       "t": 19.923,
       "note": 91,
       "velocity": 94,
-      "duration": 0.355
+      "duration": 0.355,
+      "source": "ufo"
     },
     {
       "t": 19.938,
       "note": 37,
       "velocity": 103,
-      "duration": 0.522
+      "duration": 0.522,
+      "source": "ufo"
     },
     {
       "t": 19.944,
       "note": 49,
       "velocity": 65,
-      "duration": 0.173
+      "duration": 0.173,
+      "source": "computer"
     },
     {
       "t": 19.957,
       "note": 41,
       "velocity": 59,
-      "duration": 0.159
+      "duration": 0.159,
+      "source": "ufo"
     },
     {
       "t": 19.968,
       "note": 53,
       "velocity": 81,
-      "duration": 0.572
+      "duration": 0.572,
+      "source": "ufo"
     },
     {
       "t": 19.975,
       "note": 53,
       "velocity": 113,
-      "duration": 0.176
+      "duration": 0.176,
+      "source": "computer"
     },
     {
       "t": 20.083,
       "note": 57,
       "velocity": 56,
-      "duration": 0.535
+      "duration": 0.535,
+      "source": "ufo"
     },
     {
       "t": 20.094,
       "note": 54,
       "velocity": 87,
-      "duration": 0.563
+      "duration": 0.563,
+      "source": "ufo"
     },
     {
       "t": 20.097,
       "note": 93,
       "velocity": 54,
-      "duration": 0.389
+      "duration": 0.389,
+      "source": "computer"
     },
     {
       "t": 20.113,
       "note": 91,
       "velocity": 67,
-      "duration": 0.289
+      "duration": 0.289,
+      "source": "ufo"
     },
     {
       "t": 20.114,
       "note": 80,
       "velocity": 87,
-      "duration": 0.477
+      "duration": 0.477,
+      "source": "ufo"
     },
     {
       "t": 20.114,
       "note": 42,
       "velocity": 98,
-      "duration": 0.493
+      "duration": 0.493,
+      "source": "computer"
     },
     {
       "t": 20.122,
       "note": 59,
       "velocity": 91,
-      "duration": 0.161
+      "duration": 0.161,
+      "source": "ufo"
     },
     {
       "t": 20.148,
       "note": 103,
       "velocity": 111,
-      "duration": 0.391
+      "duration": 0.391,
+      "source": "ufo"
     },
     {
       "t": 20.254,
       "note": 88,
       "velocity": 65,
-      "duration": 0.361
+      "duration": 0.361,
+      "source": "computer"
     },
     {
       "t": 20.262,
       "note": 85,
       "velocity": 97,
-      "duration": 0.583
+      "duration": 0.583,
+      "source": "ufo"
     },
     {
       "t": 20.265,
       "note": 47,
       "velocity": 91,
-      "duration": 0.587
+      "duration": 0.587,
+      "source": "ufo"
     },
     {
       "t": 20.27,
       "note": 70,
       "velocity": 102,
-      "duration": 0.473
+      "duration": 0.473,
+      "source": "computer"
     },
     {
       "t": 20.28,
       "note": 77,
       "velocity": 48,
-      "duration": 0.369
+      "duration": 0.369,
+      "source": "ufo"
     },
     {
       "t": 20.313,
       "note": 46,
       "velocity": 55,
-      "duration": 0.409
+      "duration": 0.409,
+      "source": "ufo"
     },
     {
       "t": 20.328,
       "note": 60,
       "velocity": 58,
-      "duration": 0.29
+      "duration": 0.29,
+      "source": "computer"
     },
     {
       "t": 20.332,
       "note": 98,
       "velocity": 75,
-      "duration": 0.465
+      "duration": 0.465,
+      "source": "ufo"
     },
     {
       "t": 20.437,
       "note": 93,
       "velocity": 101,
-      "duration": 0.527
+      "duration": 0.527,
+      "source": "ufo"
     },
     {
       "t": 20.443,
       "note": 104,
       "velocity": 78,
-      "duration": 0.195
+      "duration": 0.195,
+      "source": "computer"
     },
     {
       "t": 20.45,
       "note": 80,
       "velocity": 45,
-      "duration": 0.285
+      "duration": 0.285,
+      "source": "ufo"
     },
     {
       "t": 20.453,
       "note": 86,
       "velocity": 114,
-      "duration": 0.225
+      "duration": 0.225,
+      "source": "ufo"
     },
     {
       "t": 20.495,
       "note": 85,
       "velocity": 99,
-      "duration": 0.485
+      "duration": 0.485,
+      "source": "computer"
     },
     {
       "t": 20.505,
       "note": 79,
       "velocity": 56,
-      "duration": 0.48
+      "duration": 0.48,
+      "source": "ufo"
     },
     {
       "t": 20.517,
       "note": 87,
       "velocity": 58,
-      "duration": 0.433
+      "duration": 0.433,
+      "source": "ufo"
     },
     {
       "t": 20.518,
       "note": 45,
       "velocity": 73,
-      "duration": 0.396
+      "duration": 0.396,
+      "source": "computer"
     },
     {
       "t": 20.622,
       "note": 52,
       "velocity": 51,
-      "duration": 0.38
+      "duration": 0.38,
+      "source": "ufo"
     },
     {
       "t": 20.623,
       "note": 93,
       "velocity": 59,
-      "duration": 0.319
+      "duration": 0.319,
+      "source": "ufo"
     },
     {
       "t": 20.629,
       "note": 74,
       "velocity": 111,
-      "duration": 0.525
+      "duration": 0.525,
+      "source": "computer"
     },
     {
       "t": 20.633,
       "note": 70,
       "velocity": 85,
-      "duration": 0.286
+      "duration": 0.286,
+      "source": "ufo"
     },
     {
       "t": 20.678,
       "note": 41,
       "velocity": 67,
-      "duration": 0.136
+      "duration": 0.136,
+      "source": "ufo"
     },
     {
       "t": 20.683,
       "note": 54,
       "velocity": 79,
-      "duration": 0.211
+      "duration": 0.211,
+      "source": "computer"
     },
     {
       "t": 20.685,
       "note": 57,
       "velocity": 70,
-      "duration": 0.259
+      "duration": 0.259,
+      "source": "ufo"
     },
     {
       "t": 20.694,
       "note": 38,
       "velocity": 65,
-      "duration": 0.476
+      "duration": 0.476,
+      "source": "ufo"
     },
     {
       "t": 20.804,
       "note": 42,
       "velocity": 77,
-      "duration": 0.163
+      "duration": 0.163,
+      "source": "computer"
     },
     {
       "t": 20.828,
       "note": 76,
       "velocity": 69,
-      "duration": 0.139
+      "duration": 0.139,
+      "source": "ufo"
     },
     {
       "t": 20.83,
       "note": 59,
       "velocity": 64,
-      "duration": 0.373
+      "duration": 0.373,
+      "source": "ufo"
     },
     {
       "t": 20.837,
       "note": 38,
       "velocity": 99,
-      "duration": 0.318
+      "duration": 0.318,
+      "source": "computer"
     },
     {
       "t": 20.845,
       "note": 74,
       "velocity": 113,
-      "duration": 0.561
+      "duration": 0.561,
+      "source": "ufo"
     },
     {
       "t": 20.85,
       "note": 44,
       "velocity": 85,
-      "duration": 0.474
+      "duration": 0.474,
+      "source": "ufo"
     },
     {
       "t": 20.864,
       "note": 99,
       "velocity": 82,
-      "duration": 0.519
+      "duration": 0.519,
+      "source": "computer"
     },
     {
       "t": 20.879,
       "note": 98,
       "velocity": 70,
-      "duration": 0.575
+      "duration": 0.575,
+      "source": "ufo"
     },
     {
       "t": 20.974,
       "note": 64,
       "velocity": 94,
-      "duration": 0.124
+      "duration": 0.124,
+      "source": "ufo"
     },
     {
       "t": 20.991,
       "note": 75,
       "velocity": 73,
-      "duration": 0.359
+      "duration": 0.359,
+      "source": "computer"
     },
     {
       "t": 21.007,
       "note": 73,
       "velocity": 97,
-      "duration": 0.126
+      "duration": 0.126,
+      "source": "ufo"
     },
     {
       "t": 21.01,
       "note": 51,
       "velocity": 70,
-      "duration": 0.461
+      "duration": 0.461,
+      "source": "ufo"
     },
     {
       "t": 21.018,
       "note": 42,
       "velocity": 87,
-      "duration": 0.494
+      "duration": 0.494,
+      "source": "computer"
     },
     {
       "t": 21.046,
       "note": 89,
       "velocity": 91,
-      "duration": 0.23
+      "duration": 0.23,
+      "source": "ufo"
     },
     {
       "t": 21.047,
       "note": 55,
       "velocity": 54,
-      "duration": 0.334
+      "duration": 0.334,
+      "source": "ufo"
     },
     {
       "t": 21.048,
       "note": 82,
       "velocity": 51,
-      "duration": 0.552
+      "duration": 0.552,
+      "source": "computer"
     },
     {
       "t": 21.151,
       "note": 76,
       "velocity": 106,
-      "duration": 0.175
+      "duration": 0.175,
+      "source": "ufo"
     },
     {
       "t": 21.159,
       "note": 91,
       "velocity": 74,
-      "duration": 0.372
+      "duration": 0.372,
+      "source": "ufo"
     },
     {
       "t": 21.168,
       "note": 41,
       "velocity": 73,
-      "duration": 0.474
+      "duration": 0.474,
+      "source": "computer"
     },
     {
       "t": 21.221,
       "note": 95,
       "velocity": 76,
-      "duration": 0.542
+      "duration": 0.542,
+      "source": "ufo"
     },
     {
       "t": 21.224,
       "note": 50,
       "velocity": 77,
-      "duration": 0.264
+      "duration": 0.264,
+      "source": "ufo"
     },
     {
       "t": 21.228,
       "note": 85,
       "velocity": 117,
-      "duration": 0.17
+      "duration": 0.17,
+      "source": "computer"
     },
     {
       "t": 21.235,
       "note": 94,
       "velocity": 65,
-      "duration": 0.26
+      "duration": 0.26,
+      "source": "ufo"
     },
     {
       "t": 21.236,
       "note": 47,
       "velocity": 74,
-      "duration": 0.494
+      "duration": 0.494,
+      "source": "ufo"
     },
     {
       "t": 21.34,
       "note": 45,
       "velocity": 58,
-      "duration": 0.277
+      "duration": 0.277,
+      "source": "computer"
     },
     {
       "t": 21.36,
       "note": 89,
       "velocity": 108,
-      "duration": 0.579
+      "duration": 0.579,
+      "source": "ufo"
     },
     {
       "t": 21.369,
       "note": 46,
       "velocity": 78,
-      "duration": 0.282
+      "duration": 0.282,
+      "source": "ufo"
     },
     {
       "t": 21.387,
       "note": 56,
       "velocity": 98,
-      "duration": 0.399
+      "duration": 0.399,
+      "source": "computer"
     },
     {
       "t": 21.387,
       "note": 89,
       "velocity": 73,
-      "duration": 0.504
+      "duration": 0.504,
+      "source": "ufo"
     },
     {
       "t": 21.399,
       "note": 95,
       "velocity": 116,
-      "duration": 0.584
+      "duration": 0.584,
+      "source": "ufo"
     },
     {
       "t": 21.403,
       "note": 101,
       "velocity": 105,
-      "duration": 0.478
+      "duration": 0.478,
+      "source": "computer"
     },
     {
       "t": 21.406,
       "note": 98,
       "velocity": 104,
-      "duration": 0.337
+      "duration": 0.337,
+      "source": "ufo"
     },
     {
       "t": 21.518,
       "note": 93,
       "velocity": 110,
-      "duration": 0.214
+      "duration": 0.214,
+      "source": "ufo"
     },
     {
       "t": 21.538,
       "note": 94,
       "velocity": 47,
-      "duration": 0.331
+      "duration": 0.331,
+      "source": "computer"
     },
     {
       "t": 21.541,
       "note": 80,
       "velocity": 113,
-      "duration": 0.401
+      "duration": 0.401,
+      "source": "ufo"
     },
     {
       "t": 21.541,
       "note": 40,
       "velocity": 89,
-      "duration": 0.438
+      "duration": 0.438,
+      "source": "ufo"
     },
     {
       "t": 21.55,
       "note": 57,
       "velocity": 87,
-      "duration": 0.323
+      "duration": 0.323,
+      "source": "computer"
     },
     {
       "t": 21.551,
       "note": 57,
       "velocity": 87,
-      "duration": 0.202
+      "duration": 0.202,
+      "source": "ufo"
     },
     {
       "t": 21.553,
       "note": 103,
       "velocity": 46,
-      "duration": 0.357
+      "duration": 0.357,
+      "source": "ufo"
     },
     {
       "t": 21.562,
       "note": 99,
       "velocity": 117,
-      "duration": 0.247
+      "duration": 0.247,
+      "source": "computer"
     },
     {
       "t": 21.694,
       "note": 90,
       "velocity": 61,
-      "duration": 0.376
+      "duration": 0.376,
+      "source": "ufo"
     },
     {
       "t": 21.71,
       "note": 82,
       "velocity": 80,
-      "duration": 0.261
+      "duration": 0.261,
+      "source": "ufo"
     },
     {
       "t": 21.718,
       "note": 58,
       "velocity": 45,
-      "duration": 0.519
+      "duration": 0.519,
+      "source": "computer"
     },
     {
       "t": 21.722,
       "note": 64,
       "velocity": 100,
-      "duration": 0.138
+      "duration": 0.138,
+      "source": "ufo"
     },
     {
       "t": 21.727,
       "note": 39,
       "velocity": 117,
-      "duration": 0.572
+      "duration": 0.572,
+      "source": "ufo"
     },
     {
       "t": 21.742,
       "note": 39,
       "velocity": 83,
-      "duration": 0.506
+      "duration": 0.506,
+      "source": "computer"
     },
     {
       "t": 21.776,
       "note": 57,
       "velocity": 107,
-      "duration": 0.3
+      "duration": 0.3,
+      "source": "ufo"
     },
     {
       "t": 21.778,
       "note": 55,
       "velocity": 49,
-      "duration": 0.404
+      "duration": 0.404,
+      "source": "ufo"
     },
     {
       "t": 21.886,
       "note": 90,
       "velocity": 117,
-      "duration": 0.492
+      "duration": 0.492,
+      "source": "computer"
     },
     {
       "t": 21.903,
       "note": 82,
       "velocity": 58,
-      "duration": 0.387
+      "duration": 0.387,
+      "source": "ufo"
     },
     {
       "t": 21.917,
       "note": 41,
       "velocity": 114,
-      "duration": 0.389
+      "duration": 0.389,
+      "source": "ufo"
     },
     {
       "t": 21.922,
       "note": 101,
       "velocity": 86,
-      "duration": 0.267
+      "duration": 0.267,
+      "source": "computer"
     },
     {
       "t": 21.923,
       "note": 97,
       "velocity": 118,
-      "duration": 0.133
+      "duration": 0.133,
+      "source": "ufo"
     },
     {
       "t": 21.924,
       "note": 72,
       "velocity": 67,
-      "duration": 0.237
+      "duration": 0.237,
+      "source": "ufo"
     },
     {
       "t": 21.935,
       "note": 93,
       "velocity": 105,
-      "duration": 0.144
+      "duration": 0.144,
+      "source": "computer"
     },
     {
       "t": 21.949,
       "note": 46,
       "velocity": 77,
-      "duration": 0.486
+      "duration": 0.486,
+      "source": "ufo"
     },
     {
       "t": 22.051,
       "note": 86,
       "velocity": 70,
-      "duration": 0.366
+      "duration": 0.366,
+      "source": "ufo"
     },
     {
       "t": 22.072,
       "note": 64,
       "velocity": 56,
-      "duration": 0.379
+      "duration": 0.379,
+      "source": "computer"
     },
     {
       "t": 22.077,
       "note": 96,
       "velocity": 104,
-      "duration": 0.22
+      "duration": 0.22,
+      "source": "ufo"
     },
     {
       "t": 22.081,
       "note": 68,
       "velocity": 86,
-      "duration": 0.56
+      "duration": 0.56,
+      "source": "ufo"
     },
     {
       "t": 22.082,
       "note": 82,
       "velocity": 66,
-      "duration": 0.16
+      "duration": 0.16,
+      "source": "computer"
     },
     {
       "t": 22.085,
       "note": 103,
       "velocity": 75,
-      "duration": 0.472
+      "duration": 0.472,
+      "source": "ufo"
     },
     {
       "t": 22.089,
       "note": 54,
       "velocity": 48,
-      "duration": 0.383
+      "duration": 0.383,
+      "source": "ufo"
     },
     {
       "t": 22.114,
       "note": 38,
       "velocity": 100,
-      "duration": 0.136
+      "duration": 0.136,
+      "source": "computer"
     },
     {
       "t": 22.236,
       "note": 100,
       "velocity": 115,
-      "duration": 0.302
+      "duration": 0.302,
+      "source": "ufo"
     },
     {
       "t": 22.25,
       "note": 48,
       "velocity": 50,
-      "duration": 0.583
+      "duration": 0.583,
+      "source": "ufo"
     },
     {
       "t": 22.281,
       "note": 51,
       "velocity": 97,
-      "duration": 0.147
+      "duration": 0.147,
+      "source": "computer"
     },
     {
       "t": 22.283,
       "note": 69,
       "velocity": 55,
-      "duration": 0.143
+      "duration": 0.143,
+      "source": "ufo"
     },
     {
       "t": 22.294,
       "note": 52,
       "velocity": 105,
-      "duration": 0.393
+      "duration": 0.393,
+      "source": "ufo"
     },
     {
       "t": 22.298,
       "note": 81,
       "velocity": 114,
-      "duration": 0.576
+      "duration": 0.576,
+      "source": "computer"
     },
     {
       "t": 22.302,
       "note": 58,
       "velocity": 68,
-      "duration": 0.36
+      "duration": 0.36,
+      "source": "ufo"
     },
     {
       "t": 22.31,
       "note": 78,
       "velocity": 107,
-      "duration": 0.438
+      "duration": 0.438,
+      "source": "ufo"
     },
     {
       "t": 22.41,
       "note": 51,
       "velocity": 94,
-      "duration": 0.533
+      "duration": 0.533,
+      "source": "computer"
     },
     {
       "t": 22.413,
       "note": 94,
       "velocity": 73,
-      "duration": 0.473
+      "duration": 0.473,
+      "source": "ufo"
     },
     {
       "t": 22.415,
       "note": 69,
       "velocity": 55,
-      "duration": 0.424
+      "duration": 0.424,
+      "source": "ufo"
     },
     {
       "t": 22.418,
       "note": 44,
       "velocity": 85,
-      "duration": 0.47
+      "duration": 0.47,
+      "source": "computer"
     },
     {
       "t": 22.429,
       "note": 68,
       "velocity": 55,
-      "duration": 0.138
+      "duration": 0.138,
+      "source": "ufo"
     },
     {
       "t": 22.445,
       "note": 71,
       "velocity": 58,
-      "duration": 0.577
+      "duration": 0.577,
+      "source": "ufo"
     },
     {
       "t": 22.451,
       "note": 54,
       "velocity": 109,
-      "duration": 0.547
+      "duration": 0.547,
+      "source": "computer"
     },
     {
       "t": 22.488,
       "note": 90,
       "velocity": 84,
-      "duration": 0.158
+      "duration": 0.158,
+      "source": "ufo"
     },
     {
       "t": 22.607,
       "note": 88,
       "velocity": 83,
-      "duration": 0.333
+      "duration": 0.333,
+      "source": "ufo"
     },
     {
       "t": 22.612,
       "note": 82,
       "velocity": 67,
-      "duration": 0.455
+      "duration": 0.455,
+      "source": "computer"
     },
     {
       "t": 22.626,
       "note": 93,
       "velocity": 92,
-      "duration": 0.564
+      "duration": 0.564,
+      "source": "ufo"
     },
     {
       "t": 22.631,
       "note": 55,
       "velocity": 84,
-      "duration": 0.195
+      "duration": 0.195,
+      "source": "ufo"
     },
     {
       "t": 22.639,
       "note": 100,
       "velocity": 62,
-      "duration": 0.464
+      "duration": 0.464,
+      "source": "computer"
     },
     {
       "t": 22.646,
       "note": 93,
       "velocity": 64,
-      "duration": 0.596
+      "duration": 0.596,
+      "source": "ufo"
     },
     {
       "t": 22.666,
       "note": 65,
       "velocity": 75,
-      "duration": 0.347
+      "duration": 0.347,
+      "source": "ufo"
     },
     {
       "t": 22.676,
       "note": 43,
       "velocity": 61,
-      "duration": 0.421
+      "duration": 0.421,
+      "source": "computer"
     },
     {
       "t": 22.78,
       "note": 100,
       "velocity": 105,
-      "duration": 0.566
+      "duration": 0.566,
+      "source": "ufo"
     },
     {
       "t": 22.786,
       "note": 69,
       "velocity": 111,
-      "duration": 0.481
+      "duration": 0.481,
+      "source": "ufo"
     },
     {
       "t": 22.79,
       "note": 96,
       "velocity": 65,
-      "duration": 0.404
+      "duration": 0.404,
+      "source": "computer"
     },
     {
       "t": 22.79,
       "note": 42,
       "velocity": 65,
-      "duration": 0.363
+      "duration": 0.363,
+      "source": "ufo"
     },
     {
       "t": 22.791,
       "note": 94,
       "velocity": 72,
-      "duration": 0.161
+      "duration": 0.161,
+      "source": "ufo"
     },
     {
       "t": 22.845,
       "note": 49,
       "velocity": 60,
-      "duration": 0.516
+      "duration": 0.516,
+      "source": "computer"
     },
     {
       "t": 22.846,
       "note": 65,
       "velocity": 101,
-      "duration": 0.121
+      "duration": 0.121,
+      "source": "ufo"
     },
     {
       "t": 22.849,
       "note": 65,
       "velocity": 74,
-      "duration": 0.12
+      "duration": 0.12,
+      "source": "ufo"
     },
     {
       "t": 22.958,
       "note": 75,
       "velocity": 66,
-      "duration": 0.43
+      "duration": 0.43,
+      "source": "computer"
     },
     {
       "t": 23.006,
       "note": 103,
       "velocity": 45,
-      "duration": 0.235
+      "duration": 0.235,
+      "source": "ufo"
     },
     {
       "t": 23.019,
       "note": 44,
       "velocity": 72,
-      "duration": 0.518
+      "duration": 0.518,
+      "source": "ufo"
     },
     {
       "t": 23.029,
       "note": 82,
       "velocity": 55,
-      "duration": 0.513
+      "duration": 0.513,
+      "source": "computer"
     },
     {
       "t": 23.032,
       "note": 92,
       "velocity": 75,
-      "duration": 0.402
+      "duration": 0.402,
+      "source": "ufo"
     },
     {
       "t": 23.032,
       "note": 68,
       "velocity": 75,
-      "duration": 0.53
+      "duration": 0.53,
+      "source": "ufo"
     },
     {
       "t": 23.035,
       "note": 100,
       "velocity": 87,
-      "duration": 0.366
+      "duration": 0.366,
+      "source": "computer"
     },
     {
       "t": 23.039,
       "note": 41,
       "velocity": 104,
-      "duration": 0.486
+      "duration": 0.486,
+      "source": "ufo"
     },
     {
       "t": 23.132,
       "note": 65,
       "velocity": 71,
-      "duration": 0.431
+      "duration": 0.431,
+      "source": "ufo"
     },
     {
       "t": 23.146,
       "note": 89,
       "velocity": 75,
-      "duration": 0.217
+      "duration": 0.217,
+      "source": "computer"
     },
     {
       "t": 23.185,
       "note": 57,
       "velocity": 69,
-      "duration": 0.421
+      "duration": 0.421,
+      "source": "ufo"
     },
     {
       "t": 23.187,
       "note": 87,
       "velocity": 110,
-      "duration": 0.426
+      "duration": 0.426,
+      "source": "ufo"
     },
     {
       "t": 23.193,
       "note": 57,
       "velocity": 46,
-      "duration": 0.451
+      "duration": 0.451,
+      "source": "computer"
     },
     {
       "t": 23.205,
       "note": 61,
       "velocity": 89,
-      "duration": 0.321
+      "duration": 0.321,
+      "source": "ufo"
     },
     {
       "t": 23.206,
       "note": 67,
       "velocity": 56,
-      "duration": 0.368
+      "duration": 0.368,
+      "source": "ufo"
     },
     {
       "t": 23.217,
       "note": 41,
       "velocity": 114,
-      "duration": 0.324
+      "duration": 0.324,
+      "source": "computer"
     },
     {
       "t": 23.322,
       "note": 103,
       "velocity": 72,
-      "duration": 0.149
+      "duration": 0.149,
+      "source": "ufo"
     },
     {
       "t": 23.323,
       "note": 96,
       "velocity": 90,
-      "duration": 0.589
+      "duration": 0.589,
+      "source": "ufo"
     },
     {
       "t": 23.362,
       "note": 76,
       "velocity": 84,
-      "duration": 0.489
+      "duration": 0.489,
+      "source": "computer"
     },
     {
       "t": 23.372,
       "note": 44,
       "velocity": 69,
-      "duration": 0.352
+      "duration": 0.352,
+      "source": "ufo"
     },
     {
       "t": 23.377,
       "note": 87,
       "velocity": 117,
-      "duration": 0.256
+      "duration": 0.256,
+      "source": "ufo"
     },
     {
       "t": 23.383,
       "note": 52,
       "velocity": 79,
-      "duration": 0.541
+      "duration": 0.541,
+      "source": "computer"
     },
     {
       "t": 23.388,
       "note": 82,
       "velocity": 86,
-      "duration": 0.458
+      "duration": 0.458,
+      "source": "ufo"
     },
     {
       "t": 23.398,
       "note": 64,
       "velocity": 73,
-      "duration": 0.544
+      "duration": 0.544,
+      "source": "ufo"
     },
     {
       "t": 23.499,
       "note": 74,
       "velocity": 92,
-      "duration": 0.321
+      "duration": 0.321,
+      "source": "computer"
     },
     {
       "t": 23.502,
       "note": 50,
       "velocity": 106,
-      "duration": 0.369
+      "duration": 0.369,
+      "source": "ufo"
     },
     {
       "t": 23.517,
       "note": 99,
       "velocity": 89,
-      "duration": 0.193
+      "duration": 0.193,
+      "source": "ufo"
     },
     {
       "t": 23.549,
       "note": 72,
       "velocity": 108,
-      "duration": 0.513
+      "duration": 0.513,
+      "source": "computer"
     },
     {
       "t": 23.559,
       "note": 87,
       "velocity": 84,
-      "duration": 0.166
+      "duration": 0.166,
+      "source": "ufo"
     },
     {
       "t": 23.562,
       "note": 60,
       "velocity": 45,
-      "duration": 0.26
+      "duration": 0.26,
+      "source": "ufo"
     },
     {
       "t": 23.573,
       "note": 67,
       "velocity": 108,
-      "duration": 0.128
+      "duration": 0.128,
+      "source": "computer"
     },
     {
       "t": 23.574,
       "note": 40,
       "velocity": 51,
-      "duration": 0.252
+      "duration": 0.252,
+      "source": "ufo"
     },
     {
       "t": 23.675,
       "note": 53,
       "velocity": 98,
-      "duration": 0.595
+      "duration": 0.595,
+      "source": "ufo"
     },
     {
       "t": 23.675,
       "note": 105,
       "velocity": 54,
-      "duration": 0.121
+      "duration": 0.121,
+      "source": "computer"
     },
     {
       "t": 23.702,
       "note": 65,
       "velocity": 70,
-      "duration": 0.299
+      "duration": 0.299,
+      "source": "ufo"
     },
     {
       "t": 23.707,
       "note": 90,
       "velocity": 45,
-      "duration": 0.315
+      "duration": 0.315,
+      "source": "ufo"
     },
     {
       "t": 23.708,
       "note": 97,
       "velocity": 56,
-      "duration": 0.582
+      "duration": 0.582,
+      "source": "computer"
     },
     {
       "t": 23.728,
       "note": 47,
       "velocity": 65,
-      "duration": 0.177
+      "duration": 0.177,
+      "source": "ufo"
     },
     {
       "t": 23.73,
       "note": 69,
       "velocity": 88,
-      "duration": 0.351
+      "duration": 0.351,
+      "source": "ufo"
     },
     {
       "t": 23.745,
       "note": 50,
       "velocity": 69,
-      "duration": 0.273
+      "duration": 0.273,
+      "source": "computer"
     },
     {
       "t": 23.866,
       "note": 75,
       "velocity": 92,
-      "duration": 0.288
+      "duration": 0.288,
+      "source": "ufo"
     },
     {
       "t": 23.872,
       "note": 91,
       "velocity": 105,
-      "duration": 0.298
+      "duration": 0.298,
+      "source": "ufo"
     },
     {
       "t": 23.886,
       "note": 63,
       "velocity": 87,
-      "duration": 0.241
+      "duration": 0.241,
+      "source": "computer"
     },
     {
       "t": 23.89,
       "note": 78,
       "velocity": 60,
-      "duration": 0.377
+      "duration": 0.377,
+      "source": "ufo"
     },
     {
       "t": 23.891,
       "note": 55,
       "velocity": 79,
-      "duration": 0.489
+      "duration": 0.489,
+      "source": "ufo"
     },
     {
       "t": 23.9,
       "note": 62,
       "velocity": 65,
-      "duration": 0.463
+      "duration": 0.463,
+      "source": "computer"
     },
     {
       "t": 23.911,
       "note": 49,
       "velocity": 117,
-      "duration": 0.471
+      "duration": 0.471,
+      "source": "ufo"
     },
     {
       "t": 23.918,
       "note": 74,
       "velocity": 109,
-      "duration": 0.355
+      "duration": 0.355,
+      "source": "ufo"
     },
     {
       "t": 24.044,
       "note": 38,
       "velocity": 100,
-      "duration": 0.392
+      "duration": 0.392,
+      "source": "computer"
     },
     {
       "t": 24.051,
       "note": 93,
       "velocity": 101,
-      "duration": 0.341
+      "duration": 0.341,
+      "source": "ufo"
     },
     {
       "t": 24.06,
       "note": 107,
       "velocity": 88,
-      "duration": 0.173
+      "duration": 0.173,
+      "source": "ufo"
     },
     {
       "t": 24.074,
       "note": 90,
       "velocity": 76,
-      "duration": 0.358
+      "duration": 0.358,
+      "source": "computer"
     },
     {
       "t": 24.075,
       "note": 93,
       "velocity": 84,
-      "duration": 0.584
+      "duration": 0.584,
+      "source": "ufo"
     },
     {
       "t": 24.098,
       "note": 97,
       "velocity": 58,
-      "duration": 0.341
+      "duration": 0.341,
+      "source": "ufo"
     },
     {
       "t": 24.113,
       "note": 49,
       "velocity": 65,
-      "duration": 0.363
+      "duration": 0.363,
+      "source": "computer"
     },
     {
       "t": 24.116,
       "note": 57,
       "velocity": 66,
-      "duration": 0.502
+      "duration": 0.502,
+      "source": "ufo"
     },
     {
       "t": 24.211,
       "note": 79,
       "velocity": 74,
-      "duration": 0.149
+      "duration": 0.149,
+      "source": "ufo"
     },
     {
       "t": 24.213,
       "note": 96,
       "velocity": 110,
-      "duration": 0.273
+      "duration": 0.273,
+      "source": "computer"
     },
     {
       "t": 24.226,
       "note": 104,
       "velocity": 110,
-      "duration": 0.572
+      "duration": 0.572,
+      "source": "ufo"
     },
     {
       "t": 24.263,
       "note": 55,
       "velocity": 86,
-      "duration": 0.533
+      "duration": 0.533,
+      "source": "ufo"
     },
     {
       "t": 24.267,
       "note": 85,
       "velocity": 58,
-      "duration": 0.264
+      "duration": 0.264,
+      "source": "computer"
     },
     {
       "t": 24.272,
       "note": 84,
       "velocity": 83,
-      "duration": 0.196
+      "duration": 0.196,
+      "source": "ufo"
     },
     {
       "t": 24.279,
       "note": 106,
       "velocity": 47,
-      "duration": 0.418
+      "duration": 0.418,
+      "source": "ufo"
     },
     {
       "t": 24.292,
       "note": 79,
       "velocity": 72,
-      "duration": 0.144
+      "duration": 0.144,
+      "source": "computer"
     },
     {
       "t": 24.392,
       "note": 91,
       "velocity": 66,
-      "duration": 0.23
+      "duration": 0.23,
+      "source": "ufo"
     },
     {
       "t": 24.407,
       "note": 88,
       "velocity": 45,
-      "duration": 0.548
+      "duration": 0.548,
+      "source": "ufo"
     },
     {
       "t": 24.426,
       "note": 58,
       "velocity": 94,
-      "duration": 0.335
+      "duration": 0.335,
+      "source": "computer"
     },
     {
       "t": 24.443,
       "note": 60,
       "velocity": 47,
-      "duration": 0.343
+      "duration": 0.343,
+      "source": "ufo"
     },
     {
       "t": 24.444,
       "note": 99,
       "velocity": 99,
-      "duration": 0.498
+      "duration": 0.498,
+      "source": "ufo"
     },
     {
       "t": 24.459,
       "note": 44,
       "velocity": 104,
-      "duration": 0.373
+      "duration": 0.373,
+      "source": "computer"
     },
     {
       "t": 24.461,
       "note": 66,
       "velocity": 102,
-      "duration": 0.45
+      "duration": 0.45,
+      "source": "ufo"
     },
     {
       "t": 24.48,
       "note": 58,
       "velocity": 78,
-      "duration": 0.3
+      "duration": 0.3,
+      "source": "ufo"
     },
     {
       "t": 24.582,
       "note": 86,
       "velocity": 70,
-      "duration": 0.556
+      "duration": 0.556,
+      "source": "computer"
     },
     {
       "t": 24.586,
       "note": 59,
       "velocity": 105,
-      "duration": 0.494
+      "duration": 0.494,
+      "source": "ufo"
     },
     {
       "t": 24.596,
       "note": 36,
       "velocity": 65,
-      "duration": 0.244
+      "duration": 0.244,
+      "source": "ufo"
     },
     {
       "t": 24.604,
       "note": 71,
       "velocity": 119,
-      "duration": 0.167
+      "duration": 0.167,
+      "source": "computer"
     },
     {
       "t": 24.612,
       "note": 52,
       "velocity": 113,
-      "duration": 0.257
+      "duration": 0.257,
+      "source": "ufo"
     },
     {
       "t": 24.615,
       "note": 76,
       "velocity": 86,
-      "duration": 0.426
+      "duration": 0.426,
+      "source": "ufo"
     },
     {
       "t": 24.638,
       "note": 104,
       "velocity": 110,
-      "duration": 0.373
+      "duration": 0.373,
+      "source": "computer"
     },
     {
       "t": 24.658,
       "note": 96,
       "velocity": 73,
-      "duration": 0.424
+      "duration": 0.424,
+      "source": "ufo"
     },
     {
       "t": 24.757,
       "note": 96,
       "velocity": 90,
-      "duration": 0.544
+      "duration": 0.544,
+      "source": "ufo"
     },
     {
       "t": 24.761,
       "note": 37,
       "velocity": 89,
-      "duration": 0.212
+      "duration": 0.212,
+      "source": "computer"
     },
     {
       "t": 24.762,
       "note": 70,
       "velocity": 61,
-      "duration": 0.305
+      "duration": 0.305,
+      "source": "ufo"
     },
     {
       "t": 24.767,
       "note": 44,
       "velocity": 93,
-      "duration": 0.48
+      "duration": 0.48,
+      "source": "ufo"
     },
     {
       "t": 24.778,
       "note": 75,
       "velocity": 79,
-      "duration": 0.397
+      "duration": 0.397,
+      "source": "computer"
     },
     {
       "t": 24.785,
       "note": 46,
       "velocity": 79,
-      "duration": 0.51
+      "duration": 0.51,
+      "source": "ufo"
     },
     {
       "t": 24.786,
       "note": 63,
       "velocity": 110,
-      "duration": 0.531
+      "duration": 0.531,
+      "source": "ufo"
     },
     {
       "t": 24.804,
       "note": 69,
       "velocity": 67,
-      "duration": 0.411
+      "duration": 0.411,
+      "source": "computer"
     },
     {
       "t": 24.965,
       "note": 82,
       "velocity": 72,
-      "duration": 0.292
+      "duration": 0.292,
+      "source": "ufo"
     },
     {
       "t": 24.967,
       "note": 104,
       "velocity": 96,
-      "duration": 0.247
+      "duration": 0.247,
+      "source": "ufo"
     },
     {
       "t": 24.978,
       "note": 84,
       "velocity": 83,
-      "duration": 0.6
+      "duration": 0.6,
+      "source": "computer"
     },
     {
       "t": 24.986,
       "note": 57,
       "velocity": 69,
-      "duration": 0.512
+      "duration": 0.512,
+      "source": "ufo"
     },
     {
       "t": 24.986,
       "note": 103,
       "velocity": 48,
-      "duration": 0.357
+      "duration": 0.357,
+      "source": "ufo"
     },
     {
       "t": 24.997,
       "note": 79,
       "velocity": 98,
-      "duration": 0.384
+      "duration": 0.384,
+      "source": "computer"
     },
     {
       "t": 25,
       "note": 104,
       "velocity": 80,
-      "duration": 0.317
+      "duration": 0.317,
+      "source": "ufo"
     },
     {
       "t": 25.011,
       "note": 64,
       "velocity": 82,
-      "duration": 0.139
+      "duration": 0.139,
+      "source": "ufo"
     },
     {
       "t": 25.13,
       "note": 80,
       "velocity": 84,
-      "duration": 0.524
+      "duration": 0.524,
+      "source": "ufo"
     },
     {
       "t": 25.173,
       "note": 82,
       "velocity": 78,
-      "duration": 0.329
+      "duration": 0.329,
+      "source": "ufo"
     },
     {
       "t": 25.622,
       "note": 96,
       "velocity": 110,
-      "duration": 0.137
+      "duration": 0.137,
+      "source": "computer"
     },
     {
       "t": 25.64,
       "note": 39,
       "velocity": 99,
-      "duration": 0.129
+      "duration": 0.129,
+      "source": "computer"
     },
     {
       "t": 26.082,
       "note": 55,
       "velocity": 73,
-      "duration": 0.492
+      "duration": 0.492,
+      "source": "ufo"
     },
     {
       "t": 26.137,
       "note": 85,
       "velocity": 79,
-      "duration": 0.381
+      "duration": 0.381,
+      "source": "ufo"
     },
     {
       "t": 26.552,
       "note": 82,
       "velocity": 101,
-      "duration": 0.543
+      "duration": 0.543,
+      "source": "ufo"
     },
     {
       "t": 26.635,
       "note": 89,
       "velocity": 99,
-      "duration": 0.141
+      "duration": 0.141,
+      "source": "computer"
     },
     {
       "t": 27.093,
       "note": 106,
       "velocity": 75,
-      "duration": 0.488
+      "duration": 0.488,
+      "source": "computer"
     },
     {
       "t": 27.111,
       "note": 47,
       "velocity": 108,
-      "duration": 0.435
+      "duration": 0.435,
+      "source": "computer"
     },
     {
       "t": 27.526,
       "note": 78,
       "velocity": 83,
-      "duration": 0.231
+      "duration": 0.231,
+      "source": "ufo"
     },
     {
       "t": 27.557,
       "note": 58,
       "velocity": 104,
-      "duration": 0.577
+      "duration": 0.577,
+      "source": "ufo"
     },
     {
       "t": 28.063,
       "note": 85,
       "velocity": 101,
-      "duration": 0.454
+      "duration": 0.454,
+      "source": "computer"
     },
     {
       "t": 28.076,
       "note": 56,
       "velocity": 74,
-      "duration": 0.577
+      "duration": 0.577,
+      "source": "computer"
     },
     {
       "t": 28.478,
       "note": 46,
       "velocity": 46,
-      "duration": 0.397
+      "duration": 0.397,
+      "source": "computer"
     },
     {
       "t": 28.504,
       "note": 40,
       "velocity": 69,
-      "duration": 0.187
+      "duration": 0.187,
+      "source": "computer"
     },
     {
       "t": 29.034,
       "note": 59,
       "velocity": 116,
-      "duration": 0.456
+      "duration": 0.456,
+      "source": "ufo"
     },
     {
       "t": 29.035,
       "note": 93,
       "velocity": 106,
-      "duration": 0.38
+      "duration": 0.38,
+      "source": "ufo"
     }
+  ],
+  "participants": [
+    "computer",
+    "ufo"
   ]
 }
