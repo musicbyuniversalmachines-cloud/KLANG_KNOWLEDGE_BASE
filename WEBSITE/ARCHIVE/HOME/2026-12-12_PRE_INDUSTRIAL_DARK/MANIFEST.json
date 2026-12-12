@@ -1,11 +1,16 @@
 {
   "date": "2026-12-12",
-  "purpose": "Preserve light industrial double feature",
+  "purpose": "Preserve prior SECTION_04 and SECTION_05 compositions before industrial dark variations",
   "files": [
     {
       "source": "WEBSITE/HOME/SECTION_04.html",
       "archive": "WEBSITE/ARCHIVE/HOME/2026-12-12_PRE_INDUSTRIAL_DARK/SECTION_04.html",
       "source_blob": "7ec248a9a5a9cae9bff3cf907b430e4beb1eebc9"
+    },
+    {
+      "source": "WEBSITE/HOME/SECTION_05.html",
+      "archive": "WEBSITE/ARCHIVE/HOME/2026-12-12_PRE_INDUSTRIAL_DARK/SECTION_05.html",
+      "source_blob": "03812b4f6946ded4cdd8cbb472c6054284922500"
     }
   ]
 }
