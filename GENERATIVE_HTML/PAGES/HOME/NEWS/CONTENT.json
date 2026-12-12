@@ -1,0 +1,22 @@
+{
+  "label": "INITIAL PUBLIC RELEASE",
+  "title": "KLANG 0.9.1",
+  "status": [],
+  "paragraphs": [
+    "KLANG is an evolving environment for experimental music, MIDI and modular synthesis."
+  ],
+  "buttons": [
+    {
+      "position": "before",
+      "type": "appstore",
+      "label": "DOWNLOAD KLANG : AVAILABLE NOW ON THE MAC APP STORE",
+      "url": "https://apps.apple.com/app/id6814828173"
+    },
+    {
+      "position": "after",
+      "type": "guide",
+      "label": "LEARN KLANG : VIEW THE USER GUIDES AND DIG DEEPER INTO KLANG",
+      "url": "https://klang.readme.io/docs/getting-started"
+    }
+  ]
+}

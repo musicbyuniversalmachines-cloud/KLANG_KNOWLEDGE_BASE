@@ -1,0 +1,20 @@
+.klang-release{width:100%;box-sizing:border-box;background:#080808;color:#bcbcbc;padding:48px 24px 56px;font-family:Arial,Helvetica,sans-serif;text-align:center}
+.klang-release *{box-sizing:border-box}
+.klang-release-inner{max-width:1100px;margin:0 auto}
+.klang-release-label{color:#d34a35;font-size:12px;font-weight:600;letter-spacing:3px;margin-bottom:16px}
+.klang-release h2{color:#f0f0f0;font-size:clamp(30px,5vw,42px);font-weight:400;letter-spacing:3px;line-height:1.2;margin:0 0 18px}
+.klang-release-status{color:#aaa;font-size:14px;line-height:1.8;letter-spacing:.4px}
+.klang-release-dot{color:#d34a35;margin:0 8px}
+.klang-release-divider{width:90px;height:1px;background:#444;margin:28px auto}
+.klang-release p{color:#bcbcbc;font-size:15px;font-weight:400;line-height:1.85;margin:0 0 18px}
+.klang-release-footer{color:#999;font-size:14px;letter-spacing:.3px;margin-top:28px}
+.klang-release-buttons{display:flex;flex-direction:column;align-items:center;gap:18px;margin-top:42px}
+.klang-release .klang-machine-button{display:inline-flex;align-items:center;justify-content:center;gap:14px;width:100%;max-width:650px;padding:16px 28px;background:#111;color:#fff;border:1px solid #666;text-decoration:none;letter-spacing:.22em;text-transform:uppercase;font-family:Menlo,Consolas,monospace;font-size:13px;line-height:1.7;text-align:center;transition:.18s}
+.klang-release .klang-machine-button .led{display:inline-block;flex-shrink:0;width:10px;height:10px;border-radius:50%;background:#fff;transition:.18s}
+.klang-release .klang-appstore-button{border-color:#fff;color:#fff}
+.klang-release .klang-appstore-button .led{background:#d34a35;box-shadow:0 0 8px #d34a35}
+.klang-release .klang-machine-button:hover{background:#fff;color:#000;border-color:#fff}
+.klang-release .klang-machine-button:hover .led{background:#000;box-shadow:0 0 10px #000}
+.klang-release .klang-machine-button:focus-visible{outline:2px solid #d34a35;outline-offset:4px}
+.klang-release img{display:block;max-width:100%;height:auto;margin:24px auto}
+@media(max-width:600px){.klang-release{padding:36px 18px 44px}.klang-release-label{letter-spacing:2px}.klang-release-status{font-size:13px}.klang-release p{font-size:14px;line-height:1.75}.klang-release-buttons{margin-top:32px;gap:14px}.klang-release .klang-machine-button{padding:14px 18px;font-size:11px;letter-spacing:.12em}}
