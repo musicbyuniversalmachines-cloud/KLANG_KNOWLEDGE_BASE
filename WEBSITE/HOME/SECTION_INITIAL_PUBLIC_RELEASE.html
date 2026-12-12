@@ -1,11 +1,20 @@
+<style>
+.robot-news-collage{background:#000;color:#eee;padding:0 0 32px;text-shadow:none}
+.robot-news-collage .robot-news-actions{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:18px 4.5% 0}
+.robot-news-collage .robot-news-actions a{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid #d8d2c6;color:#eee;background:#080808;padding:18px 22px;font:400 clamp(13px,1.6vw,20px)/1.4 "Courier New",monospace;letter-spacing:.12em;text-decoration:none;box-sizing:border-box}
+.robot-news-collage .robot-news-actions a:hover{background:#eee;color:#080808}
+.robot-news-collage .robot-news-actions a:focus-visible{outline:2px solid #eee;outline-offset:4px}
+@media(max-width:600px){.robot-news-collage .robot-news-actions{grid-template-columns:1fr;gap:10px;padding:12px 0 0}}
+</style>
 <section aria-label="News" style="background:#000;color:#49ed63;font-family:'Courier New',Courier,monospace;box-sizing:border-box;padding:32px clamp(12px,4vw,52px) 40px;text-align:left;line-height:1.6;overflow-wrap:anywhere;">
 <div style="max-width:1100px;margin:0 auto;text-shadow:0 0 5px rgba(73,237,99,0.22);">
-<h2 style="margin:0 0 28px;padding-bottom:16px;border-bottom:1px solid #297b38;font-family:inherit;font-size:clamp(24px,3.5vw,44px);line-height:1.4;">&gt; NEWS</h2>
-<article id="SECTION_INITIAL_PUBLIC_RELEASE" data-subsection="SUB1" style="text-align:center;padding:24px 0 48px;">
-<p style="margin:0 0 12px;font-size:clamp(16px,1.8vw,23px);">INITIAL PUBLIC RELEASE</p><h3 style="margin:0 0 26px;font-family:inherit;font-size:clamp(24px,3vw,38px);line-height:1.4;">KLANG 0.9.1</h3>
-<a href="https://apps.apple.com/app/id6814828173" target="_blank" rel="noopener noreferrer" style="display:block;box-sizing:border-box;max-width:900px;margin:24px auto;padding:20px 16px;border:1px solid #49ed63;color:#49ed63;background:#000;text-decoration:none;font-family:inherit;font-size:clamp(14px,1.5vw,19px);line-height:1.6;">● DOWNLOAD KLANG : AVAILABLE NOW ON THE MAC APP STORE</a>
-<p style="margin:30px auto;max-width:900px;font-size:clamp(16px,1.8vw,23px);">KLANG is an evolving environment for experimental music, MIDI and modular synthesis.</p>
-<a href="https://klang.readme.io/docs/getting-started" target="_blank" rel="noopener noreferrer" style="display:block;box-sizing:border-box;max-width:900px;margin:24px auto;padding:20px 16px;border:1px solid #49ed63;color:#49ed63;background:#000;text-decoration:none;font-family:inherit;font-size:clamp(14px,1.5vw,19px);line-height:1.6;">● LEARN KLANG : VIEW THE USER GUIDES AND DIG DEEPER INTO KLANG</a>
+<h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;">NEWS</h2>
+<article id="SECTION_INITIAL_PUBLIC_RELEASE" data-subsection="SUB1" data-layout="LAYOUT_COLLAGE_ACTIONS" class="robot-news-collage">
+<img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/WEBSITE/IMAGES/KLANG%200.9.1%20Experimental%20Music%20Poster.png" alt="NEWS — Initial public release, KLANG 0.9.1. An evolving environment for experimental music, MIDI and modular synthesis." width="1728" height="864" style="display:block;width:100%;height:auto;" fetchpriority="high">
+<div class="robot-news-actions">
+<a href="https://apps.apple.com/app/id6814828173" target="_blank" rel="noopener noreferrer">DOWNLOAD KLANG <span aria-hidden="true">↗</span></a>
+<a href="https://klang.readme.io/docs/getting-started" target="_blank" rel="noopener noreferrer">LEARN MORE <span aria-hidden="true">→</span></a>
+</div>
 </article>
 <article id="SECTION_DEVELOPMENT_NEWS" data-subsection="SUB2" style="border-top:1px solid #297b38;padding:40px 0 48px;">
 <p style="margin:0 0 12px;font-size:clamp(16px,1.8vw,23px);">&gt; DEVELOPMENT NEWS #3</p><h3 style="margin:0 0 26px;font-family:inherit;font-size:clamp(24px,3vw,38px);line-height:1.4;">0.9.5 Submitted</h3>
