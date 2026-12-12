@@ -1,27 +1,33 @@
 <style>
-.klang-requirements {box-sizing:border-box;width:100%;padding:36px 24px;background:#171717;color:#eee;font-family:Arial,Helvetica,sans-serif;line-height:1.6;}
-.klang-requirements *, .klang-requirements *::before,.klang-requirements *::after {box-sizing:border-box;}
-.klang-requirements__inner {max-width:900px;margin:0 auto;}
-.klang-requirements h2 {margin:0 0 20px;color:#fff;font-size:clamp(24px,3vw,30px);line-height:1.2;font-weight:700;}
-.klang-requirements h3 {margin:0 0 16px;color:#fff;font-size:20px;font-weight:700;line-height:1.3;}
-.klang-requirements p {margin:0 0 22px;color:#ccc;font-size:16px;}
-.klang-requirements ul {margin:0;padding:0 0 0 22px;color:#ccc;font-size:16px;}
-.klang-requirements li {margin-bottom:10px;padding-left:4px;}
-.klang-requirements__section {margin-bottom:36px;}
-.klang-requirements__section:last-child {margin-bottom:0;}
-.klang-requirements__divider {height:1px;background:#444;margin:34px 0;}
-.klang-requirements a {color:#ff4545;text-decoration:none;border-bottom:1px solid #ff4545;}
-.klang-requirements a:hover {color:#ff7070;border-color:#ff7070;}
-.klang-requirements a:focus-visible {outline:2px solid #fff;outline-offset:4px;}
-.klang-requirements__modules {list-style:none;padding:0 !important;margin:0;}
-.klang-requirements__modules li {padding:0;margin-bottom:14px;}
-@media(max-width:480px){.klang-requirements {padding:28px 18px;}.klang-requirements h3 {font-size:18px;}}
+.klang-requirements{box-sizing:border-box;width:100%;padding:28px clamp(12px,4vw,52px);background:#000;color:#49ed63;font-family:"Courier New",Courier,monospace;line-height:1.55;overflow-wrap:anywhere}
+.klang-requirements *,.klang-requirements *::before,.klang-requirements *::after{box-sizing:border-box}
+.klang-requirements__inner{max-width:1100px;margin:auto;border:1px solid #247b36;padding:clamp(14px,3vw,30px)}
+.klang-requirements h2{font-size:clamp(19px,2.5vw,30px);font-weight:bold;text-transform:uppercase;line-height:1.3;margin:0 0 26px;padding-bottom:15px;border-bottom:3px double #49ed63}
+.klang-requirements h2::before{content:"> "}
+.klang-requirements h3{font-size:clamp(16px,2vw,20px);text-transform:uppercase;margin:0 0 18px;font-weight:bold;border-bottom:1px solid #247b36;padding-bottom:8px}
+.klang-requirements p,.klang-requirements li{font-size:clamp(14px,1.6vw,17px);color:#49ed63}
+.klang-requirements p{margin:0 0 18px}
+.klang-requirements ul{list-style:none;margin:0;padding:0}
+.klang-requirements li{position:relative;padding-left:2.1em;margin:0 0 10px}
+.klang-requirements li::before{content:"[+]";position:absolute;left:0;color:#49ed63}
+.klang-requirements__section{min-width:0;margin:0}
+.klang-requirements__divider{display:none}
+.klang-requirements__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.klang-requirements__grid>.klang-requirements__section:last-child{grid-column:1/-1;border-top:3px double #247b36;padding-top:22px}
+.klang-requirements__modules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 24px}
+.klang-requirements__modules li::before{content:">"}
+.klang-requirements a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.klang-requirements a:hover,.klang-requirements a:focus-visible{background:#49ed63;color:#000;outline:1px solid #49ed63}
+.klang-requirements__prompt{border-top:1px solid #247b36;margin-top:24px;padding-top:14px;font-size:18px}
+.klang-requirements__cursor{display:inline-block;width:.65em;height:1em;background:#49ed63;vertical-align:-.13em}
+@media(max-width:680px){.klang-requirements__grid,.klang-requirements__modules{grid-template-columns:1fr}.klang-requirements__grid>.klang-requirements__section:last-child{grid-column:auto}}
 </style>
 <section class="klang-requirements" aria-labelledby="klang-requirements-title">
 <div class="klang-requirements__inner">
 <h2 id="klang-requirements-title">KLANG System Requirements</h2>
+<div class="klang-requirements__grid">
 <div class="klang-requirements__section">
-<h3>Minimum Requirements</h3>
+<h3>[01] Minimum Requirements</h3>
 <ul>
 <li>Apple Silicon Mac (M1 or newer recommended)</li>
 <li>macOS Tahoe or later</li>
@@ -33,7 +39,7 @@
 </div>
 <div class="klang-requirements__divider"></div>
 <div class="klang-requirements__section">
-<h3>Recommended Requirements</h3>
+<h3>[02] Recommended Requirements</h3>
 <ul>
 <li>Apple Silicon Mac with M2, M3, or newer processor</li>
 <li>16 GB RAM or higher</li>
@@ -45,7 +51,7 @@
 </div>
 <div class="klang-requirements__divider"></div>
 <div class="klang-requirements__section">
-<h3>Requirements for Using with Eurorack</h3>
+<h3>[03] Requirements for Using with Eurorack</h3>
 <p>For use with analogue modular systems, a MIDI-to-CV interface module is required, such as the Expert Sleepers FH-2 or equivalent hardware.</p>
 <p>Some commonly used MIDI-to-CV modules compatible with Eurorack and hybrid modular systems include:</p>
 <ul class="klang-requirements__modules">
@@ -59,5 +65,7 @@
 <li><a href="https://endorphin.es/products/shuttle-control" target="_blank" rel="noopener noreferrer">Endorphin.es Shuttle Control</a></li>
 </ul>
 </div>
+</div>
+<div class="klang-requirements__prompt" aria-hidden="true">&gt; <span class="klang-requirements__cursor"></span></div>
 </div>
 </section>
