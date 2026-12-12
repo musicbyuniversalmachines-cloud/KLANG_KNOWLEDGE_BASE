@@ -1,53 +1,28 @@
+<!-- RESOURCES_SECTION_1 | LAYOUT_COPY_LOCATION_ACTION | STYLE_MINIMAL_REFERENCE -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE@570f32b1f9b487147a3a5bf78ef292937ec5107c/WEBSITE/STYLES/STYLE_MINIMAL_REFERENCE.css">
 <style>
-  .klang-resources {
-    box-sizing: border-box;
-    width: 100%;
-    padding: 40px 24px;
-    background: #000;
-    color: #49ed63;
-    font-family: "Courier New",Courier,monospace;
-    line-height: 1.6;
-  }
-  .klang-resources *,
-  .klang-resources *::before,
-  .klang-resources *::after { box-sizing: border-box; }
-  .klang-resources__inner { max-width: 900px; margin: 0 auto; }
-  .klang-resources h2 {
-    margin: 0 0 16px; color: #49ed63;
-    font-size: clamp(26px, 4vw, 36px); line-height: 1.2; font-weight: 700;
-  }
-  .klang-resources p { margin: 0 0 18px; font-size: 16px; color: #49ed63; }
-  .klang-resources__item { margin-top: 30px; padding-top: 24px; border-top: 1px solid #247b36; }
-  .klang-resources h3 { margin: 0 0 12px; color: #49ed63; font-size: 22px; line-height: 1.3; }
-  .klang-resources__examples { color: #49ed63; font-size: 15px; margin-bottom: 20px; }
-  .klang-resources__examples strong { color: #49ed63; font-weight: 700; }
-  .klang-resources__actions {
-    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;
-  }
-  .klang-resources__folder {
-    display: inline-block; max-width: 100%; padding: 12px 16px;
-    border-left: 3px solid #49ed63; background: #07150a; color: #49ed63;
-    font-family: "Courier New", monospace; font-size: 14px; font-weight: 700; overflow-wrap: anywhere;
-  }
-  .klang-resources__drive {
-    display: inline-block; padding: 12px 20px; background: #49ed63; border: 1px solid #49ed63;
-    color: #000; font-size: 14px; font-weight: 700; text-decoration: none; text-align: center;
-  }
-  .klang-resources__drive:hover { background: #49ed63; border-color: #49ed63; }
-  .klang-resources__drive:focus-visible { outline: 2px solid #49ed63; outline-offset: 4px; }
-  .klang-resources__actions--right { justify-content: flex-end; }
-  .klang-resources p.klang-resources__note { margin: 30px 0 0; color: #49ed63; font-size: 14px; }
-  @media (max-width: 480px) {
-    .klang-resources { padding: 28px 18px; }
-    .klang-resources__actions { align-items: stretch; flex-direction: column; }
-    .klang-resources__drive { width: 100%; }
-  }
+.robot-minimal-reference.reference-resources h3{font:600 clamp(18px,2vw,25px)/1.4 "Courier New",Courier,monospace;color:#eee;margin:0 0 18px}
+.robot-minimal-reference.reference-resources .resource-item{border-top:1px solid #555;margin-top:30px;padding-top:26px}
+.robot-minimal-reference.reference-resources .resource-actions{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0}
+.robot-minimal-reference.reference-resources .resource-actions-right{justify-content:flex-end}
+.robot-minimal-reference.reference-resources .resource-folder,.robot-minimal-reference.reference-resources .resource-path,.robot-minimal-reference.reference-resources .resource-panel{padding:14px 16px;background:#111;border:1px solid #555;color:#eee;font-size:14px;overflow-wrap:anywhere}
+.robot-minimal-reference.reference-resources .resource-folder{border-left:3px solid #aaa}
+.robot-minimal-reference.reference-resources .resource-panel,.robot-minimal-reference.reference-resources .resource-path{margin:18px 0}
+.robot-minimal-reference.reference-resources .resource-path-label{display:block;color:#aaa;margin-bottom:8px}
+.robot-minimal-reference.reference-resources .resource-note{margin-top:28px;color:#aaa}
+.robot-minimal-reference.reference-resources .resource-panel p:last-child{margin-bottom:0}
+.robot-minimal-reference.reference-resources .resource-panel strong,.robot-minimal-reference.reference-resources strong{color:#eee}
+.robot-minimal-reference.reference-resources a:not(.reference-action){color:#eee;text-decoration:underline;text-underline-offset:3px}
+.robot-minimal-reference.reference-resources li{color:#ccc;margin:10px 0;font-size:clamp(14px,1.5vw,17px);line-height:1.7}
+.robot-minimal-reference.reference-resources .resource-lead{font-size:clamp(17px,2vw,22px);color:#eee}
+@media(max-width:600px){.robot-minimal-reference.reference-resources .resource-actions{align-items:stretch;flex-direction:column}.robot-minimal-reference.reference-resources .resource-actions .reference-action{width:100%}}
 </style>
-
-<section class="klang-resources" aria-labelledby="klang-resources-title">
-  <div class="klang-resources__inner">
-    <h2 id="klang-resources-title">More Resources for KLANG</h2>
-    <p><strong style="font-size: 24px;">Extend KLANG with an expanding collection of
+<section class="robot-minimal-reference reference-resources" aria-labelledby="klang-resources-title">
+  <div class="reference-inner">
+    <div class="reference-kicker">KLANG / RESOURCES</div>
+    <h2 class="reference-title" id="klang-resources-title">More Resources for KLANG</h2>
+    <div class="reference-rule"></div>
+    <p><strong class="resource-lead">Extend KLANG with an expanding collection of
       downloadable instruments, components, definitions
       and creative materials.</strong></p>
     <p>
@@ -65,7 +40,7 @@
     </p>
 
     <!-- SYNTH CC COMPONENTS -->
-    <div class="klang-resources__item">
+    <div class="resource-item">
       <h3>Synth CC Components - More Synth Support</h3>
       <p>
         Control your synthesiser's parameters from KLANG
@@ -88,7 +63,7 @@
         processes, modulators and performance systems
         to interact with them in more interesting ways.
       </p>
-      <p class="klang-resources__examples">
+      <p class="resource-examples">
         <strong>Examples include:</strong>
         Nord Lead Rack, Novation Bass Station II,
         Sequential Prophet-6, Sequential Take 5,
@@ -102,16 +77,16 @@
         to add to your musical systems.
       </p>
       <p>Add the downloaded component files to:</p>
-      <div class="klang-resources__actions">
-        <div class="klang-resources__folder">KLANG FOLDER &rarr; MIDI SYNTHS</div>
-        <a class="klang-resources__drive"
+      <div class="resource-actions">
+        <div class="resource-folder">KLANG FOLDER &rarr; MIDI SYNTHS</div>
+        <a class="reference-action"
            href="https://drive.google.com/drive/folders/17l_Ld9QKQk9ehzU3v2dSNkJZG2mmAcMs?usp=share_link"
            target="_top">Take me to the Drive</a>
       </div>
     </div>
 
     <!-- DRUM PLAYER COMPONENTS -->
-    <div class="klang-resources__item">
+    <div class="resource-item">
       <h3>Synth Drum Player Components</h3>
       <p>
         Build patterns, trigger sounds and perform
@@ -130,23 +105,23 @@
         patterns that can evolve, shift and change
         during performance.
       </p>
-      <p class="klang-resources__examples">
+      <p class="resource-examples">
         <strong>Examples include:</strong>
         Elektron Machinedrum, Analog Rytm MKII,
         Digitakt, Digitakt II, Syntakt,
         Model:Cycles and Nord Drum 2.
       </p>
       <p>Download the component files and add them to:</p>
-      <div class="klang-resources__actions">
-        <div class="klang-resources__folder">KLANG FOLDER &rarr; MIDI DRUM MACHINES</div>
-        <a class="klang-resources__drive"
+      <div class="resource-actions">
+        <div class="resource-folder">KLANG FOLDER &rarr; MIDI DRUM MACHINES</div>
+        <a class="reference-action"
            href="https://drive.google.com/drive/folders/1wThf-Se0vHjgug4kV7s_rnuUGGbqXn7s?usp=share_link"
            target="_top">Take me to the Drive</a>
       </div>
     </div>
 
     <!-- MATERIALS / DATA PRESETS -->
-    <div class="klang-resources__item">
+    <div class="resource-item">
       <h3>Materials + Data</h3>
       <p>
         Extend KLANG's library of creative materials
@@ -168,7 +143,7 @@
         to drive MIDI, control voltage and musical
         processes.
       </p>
-      <p class="klang-resources__examples">
+      <p class="resource-examples">
         <strong>Examples include:</strong>
         weather systems, droughts, earthquakes,
         crackles, tape degradation,
@@ -185,16 +160,16 @@
         Download the JSON material collections
         and add them to:
       </p>
-      <div class="klang-resources__actions">
-        <div class="klang-resources__folder">KLANG FOLDER &rarr; MATERIALS</div>
-        <a class="klang-resources__drive"
+      <div class="resource-actions">
+        <div class="resource-folder">KLANG FOLDER &rarr; MATERIALS</div>
+        <a class="reference-action"
            href="https://drive.google.com/drive/folders/1Mv8y_L2D8DryUAaaLNkFteZLCe1_kxwv?usp=share_link"
            target="_top">Take me to the Drive</a>
       </div>
     </div>
 
     <!-- GENERAL KLANG RESOURCES -->
-    <div class="klang-resources__item">
+    <div class="resource-item">
       <h3>General KLANG Resources</h3>
       <p>
         Explore additional resources for KLANG,
@@ -207,29 +182,20 @@
         additional resources, experiments and
         examples as KLANG continues to develop.
       </p>
-      <div class="klang-resources__actions klang-resources__actions--right">
-        <a class="klang-resources__drive"
+      <div class="resource-actions resource-actions-right">
+        <a class="reference-action"
            href="https://drive.google.com/drive/folders/1MN-Yz8MjOxeejGvrxcs4h88aB_4BAd58?usp=share_link"
            target="_top">Take me to the Drive</a>
       </div>
     </div>
 
     <!-- INSTALLATION NOTE -->
-    <p class="klang-resources__note">
+    <p class="resource-note">
       Keep downloaded files in their original .json format.
       If the downloads are compressed, unzip them first.
       Restart KLANG after adding the files to load your
       new components and materials.
     </p>
+    <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
   </div>
 </section>
-
-<style>
-/* STYLE_001 — GREEN PHOSPHOR TERMINAL */
-.klang-resources {background:#000;color:#49ed63;font-family:"Courier New",Courier,monospace;text-align:left;}
-.klang-resources h2::before,.klang-resources h3::before {content:"> ";}
-.klang-resources a {overflow-wrap:anywhere;}
-.klang-resources a:focus-visible {outline:2px solid #49ed63;outline-offset:4px;}
-.klang-resources p {overflow-wrap:anywhere;}
-.klang-resources::after {content:"> _";display:block;max-width:900px;margin:24px auto 0;color:#49ed63;}
-</style>
