@@ -1,18 +1,96 @@
-<section style="background:#000;color:#49ed63;padding:20px 24px;font:16px/1.65 'Courier New',Courier,monospace;text-align:center;box-sizing:border-box">
-<div id="klang-clock-test">LIVE JAVASCRIPT</div>
-<div style="margin-top:10px;font-size:14px;letter-spacing:1px">EXPERIMENTING WITH GENERATIVE WEBSITE IN PROGRESS</div>
+<section id="klang-experiment-pulse" aria-label="We are experimenting">
+<style>
+#klang-experiment-pulse {
+    box-sizing:border-box;
+    width:100%;
+    min-height:clamp(220px,38vw,340px);
+    padding:28px 12px;
+    background:#000;
+    color:#49ed63;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    font-family:"Courier New",Courier,monospace;
+    overflow:hidden;
+}
+#klang-experiment-pulse .pulse-words {
+    width:100%;
+    font-size:clamp(25px,6.5vw,76px);
+    font-weight:bold;
+    line-height:1.05;
+    overflow-wrap:normal;
+    opacity:1;
+}
+#klang-experiment-pulse .pulse-line {display:block;}
+#klang-experiment-pulse .pulse-words.pulsing {
+    animation:klang-experiment-beat 1s ease-in-out infinite;
+}
+@keyframes klang-experiment-beat {
+    0%,100% {opacity:.58;transform:scale(.97);}
+    36% {opacity:1;transform:scale(1);}
+}
+@media(prefers-reduced-motion:reduce) {
+    #klang-experiment-pulse .pulse-words.pulsing {animation:none;}
+}
+</style>
+<div class="pulse-words" aria-hidden="true">
+<span class="pulse-line">WE ARE</span>
+<span class="pulse-line">EXPERIMENTING</span>
+</div>
 </section>
 <script>
 (function(){
-    const clock=document.getElementById("klang-clock-test");
-    if(!clock)return;
-    function tick(){
-        clock.textContent="LIVE JAVASCRIPT: "+new Date().toLocaleTimeString();
+    const root=document.getElementById("klang-experiment-pulse");
+    if(!root)return;
+    const words=root.querySelector(".pulse-words");
+    const reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
+    if(reduced.matches)return;
+    const GREEN="#49ed63";
+    const colors=["#ff6464","#ffd75f","#61cfff","#da8cff","#ff9e55","#ffffff"];
+    const arrangements=[
+        ["WE ARE","EXPERIMENTING"],
+        ["WE ARE"],
+        ["WE ARE","WE ARE","WE ARE"],
+        ["WE","ARE","EXPERIMENTING"],
+        ["EXPERIMENTING","WE ARE"],
+        ["WE","WE ARE","EXPERIMENTING"],
+        ["ARE WE","EXPERIMENTING"],
+        ["EXPERIMENTING"],
+        ["WE ARE","WE ARE","EXPERIMENTING"],
+        ["WE ARE EXPERIMENTING"]
+    ];
+    const pick=a=>a[Math.floor(Math.random()*a.length)];
+    let last=0, pulse=0, nextColor=9+Math.floor(Math.random()*8);
+    function arrange(){
+        let index;
+        do{index=Math.floor(Math.random()*arrangements.length);}while(index===last);
+        last=index;
+        const lines=arrangements[index].map(line=>{
+            const span=document.createElement("span");
+            span.className="pulse-line";
+            span.textContent=line;
+            return span;
+        });
+        words.replaceChildren(...lines);
+        words.style.fontSize=arrangements[index].some(s=>s.length>16)
+            ?"clamp(18px,5vw,58px)":"";
     }
-    tick();
-    const timer=setInterval(function(){
-        if(!clock.isConnected){clearInterval(timer);return;}
-        tick();
+    words.classList.add("pulsing");
+    const timer=setInterval(()=>{
+        if(!root.isConnected || reduced.matches){
+            clearInterval(timer);
+            words.classList.remove("pulsing");
+            words.style.color=GREEN;
+            return;
+        }
+        pulse++;
+        if(pulse%4===0)arrange();
+        words.style.color=GREEN;
+        if(pulse===nextColor){
+            words.style.color=pick(colors);
+            nextColor=pulse+9+Math.floor(Math.random()*8);
+        }
     },1000);
 })();
 </script>
