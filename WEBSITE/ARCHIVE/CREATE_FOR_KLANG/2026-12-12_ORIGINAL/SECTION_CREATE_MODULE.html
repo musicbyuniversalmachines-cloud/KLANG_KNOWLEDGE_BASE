@@ -1,0 +1,211 @@
+<section class="klang-module-maker">
+  <style>
+    .klang-module-maker {
+      box-sizing: border-box;
+      background: #000;
+      color: #eee;
+      padding: 40px 24px;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    .klang-module-maker * {
+      box-sizing: border-box;
+    }
+
+    .klang-module-maker__inner {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .klang-module-maker h2 {
+      color: #fff;
+      font-size: clamp(26px, 4vw, 36px);
+      line-height: 1.2;
+      margin: 0 0 16px;
+    }
+
+    .klang-module-maker p {
+      color: #bbb;
+      margin: 0 0 20px;
+    }
+
+    .klang-module-maker label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+
+    .klang-module-maker input {
+      width: 100%;
+      padding: 15px;
+      background: #171717;
+      border: 1px solid #555;
+      border-radius: 4px;
+      color: #fff;
+      font-size: 16px;
+      margin-bottom: 15px;
+    }
+
+    .klang-module-maker button {
+      display: inline-block;
+      background: #fff;
+      color: #000;
+      border: 1px solid #fff;
+      padding: 14px 22px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .klang-module-maker button:hover {
+      background: #ccc;
+    }
+
+    .klang-module-maker .status {
+      margin-top: 12px;
+      color: #ff9999;
+      font-size: 14px;
+    }
+
+    .klang-module-maker .instructions {
+      margin-top: 30px;
+      padding-top: 24px;
+      border-top: 1px solid #333;
+    }
+
+    .klang-module-maker h3 {
+      font-size: 19px;
+      margin: 0 0 12px;
+      color: #fff;
+    }
+  </style>
+
+  <div class="klang-module-maker__inner">
+    <h2>CREATE A KLANG MODULE</h2>
+
+    <p>
+      Create a Eurorack module definition for KLANG
+      using information from ModularGrid.
+    </p>
+
+    <form id="klang-module-form">
+      <label for="klang-module-url">
+        ModularGrid URL
+      </label>
+
+      <input
+        id="klang-module-url"
+        type="url"
+        placeholder="https://modulargrid.net/e/modules/view/..."
+        required
+      />
+
+      <button type="submit">
+        CREATE KLANG MODULE ↗
+      </button>
+
+      <div class="status" id="klang-module-status"
+           role="status"></div>
+    </form>
+
+    <div class="instructions">
+      <h3>INSTALL YOUR MODULE</h3>
+      <p>
+        1. Generate your module JSON using ChatGPT.<br>
+        2. Download the JSON file.<br>
+        3. Place it in KLANG FOLDER / MODULES.<br>
+        4. Restart KLANG to load the module.
+      </p>
+    </div>
+  </div>
+
+  <script>
+  (function () {
+    const form = document.getElementById(
+      "klang-module-form"
+    );
+
+    const input = document.getElementById(
+      "klang-module-url"
+    );
+
+    const status = document.getElementById(
+      "klang-module-status"
+    );
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      status.textContent = "";
+
+      let url;
+
+      try {
+        url = new URL(input.value.trim());
+
+        const validHost =
+          /^(www\.)?modulargrid\.(net|com)$/i
+            .test(url.hostname);
+
+        if (
+          !["https:", "http:"].includes(url.protocol) ||
+          !validHost
+        ) {
+          throw new Error("Invalid ModularGrid URL");
+        }
+      } catch (error) {
+        status.textContent =
+          "Please enter a valid ModularGrid URL.";
+        return;
+      }
+
+      const prompt = `
+You are helping a user create a Eurorack
+module definition for KLANG.
+
+MODULARGRID SOURCE:
+${url.href}
+
+TASK:
+1. Examine the ModularGrid URL.
+2. Identify the module and manufacturer.
+3. Research authoritative manufacturer
+   documentation where available.
+4. Identify the module's inputs, outputs,
+   signal types and relevant specifications.
+5. Do not invent unverified connections.
+6. Use the KLANG MODULE JSON specification.
+   If it is not available, ask the user to
+   supply the specification or a working
+   example before generating the JSON.
+7. Generate a valid JSON file conforming
+   exactly to that specification.
+8. Offer the completed JSON as a download.
+9. Explain that the user should place the
+   JSON file into:
+
+   KLANG FOLDER / MODULES
+
+   and restart KLANG.
+
+Clearly distinguish verified information
+from uncertain or unavailable information.
+
+Do not substitute a generic JSON format for
+the actual KLANG MODULE schema.
+`;
+
+      const destination =
+        "https://chatgpt.com/?q=" +
+        encodeURIComponent(prompt.trim());
+
+      window.open(
+        destination,
+        "_blank",
+        "noopener,noreferrer"
+      );
+    });
+  })();
+  </script>
+</section>
