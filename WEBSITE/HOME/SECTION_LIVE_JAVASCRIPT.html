@@ -1,0 +1,18 @@
+<section style="background:#000;color:#49ed63;padding:20px 24px;font:16px/1.65 'Courier New',Courier,monospace;text-align:center;box-sizing:border-box">
+<div id="klang-clock-test">LIVE JAVASCRIPT</div>
+<div style="margin-top:10px;font-size:14px;letter-spacing:1px">EXPERIMENTING WITH GENERATIVE WEBSITE IN PROGRESS</div>
+</section>
+<script>
+(function(){
+    const clock=document.getElementById("klang-clock-test");
+    if(!clock)return;
+    function tick(){
+        clock.textContent="LIVE JAVASCRIPT: "+new Date().toLocaleTimeString();
+    }
+    tick();
+    const timer=setInterval(function(){
+        if(!clock.isConnected){clearInterval(timer);return;}
+        tick();
+    },1000);
+})();
+</script>
