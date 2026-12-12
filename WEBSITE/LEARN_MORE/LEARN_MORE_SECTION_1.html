@@ -26,30 +26,30 @@
 </section>
 <style>
 .klang-guides {
-  width:100%; box-sizing:border-box; background:#080808; color:#bcbcbc;
-  padding:48px 24px 56px; font-family:Arial,Helvetica,sans-serif; text-align:center;
+  width:100%; box-sizing:border-box; background:#000; color:#49ed63;
+  padding:48px 24px 56px; font-family:"Courier New",Courier,monospace; text-align:center;
 }
 .klang-guides * {box-sizing:border-box;}
 .klang-guides-inner {max-width:1100px;margin:0 auto;}
-.klang-guides-label {color:#d34a35;font-size:12px;font-weight:600;letter-spacing:3px;margin-bottom:16px;}
-.klang-guides h2 {color:#f0f0f0;font-size:clamp(30px,5vw,42px);font-weight:400;letter-spacing:3px;line-height:1.2;margin:0 0 18px;}
-.klang-guides-subtitle {color:#aaa;font-size:14px;line-height:1.8;letter-spacing:0.4px;}
-.klang-guides-divider {width:90px;height:1px;background:#444;margin:28px auto;}
-.klang-guides p {color:#bcbcbc;font-size:15px;font-weight:400;line-height:1.85;margin:0 0 18px;}
-.klang-guides-footer {color:#999;font-size:14px;letter-spacing:0.3px;margin-top:28px;}
+.klang-guides-label {color:#49ed63;font-size:12px;font-weight:600;letter-spacing:3px;margin-bottom:16px;}
+.klang-guides h2 {color:#49ed63;font-size:clamp(30px,5vw,42px);font-weight:400;letter-spacing:3px;line-height:1.2;margin:0 0 18px;}
+.klang-guides-subtitle {color:#49ed63;font-size:14px;line-height:1.8;letter-spacing:0.4px;}
+.klang-guides-divider {width:90px;height:1px;background:#07150a;margin:28px auto;}
+.klang-guides p {color:#49ed63;font-size:15px;font-weight:400;line-height:1.85;margin:0 0 18px;}
+.klang-guides-footer {color:#49ed63;font-size:14px;letter-spacing:0.3px;margin-top:28px;}
 .klang-guides-button-container {display:flex;justify-content:center;margin-top:42px;}
 .klang-guides .klang-machine-button {
   display:inline-flex;align-items:center;justify-content:center;gap:14px;
-  max-width:100%;padding:16px 28px;background:#111;color:#fff;border:1px solid #666;
+  max-width:100%;padding:16px 28px;background:#07150a;color:#49ed63;border:1px solid #247b36;
   text-decoration:none;letter-spacing:.22em;text-transform:uppercase;
-  font-family:Menlo,Consolas,monospace;font-size:13px;line-height:1.7;text-align:center;transition:.18s;
+  font-family:"Courier New",Courier,monospace;font-size:13px;line-height:1.7;text-align:center;transition:.18s;
 }
 .klang-guides .klang-machine-button .led {
-  display:inline-block;flex-shrink:0;width:10px;height:10px;border-radius:50%;background:#fff;transition:.18s;
+  display:inline-block;flex-shrink:0;width:10px;height:10px;border-radius:50%;background:#49ed63;transition:.18s;
 }
-.klang-guides .klang-machine-button:hover {background:#fff;color:#000;border-color:#fff;}
-.klang-guides .klang-machine-button:hover .led {background:#000;box-shadow:0 0 10px #000;}
-.klang-guides .klang-machine-button:focus-visible {outline:2px solid #d34a35;outline-offset:4px;}
+.klang-guides .klang-machine-button:hover {background:#49ed63;color:#000;border-color:#49ed63;}
+.klang-guides .klang-machine-button:hover .led {background:#000;box-shadow:0 0 10px #247b36;}
+.klang-guides .klang-machine-button:focus-visible {outline:2px solid #49ed63;outline-offset:4px;}
 @media (max-width:600px) {
   .klang-guides {padding:36px 18px 44px;}
   .klang-guides-label {letter-spacing:2px;}
@@ -58,4 +58,14 @@
   .klang-guides-button-container {margin-top:32px;}
   .klang-guides .klang-machine-button {padding:14px 18px;font-size:11px;letter-spacing:.12em;}
 }
+</style>
+
+<style>
+/* STYLE_001 — GREEN PHOSPHOR TERMINAL */
+.klang-guides {background:#000;color:#49ed63;font-family:"Courier New",Courier,monospace;text-align:left;}
+.klang-guides h2::before,.klang-guides h3::before {content:"> ";}
+.klang-guides a {overflow-wrap:anywhere;}
+.klang-guides a:focus-visible {outline:2px solid #49ed63;outline-offset:4px;}
+.klang-guides p {overflow-wrap:anywhere;}
+.klang-guides::after {content:"> _";display:block;max-width:900px;margin:24px auto 0;color:#49ed63;}
 </style>
