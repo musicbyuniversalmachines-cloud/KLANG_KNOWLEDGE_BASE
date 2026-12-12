@@ -1,17 +1,17 @@
 <style>
-.robot-about {box-sizing:border-box;width:100%;padding:48px 24px;background:#000;color:#ccc;font:16px/1.75 Arial,Helvetica,sans-serif;}
+.robot-about {box-sizing:border-box;width:100%;padding:48px 24px;background:#000;color:#49ed63;font:16px/1.75 "Courier New",Courier,monospace;}
 .robot-about * {box-sizing:border-box;}
 .robot-about__inner {max-width:900px;margin:0 auto;}
-.robot-about h2 {color:#fff;font-size:clamp(30px,5vw,42px);line-height:1.2;letter-spacing:2px;margin:0 0 28px;}
+.robot-about h2 {color:#49ed63;font-size:clamp(30px,5vw,42px);line-height:1.2;letter-spacing:2px;margin:0 0 28px;}
 .robot-about p {margin:0 0 20px;}
-.robot-about strong {color:#fff;}
-.robot-about__machines {border-top:1px solid #333;margin-top:36px;padding-top:28px;}
-.robot-about h3 {color:#ff4545;font-size:18px;line-height:1.4;letter-spacing:1px;margin:0 0 20px;}
+.robot-about strong {color:#49ed63;}
+.robot-about__machines {border-top:1px solid #247b36;margin-top:36px;padding-top:28px;}
+.robot-about h3 {color:#49ed63;font-size:18px;line-height:1.4;letter-spacing:1px;margin:0 0 20px;}
 .robot-about ul {list-style:none;padding:0;margin:0 0 24px;}
-.robot-about li {padding:8px 0;border-bottom:1px solid #222;}
-.robot-about a {color:#ff6464;text-underline-offset:3px;}
-.robot-about a:hover {color:#fff;}
-.robot-about a:focus-visible {outline:2px solid #ff6464;outline-offset:4px;}
+.robot-about li {padding:8px 0;border-bottom:1px solid #247b36;}
+.robot-about a {color:#49ed63;text-underline-offset:3px;}
+.robot-about a:hover {color:#49ed63;}
+.robot-about a:focus-visible {outline:2px solid #49ed63;outline-offset:4px;}
 @media(max-width:600px){.robot-about{padding:32px 18px;font-size:15px;}}
 </style>
 <section class="robot-about" aria-labelledby="robot-about-title">
@@ -41,3 +41,13 @@
     </div>
   </div>
 </section>
+
+<style>
+/* STYLE_001 — GREEN PHOSPHOR TERMINAL */
+.robot-about {background:#000;color:#49ed63;font-family:"Courier New",Courier,monospace;text-align:left;}
+.robot-about h2::before,.robot-about h3::before {content:"> ";}
+.robot-about a {overflow-wrap:anywhere;}
+.robot-about a:focus-visible {outline:2px solid #49ed63;outline-offset:4px;}
+.robot-about p {overflow-wrap:anywhere;}
+.robot-about::after {content:"> _";display:block;max-width:900px;margin:24px auto 0;color:#49ed63;}
+</style>
