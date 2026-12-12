@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-12",
+  "purpose": "Preserve all five Resources sections before minimal reference restyle",
+  "files": [
+    {
+      "source": "WEBSITE/RESOURCES/RESOURCES_SECTION_1.html",
+      "archive": "WEBSITE/ARCHIVE/RESOURCES/2026-12-12_PRE_MINIMAL_REFERENCE/RESOURCES_SECTION_1.html",
+      "source_blob": "9375e547ee42ae9035c566875cd2fac88170d164"
+    },
+    {
+      "source": "WEBSITE/RESOURCES/RESOURCES_SECTION_2.html",
+      "archive": "WEBSITE/ARCHIVE/RESOURCES/2026-12-12_PRE_MINIMAL_REFERENCE/RESOURCES_SECTION_2.html",
+      "source_blob": "102b3e0e458ab1e36507f702b2fda21f2939149e"
+    },
+    {
+      "source": "WEBSITE/RESOURCES/RESOURCES_SECTION_3.html",
+      "archive": "WEBSITE/ARCHIVE/RESOURCES/2026-12-12_PRE_MINIMAL_REFERENCE/RESOURCES_SECTION_3.html",
+      "source_blob": "f4a0f01ba5b5379e8ffe0fac7ba1246b24e924f7"
+    },
+    {
+      "source": "WEBSITE/RESOURCES/RESOURCES_SECTION_4.html",
+      "archive": "WEBSITE/ARCHIVE/RESOURCES/2026-12-12_PRE_MINIMAL_REFERENCE/RESOURCES_SECTION_4.html",
+      "source_blob": "ec2dedac248d446e876da0bcfad06830e4167456"
+    },
+    {
+      "source": "WEBSITE/RESOURCES/RESOURCES_SECTION_5.html",
+      "archive": "WEBSITE/ARCHIVE/RESOURCES/2026-12-12_PRE_MINIMAL_REFERENCE/RESOURCES_SECTION_5.html",
+      "source_blob": "ae659c1cb2fb736fc07dfaef2259305079121c51"
+    }
+  ]
+}
