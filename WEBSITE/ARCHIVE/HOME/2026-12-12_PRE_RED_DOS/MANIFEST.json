@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-12",
+  "purpose": "Pre-red-DOS archive of original live compositions; preserves copy and markup",
+  "files": [
+    {
+      "source": "WEBSITE/HOME/SECTION_02.html",
+      "archive": "WEBSITE/ARCHIVE/HOME/2026-12-12_PRE_RED_DOS/SECTION_02.html",
+      "source_blob": "370d76473be0c3dea2e9bfc61a2e7ec589c42120"
+    },
+    {
+      "source": "WEBSITE/HOME/SECTION_03.html",
+      "archive": "WEBSITE/ARCHIVE/HOME/2026-12-12_PRE_RED_DOS/SECTION_03.html",
+      "source_blob": "59cfb2c681b85b84173d19dbd07e3f3e1e5fb9e1"
+    },
+    {
+      "source": "WEBSITE/HOME/SECTION_04.html",
+      "archive": "WEBSITE/ARCHIVE/HOME/2026-12-12_PRE_RED_DOS/SECTION_04.html",
+      "source_blob": "f556280f52d07768fa95759929181abf46ca6c60"
+    },
+    {
+      "source": "WEBSITE/HOME/SECTION_05.html",
+      "archive": "WEBSITE/ARCHIVE/HOME/2026-12-12_PRE_RED_DOS/SECTION_05.html",
+      "source_blob": "c479cda76c86ac48cae51aff02131a226fe010be"
+    },
+    {
+      "source": "WEBSITE/HOME/SECTION_06.html",
+      "archive": "WEBSITE/ARCHIVE/HOME/2026-12-12_PRE_RED_DOS/SECTION_06.html",
+      "source_blob": "dab5ff1b531a039b6490d283ba26914596d44a19"
+    }
+  ]
+}
