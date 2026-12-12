@@ -1,0 +1,23 @@
+/* STYLE_LIVE_FEED_FRAME — framed social content, independent of feed provider. */
+.robot-live-feed {
+  --feed-background:#080808;
+  --feed-foreground:#f2f0eb;
+  --feed-muted:#bdbdbd;
+  --feed-accent:#D34A35;
+  --feed-rule:#666;
+  box-sizing:border-box;width:100%;padding:28px clamp(12px,4vw,52px);
+  background:#000;color:var(--feed-foreground);font-family:Arial,Helvetica,sans-serif;line-height:1.5;
+}
+.robot-live-feed *, .robot-live-feed *::before,.robot-live-feed *::after {box-sizing:border-box}
+.robot-live-feed .live-feed-inner {max-width:1100px;margin:0 auto;border:2px dashed #bcbcbc;border-radius:18px;padding:clamp(18px,3vw,34px);background:var(--feed-background)}
+.robot-live-feed .live-feed-kicker {font-size:13px;letter-spacing:.12em;margin:0 0 15px;color:var(--feed-foreground)}
+.robot-live-feed .live-feed-heading {display:flex;align-items:center;justify-content:space-between;gap:20px}
+.robot-live-feed .live-feed-title {font:800 clamp(30px,5.5vw,72px)/1.03 Arial,Helvetica,sans-serif;letter-spacing:-.04em;color:var(--feed-foreground);margin:0;overflow-wrap:anywhere}
+.robot-live-feed .live-feed-icon {width:clamp(32px,5vw,58px);height:auto;flex:none;color:inherit}
+.robot-live-feed .live-feed-action {display:inline-block;color:var(--feed-accent);font:800 clamp(20px,3.5vw,38px)/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.02em;text-decoration:underline;text-underline-offset:.16em;margin:14px 0 18px}
+.robot-live-feed .live-feed-action:hover,.robot-live-feed .live-feed-action:focus-visible {color:#fff}
+.robot-live-feed a:focus-visible {outline:2px solid currentColor;outline-offset:4px}
+.robot-live-feed .live-feed-intro {font-size:clamp(16px,1.8vw,21px);color:var(--feed-foreground);margin:0 0 20px}
+.robot-live-feed .live-feed-content {border-top:1px solid var(--feed-rule);padding-top:22px;min-width:0}
+.robot-live-feed .live-feed-footer {border-top:1px solid var(--feed-rule);margin-top:24px;padding-top:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--feed-muted);font-size:12px;letter-spacing:.08em}
+@media(max-width:680px){.robot-live-feed .live-feed-inner{border-radius:12px;padding:16px}.robot-live-feed .live-feed-heading{gap:10px}}
