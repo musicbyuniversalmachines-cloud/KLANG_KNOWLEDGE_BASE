@@ -1,0 +1,327 @@
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE@798c843738faeab618606bab4a261f48bcb8c2d3/WEBSITE/STYLES/STYLE_DOS_80S.css">
+<section class="robot-dos klang-data-maker" aria-label="Create a KLANG DATA pack" style="--dos-section-padding:40px 24px;">
+  <style>
+    .klang-data-maker * { box-sizing: border-box; }
+    .klang-data-maker__inner { max-width: 1100px; margin: 0 auto; }
+    .klang-data-maker p { color: inherit; margin: 0 0 20px; font-size: var(--dos-body-size, clamp(16px,1.8vw,23px)); }
+    .klang-data-maker label { display: block; margin-bottom: 8px; font-weight: bold; }
+    .klang-data-maker textarea {
+      display: block; width: 100%; min-height: 240px; padding: 15px;
+      background: #080e09; border: 1px solid currentColor; border-radius: 0;
+      color: inherit; font-family: inherit; font-size: 16px; line-height: 1.6;
+      margin-bottom: 15px; resize: vertical;
+    }
+    .klang-data-maker textarea::placeholder { color: #76a27b; opacity: 1; }
+    .klang-data-maker textarea:focus { outline: 2px solid currentColor; outline-offset: 2px; }
+    .klang-data-maker .button-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    .klang-data-maker .create-button, .klang-data-maker .copy-button {
+      display: inline-block; padding: 14px 22px; font-family: inherit; font-size: 14px;
+      font-weight: bold; line-height: 1.6; text-decoration: none; text-align: center;
+      cursor: pointer; border-radius: 0; max-width: 100%;
+    }
+    .klang-data-maker .create-button { background: var(--dos-foreground, #49ed63); color: #000; border: 1px solid var(--dos-foreground, #49ed63); }
+    .klang-data-maker .create-button:hover { opacity: .85; }
+    .klang-data-maker .copy-button { background: #080e09; color: inherit; border: 1px solid currentColor; }
+    .klang-data-maker .copy-button:hover { background: #142018; }
+    .klang-data-maker .create-button:focus-visible, .klang-data-maker .copy-button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    .klang-data-maker .status { margin-top: 12px; color: inherit; font-size: 14px; }
+    .klang-data-maker .status.error { color: #ff9999; }
+    .klang-data-maker .instructions { margin-top: 30px; padding-top: 24px; border-top: 1px solid #297b38; }
+    .klang-data-maker h3 { font-family: inherit; font-size: 19px; margin: 0 0 12px; color: inherit; }
+    .klang-data-maker .helper { font-size: 14px; color: #76a27b; margin-top: -5px; }
+  </style>
+
+  <div class="klang-data-maker__inner">
+
+    <h2 class="dos-heading"><span class="dos-prompt" aria-hidden="true">&gt;</span><span>CREATE A KLANG DATA PACK ← this should work</span></h2>
+
+    <p>
+      Describe the numerical material you want to
+      create for KLANG. It can be a musical pattern,
+      modulation curve, stochastic process,
+      experimental dataset, or something entirely
+      of your own invention.
+    </p>
+
+    <div>
+      <label for="klang-data-description">
+        Describe your DATA pack
+      </label>
+
+      <textarea
+        id="klang-data-description"
+        rows="10"
+        placeholder="Describe the DATA you want to create...
+
+For example:
+
+Create a collection of slowly evolving modulation
+curves based on chaotic processes.
+
+The sequences should begin with relatively
+stable values before becoming increasingly
+unpredictable, occasionally returning to
+their original state."
+        required
+      ></textarea>
+
+      <p class="helper">
+        Describe the behaviour, structure, musical
+        purpose or mathematical processes you want.
+        ChatGPT will use the KLANG DATA specification
+        to construct the pack.
+      </p>
+
+      <div class="button-row">
+
+        <!-- SAFARI FIX: TARGET _TOP -->
+
+        <a
+          id="klang-data-create"
+          class="create-button"
+          href="#"
+          target="_top"
+        >
+          CREATE KLANG DATA PACK ↗
+        </a>
+
+        <button
+          id="klang-data-copy"
+          class="copy-button"
+          type="button"
+        >
+          COPY PROMPT
+        </button>
+
+      </div>
+
+      <div
+        class="status"
+        id="klang-data-status"
+        role="status"
+        aria-live="polite"
+      ></div>
+    </div>
+
+    <div class="instructions">
+      <h3>INSTALL YOUR DATA PACK</h3>
+
+      <p>
+        1. Describe the DATA you want to create.<br>
+        2. Generate your DATA pack using ChatGPT.<br>
+        3. Download the completed JSON file.<br>
+        4. Place it in your KLANG FOLDER's
+        DATA resources location.<br>
+        5. Restart KLANG to load the new material.
+      </p>
+    </div>
+
+  </div>
+
+  <script>
+  (function () {
+    const root = document.querySelector(
+      ".klang-data-maker"
+    );
+
+    if (!root) return;
+
+    const input = root.querySelector(
+      "#klang-data-description"
+    );
+
+    const createButton = root.querySelector(
+      "#klang-data-create"
+    );
+
+    const copyButton = root.querySelector(
+      "#klang-data-copy"
+    );
+
+    const status = root.querySelector(
+      "#klang-data-status"
+    );
+
+    const specification =
+      "https://raw.githubusercontent.com/" +
+      "musicbyuniversalmachines-cloud/" +
+      "KLANG_MD/main/" +
+      "KLANG_MAKE_DATA_PACK_WEB.md";
+
+    function buildPrompt(description) {
+      return `
+You are helping a user create a KLANG DATA pack.
+
+FIRST: READ THE KLANG SPECIFICATION
+
+Retrieve and read the complete Markdown document:
+
+${specification}
+
+This document defines the authoritative
+instructions for creating KLANG DATA packs.
+
+IMPORTANT:
+1. Read the complete Markdown before generating.
+2. Follow its JSON schema and naming conventions.
+3. Follow its limits, constraints and validation rules.
+4. Follow any further instructions contained in
+   the specification.
+5. Do not substitute a generic JSON format.
+6. If you cannot retrieve the Markdown, tell the
+   user and request the specification instead.
+7. Do not claim successful retrieval unless the
+   document was actually accessed and read.
+
+USER'S DATA PACK DESCRIPTION:
+
+${description}
+
+TASK:
+
+Use the KLANG DATA pack specification to
+interpret the user's description and generate
+a compatible DATA pack.
+
+Where the specification permits creative
+interpretation, develop the user's idea
+into interesting numerical material.
+
+If essential information is missing,
+ask the user for clarification.
+
+Generate the complete JSON file and
+provide it as a downloadable file.
+
+Before delivery, validate the resulting
+JSON and its sequence sizes against
+the KLANG specification.
+
+Explain how to install the completed
+DATA pack in KLANG.
+`.trim();
+    }
+
+    function getDescription() {
+      const description = input.value.trim();
+
+      if (!description) {
+        status.textContent =
+          "Please describe the DATA pack " +
+          "you want to create.";
+
+        status.classList.add("error");
+        input.focus();
+        return null;
+      }
+
+      return description;
+    }
+
+    function updateLink() {
+      const description = input.value.trim();
+
+      if (!description) {
+        createButton.href = "#";
+        return;
+      }
+
+      createButton.href =
+        "https://chatgpt.com/?q=" +
+        encodeURIComponent(
+          buildPrompt(description)
+        );
+    }
+
+    input.addEventListener(
+      "input",
+      function () {
+        updateLink();
+        status.textContent = "";
+        status.classList.remove("error");
+      }
+    );
+
+    createButton.addEventListener(
+      "click",
+      function (event) {
+        if (!getDescription()) {
+          event.preventDefault();
+          return;
+        }
+
+        updateLink();
+      }
+    );
+
+    async function copyText(text) {
+      if (
+        navigator.clipboard &&
+        window.isSecureContext
+      ) {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch (error) {
+          // Try fallback below.
+        }
+      }
+
+      const temporary =
+        document.createElement("textarea");
+
+      temporary.value = text;
+      temporary.style.position = "fixed";
+      temporary.style.left = "-9999px";
+      temporary.style.top = "0";
+      temporary.setAttribute("readonly", "");
+
+      document.body.appendChild(temporary);
+      temporary.focus();
+      temporary.select();
+
+      let copied = false;
+
+      try {
+        copied = document.execCommand("copy");
+      } catch (error) {
+        copied = false;
+      }
+
+      temporary.remove();
+      return copied;
+    }
+
+    copyButton.addEventListener(
+      "click",
+      async function () {
+        const description = getDescription();
+
+        if (!description) return;
+
+        const prompt = buildPrompt(description);
+
+        const copied = await copyText(prompt);
+
+        status.classList.remove("error");
+
+        if (copied) {
+          status.textContent =
+            "Prompt copied. Open ChatGPT and " +
+            "paste it into a new conversation.";
+        } else {
+          status.textContent =
+            "Clipboard access was blocked " +
+            "by your browser. Please check " +
+            "Safari's clipboard permissions.";
+
+          status.classList.add("error");
+        }
+      }
+    );
+
+    updateLink();
+  })();
+  </script>
+
+</section>
