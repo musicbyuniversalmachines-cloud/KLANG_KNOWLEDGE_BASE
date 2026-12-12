@@ -1,0 +1,198 @@
+<style>
+  .klang-download-help {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 40px 24px;
+    background: #000;
+    color: #49ed63;
+    font-family: "Courier New",Courier,monospace;
+    line-height: 1.65;
+  }
+  .klang-download-help *,
+  .klang-download-help *::before,
+  .klang-download-help *::after { box-sizing: border-box; }
+  .klang-download-help__inner { max-width: 900px; margin: 0 auto; }
+  .klang-download-help h2 { margin: 0 0 18px; color: #49ed63; font-size: clamp(26px, 4vw, 36px); line-height: 1.2; }
+  .klang-download-help h3 { margin: 0 0 12px; color: #49ed63; font-size: 21px; line-height: 1.35; }
+  .klang-download-help p { margin: 0 0 16px; font-size: 16px; }
+  .klang-download-help strong { color: #49ed63; }
+  .klang-download-help a { color: #49ed63; text-decoration: underline; text-underline-offset: 3px; }
+  .klang-download-help a:hover { color: #49ed63; }
+  .klang-download-help a:focus-visible { outline: 2px solid #49ed63; outline-offset: 4px; }
+  .klang-download-help__types { margin: 24px 0; padding: 20px; background: #07150a; border-left: 3px solid #49ed63; }
+  .klang-download-help__types p:last-child,
+  .klang-download-help__note p:last-child { margin-bottom: 0; }
+  .klang-download-help__step { margin-top: 28px; padding-top: 24px; border-top: 1px solid #247b36; }
+  .klang-download-help__path { margin: 14px 0; padding: 16px 18px; background: #07150a; border: 1px solid #247b36; border-radius: 4px; }
+  .klang-download-help__path-label { display: block; margin-bottom: 6px; color: #49ed63; font-size: 14px; }
+  .klang-download-help__path code { color: #49ed63; font-family: monospace; font-size: 15px; overflow-wrap: anywhere; }
+  .klang-download-help ul { margin: 12px 0 18px; padding-left: 22px; }
+  .klang-download-help li { margin-bottom: 10px; }
+  .klang-download-help__note { margin-top: 28px; padding: 18px 20px; background: #07150a; border-left: 3px solid #247b36; }
+  @media (max-width: 480px) {
+    .klang-download-help { padding: 30px 18px; }
+    .klang-download-help__types,
+    .klang-download-help__note { padding: 16px; }
+  }
+</style>
+
+<section class="klang-download-help"
+         aria-labelledby="klang-download-help-title">
+  <div class="klang-download-help__inner">
+
+    <h2 id="klang-download-help-title">
+      Using the Downloadable MIDI Components
+    </h2>
+
+    <p>
+      Add support for your instruments by downloading MIDI
+      <strong>.json files</strong> and placing them in your
+      <strong>KLANG FOLDER</strong>.
+    </p>
+
+    <p>
+      These files describe an instrument’s MIDI controls or drum
+      mappings so KLANG can work with that hardware. Download the
+      files for the instruments you want to use.
+    </p>
+
+    <div class="klang-download-help__types">
+      <p>
+        <strong>Synth CCs Components</strong><br>
+        Let KLANG control supported sound parameters, such as filter
+        cutoff, envelope settings and effects. The available controls
+        depend on the instrument and its definition.
+      </p>
+
+      <p>
+        <strong>Synth Drum Player Components</strong><br>
+        Provide instrument-specific drum mappings for playing your
+        drum machine from KLANG.
+      </p>
+    </div>
+
+    <div class="klang-download-help__step">
+      <h3>1. Set Up Your KLANG FOLDER</h3>
+
+      <p>
+        Before adding downloads, you must create and select your
+        <strong>KLANG FOLDER through KLANG</strong>, so the application
+        can access it.
+      </p>
+
+      <p>
+        If you have already set this up, use your existing folder.
+      </p>
+
+      <p>
+        Follow the
+        <a href="https://klang.readme.io/docs/saving-and-loading"
+           target="_top">
+          Saving and Loading guide
+        </a>
+        for the folder setup procedure.
+      </p>
+    </div>
+
+    <div class="klang-download-help__step">
+      <h3>2. Add the Downloaded Files</h3>
+
+      <p>
+        Download the <strong>.json file</strong>. If the download is a
+        ZIP archive, unzip it first.
+      </p>
+
+      <p>
+        Place the file in the appropriate subfolder:
+      </p>
+
+      <div class="klang-download-help__path">
+        <span class="klang-download-help__path-label">
+          Synth CCs Components
+        </span>
+        <code>KLANG FOLDER &rarr; MIDI SYNTHS</code>
+      </div>
+
+      <div class="klang-download-help__path">
+        <span class="klang-download-help__path-label">
+          Synth Drum Player Components
+        </span>
+        <code>KLANG FOLDER &rarr; MIDI DRUM MACHINES</code>
+      </div>
+
+      <p>
+        Keep the file’s <strong>.json</strong> extension.
+      </p>
+    </div>
+
+    <div class="klang-download-help__step">
+      <h3>3. Restart KLANG</h3>
+
+      <p>
+        Quit and reopen KLANG so it can load the added files.
+        The new instrument should then be available in the
+        corresponding component selection.
+      </p>
+    </div>
+
+    <div class="klang-download-help__step">
+      <h3>4. Connect and Use Your Instrument</h3>
+
+      <p>
+        Add the relevant component to your machine and configure its
+        MIDI destination for your connected instrument.
+      </p>
+
+      <p>
+        The download supplies the instrument definition.
+        You still need a working MIDI connection to the hardware.
+      </p>
+
+      <ul>
+        <li>
+          <a href="https://klang.readme.io/docs/manage-klang-midi-devices"
+             target="_top">
+            Managing KLANG MIDI Devices
+          </a>
+          — configure your instrument’s MIDI connection.
+        </li>
+
+        <li>
+          <a href="https://klang.readme.io/docs/midi-synth"
+             target="_top">
+            MIDI Synths
+          </a>
+          — use synth components.
+        </li>
+
+        <li>
+          <a href="https://klang.readme.io/docs/midi-drum-player"
+             target="_top">
+            MIDI Drum Player
+          </a>
+          — play your drum machine.
+        </li>
+      </ul>
+    </div>
+
+    <div class="klang-download-help__note">
+      <p>
+        <strong>Instrument not appearing?</strong><br>
+        Check that the file is unzipped, placed in the correct
+        subfolder of the KLANG FOLDER selected by the application,
+        and that you have restarted KLANG.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<style>
+/* STYLE_001 — GREEN PHOSPHOR TERMINAL */
+.klang-download-help {background:#000;color:#49ed63;font-family:"Courier New",Courier,monospace;text-align:left;}
+.klang-download-help h2::before,.klang-download-help h3::before {content:"> ";}
+.klang-download-help a {overflow-wrap:anywhere;}
+.klang-download-help a:focus-visible {outline:2px solid #49ed63;outline-offset:4px;}
+.klang-download-help p {overflow-wrap:anywhere;}
+.klang-download-help::after {content:"> _";display:block;max-width:900px;margin:24px auto 0;color:#49ed63;}
+</style>
