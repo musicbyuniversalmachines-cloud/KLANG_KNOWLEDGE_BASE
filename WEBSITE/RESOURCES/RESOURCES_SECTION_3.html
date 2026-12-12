@@ -1,75 +1,31 @@
+<!-- RESOURCES_SECTION_3 | LAYOUT_COPY_ACTION | STYLE_MINIMAL_REFERENCE -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE@570f32b1f9b487147a3a5bf78ef292937ec5107c/WEBSITE/STYLES/STYLE_MINIMAL_REFERENCE.css">
 <style>
-  .klang-install {
-    box-sizing: border-box;
-    width: 100%;
-    padding: 36px 24px;
-    background: #000;
-    color: #49ed63;
-    font-family: "Courier New",Courier,monospace;
-    line-height: 1.6;
-  }
-
-  .klang-install *,
-  .klang-install *::before,
-  .klang-install *::after {
-    box-sizing: border-box;
-  }
-
-  .klang-install__inner {
-    max-width: 900px;
-    margin: 0 auto;
-  }
-
-  .klang-install h2 {
-    margin: 0 0 14px;
-    color: #49ed63;
-    font-size: clamp(24px, 3vw, 30px);
-    line-height: 1.2;
-    font-weight: 700;
-  }
-
-  .klang-install p {
-    margin: 0 0 22px;
-    color: #49ed63;
-    font-size: 16px;
-  }
-
-  .klang-install__button {
-    display: inline-block;
-    padding: 12px 20px;
-    background: #49ed63;
-    border: 1px solid #49ed63;
-    color: #000;
-    font-size: 14px;
-    font-weight: 700;
-    text-decoration: none;
-    text-align: center;
-  }
-
-  .klang-install__button:hover {
-    background: #49ed63;
-    border-color: #49ed63;
-  }
-
-  .klang-install__button:focus-visible {
-    outline: 2px solid #49ed63;
-    outline-offset: 4px;
-  }
-
-  @media (max-width: 480px) {
-    .klang-install {
-      padding: 28px 18px;
-    }
-  }
+.robot-minimal-reference.reference-resources h3{font:600 clamp(18px,2vw,25px)/1.4 "Courier New",Courier,monospace;color:#eee;margin:0 0 18px}
+.robot-minimal-reference.reference-resources .resource-item{border-top:1px solid #555;margin-top:30px;padding-top:26px}
+.robot-minimal-reference.reference-resources .resource-actions{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0}
+.robot-minimal-reference.reference-resources .resource-actions-right{justify-content:flex-end}
+.robot-minimal-reference.reference-resources .resource-folder,.robot-minimal-reference.reference-resources .resource-path,.robot-minimal-reference.reference-resources .resource-panel{padding:14px 16px;background:#111;border:1px solid #555;color:#eee;font-size:14px;overflow-wrap:anywhere}
+.robot-minimal-reference.reference-resources .resource-folder{border-left:3px solid #aaa}
+.robot-minimal-reference.reference-resources .resource-panel,.robot-minimal-reference.reference-resources .resource-path{margin:18px 0}
+.robot-minimal-reference.reference-resources .resource-path-label{display:block;color:#aaa;margin-bottom:8px}
+.robot-minimal-reference.reference-resources .resource-note{margin-top:28px;color:#aaa}
+.robot-minimal-reference.reference-resources .resource-panel p:last-child{margin-bottom:0}
+.robot-minimal-reference.reference-resources .resource-panel strong,.robot-minimal-reference.reference-resources strong{color:#eee}
+.robot-minimal-reference.reference-resources a:not(.reference-action){color:#eee;text-decoration:underline;text-underline-offset:3px}
+.robot-minimal-reference.reference-resources li{color:#ccc;margin:10px 0;font-size:clamp(14px,1.5vw,17px);line-height:1.7}
+.robot-minimal-reference.reference-resources .resource-lead{font-size:clamp(17px,2vw,22px);color:#eee}
+@media(max-width:600px){.robot-minimal-reference.reference-resources .resource-actions{align-items:stretch;flex-direction:column}.robot-minimal-reference.reference-resources .resource-actions .reference-action{width:100%}}
 </style>
-
-<section class="klang-install"
+<section class="robot-minimal-reference reference-resources"
          aria-labelledby="klang-install-title">
-  <div class="klang-install__inner">
+  <div class="reference-inner">
+    <div class="reference-kicker">KLANG / RESOURCES</div>
 
-    <h2 id="klang-install-title">
+    <h2 class="reference-title" id="klang-install-title">
       How to Add Components to KLANG
     </h2>
+    <div class="reference-rule"></div>
 
     <p>
       Before installing additional MIDI Synth or
@@ -78,22 +34,13 @@
       and loads your downloaded components.
     </p>
 
-    <a class="klang-install__button"
+    <a class="reference-action"
        href="https://klang.readme.io/docs/making-klang-folder"
        target="_blank"
        rel="noopener noreferrer">
       MAKING A KLANG FOLDER AND WHERE TO PUT THE DOWNLOADED FILES &rarr;
     </a>
 
+    <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
   </div>
 </section>
-
-<style>
-/* STYLE_001 — GREEN PHOSPHOR TERMINAL */
-.klang-install {background:#000;color:#49ed63;font-family:"Courier New",Courier,monospace;text-align:left;}
-.klang-install h2::before,.klang-install h3::before {content:"> ";}
-.klang-install a {overflow-wrap:anywhere;}
-.klang-install a:focus-visible {outline:2px solid #49ed63;outline-offset:4px;}
-.klang-install p {overflow-wrap:anywhere;}
-.klang-install::after {content:"> _";display:block;max-width:900px;margin:24px auto 0;color:#49ed63;}
-</style>
