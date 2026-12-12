@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-12",
+  "purpose": "Preserve CREATE page before minimal reference restyle",
+  "files": [
+    {
+      "source": "WEBSITE/CREATE_FOR_KLANG/SECTION_CHATGPT_HELP.html",
+      "archive": "WEBSITE/ARCHIVE/CREATE_FOR_KLANG/2026-12-12_PRE_MINIMAL_REFERENCE/SECTION_CHATGPT_HELP.html",
+      "source_blob": "d7e248d14f55d9cd9f5de6f38ed9415b0a340e46"
+    },
+    {
+      "source": "WEBSITE/CREATE_FOR_KLANG/SECTION_CREATE_DATA_PACK.html",
+      "archive": "WEBSITE/ARCHIVE/CREATE_FOR_KLANG/2026-12-12_PRE_MINIMAL_REFERENCE/SECTION_CREATE_DATA_PACK.html",
+      "source_blob": "122368d903f6995504d27d07dc32a99aebafc003"
+    },
+    {
+      "source": "WEBSITE/CREATE_FOR_KLANG/SECTION_CREATE_INTRO.html",
+      "archive": "WEBSITE/ARCHIVE/CREATE_FOR_KLANG/2026-12-12_PRE_MINIMAL_REFERENCE/SECTION_CREATE_INTRO.html",
+      "source_blob": "f4d1c22b0f3adc79377571fe8751114a292e0d87"
+    },
+    {
+      "source": "WEBSITE/CREATE_FOR_KLANG/SECTION_CREATE_MODULE.html",
+      "archive": "WEBSITE/ARCHIVE/CREATE_FOR_KLANG/2026-12-12_PRE_MINIMAL_REFERENCE/SECTION_CREATE_MODULE.html",
+      "source_blob": "597dcdd10058f32051a1bd99909da3df133110fe"
+    }
+  ]
+}
