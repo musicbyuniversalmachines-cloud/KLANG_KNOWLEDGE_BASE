@@ -1,0 +1,16 @@
+/* STYLE_MINIMAL_REFERENCE — restrained white terminal with optional chromatic marker. */
+.robot-minimal-reference{box-sizing:border-box;width:100%;background:#000;color:#eee;font-family:"Courier New",Courier,monospace;padding:clamp(20px,3vw,40px) clamp(14px,4vw,52px);text-align:left;overflow-wrap:anywhere}
+.robot-minimal-reference *,.robot-minimal-reference *::before,.robot-minimal-reference *::after{box-sizing:border-box}
+.robot-minimal-reference .reference-inner{position:relative;max-width:1100px;margin:0 auto;border:1px solid #777;padding:clamp(24px,5vw,70px) clamp(48px,7vw,110px) clamp(24px,4vw,54px) clamp(24px,7vw,110px)}
+.robot-minimal-reference .reference-kicker{color:#eee;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:500;letter-spacing:.48em;margin:0 0 20px}
+.robot-minimal-reference .reference-title{color:#eee;font:400 clamp(25px,4vw,48px)/1.25 "Courier New",Courier,monospace;letter-spacing:.19em;margin:0 0 18px;text-transform:uppercase}
+.robot-minimal-reference .reference-subtitle{color:#aaa;font-size:14px;line-height:1.5;margin:0 0 18px}
+.robot-minimal-reference .reference-rule{width:100%;height:1px;background:#777;margin:0 0 24px}
+.robot-minimal-reference p,.robot-minimal-reference .reference-note{color:#ccc;font:400 clamp(14px,1.5vw,17px)/1.7 "Courier New",Courier,monospace;margin:0 0 18px}
+.robot-minimal-reference .reference-action-row{display:flex;flex-wrap:wrap;justify-content:flex-start;margin-top:28px}
+.robot-minimal-reference .reference-action{display:inline-flex;align-items:center;justify-content:space-between;gap:20px;max-width:100%;border:1px solid #aaa;background:transparent;color:#eee;padding:14px 22px;text-decoration:none;font:400 clamp(12px,1.3vw,14px)/1.4 "Courier New",Courier,monospace;letter-spacing:.15em;text-transform:uppercase}
+.robot-minimal-reference .reference-action:hover{background:#eee;color:#000}
+.robot-minimal-reference .reference-action:focus-visible{outline:2px solid #eee;outline-offset:4px}
+.robot-minimal-reference .reference-spectrum{position:absolute;right:clamp(14px,3vw,40px);top:clamp(24px,4vw,44px);bottom:clamp(24px,4vw,44px);width:9px;display:flex;flex-direction:column;gap:10px;max-height:340px}
+.robot-minimal-reference .reference-spectrum span{flex:1;min-height:12px;background:var(--marker)}
+@media(max-width:600px){.robot-minimal-reference .reference-inner{padding:26px 34px 26px 18px}.robot-minimal-reference .reference-title{letter-spacing:.1em}.robot-minimal-reference .reference-spectrum{right:12px;width:6px;gap:6px;max-height:180px}.robot-minimal-reference .reference-action{padding:12px;letter-spacing:.08em}}
