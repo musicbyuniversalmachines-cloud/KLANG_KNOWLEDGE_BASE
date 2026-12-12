@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-12",
+  "purpose": "Preserve DOS requirements before technical reference restyle",
+  "files": [
+    {
+      "source": "WEBSITE/HOME/SECTION_REQUIREMENTS.html",
+      "archive": "WEBSITE/ARCHIVE/HOME/2026-12-12_PRE_TECHNICAL_REFERENCE/SECTION_REQUIREMENTS.html",
+      "source_blob": "01a4d7e43bc8b0a8a9d26dc486c7ff541f5d435d"
+    }
+  ]
+}
