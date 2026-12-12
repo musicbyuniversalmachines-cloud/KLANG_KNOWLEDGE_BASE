@@ -1,0 +1,24 @@
+{
+  "layout": "LAYOUT_FEATURE_SHOWCASE_DOUBLE",
+  "primitive": "IMAGE_FEATURE",
+  "arrangement": "Two-column heading and introduction above two equal-width image features; individual captions; stack on narrow screens",
+  "aspect_ratio": "16:10",
+  "image_fit": "contain",
+  "material_schema": {
+    "eyebrow": "string",
+    "heading": "string",
+    "introduction": "string",
+    "features": [
+      {
+        "image_url": "string",
+        "alt": "string",
+        "label": "string",
+        "heading": "string",
+        "copy": "string"
+      }
+    ],
+    "footer": "string"
+  },
+  "feature_count": 2,
+  "status": "Implemented in SECTION_04"
+}
