@@ -1,39 +1,31 @@
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE@798c843738faeab618606bab4a261f48bcb8c2d3/WEBSITE/STYLES/STYLE_DOS_80S.css">
-<section class="robot-dos klang-data-maker" aria-label="Create a KLANG DATA pack" style="--dos-section-padding:40px 24px;">
-  <style>
-    .klang-data-maker * { box-sizing: border-box; }
-    .klang-data-maker__inner { max-width: 1100px; margin: 0 auto; }
-    .klang-data-maker p { color: inherit; margin: 0 0 20px; font-size: var(--dos-body-size, clamp(16px,1.8vw,23px)); }
-    .klang-data-maker label { display: block; margin-bottom: 8px; font-weight: bold; }
-    .klang-data-maker textarea {
-      display: block; width: 100%; min-height: 240px; padding: 15px;
-      background: #080e09; border: 1px solid currentColor; border-radius: 0;
-      color: inherit; font-family: inherit; font-size: 16px; line-height: 1.6;
-      margin-bottom: 15px; resize: vertical;
-    }
-    .klang-data-maker textarea::placeholder { color: #76a27b; opacity: 1; }
-    .klang-data-maker textarea:focus { outline: 2px solid currentColor; outline-offset: 2px; }
-    .klang-data-maker .button-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
-    .klang-data-maker .create-button, .klang-data-maker .copy-button {
-      display: inline-block; padding: 14px 22px; font-family: inherit; font-size: 14px;
-      font-weight: bold; line-height: 1.6; text-decoration: none; text-align: center;
-      cursor: pointer; border-radius: 0; max-width: 100%;
-    }
-    .klang-data-maker .create-button { background: var(--dos-foreground, #49ed63); color: #000; border: 1px solid var(--dos-foreground, #49ed63); }
-    .klang-data-maker .create-button:hover { opacity: .85; }
-    .klang-data-maker .copy-button { background: #080e09; color: inherit; border: 1px solid currentColor; }
-    .klang-data-maker .copy-button:hover { background: #142018; }
-    .klang-data-maker .create-button:focus-visible, .klang-data-maker .copy-button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-    .klang-data-maker .status { margin-top: 12px; color: inherit; font-size: 14px; }
-    .klang-data-maker .status.error { color: #ff9999; }
-    .klang-data-maker .instructions { margin-top: 30px; padding-top: 24px; border-top: 1px solid #297b38; }
-    .klang-data-maker h3 { font-family: inherit; font-size: 19px; margin: 0 0 12px; color: inherit; }
-    .klang-data-maker .helper { font-size: 14px; color: #76a27b; margin-top: -5px; }
-  </style>
+<!-- SECTION_CREATE_DATA_PACK | LAYOUT_COPY_FORM | STYLE_MINIMAL_REFERENCE -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE@570f32b1f9b487147a3a5bf78ef292937ec5107c/WEBSITE/STYLES/STYLE_MINIMAL_REFERENCE.css">
+<style>
+.robot-minimal-reference.reference-create h3{font:600 clamp(18px,2vw,25px)/1.4 "Courier New",Courier,monospace;color:#eee;margin:0 0 18px}
+.robot-minimal-reference.reference-create label{display:block;color:#eee;margin:0 0 10px;font-size:15px;font-weight:bold}
+.robot-minimal-reference.reference-create input,.robot-minimal-reference.reference-create textarea{display:block;width:100%;min-width:0;padding:15px;background:#111;color:#eee;border:1px solid #777;border-radius:0;font:inherit;font-size:16px;line-height:1.6;margin:0 0 16px}
+.robot-minimal-reference.reference-create textarea{min-height:240px;resize:vertical}
+.robot-minimal-reference.reference-create input::placeholder,.robot-minimal-reference.reference-create textarea::placeholder{color:#aaa;opacity:1}
+.robot-minimal-reference.reference-create input:focus,.robot-minimal-reference.reference-create textarea:focus{outline:2px solid #eee;outline-offset:2px}
+.robot-minimal-reference.reference-create .button-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.robot-minimal-reference.reference-create button.reference-action{cursor:pointer}
+.robot-minimal-reference.reference-create .status{color:#ccc;font-size:14px;margin-top:12px}
+.robot-minimal-reference.reference-create .status.error,.robot-minimal-reference.reference-create .klang-module-maker-status{color:#ff9999}
+.robot-minimal-reference.reference-create .instructions{margin-top:30px;padding-top:24px;border-top:1px solid #555}
+.robot-minimal-reference.reference-create p.helper{font-size:14px;color:#aaa}
+.robot-minimal-reference.reference-create ol{padding-left:2em;color:#ccc;font-size:clamp(14px,1.5vw,17px);line-height:1.7;margin:0 0 18px}
+.robot-minimal-reference.reference-create li{margin-bottom:8px}
+.robot-minimal-reference.reference-create a:not(.reference-action){color:#eee;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.robot-minimal-reference.reference-create .button-row .reference-action{width:100%}}
+</style>
+<section class="robot-minimal-reference reference-create klang-data-maker" aria-label="Create a KLANG DATA pack">
+  
 
-  <div class="klang-data-maker__inner">
+  <div class="reference-inner">
 
-    <h2 class="dos-heading"><span class="dos-prompt" aria-hidden="true">&gt;</span><span>CREATE A KLANG DATA PACK ← this should work</span></h2>
+    <div class="reference-kicker">KLANG / CREATE</div>
+    <h2 class="reference-title">CREATE A KLANG DATA PACK ← this should work</h2>
+    <div class="reference-rule"></div>
 
     <p>
       Describe the numerical material you want to
@@ -78,7 +70,7 @@ their original state."
 
         <a
           id="klang-data-create"
-          class="create-button"
+          class="create-button reference-action"
           href="#"
           target="_top"
         >
@@ -87,7 +79,7 @@ their original state."
 
         <button
           id="klang-data-copy"
-          class="copy-button"
+          class="copy-button reference-action"
           type="button"
         >
           COPY PROMPT
@@ -116,6 +108,7 @@ their original state."
       </p>
     </div>
 
+      <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
   </div>
 
   <script>
