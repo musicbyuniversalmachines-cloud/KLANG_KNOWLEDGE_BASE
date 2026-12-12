@@ -18,5 +18,33 @@
       "label": "LEARN KLANG : VIEW THE USER GUIDES AND DIG DEEPER INTO KLANG",
       "url": "https://klang.readme.io/docs/getting-started"
     }
+  ],
+  "news": [
+    {
+      "label": "DEVELOPMENT NEWS",
+      "title": "0.9.5 Submitted",
+      "status": "Submitted to the Mac App Store · 11 December 2026",
+      "intro": "KLANG 0.9.5 introduces a new Metal-powered graphical architecture, laying the foundations for more sophisticated musical and visual machines.",
+      "heading": "WHAT'S NEW IN 0.9.5",
+      "features": [
+        {
+          "title": "Metal rendering engine",
+          "description": "A unified GPU-powered canvas for KLANG's musical components and graphical interfaces."
+        },
+        {
+          "title": "Visualisers and image processing",
+          "description": "Updated visualisation infrastructure and image processing, providing a foundation for further computational graphics experiments."
+        },
+        {
+          "title": "Canvas and interaction",
+          "description": "Improvements to navigation, component interaction, wiring and visual consistency."
+        },
+        {
+          "title": "Rendering optimisation",
+          "description": "Geometry caching and rendering improvements underpin the new graphical architecture."
+        }
+      ],
+      "footer": "Submitted for review. Version 0.9.5 is not yet announced as available."
+    }
   ]
 }

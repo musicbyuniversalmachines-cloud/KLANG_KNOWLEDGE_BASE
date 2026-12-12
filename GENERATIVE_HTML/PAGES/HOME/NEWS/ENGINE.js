@@ -15,5 +15,16 @@ export async function mount(root,base){
  for(const p of data.paragraphs||[])add(inner,"p","",p);
  if(data.image?.url){const u=new URL(data.image.url,base);if(u.protocol==="https:"){const img=add(inner,"img");img.src=u.href;img.alt=data.image.alt||"";}}
  buttons("after");if(data.footer)add(inner,"div","klang-release-footer",data.footer);
+ for(const item of data.news||[]){
+  const article=add(inner,"article","klang-news-item");
+  if(item.label)add(article,"div","klang-release-label",item.label);
+  if(item.title)add(article,"h2","",item.title);
+  if(item.status)add(article,"div","klang-release-status",item.status);
+  if(item.intro)add(article,"p","klang-news-intro",item.intro);
+  if(item.heading)add(article,"h3","klang-news-heading",item.heading);
+  const grid=add(article,"div","klang-news-grid");
+  for(const f of item.features||[]){const card=add(grid,"div","klang-news-feature");add(card,"h4","",f.title);add(card,"p","",f.description);}
+  if(item.footer)add(article,"div","klang-release-footer",item.footer);
+ }
  root.replaceChildren(fragment);
 }
