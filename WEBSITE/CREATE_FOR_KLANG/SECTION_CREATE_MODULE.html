@@ -1,35 +1,30 @@
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE@798c843738faeab618606bab4a261f48bcb8c2d3/WEBSITE/STYLES/STYLE_DOS_80S.css">
-<section class="robot-dos klang-module-maker" aria-label="Create a KLANG module" style="--dos-section-padding:40px 24px;">
-  <style>
-    .klang-module-maker * { box-sizing: border-box; }
-    .klang-module-maker__inner { max-width: 1100px; margin: 0 auto; }
-    .klang-module-maker p { color: inherit; margin: 0 0 20px; font-size: var(--dos-body-size, clamp(16px,1.8vw,23px)); }
-    .klang-module-maker label { display: block; margin-bottom: 8px; font-weight: bold; }
-    .klang-module-maker input {
-      display: block; width: 100%; padding: 15px;
-      background: #080e09; border: 1px solid currentColor; border-radius: 0;
-      color: inherit; font-family: inherit; font-size: 16px; line-height: 1.6;
-      margin-bottom: 15px;
-    }
-    .klang-module-maker input::placeholder { color: #76a27b; opacity: 1; }
-    .klang-module-maker input:focus { outline: 2px solid currentColor; outline-offset: 2px; }
-    .klang-module-maker button {
-      display: inline-block; padding: 14px 22px; font-family: inherit; font-size: 14px;
-      font-weight: bold; line-height: 1.6; text-align: center; cursor: pointer;
-      border-radius: 0; max-width: 100%;
-      background: var(--dos-foreground, var(--dos-foreground-default, #49ed63));
-      color: #000;
-      border: 1px solid var(--dos-foreground, var(--dos-foreground-default, #49ed63));
-    }
-    .klang-module-maker button:hover { opacity: .85; }
-    .klang-module-maker button:focus-visible { outline: 2px solid var(--dos-foreground, var(--dos-foreground-default, #49ed63)); outline-offset: 3px; }
-    .klang-module-maker .status { margin-top: 12px; color: #ff9999; font-size: 14px; }
-    .klang-module-maker .instructions { margin-top: 30px; padding-top: 24px; border-top: 1px solid #297b38; }
-    .klang-module-maker h3 { font-family: inherit; font-size: 19px; margin: 0 0 12px; color: inherit; }
-  </style>
+<!-- SECTION_CREATE_MODULE | LAYOUT_COPY_FORM | STYLE_MINIMAL_REFERENCE -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE@570f32b1f9b487147a3a5bf78ef292937ec5107c/WEBSITE/STYLES/STYLE_MINIMAL_REFERENCE.css">
+<style>
+.robot-minimal-reference.reference-create h3{font:600 clamp(18px,2vw,25px)/1.4 "Courier New",Courier,monospace;color:#eee;margin:0 0 18px}
+.robot-minimal-reference.reference-create label{display:block;color:#eee;margin:0 0 10px;font-size:15px;font-weight:bold}
+.robot-minimal-reference.reference-create input,.robot-minimal-reference.reference-create textarea{display:block;width:100%;min-width:0;padding:15px;background:#111;color:#eee;border:1px solid #777;border-radius:0;font:inherit;font-size:16px;line-height:1.6;margin:0 0 16px}
+.robot-minimal-reference.reference-create textarea{min-height:240px;resize:vertical}
+.robot-minimal-reference.reference-create input::placeholder,.robot-minimal-reference.reference-create textarea::placeholder{color:#aaa;opacity:1}
+.robot-minimal-reference.reference-create input:focus,.robot-minimal-reference.reference-create textarea:focus{outline:2px solid #eee;outline-offset:2px}
+.robot-minimal-reference.reference-create .button-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.robot-minimal-reference.reference-create button.reference-action{cursor:pointer}
+.robot-minimal-reference.reference-create .status{color:#ccc;font-size:14px;margin-top:12px}
+.robot-minimal-reference.reference-create .status.error,.robot-minimal-reference.reference-create .klang-module-maker-status{color:#ff9999}
+.robot-minimal-reference.reference-create .instructions{margin-top:30px;padding-top:24px;border-top:1px solid #555}
+.robot-minimal-reference.reference-create p.helper{font-size:14px;color:#aaa}
+.robot-minimal-reference.reference-create ol{padding-left:2em;color:#ccc;font-size:clamp(14px,1.5vw,17px);line-height:1.7;margin:0 0 18px}
+.robot-minimal-reference.reference-create li{margin-bottom:8px}
+.robot-minimal-reference.reference-create a:not(.reference-action){color:#eee;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.robot-minimal-reference.reference-create .button-row .reference-action{width:100%}}
+</style>
+<section class="robot-minimal-reference reference-create klang-module-maker" aria-label="Create a KLANG module">
+  
 
-  <div class="klang-module-maker__inner">
-    <h2 class="dos-heading"><span class="dos-prompt" aria-hidden="true">&gt;</span><span>CREATE A KLANG MODULE</span></h2>
+  <div class="reference-inner">
+    <div class="reference-kicker">KLANG / CREATE</div>
+    <h2 class="reference-title">CREATE A KLANG MODULE</h2>
+    <div class="reference-rule"></div>
 
     <p>
       Create a Eurorack module definition for KLANG
@@ -48,7 +43,7 @@
         required
       />
 
-      <button type="submit">
+      <button type="submit" class="reference-action">
         CREATE KLANG MODULE ↗
       </button>
 
@@ -65,6 +60,7 @@
         4. Restart KLANG to load the module.
       </p>
     </div>
+      <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
   </div>
 
   <script>
