@@ -24,11 +24,12 @@
 }
 #klang-experiment-pulse .pulse-line {display:block;}
 #klang-experiment-pulse .pulse-words.pulsing {
-    animation:klang-experiment-beat 1s ease-in-out infinite;
+    animation:klang-experiment-beat .5s step-end infinite;
 }
 @keyframes klang-experiment-beat {
-    0%,100% {opacity:.58;transform:scale(.97);}
-    36% {opacity:1;transform:scale(1);}
+    0% {opacity:1;}
+    50% {opacity:0;}
+    100% {opacity:1;}
 }
 @media(prefers-reduced-motion:reduce) {
     #klang-experiment-pulse .pulse-words.pulsing {animation:none;}
@@ -91,6 +92,6 @@
             words.style.color=pick(colors);
             nextColor=pulse+9+Math.floor(Math.random()*8);
         }
-    },1000);
+    },500);
 })();
 </script>
