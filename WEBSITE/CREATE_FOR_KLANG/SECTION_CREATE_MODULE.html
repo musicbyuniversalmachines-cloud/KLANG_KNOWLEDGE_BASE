@@ -1,0 +1,157 @@
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE@798c843738faeab618606bab4a261f48bcb8c2d3/WEBSITE/STYLES/STYLE_DOS_80S.css">
+<section class="robot-dos klang-module-maker" aria-label="Create a KLANG module" style="--dos-section-padding:40px 24px;">
+  <style>
+    .klang-module-maker * { box-sizing: border-box; }
+    .klang-module-maker__inner { max-width: 1100px; margin: 0 auto; }
+    .klang-module-maker p { color: inherit; margin: 0 0 20px; font-size: var(--dos-body-size, clamp(16px,1.8vw,23px)); }
+    .klang-module-maker label { display: block; margin-bottom: 8px; font-weight: bold; }
+    .klang-module-maker input {
+      display: block; width: 100%; padding: 15px;
+      background: #080e09; border: 1px solid currentColor; border-radius: 0;
+      color: inherit; font-family: inherit; font-size: 16px; line-height: 1.6;
+      margin-bottom: 15px;
+    }
+    .klang-module-maker input::placeholder { color: #76a27b; opacity: 1; }
+    .klang-module-maker input:focus { outline: 2px solid currentColor; outline-offset: 2px; }
+    .klang-module-maker button {
+      display: inline-block; padding: 14px 22px; font-family: inherit; font-size: 14px;
+      font-weight: bold; line-height: 1.6; text-align: center; cursor: pointer;
+      border-radius: 0; max-width: 100%;
+      background: var(--dos-foreground, var(--dos-foreground-default, #49ed63));
+      color: #000;
+      border: 1px solid var(--dos-foreground, var(--dos-foreground-default, #49ed63));
+    }
+    .klang-module-maker button:hover { opacity: .85; }
+    .klang-module-maker button:focus-visible { outline: 2px solid var(--dos-foreground, var(--dos-foreground-default, #49ed63)); outline-offset: 3px; }
+    .klang-module-maker .status { margin-top: 12px; color: #ff9999; font-size: 14px; }
+    .klang-module-maker .instructions { margin-top: 30px; padding-top: 24px; border-top: 1px solid #297b38; }
+    .klang-module-maker h3 { font-family: inherit; font-size: 19px; margin: 0 0 12px; color: inherit; }
+  </style>
+
+  <div class="klang-module-maker__inner">
+    <h2 class="dos-heading"><span class="dos-prompt" aria-hidden="true">&gt;</span><span>CREATE A KLANG MODULE</span></h2>
+
+    <p>
+      Create a Eurorack module definition for KLANG
+      using information from ModularGrid.
+    </p>
+
+    <form id="klang-module-form">
+      <label for="klang-module-url">
+        ModularGrid URL
+      </label>
+
+      <input
+        id="klang-module-url"
+        type="url"
+        placeholder="https://modulargrid.net/e/modules/view/..."
+        required
+      />
+
+      <button type="submit">
+        CREATE KLANG MODULE ↗
+      </button>
+
+      <div class="status" id="klang-module-status"
+           role="status"></div>
+    </form>
+
+    <div class="instructions">
+      <h3>INSTALL YOUR MODULE</h3>
+      <p>
+        1. Generate your module JSON using ChatGPT.<br>
+        2. Download the JSON file.<br>
+        3. Place it in KLANG FOLDER / MODULES.<br>
+        4. Restart KLANG to load the module.
+      </p>
+    </div>
+  </div>
+
+  <script>
+  (function () {
+    const form = document.getElementById(
+      "klang-module-form"
+    );
+
+    const input = document.getElementById(
+      "klang-module-url"
+    );
+
+    const status = document.getElementById(
+      "klang-module-status"
+    );
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      status.textContent = "";
+
+      let url;
+
+      try {
+        url = new URL(input.value.trim());
+
+        const validHost =
+          /^(www\.)?modulargrid\.(net|com)$/i
+            .test(url.hostname);
+
+        if (
+          !["https:", "http:"].includes(url.protocol) ||
+          !validHost
+        ) {
+          throw new Error("Invalid ModularGrid URL");
+        }
+      } catch (error) {
+        status.textContent =
+          "Please enter a valid ModularGrid URL.";
+        return;
+      }
+
+      const prompt = `
+You are helping a user create a Eurorack
+module definition for KLANG.
+
+MODULARGRID SOURCE:
+${url.href}
+
+TASK:
+1. Examine the ModularGrid URL.
+2. Identify the module and manufacturer.
+3. Research authoritative manufacturer
+   documentation where available.
+4. Identify the module's inputs, outputs,
+   signal types and relevant specifications.
+5. Do not invent unverified connections.
+6. Use the KLANG MODULE JSON specification.
+   If it is not available, ask the user to
+   supply the specification or a working
+   example before generating the JSON.
+7. Generate a valid JSON file conforming
+   exactly to that specification.
+8. Offer the completed JSON as a download.
+9. Explain that the user should place the
+   JSON file into:
+
+   KLANG FOLDER / MODULES
+
+   and restart KLANG.
+
+Clearly distinguish verified information
+from uncertain or unavailable information.
+
+Do not substitute a generic JSON format for
+the actual KLANG MODULE schema.
+`;
+
+      const destination =
+        "https://chatgpt.com/?q=" +
+        encodeURIComponent(prompt.trim());
+
+      window.open(
+        destination,
+        "_blank",
+        "noopener,noreferrer"
+      );
+    });
+  })();
+  </script>
+</section>
