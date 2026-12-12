@@ -1,0 +1,17 @@
+/* Industrial dark style, scoped to explicitly selected compositions. */
+.robot-industrial.robot-industrial-dark {
+  --industrial-paper:#080808;
+  --industrial-ink:#EEECE7;
+  --industrial-accent:#D34A35;
+  --industrial-rule:#444;
+  --industrial-copy:#aaa;
+  --industrial-muted:#888;
+  --industrial-image-background:#151515;
+}
+.robot-industrial.robot-industrial-dark.headline-monumental {
+  --headline-size:clamp(40px,8.5vw,110px);
+  --headline-weight:800;
+  --headline-leading:.98;
+  --headline-tracking:-.055em;
+}
+.robot-industrial.robot-industrial-dark .feature-kicker {letter-spacing:1.5px;}
