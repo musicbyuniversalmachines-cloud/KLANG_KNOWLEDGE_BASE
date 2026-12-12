@@ -1,0 +1,99 @@
+<style>
+  .klang-install {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 36px 24px;
+    background: #000;
+    color: #49ed63;
+    font-family: "Courier New",Courier,monospace;
+    line-height: 1.6;
+  }
+
+  .klang-install *,
+  .klang-install *::before,
+  .klang-install *::after {
+    box-sizing: border-box;
+  }
+
+  .klang-install__inner {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .klang-install h2 {
+    margin: 0 0 14px;
+    color: #49ed63;
+    font-size: clamp(24px, 3vw, 30px);
+    line-height: 1.2;
+    font-weight: 700;
+  }
+
+  .klang-install p {
+    margin: 0 0 22px;
+    color: #49ed63;
+    font-size: 16px;
+  }
+
+  .klang-install__button {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #49ed63;
+    border: 1px solid #49ed63;
+    color: #000;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+  }
+
+  .klang-install__button:hover {
+    background: #49ed63;
+    border-color: #49ed63;
+  }
+
+  .klang-install__button:focus-visible {
+    outline: 2px solid #49ed63;
+    outline-offset: 4px;
+  }
+
+  @media (max-width: 480px) {
+    .klang-install {
+      padding: 28px 18px;
+    }
+  }
+</style>
+
+<section class="klang-install"
+         aria-labelledby="klang-install-title">
+  <div class="klang-install__inner">
+
+    <h2 id="klang-install-title">
+      How to Add Components to KLANG
+    </h2>
+
+    <p>
+      Before installing additional MIDI Synth or
+      Drum Player components, you need to set up
+      your KLANG Folder. This is where KLANG stores
+      and loads your downloaded components.
+    </p>
+
+    <a class="klang-install__button"
+       href="https://klang.readme.io/docs/making-klang-folder"
+       target="_blank"
+       rel="noopener noreferrer">
+      MAKING A KLANG FOLDER AND WHERE TO PUT THE DOWNLOADED FILES &rarr;
+    </a>
+
+  </div>
+</section>
+
+<style>
+/* STYLE_001 — GREEN PHOSPHOR TERMINAL */
+.klang-install {background:#000;color:#49ed63;font-family:"Courier New",Courier,monospace;text-align:left;}
+.klang-install h2::before,.klang-install h3::before {content:"> ";}
+.klang-install a {overflow-wrap:anywhere;}
+.klang-install a:focus-visible {outline:2px solid #49ed63;outline-offset:4px;}
+.klang-install p {overflow-wrap:anywhere;}
+.klang-install::after {content:"> _";display:block;max-width:900px;margin:24px auto 0;color:#49ed63;}
+</style>
