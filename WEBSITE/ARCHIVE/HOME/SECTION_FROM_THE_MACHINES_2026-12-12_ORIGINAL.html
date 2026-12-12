@@ -1,0 +1,63 @@
+<style>
+.klang-section {
+  background: #080808;
+  width: 100%;
+  padding: 28px 0 0;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.klang-title {
+  font-family: Menlo, Consolas, monospace;
+  font-size: 13px;
+  letter-spacing: 3px;
+  text-align: center;
+  color: #d34a35;
+  margin: 0 0 22px;
+}
+.klang-title a {
+  color: #d34a35;
+  text-decoration: none;
+  letter-spacing: 1px;
+  margin-left: 8px;
+  white-space: nowrap;
+}
+.klang-title a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+.klang-juicer {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #080808;
+}
+.klang-juicer-glitch {
+  width: 100%;
+  animation: klang-glitch 6s steps(1,end) infinite;
+  will-change: transform, filter;
+}
+.klang-juicer:hover .klang-juicer-glitch {
+  animation-play-state: paused;
+}
+@keyframes klang-glitch {
+  0%, 91%, 94%, 97%, 100% { transform: translate(0,0); filter: none; }
+  92% { transform: translate(15px,-2px) skewX(1deg); filter: contrast(1.4) brightness(1.15) hue-rotate(8deg); }
+  93% { transform: translate(-12px,2px); filter: contrast(1.2) brightness(.9); }
+  95% { transform: translate(8px,0) skewX(-1deg); filter: contrast(1.4) hue-rotate(-10deg); }
+  96% { transform: translate(-5px,-1px); filter: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .klang-juicer-glitch { animation: none; will-change: auto; }
+}
+</style>
+<section class="klang-section">
+  <div class="klang-title">
+    FROM THE MACHINES
+    <a href="https://www.instagram.com/robot_software_/" target="_top">[ more on instagram ]</a>
+  </div>
+  <div class="klang-juicer">
+    <div class="klang-juicer-glitch">
+      <script type="text/javascript" src="https://www.juicer.io/embed/robot_software_/embed-code.js" async defer></script>
+    </div>
+  </div>
+</section>
