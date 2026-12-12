@@ -1,0 +1,20 @@
+/* STYLE_TECHNICAL_REFERENCE — restrained, reusable technical information styling */
+.robot-technical {
+  --technical-paper:#151515;
+  --technical-ink:#eee;
+  --technical-copy:#ccc;
+  --technical-accent:#D34A35;
+  --technical-rule:#444;
+  --technical-panel:#202020;
+  box-sizing:border-box;width:100%;padding:clamp(28px,4vw,56px) clamp(18px,5vw,76px);
+  background:var(--technical-paper);color:var(--technical-ink);
+  font-family:Arial,Helvetica,sans-serif;line-height:1.55;overflow-wrap:anywhere;
+}
+.robot-technical *, .robot-technical *::before, .robot-technical *::after{box-sizing:border-box}
+.robot-technical .technical-kicker{color:var(--technical-accent);font-size:13px;letter-spacing:.09em;margin:0 0 12px}
+.robot-technical .technical-title{font:700 clamp(26px,3.4vw,44px)/1.2 Arial,Helvetica,sans-serif;color:inherit;margin:0 0 28px;padding-bottom:20px;border-bottom:1px solid var(--technical-rule)}
+.robot-technical .technical-subtitle{font:700 clamp(18px,2vw,24px)/1.3 Arial,Helvetica,sans-serif;color:inherit;margin:0 0 18px}
+.robot-technical .technical-footer{border-top:1px solid var(--technical-rule);margin-top:28px;padding-top:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:11px;color:#999;letter-spacing:.04em}
+.robot-technical a{color:inherit;text-decoration:none}
+.robot-technical a:hover{text-decoration:underline}
+.robot-technical a:focus-visible{outline:2px solid var(--technical-accent);outline-offset:3px}
