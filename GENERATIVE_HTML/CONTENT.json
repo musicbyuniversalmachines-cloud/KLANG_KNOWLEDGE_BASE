@@ -1,0 +1,29 @@
+{
+  "eyebrow": "KLANG / RESEARCH & DEVELOPMENT",
+  "title": "Machines as material",
+  "intro": "KLANG is a visual environment for constructing and performing hybrid musical systems using MIDI, control voltage and computational processes.",
+  "revision": "12 December 2026",
+  "experiment": "01 — GitHub-driven website content",
+  "cards": [
+    {
+      "title": "Extended MIDI techniques",
+      "description": "Explore how existing MIDI instruments can participate in evolving musical systems.",
+      "link": "SEMANTIC_MIDI.md"
+    },
+    {
+      "title": "Machine as material",
+      "description": "Consider the behaviours of musical machines as compositional material.",
+      "link": "MACHINE_AS_MATERIAL.md"
+    },
+    {
+      "title": "Musical event visualisation",
+      "description": "Explore graphical representations of musical activity and behaviour over time.",
+      "link": "MUSICAL_EVENT_VISUALISATION.md"
+    }
+  ],
+  "image": {
+    "path": "IMAGES/PUBLICITY/KLANG_0_9_5_SUBMISSION_TEXT_TRIGGERS_20261211.png",
+    "alt": "KLANG dark canvas with Text Trigger components announcing the 0.9.5 App Store submission",
+    "caption": "From the visual archive — KLANG 0.9.5 submission announcement, 11 December 2026. Submission is not release confirmation."
+  }
+}
