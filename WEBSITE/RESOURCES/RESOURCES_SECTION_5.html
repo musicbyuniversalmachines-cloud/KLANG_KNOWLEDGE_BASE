@@ -4,31 +4,31 @@
     width: 100%;
     padding: 40px 24px;
     background: #000;
-    color: #ccc;
-    font-family: Arial, Helvetica, sans-serif;
+    color: #49ed63;
+    font-family: "Courier New",Courier,monospace;
     line-height: 1.65;
   }
   .klang-download-help *,
   .klang-download-help *::before,
   .klang-download-help *::after { box-sizing: border-box; }
   .klang-download-help__inner { max-width: 900px; margin: 0 auto; }
-  .klang-download-help h2 { margin: 0 0 18px; color: #fff; font-size: clamp(26px, 4vw, 36px); line-height: 1.2; }
-  .klang-download-help h3 { margin: 0 0 12px; color: #fff; font-size: 21px; line-height: 1.35; }
+  .klang-download-help h2 { margin: 0 0 18px; color: #49ed63; font-size: clamp(26px, 4vw, 36px); line-height: 1.2; }
+  .klang-download-help h3 { margin: 0 0 12px; color: #49ed63; font-size: 21px; line-height: 1.35; }
   .klang-download-help p { margin: 0 0 16px; font-size: 16px; }
-  .klang-download-help strong { color: #fff; }
-  .klang-download-help a { color: #ff6464; text-decoration: underline; text-underline-offset: 3px; }
-  .klang-download-help a:hover { color: #fff; }
-  .klang-download-help a:focus-visible { outline: 2px solid #ff6464; outline-offset: 4px; }
-  .klang-download-help__types { margin: 24px 0; padding: 20px; background: #111; border-left: 3px solid #e54848; }
+  .klang-download-help strong { color: #49ed63; }
+  .klang-download-help a { color: #49ed63; text-decoration: underline; text-underline-offset: 3px; }
+  .klang-download-help a:hover { color: #49ed63; }
+  .klang-download-help a:focus-visible { outline: 2px solid #49ed63; outline-offset: 4px; }
+  .klang-download-help__types { margin: 24px 0; padding: 20px; background: #07150a; border-left: 3px solid #49ed63; }
   .klang-download-help__types p:last-child,
   .klang-download-help__note p:last-child { margin-bottom: 0; }
-  .klang-download-help__step { margin-top: 28px; padding-top: 24px; border-top: 1px solid #292929; }
-  .klang-download-help__path { margin: 14px 0; padding: 16px 18px; background: #111; border: 1px solid #292929; border-radius: 4px; }
-  .klang-download-help__path-label { display: block; margin-bottom: 6px; color: #aaa; font-size: 14px; }
-  .klang-download-help__path code { color: #fff; font-family: monospace; font-size: 15px; overflow-wrap: anywhere; }
+  .klang-download-help__step { margin-top: 28px; padding-top: 24px; border-top: 1px solid #247b36; }
+  .klang-download-help__path { margin: 14px 0; padding: 16px 18px; background: #07150a; border: 1px solid #247b36; border-radius: 4px; }
+  .klang-download-help__path-label { display: block; margin-bottom: 6px; color: #49ed63; font-size: 14px; }
+  .klang-download-help__path code { color: #49ed63; font-family: monospace; font-size: 15px; overflow-wrap: anywhere; }
   .klang-download-help ul { margin: 12px 0 18px; padding-left: 22px; }
   .klang-download-help li { margin-bottom: 10px; }
-  .klang-download-help__note { margin-top: 28px; padding: 18px 20px; background: #111; border-left: 3px solid #666; }
+  .klang-download-help__note { margin-top: 28px; padding: 18px 20px; background: #07150a; border-left: 3px solid #247b36; }
   @media (max-width: 480px) {
     .klang-download-help { padding: 30px 18px; }
     .klang-download-help__types,
@@ -186,3 +186,13 @@
 
   </div>
 </section>
+
+<style>
+/* STYLE_001 — GREEN PHOSPHOR TERMINAL */
+.klang-download-help {background:#000;color:#49ed63;font-family:"Courier New",Courier,monospace;text-align:left;}
+.klang-download-help h2::before,.klang-download-help h3::before {content:"> ";}
+.klang-download-help a {overflow-wrap:anywhere;}
+.klang-download-help a:focus-visible {outline:2px solid #49ed63;outline-offset:4px;}
+.klang-download-help p {overflow-wrap:anywhere;}
+.klang-download-help::after {content:"> _";display:block;max-width:900px;margin:24px auto 0;color:#49ed63;}
+</style>
