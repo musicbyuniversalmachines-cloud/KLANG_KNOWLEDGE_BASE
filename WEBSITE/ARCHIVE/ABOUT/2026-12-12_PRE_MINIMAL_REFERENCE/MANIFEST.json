@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-12",
+  "purpose": "Preserve About before minimal reference restyle",
+  "files": [
+    {
+      "source": "WEBSITE/ABOUT/ABOUT_SECTION_1.html",
+      "archive": "WEBSITE/ARCHIVE/ABOUT/2026-12-12_PRE_MINIMAL_REFERENCE/ABOUT_SECTION_1.html",
+      "source_blob": "6fb3d80e17189a1e788be36d435c22fb3fa870e3"
+    }
+  ]
+}
