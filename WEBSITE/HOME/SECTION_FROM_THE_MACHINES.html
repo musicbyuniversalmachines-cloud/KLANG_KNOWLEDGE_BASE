@@ -1,77 +1,31 @@
+<!-- SECTION_FROM_THE_MACHINES | STYLE_LIVE_FEED_FRAME | SECTION_ROLE_LIVE_FEED -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE@223354b01e231d706ed0cfeaf13f5f1ebfc6ecde/WEBSITE/STYLES/STYLE_LIVE_FEED_FRAME.css">
 <style>
-.klang-section {
-  background: #080808;
-  width: 100%;
-  padding: 28px 0 0;
-  overflow: hidden;
-  box-sizing: border-box;
-}
-.klang-title {
-  font-family: Menlo, Consolas, monospace;
-  font-size: 13px;
-  letter-spacing: 3px;
-  text-align: center;
-  color: #d34a35;
-  margin: 0 0 22px;
-}
-.klang-title a {
-  color: #d34a35;
-  text-decoration: none;
-  letter-spacing: 1px;
-  margin-left: 8px;
-  white-space: nowrap;
-}
-.klang-title a:hover {
-  color: #fff;
-  text-decoration: underline;
-}
-.klang-juicer {
-  position: relative;
-  width: 100%;
-  overflow: hidden;
-  background: #080808;
-}
-.klang-juicer-glitch {
-  width: 100%;
-  animation: klang-glitch 6s steps(1,end) infinite;
-  will-change: transform, filter;
-}
-.klang-juicer:hover .klang-juicer-glitch {
-  animation-play-state: paused;
-}
-@keyframes klang-glitch {
-  0%, 91%, 94%, 97%, 100% { transform: translate(0,0); filter: none; }
-  92% { transform: translate(15px,-2px) skewX(1deg); filter: contrast(1.4) brightness(1.15) hue-rotate(8deg); }
-  93% { transform: translate(-12px,2px); filter: contrast(1.2) brightness(.9); }
-  95% { transform: translate(8px,0) skewX(-1deg); filter: contrast(1.4) hue-rotate(-10deg); }
-  96% { transform: translate(-5px,-1px); filter: none; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .klang-juicer-glitch { animation: none; will-change: auto; }
-}
+.robot-live-feed .klang-juicer {width:100%;min-width:0;overflow:hidden;background:transparent;color:var(--feed-foreground);color-scheme:dark}
+.robot-live-feed .klang-juicer-glitch {width:100%;}
+/* Juicer content, where rendered in the host DOM rather than an isolated iframe. */
+.robot-live-feed .klang-juicer :is(.juicer-feed,.j-message,.j-message p,.j-poster,.j-poster a,.j-date,.j-text,.j-meta,.j-meta a,.j-poster h3) {color:var(--feed-foreground)!important}
+.robot-live-feed .klang-juicer :is(.j-message,.j-poster,.j-meta) {background:transparent!important}
+.robot-live-feed .klang-juicer :is(.j-message,.j-message p) {font-family:Arial,Helvetica,sans-serif}
+.robot-live-feed .klang-juicer .j-message a {color:var(--feed-foreground)!important;text-decoration:underline}
+.robot-live-feed .klang-juicer .j-poster .j-date {color:var(--feed-muted)!important}
 </style>
-<style>
-.klang-section{background:#000;color:#49ed63;font:16px/1.55 "Courier New",Courier,monospace;padding:28px clamp(12px,4vw,52px)}
-.klang-section .klang-terminal-inner{box-sizing:border-box;max-width:1100px;margin:auto;border:1px solid #247b36;padding:clamp(14px,3vw,28px)}
-.klang-section .klang-title{font-family:inherit;font-size:clamp(22px,3vw,30px);font-weight:bold;letter-spacing:0;text-align:left;color:#49ed63;margin:12px 0 18px;padding-bottom:12px;border-bottom:3px double #49ed63}
-.klang-section .klang-title a{display:block;font-size:15px;font-weight:normal;color:#49ed63;letter-spacing:0;margin:12px 0 0;text-decoration:underline;white-space:normal}
-.klang-section .klang-title a:hover,.klang-section .klang-title a:focus-visible{color:#000;background:#49ed63}
-.klang-section .klang-juicer{background:#000;border:1px solid #247b36;padding:12px;box-sizing:border-box}
-.klang-section .klang-terminal-meta{font-size:13px;letter-spacing:1px}
-.klang-section .klang-terminal-prompt{margin-top:18px;padding-top:12px;border-top:1px solid #247b36;font-size:18px}
-.klang-section .klang-terminal-cursor{display:inline-block;width:.65em;height:1em;background:#49ed63;vertical-align:-.15em}
-</style>
-<section class="klang-section">
-<div class="klang-terminal-inner"><div class="klang-terminal-meta">KLANG / LIVE FEED</div>
-  <div class="klang-title">
-    &gt; FROM THE MACHINES
-    <a href="https://www.instagram.com/robot_software_/" target="_top">&gt; MORE ON INSTAGRAM</a>
-  </div>
-  <div class="klang-juicer">
-    <div class="klang-juicer-glitch">
-      <script type="text/javascript" src="https://www.juicer.io/embed/robot_software_/embed-code.js" async defer></script>
+<section class="robot-live-feed klang-section" aria-labelledby="klang-live-feed-title">
+  <div class="live-feed-inner">
+    <p class="live-feed-kicker">KLANG / LIVE FEED</p>
+    <header class="live-feed-heading">
+      <h2 id="klang-live-feed-title" class="live-feed-title">FROM THE MACHINES</h2>
+      <svg class="live-feed-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><rect x="5" y="5" width="38" height="38" rx="10"/><circle cx="24" cy="24" r="9"/><circle cx="35" cy="13" r="1.5" fill="currentColor" stroke="none"/></svg>
+    </header>
+    <a class="live-feed-action" href="https://www.instagram.com/robot_software_/" target="_top">→ MORE ON INSTAGRAM</a>
+    <p class="live-feed-intro">Recent fragments from the studio — KLANG development, machine experiments, interface studies and small works in progress.</p>
+    <div class="live-feed-content">
+      <div class="klang-juicer">
+        <div class="klang-juicer-glitch">
+          <script type="text/javascript" src="https://www.juicer.io/embed/robot_software_/embed-code.js" async defer></script>
+        </div>
+      </div>
     </div>
+    <footer class="live-feed-footer"><span>ROBOT SOFTWARE / KLANG</span><span>INSTAGRAM FEED</span></footer>
   </div>
-<div class="klang-terminal-prompt" aria-hidden="true">&gt; <span class="klang-terminal-cursor"></span></div>
-</div>
 </section>
