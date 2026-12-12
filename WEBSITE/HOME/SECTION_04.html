@@ -1,22 +1,26 @@
-<!-- SECTION_04 | LAYOUT_FEATURE_SHOWCASE_DOUBLE | STYLE_INDUSTRIAL_SYSTEMS -->
+<!-- SECTION_04 | LAYOUT_FEATURE_SHOWCASE_DOUBLE | STYLE_INDUSTRIAL_DARK | HEADLINE_SCALE_MONUMENTAL -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE@7ffc84c9e8517a2891b0f6b1533da63750cae79b/WEBSITE/STYLES/STYLE_INDUSTRIAL_SYSTEMS.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE@b654e6701c1e506e41393515eeb3134fbe05b548/WEBSITE/STYLES/STYLE_INDUSTRIAL_DARK.css">
 <style>
 .robot-industrial.robot-feature-double .feature-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
 .robot-industrial.robot-feature-double .feature-intro {margin-bottom:30px;align-items:start;}
 .robot-industrial.robot-feature-double .feature-kicker {color:var(--industrial-accent,#bd4119);font-size:13px;letter-spacing:.045em;margin:0 0 14px;}
-.robot-industrial.robot-feature-double .feature-title {font:400 clamp(28px,3.4vw,46px)/1.12 Arial,Helvetica,sans-serif;color:inherit;margin:0;}
-.robot-industrial.robot-feature-double .feature-copy {font-size:clamp(16px,1.6vw,20px);line-height:1.55;color:#444;margin:0;}
+.robot-industrial.robot-feature-double .feature-title {font:var(--headline-weight,400) var(--headline-size,clamp(28px,3.4vw,46px))/var(--headline-leading,1.12) Arial,Helvetica,sans-serif;letter-spacing:var(--headline-tracking,normal);color:inherit;margin:0;}
+.robot-industrial.robot-feature-double .feature-copy {font-size:clamp(16px,1.6vw,20px);line-height:1.55;color:var(--industrial-copy,#444);margin:0;}
 .robot-industrial.robot-feature-double figure {margin:0;min-width:0;}
-.robot-industrial.robot-feature-double img {display:block;width:100%;aspect-ratio:16/10;object-fit:contain;background:#080808;border-radius:14px;}
+.robot-industrial.robot-feature-double img {display:block;width:100%;aspect-ratio:16/10;object-fit:contain;background:var(--industrial-image-background,#080808);border-radius:14px;}
 .robot-industrial.robot-feature-double figcaption {padding-top:12px;}
 .robot-industrial.robot-feature-double h3 {font:700 clamp(19px,2vw,25px)/1.25 Arial,Helvetica,sans-serif;color:inherit;margin:0 0 12px;}
-.robot-industrial.robot-feature-double .feature-footer {border-top:1px solid var(--industrial-rule,#777);margin-top:28px;padding-top:14px;display:flex;justify-content:space-between;gap:12px;font-size:12px;color:#555;}
+.robot-industrial.robot-feature-double .feature-footer {border-top:1px solid var(--industrial-rule,#777);margin-top:28px;padding-top:14px;display:flex;justify-content:space-between;gap:12px;font-size:12px;color:var(--industrial-muted,#555);}
 @media(max-width:680px){.robot-industrial.robot-feature-double .feature-grid{grid-template-columns:1fr;gap:24px;}}
+.robot-industrial.robot-feature-double .feature-intro.feature-intro-full {display:block;}
+.robot-industrial.robot-feature-double .feature-intro-full .feature-kicker {margin-bottom:24px;}
+.robot-industrial.robot-feature-double .feature-intro-full .feature-copy {max-width:650px;margin:24px 0 0;}
 </style>
-<section aria-label="OBSOLETE MACHINES" class="robot-industrial robot-feature-double">
+<section aria-label="OBSOLETE MACHINES" class="robot-industrial robot-feature-double robot-industrial-dark headline-monumental">
   <div class="industrial-inner">
-    <header class="feature-grid feature-intro">
-      <div><p class="feature-kicker">KLANG / EXPERIMENTAL SYSTEMS</p><h2 class="feature-title">Machines without<br>an expiry date.</h2></div>
+    <header class="feature-grid feature-intro feature-intro-full">
+      <div><p class="feature-kicker">KLANG / EXPERIMENTAL SYSTEMS</p><h2 class="feature-title">Machines<br>without an<br>expiry date.</h2></div>
       <p class="feature-copy">What happens when a musical instrument is removed from its original context? Familiar machines become raw materials for unfamiliar systems. Yesterday's technology, tomorrow's peculiar music.</p>
     </header>
     <div class="feature-grid">
