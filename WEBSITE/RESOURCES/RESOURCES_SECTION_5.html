@@ -1,48 +1,31 @@
+<!-- RESOURCES_SECTION_5 | LAYOUT_COPY | STYLE_MINIMAL_REFERENCE -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE@570f32b1f9b487147a3a5bf78ef292937ec5107c/WEBSITE/STYLES/STYLE_MINIMAL_REFERENCE.css">
 <style>
-  .klang-download-help {
-    box-sizing: border-box;
-    width: 100%;
-    padding: 40px 24px;
-    background: #000;
-    color: #49ed63;
-    font-family: "Courier New",Courier,monospace;
-    line-height: 1.65;
-  }
-  .klang-download-help *,
-  .klang-download-help *::before,
-  .klang-download-help *::after { box-sizing: border-box; }
-  .klang-download-help__inner { max-width: 900px; margin: 0 auto; }
-  .klang-download-help h2 { margin: 0 0 18px; color: #49ed63; font-size: clamp(26px, 4vw, 36px); line-height: 1.2; }
-  .klang-download-help h3 { margin: 0 0 12px; color: #49ed63; font-size: 21px; line-height: 1.35; }
-  .klang-download-help p { margin: 0 0 16px; font-size: 16px; }
-  .klang-download-help strong { color: #49ed63; }
-  .klang-download-help a { color: #49ed63; text-decoration: underline; text-underline-offset: 3px; }
-  .klang-download-help a:hover { color: #49ed63; }
-  .klang-download-help a:focus-visible { outline: 2px solid #49ed63; outline-offset: 4px; }
-  .klang-download-help__types { margin: 24px 0; padding: 20px; background: #07150a; border-left: 3px solid #49ed63; }
-  .klang-download-help__types p:last-child,
-  .klang-download-help__note p:last-child { margin-bottom: 0; }
-  .klang-download-help__step { margin-top: 28px; padding-top: 24px; border-top: 1px solid #247b36; }
-  .klang-download-help__path { margin: 14px 0; padding: 16px 18px; background: #07150a; border: 1px solid #247b36; border-radius: 4px; }
-  .klang-download-help__path-label { display: block; margin-bottom: 6px; color: #49ed63; font-size: 14px; }
-  .klang-download-help__path code { color: #49ed63; font-family: monospace; font-size: 15px; overflow-wrap: anywhere; }
-  .klang-download-help ul { margin: 12px 0 18px; padding-left: 22px; }
-  .klang-download-help li { margin-bottom: 10px; }
-  .klang-download-help__note { margin-top: 28px; padding: 18px 20px; background: #07150a; border-left: 3px solid #247b36; }
-  @media (max-width: 480px) {
-    .klang-download-help { padding: 30px 18px; }
-    .klang-download-help__types,
-    .klang-download-help__note { padding: 16px; }
-  }
+.robot-minimal-reference.reference-resources h3{font:600 clamp(18px,2vw,25px)/1.4 "Courier New",Courier,monospace;color:#eee;margin:0 0 18px}
+.robot-minimal-reference.reference-resources .resource-item{border-top:1px solid #555;margin-top:30px;padding-top:26px}
+.robot-minimal-reference.reference-resources .resource-actions{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0}
+.robot-minimal-reference.reference-resources .resource-actions-right{justify-content:flex-end}
+.robot-minimal-reference.reference-resources .resource-folder,.robot-minimal-reference.reference-resources .resource-path,.robot-minimal-reference.reference-resources .resource-panel{padding:14px 16px;background:#111;border:1px solid #555;color:#eee;font-size:14px;overflow-wrap:anywhere}
+.robot-minimal-reference.reference-resources .resource-folder{border-left:3px solid #aaa}
+.robot-minimal-reference.reference-resources .resource-panel,.robot-minimal-reference.reference-resources .resource-path{margin:18px 0}
+.robot-minimal-reference.reference-resources .resource-path-label{display:block;color:#aaa;margin-bottom:8px}
+.robot-minimal-reference.reference-resources .resource-note{margin-top:28px;color:#aaa}
+.robot-minimal-reference.reference-resources .resource-panel p:last-child{margin-bottom:0}
+.robot-minimal-reference.reference-resources .resource-panel strong,.robot-minimal-reference.reference-resources strong{color:#eee}
+.robot-minimal-reference.reference-resources a:not(.reference-action){color:#eee;text-decoration:underline;text-underline-offset:3px}
+.robot-minimal-reference.reference-resources li{color:#ccc;margin:10px 0;font-size:clamp(14px,1.5vw,17px);line-height:1.7}
+.robot-minimal-reference.reference-resources .resource-lead{font-size:clamp(17px,2vw,22px);color:#eee}
+@media(max-width:600px){.robot-minimal-reference.reference-resources .resource-actions{align-items:stretch;flex-direction:column}.robot-minimal-reference.reference-resources .resource-actions .reference-action{width:100%}}
 </style>
-
-<section class="klang-download-help"
+<section class="robot-minimal-reference reference-resources"
          aria-labelledby="klang-download-help-title">
-  <div class="klang-download-help__inner">
+  <div class="reference-inner">
+    <div class="reference-kicker">KLANG / RESOURCES</div>
 
-    <h2 id="klang-download-help-title">
+    <h2 class="reference-title" id="klang-download-help-title">
       Using the Downloadable MIDI Components
     </h2>
+    <div class="reference-rule"></div>
 
     <p>
       Add support for your instruments by downloading MIDI
@@ -56,7 +39,7 @@
       files for the instruments you want to use.
     </p>
 
-    <div class="klang-download-help__types">
+    <div class="resource-panel">
       <p>
         <strong>Synth CCs Components</strong><br>
         Let KLANG control supported sound parameters, such as filter
@@ -71,7 +54,7 @@
       </p>
     </div>
 
-    <div class="klang-download-help__step">
+    <div class="resource-item">
       <h3>1. Set Up Your KLANG FOLDER</h3>
 
       <p>
@@ -94,7 +77,7 @@
       </p>
     </div>
 
-    <div class="klang-download-help__step">
+    <div class="resource-item">
       <h3>2. Add the Downloaded Files</h3>
 
       <p>
@@ -106,15 +89,15 @@
         Place the file in the appropriate subfolder:
       </p>
 
-      <div class="klang-download-help__path">
-        <span class="klang-download-help__path-label">
+      <div class="resource-path">
+        <span class="resource-path-label">
           Synth CCs Components
         </span>
         <code>KLANG FOLDER &rarr; MIDI SYNTHS</code>
       </div>
 
-      <div class="klang-download-help__path">
-        <span class="klang-download-help__path-label">
+      <div class="resource-path">
+        <span class="resource-path-label">
           Synth Drum Player Components
         </span>
         <code>KLANG FOLDER &rarr; MIDI DRUM MACHINES</code>
@@ -125,7 +108,7 @@
       </p>
     </div>
 
-    <div class="klang-download-help__step">
+    <div class="resource-item">
       <h3>3. Restart KLANG</h3>
 
       <p>
@@ -135,7 +118,7 @@
       </p>
     </div>
 
-    <div class="klang-download-help__step">
+    <div class="resource-item">
       <h3>4. Connect and Use Your Instrument</h3>
 
       <p>
@@ -175,7 +158,7 @@
       </ul>
     </div>
 
-    <div class="klang-download-help__note">
+    <div class="resource-panel resource-note">
       <p>
         <strong>Instrument not appearing?</strong><br>
         Check that the file is unzipped, placed in the correct
@@ -184,15 +167,6 @@
       </p>
     </div>
 
+    <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
   </div>
 </section>
-
-<style>
-/* STYLE_001 — GREEN PHOSPHOR TERMINAL */
-.klang-download-help {background:#000;color:#49ed63;font-family:"Courier New",Courier,monospace;text-align:left;}
-.klang-download-help h2::before,.klang-download-help h3::before {content:"> ";}
-.klang-download-help a {overflow-wrap:anywhere;}
-.klang-download-help a:focus-visible {outline:2px solid #49ed63;outline-offset:4px;}
-.klang-download-help p {overflow-wrap:anywhere;}
-.klang-download-help::after {content:"> _";display:block;max-width:900px;margin:24px auto 0;color:#49ed63;}
-</style>
