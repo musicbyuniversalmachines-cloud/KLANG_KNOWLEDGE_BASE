@@ -1,0 +1,115 @@
+<section id="klang-guide" style="background:#0a0a0a;color:#eee;padding:40px 20px;font:16px/1.6 Arial,sans-serif;text-align:center;box-sizing:border-box">
+<style>
+#klang-guide * {box-sizing:border-box;}
+#klang-guide textarea,#klang-guide input {width:100%;background:#151515;color:#eee;border:1px solid #444;padding:12px;font:inherit;margin:8px 0;}
+#klang-guide button {background:#df563a;color:#fff;border:0;padding:12px 20px;font:inherit;cursor:pointer;margin:8px 4px;}
+#klang-guide button:disabled {opacity:.5;}
+#klang-guide pre {white-space:pre-wrap;overflow-wrap:anywhere;text-align:left;font:inherit;color:#ddd;}
+#klang-guide a {color:#df765e;}
+</style>
+<div style="max-width:850px;margin:auto">
+<div style="color:#df563a;font-size:12px;letter-spacing:3px;font-weight:bold">WEBSITE EXPERIMENT</div>
+<h2 style="font-size:clamp(25px,5vw,40px);font-weight:400;letter-spacing:2px;margin:8px 0">Generative User Guides</h2>
+<p style="color:#bbb">Ask a question about constructing musical machines with KLANG.</p>
+<textarea id="kg-question" maxlength="1500" rows="4" aria-label="Your question" placeholder="How do I get started with my MIDI synthesizer?"></textarea>
+<input id="kg-code" type="password" aria-label="Test access code" placeholder="Private experiment access code" autocomplete="off">
+<button id="kg-go" type="button">Generate guide</button>
+<button id="kg-stop" type="button" disabled>Stop</button>
+<button id="kg-save" type="button" disabled>Save / Print PDF</button>
+<p id="kg-status" role="status" style="color:#bbb;font-size:13px">Experimental AI output. Verify operational details against the official user guide.</p>
+<pre id="kg-output" aria-label="Generated guide"></pre>
+<p><a href="https://klang.readme.io/" target="_blank" rel="noopener">Official KLANG User Guide</a> · <a href="https://github.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE" target="_blank" rel="noopener">Knowledge Base</a></p>
+</div>
+<script>
+(()=>{
+const ENDPOINT = 'https://REPLACE-WITH-YOUR-WORKER.workers.dev';
+const $ = id => document.getElementById('kg-'+id);
+const out = $('output');
+const status = $('status');
+let controller;
+$('go').onclick = async () => {
+    if(controller) return;
+    if(ENDPOINT.includes('REPLACE-WITH')){
+        status.textContent = 'Set the deployed Worker URL in the HTML first.';
+        return;
+    }
+    const question = $('question').value.trim();
+    const code = $('code').value;
+    if(!question || !code){
+        status.textContent = 'Enter a question and the private test code.';
+        return;
+    }
+    controller = new AbortController();
+    $('go').disabled = true;
+    $('stop').disabled = false;
+    $('save').disabled = true;
+    out.textContent = '';
+    status.textContent = 'Retrieving KLANG knowledge…';
+    let complete = false;
+    try {
+        const response = await fetch(ENDPOINT,{
+            method:'POST',
+            headers:{'Content-Type':'application/json'},
+            body:JSON.stringify({question,code}),
+            signal:controller.signal
+        });
+        if(!response.ok) throw Error(await response.text());
+        if(!response.body) throw Error('Streaming is unavailable.');
+        const reader = response.body.getReader();
+        const decoder = new TextDecoder();
+        let pending = '';
+        function event(block){
+            const data = block.split(/\r?\n/).filter(s=>s.startsWith('data:')).map(s=>s.slice(5).trimStart()).join('\n');
+            if(!data || data==='[DONE]') return;
+            const e = JSON.parse(data);
+            if(e.type==='response.output_text.delta'){
+                out.textContent += e.delta;
+                status.textContent = 'Generating guide…';
+            }
+            if(e.type==='response.completed') complete = true;
+            if(['error','response.failed','response.incomplete'].includes(e.type))
+                throw Error('Generation did not complete.');
+        }
+        while(true){
+            const {value,done} = await reader.read();
+            pending += decoder.decode(value || new Uint8Array(),{stream:!done});
+            let parts = pending.split(/\r?\n\r?\n/);
+            pending = parts.pop();
+            for(const part of parts) event(part);
+            if(done){
+                if(pending.trim()) event(pending);
+                break;
+            }
+        }
+        if(!complete) throw Error('Stream ended before completion.');
+        status.textContent = 'Guide complete. Verify instructions against the official documentation.';
+    } catch(e){
+        status.textContent = e.name==='AbortError' ? 'Generation stopped.' : 'Error: '+e.message;
+    } finally {
+        controller.abort();
+        controller = null;
+        $('go').disabled = false;
+        $('stop').disabled = true;
+        $('save').disabled = !out.textContent;
+    }
+};
+$('stop').onclick = () => controller?.abort();
+$('save').onclick = () => {
+    const w = window.open('','_blank');
+    if(!w){
+        status.textContent = 'Allow pop-ups to print the guide.';
+        return;
+    }
+    w.document.title = 'KLANG — Generative User Guide';
+    const h = w.document.createElement('h1');
+    h.textContent = 'KLANG — Generative User Guide';
+    const p = w.document.createElement('pre');
+    p.style.cssText = 'white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 Arial';
+    p.textContent = out.textContent;
+    w.document.body.append(h,p);
+    w.focus();
+    w.print();
+};
+})();
+</script>
+</section>
