@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-12",
+  "purpose": "Preserve light industrial double feature",
+  "files": [
+    {
+      "source": "WEBSITE/HOME/SECTION_04.html",
+      "archive": "WEBSITE/ARCHIVE/HOME/2026-12-12_PRE_INDUSTRIAL_DARK/SECTION_04.html",
+      "source_blob": "7ec248a9a5a9cae9bff3cf907b430e4beb1eebc9"
+    }
+  ]
+}
