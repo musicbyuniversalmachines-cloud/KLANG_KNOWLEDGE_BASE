@@ -5,6 +5,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RESOURCES — Robot Software / KLANG</title>
 <link rel="stylesheet" href="CSS/website.css?v=3">
+<style>
+/* STYLE_MINIMAL_REFERENCE — restrained white terminal with optional chromatic marker. */
+.robot-minimal-reference{box-sizing:border-box;width:100%;background:#000;color:#eee;font-family:"Courier New",Courier,monospace;padding:clamp(20px,3vw,40px) clamp(14px,4vw,52px);text-align:left;overflow-wrap:anywhere}
+.robot-minimal-reference *,.robot-minimal-reference *::before,.robot-minimal-reference *::after{box-sizing:border-box}
+.robot-minimal-reference .reference-inner{position:relative;max-width:1100px;margin:0 auto;border:1px solid #777;padding:clamp(24px,5vw,70px) clamp(48px,7vw,110px) clamp(24px,4vw,54px) clamp(24px,7vw,110px)}
+.robot-minimal-reference .reference-kicker{color:#eee;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:500;letter-spacing:.48em;margin:0 0 20px}
+.robot-minimal-reference .reference-title{color:#eee;font:400 clamp(25px,4vw,48px)/1.25 "Courier New",Courier,monospace;letter-spacing:.19em;margin:0 0 18px;text-transform:uppercase}
+.robot-minimal-reference .reference-subtitle{color:#aaa;font-size:14px;line-height:1.5;margin:0 0 18px}
+.robot-minimal-reference .reference-rule{width:100%;height:1px;background:#777;margin:0 0 24px}
+.robot-minimal-reference p,.robot-minimal-reference .reference-note{color:#ccc;font:400 clamp(14px,1.5vw,17px)/1.7 "Courier New",Courier,monospace;margin:0 0 18px}
+.robot-minimal-reference .reference-action-row{display:flex;flex-wrap:wrap;justify-content:flex-start;margin-top:28px}
+.robot-minimal-reference .reference-action{display:inline-flex;align-items:center;justify-content:space-between;gap:20px;max-width:100%;border:1px solid #aaa;background:transparent;color:#eee;padding:14px 22px;text-decoration:none;font:400 clamp(12px,1.3vw,14px)/1.4 "Courier New",Courier,monospace;letter-spacing:.15em;text-transform:uppercase}
+.robot-minimal-reference .reference-action:hover{background:#eee;color:#000}
+.robot-minimal-reference .reference-action:focus-visible{outline:2px solid #eee;outline-offset:4px}
+.robot-minimal-reference .reference-spectrum{position:absolute;right:clamp(14px,3vw,40px);top:clamp(24px,4vw,44px);bottom:clamp(24px,4vw,44px);width:9px;display:flex;flex-direction:column;gap:10px;max-height:340px}
+.robot-minimal-reference .reference-spectrum span{flex:1;min-height:12px;background:var(--marker)}
+@media(max-width:600px){.robot-minimal-reference .reference-inner{padding:26px 34px 26px 18px}.robot-minimal-reference .reference-title{letter-spacing:.1em}.robot-minimal-reference .reference-spectrum{right:12px;width:6px;gap:6px;max-height:180px}.robot-minimal-reference .reference-action{padding:12px;letter-spacing:.08em}}
+
+.robot-minimal-reference.reference-resources h3{font:600 clamp(18px,2vw,25px)/1.4 "Courier New",Courier,monospace;color:#eee;margin:0 0 18px}
+.robot-minimal-reference.reference-resources .resource-item{border-top:1px solid #555;margin-top:30px;padding-top:26px}
+.robot-minimal-reference.reference-resources .resource-actions{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0}
+.robot-minimal-reference.reference-resources .resource-actions-right{justify-content:flex-end}
+.robot-minimal-reference.reference-resources .resource-folder,.robot-minimal-reference.reference-resources .resource-path,.robot-minimal-reference.reference-resources .resource-panel{padding:14px 16px;background:#111;border:1px solid #555;color:#eee;font-size:14px;overflow-wrap:anywhere}
+.robot-minimal-reference.reference-resources .resource-folder{border-left:3px solid #aaa}
+.robot-minimal-reference.reference-resources .resource-panel,.robot-minimal-reference.reference-resources .resource-path{margin:18px 0}
+.robot-minimal-reference.reference-resources .resource-path-label{display:block;color:#aaa;margin-bottom:8px}
+.robot-minimal-reference.reference-resources .resource-note{margin-top:28px;color:#aaa}
+.robot-minimal-reference.reference-resources .resource-panel p:last-child{margin-bottom:0}
+.robot-minimal-reference.reference-resources .resource-panel strong,.robot-minimal-reference.reference-resources strong{color:#eee}
+.robot-minimal-reference.reference-resources a:not(.reference-action){color:#eee;text-decoration:underline;text-underline-offset:3px}
+.robot-minimal-reference.reference-resources li{color:#ccc;margin:10px 0;font-size:clamp(14px,1.5vw,17px);line-height:1.7}
+.robot-minimal-reference.reference-resources .resource-lead{font-size:clamp(17px,2vw,22px);color:#eee}
+@media(max-width:600px){.robot-minimal-reference.reference-resources .resource-actions{align-items:stretch;flex-direction:column}.robot-minimal-reference.reference-resources .resource-actions .reference-action{width:100%}}
+</style>
 </head>
 <body>
 <header>
@@ -29,10 +63,564 @@
   <div class="page-intro">
     <div class="page-intro-copy">
       <h1 class="page-heading">RESOURCES</h1>
-      <div class="placeholder">PAGE TEMPLATE / RESOURCES</div>
+      <div class="placeholder" aria-hidden="true"></div>
     </div>
     <img class="page-intro-banner" src="IMAGES_BANNERS/bannerResources_CROPPED.png" alt="KLANG resources banner">
   </div>
+
+<!-- RESOURCES_SECTION_1 | LAYOUT_COPY_LOCATION_ACTION | STYLE_MINIMAL_REFERENCE -->
+
+
+<section class="robot-minimal-reference reference-resources" aria-labelledby="klang-resources-title">
+  <div class="reference-inner">
+    <div class="reference-kicker">KLANG / RESOURCES</div>
+    <h2 class="reference-title" id="klang-resources-title">More Resources for KLANG</h2>
+    <div class="reference-rule"></div>
+    <p><strong class="resource-lead">Extend KLANG with an expanding collection of
+      downloadable instruments, components, definitions
+      and creative materials.</strong></p>
+    <p>
+      From MIDI synthesiser and drum machine support to
+      numerical sequences, patterns and experimental data,
+      these resources introduce new possibilities for
+      building, controlling and performing musical systems.
+    </p>
+    <p>
+      Download the resources you need, add them to your
+      KLANG Folder, and make them part of your own
+      evolving musical environment.
+      New resources and collections will be added
+      as KLANG develops.
+    </p>
+
+    <!-- SYNTH CC COMPONENTS -->
+    <div class="resource-item">
+      <h3>Synth CC Components - More Synth Support</h3>
+      <p>
+        Control your synthesiser's parameters from KLANG
+        using MIDI Control Change (CC) messages.
+        These downloadable components provide
+        instrument-specific definitions, telling KLANG
+        what your synthesiser can do and which
+        parameters are available.
+      </p>
+      <p>
+        For KLANG to perform complex, evolving and
+        sometimes rather extreme MIDI CC manipulations,
+        it needs to know something about the instrument
+        it is controlling.
+      </p>
+      <p>
+        These are not just standard MIDI CC specification
+        files. They provide KLANG with semantic knowledge
+        about an instrument's controls, allowing its
+        processes, modulators and performance systems
+        to interact with them in more interesting ways.
+      </p>
+      <p class="resource-examples">
+        <strong>Examples include:</strong>
+        Nord Lead Rack, Novation Bass Station II,
+        Sequential Prophet-6, Sequential Take 5,
+        Waldorf Blofeld, Studio Electronics SE-1X,
+        Twisted Electrons MEGAfm and many more.
+      </p>
+      <p>
+        Download the components for your instruments,
+        add them to your KLANG Folder, and relaunch KLANG.
+        The new components will then be available
+        to add to your musical systems.
+      </p>
+      <p>Add the downloaded component files to:</p>
+      <div class="resource-actions">
+        <div class="resource-folder">KLANG FOLDER &rarr; MIDI SYNTHS</div>
+        <a class="reference-action"
+           href="https://drive.google.com/drive/folders/17l_Ld9QKQk9ehzU3v2dSNkJZG2mmAcMs?usp=share_link"
+           target="_top">Take me to the Drive</a>
+      </div>
+    </div>
+
+    <!-- DRUM PLAYER COMPONENTS -->
+    <div class="resource-item">
+      <h3>Synth Drum Player Components</h3>
+      <p>
+        Build patterns, trigger sounds and perform
+        with your drum machines directly from KLANG.
+      </p>
+      <p>
+        These components describe the available drum
+        sounds and their MIDI note mappings, allowing
+        KLANG's pattern players, sequencers and other
+        triggering systems to interact with your
+        drum machines.
+      </p>
+      <p>
+        Combine rhythmic structures with KLANG's
+        modulation and processing systems to develop
+        patterns that can evolve, shift and change
+        during performance.
+      </p>
+      <p class="resource-examples">
+        <strong>Examples include:</strong>
+        Elektron Machinedrum, Analog Rytm MKII,
+        Digitakt, Digitakt II, Syntakt,
+        Model:Cycles and Nord Drum 2.
+      </p>
+      <p>Download the component files and add them to:</p>
+      <div class="resource-actions">
+        <div class="resource-folder">KLANG FOLDER &rarr; MIDI DRUM MACHINES</div>
+        <a class="reference-action"
+           href="https://drive.google.com/drive/folders/1wThf-Se0vHjgug4kV7s_rnuUGGbqXn7s?usp=share_link"
+           target="_top">Take me to the Drive</a>
+      </div>
+    </div>
+
+    <!-- MATERIALS / DATA PRESETS -->
+    <div class="resource-item">
+      <h3>Materials + Data</h3>
+      <p>
+        Extend KLANG's library of creative materials
+        with downloadable collections of numerical
+        sequences, mathematical shapes, patterns
+        and experimental data.
+      </p>
+      <p>
+        Materials are not necessarily musical in origin.
+        Data inspired by natural phenomena, environmental
+        systems and other processes can become material
+        for musical control and transformation.
+      </p>
+      <p>
+        Use these collections in Number Sequencers,
+        Wavetables and other compatible KLANG models.
+        Drop materials between models, transform them,
+        combine them and use their numerical behaviour
+        to drive MIDI, control voltage and musical
+        processes.
+      </p>
+      <p class="resource-examples">
+        <strong>Examples include:</strong>
+        weather systems, droughts, earthquakes,
+        crackles, tape degradation,
+        mathematical curves, random processes
+        and other experimental numerical materials.
+      </p>
+      <p>
+        A simple musical machine can produce complex
+        results when driven by interesting material.
+        Equally, simple data can become complex through
+        the processes you build around it.
+      </p>
+      <p>
+        Download the JSON material collections
+        and add them to:
+      </p>
+      <div class="resource-actions">
+        <div class="resource-folder">KLANG FOLDER &rarr; MATERIALS</div>
+        <a class="reference-action"
+           href="https://drive.google.com/drive/folders/1Mv8y_L2D8DryUAaaLNkFteZLCe1_kxwv?usp=share_link"
+           target="_top">Take me to the Drive</a>
+      </div>
+    </div>
+
+    <!-- GENERAL KLANG RESOURCES -->
+    <div class="resource-item">
+      <h3>General KLANG Resources</h3>
+      <p>
+        Explore additional resources for KLANG,
+        including example files, experimental
+        materials, supporting documents and
+        other downloadable content.
+      </p>
+      <p>
+        This collection provides a home for
+        additional resources, experiments and
+        examples as KLANG continues to develop.
+      </p>
+      <div class="resource-actions resource-actions-right">
+        <a class="reference-action"
+           href="https://drive.google.com/drive/folders/1MN-Yz8MjOxeejGvrxcs4h88aB_4BAd58?usp=share_link"
+           target="_top">Take me to the Drive</a>
+      </div>
+    </div>
+
+    <!-- INSTALLATION NOTE -->
+    <p class="resource-note">
+      Keep downloaded files in their original .json format.
+      If the downloads are compressed, unzip them first.
+      Restart KLANG after adding the files to load your
+      new components and materials.
+    </p>
+    <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+  </div>
+</section>
+
+<!-- RESOURCES_SECTION_2 | LAYOUT_COPY_LOCATION_ACTION | STYLE_MINIMAL_REFERENCE -->
+
+
+<section class="robot-minimal-reference reference-resources" aria-labelledby="klang-shader-resources-title">
+  <div class="reference-inner">
+    <div class="reference-kicker">KLANG / RESOURCES</div>
+    <h2 class="reference-title" id="klang-shader-resources-title">Shaders + Models for KLANG</h2>
+    <div class="reference-rule"></div>
+    <p>
+      <strong class="resource-lead">
+        Extend KLANG into image processing,
+        visual music and three-dimensional
+        mathematical visualisation.
+      </strong>
+    </p>
+    <p>
+      Download collections of shaders and models
+      that can be used with KLANG's visual components.
+      These introduce new ways to transform images,
+      generate visual structures and connect
+      musical processes with moving imagery.
+    </p>
+    <p>
+      Like KLANG's musical materials, these
+      resources can be combined with modulation,
+      sequencing and other behaviours to create
+      evolving visual machines.
+    </p>
+
+    <!-- SHADERS -->
+    <div class="resource-item">
+      <h3>Image Processing Shaders</h3>
+      <p>
+        Extend KLANG's Metal image-processing
+        components with downloadable shader
+        definitions.
+      </p>
+      <p>
+        Shaders transform images through mathematical
+        operations, producing effects that can be
+        controlled by KLANG's existing modulation,
+        timing and sequencing systems.
+      </p>
+      <p>
+        Rather than simply applying a fixed visual
+        effect, connect a shader to a musical machine
+        and allow its parameters to change over time.
+        The same behaviours that control MIDI and
+        CV can also control the image.
+      </p>
+      <p class="resource-examples">
+        <strong>Possibilities include:</strong>
+        image distortion, colour transformation,
+        displacement, noise, geometric deformation,
+        feedback-like effects and animated textures.
+      </p>
+      <p>Download the shader definitions and add them to:</p>
+      <div class="resource-actions">
+        <div class="resource-folder">KLANG FOLDER &rarr; METAL SHADERS</div>
+        <a class="reference-action"
+           href="https://drive.google.com/drive/folders/1dv7c_v1M36BzZdrvjokjxXMhu0-CqkSC?usp=sharing"
+           target="_top">Take me to the Drive</a>
+      </div>
+    </div>
+
+    <!-- XYZ MODELS -->
+    <div class="resource-item">
+      <h3>XYZ Models + Visualisations</h3>
+      <p>
+        Explore mathematical models that generate
+        three-dimensional structures, trajectories
+        and evolving patterns.
+      </p>
+      <p>
+        XYZ models use numerical X, Y and Z data
+        to describe movement through three-dimensional
+        space. These can create geometric forms,
+        curves, chaotic systems and other visual
+        structures.
+      </p>
+      <p>
+        Connect the models to KLANG's musical processes
+        and use modulation, sequencing and other
+        behaviours to change how the structures
+        develop over time.
+      </p>
+      <p>
+        The relationship can also work in the
+        opposite direction: numerical structures
+        can become sources of control for musical
+        parameters, turning mathematical movement
+        into part of a musical machine.
+      </p>
+      <p class="resource-examples">
+        <strong>Possibilities include:</strong>
+        Lissajous figures, spirals, attractors,
+        chaotic systems, oscillating trajectories,
+        geometric transformations and mathematical
+        experiments.
+      </p>
+      <p>Download the model definitions and add them to:</p>
+      <div class="resource-actions">
+        <div class="resource-folder">KLANG FOLDER &rarr; METAL SHADERS</div>
+        <a class="reference-action"
+           href="https://drive.google.com/drive/folders/1wRv1gQumTmjodOkb7VKtjzMwgzKQGiEC?usp=share_link"
+           target="_top">Take me to the Drive</a>
+      </div>
+    </div>
+
+    <!-- EXTENSIBILITY -->
+    <div class="resource-item">
+      <h3>Make Your Own</h3>
+      <p>
+        KLANG's visual resources are designed
+        to be extensible. Shader and model
+        definitions can be created, modified
+        and shared without having to rebuild
+        the KLANG application.
+      </p>
+      <p>
+        We are also experimenting with AI-assisted
+        generation using prompts and specification
+        documents, allowing users to describe
+        visual behaviours and generate compatible
+        JSON definitions.
+      </p>
+      <p>
+        Create something, drop it into KLANG,
+        connect it to a machine and see what happens.
+      </p>
+    </div>
+
+    <!-- INSTALLATION NOTE -->
+    <p class="resource-note">
+      Keep downloaded definitions in their original
+      .json format. If the downloads are compressed,
+      unzip them first. Restart KLANG after installing
+      new resources if they do not appear immediately.
+    </p>
+    <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+  </div>
+</section>
+
+<!-- RESOURCES_SECTION_3 | LAYOUT_COPY_ACTION | STYLE_MINIMAL_REFERENCE -->
+
+
+<section class="robot-minimal-reference reference-resources"
+         aria-labelledby="klang-install-title">
+  <div class="reference-inner">
+    <div class="reference-kicker">KLANG / RESOURCES</div>
+
+    <h2 class="reference-title" id="klang-install-title">
+      How to Add Components to KLANG
+    </h2>
+    <div class="reference-rule"></div>
+
+    <p>
+      Before installing additional MIDI Synth or
+      Drum Player components, you need to set up
+      your KLANG Folder. This is where KLANG stores
+      and loads your downloaded components.
+    </p>
+
+    <a class="reference-action"
+       href="https://klang.readme.io/docs/making-klang-folder"
+       target="_blank"
+       rel="noopener noreferrer">
+      MAKING A KLANG FOLDER AND WHERE TO PUT THE DOWNLOADED FILES &rarr;
+    </a>
+
+    <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+  </div>
+</section>
+
+<!-- RESOURCES_SECTION_4 | LAYOUT_COPY | STYLE_MINIMAL_REFERENCE -->
+
+
+<section class="robot-minimal-reference reference-resources">
+  <div class="reference-inner">
+
+    <div class="reference-kicker">
+      RESOURCES IN ACTION
+    </div>
+
+    <h2 class="reference-title">WHAT CAN YOU DO WITH THESE RESOURCES?</h2>
+    <div class="reference-rule"></div>
+
+    
+
+    <p>
+      The examples below show how KLANG uses MIDI CC
+      components to manipulate synthesiser parameters,
+      build evolving patterns and transform sounds
+      in real time.
+    </p>
+
+    <p>
+      These demonstrations use the Korg Volca Drum or an old Yamaha MU128,
+      but the same techniques can be explored with
+      other supported MIDI instruments using their
+      corresponding CC definitions.
+    </p>
+
+    <div class="reference-note">
+      EXPERIMENT WITH MIDI CC &darr;
+    </div>
+
+    <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+  </div>
+</section>
+
+<!-- RESOURCES_SECTION_5 | LAYOUT_COPY | STYLE_MINIMAL_REFERENCE -->
+
+
+<section class="robot-minimal-reference reference-resources"
+         aria-labelledby="klang-download-help-title">
+  <div class="reference-inner">
+    <div class="reference-kicker">KLANG / RESOURCES</div>
+
+    <h2 class="reference-title" id="klang-download-help-title">
+      Using the Downloadable MIDI Components
+    </h2>
+    <div class="reference-rule"></div>
+
+    <p>
+      Add support for your instruments by downloading MIDI
+      <strong>.json files</strong> and placing them in your
+      <strong>KLANG FOLDER</strong>.
+    </p>
+
+    <p>
+      These files describe an instrument’s MIDI controls or drum
+      mappings so KLANG can work with that hardware. Download the
+      files for the instruments you want to use.
+    </p>
+
+    <div class="resource-panel">
+      <p>
+        <strong>Synth CCs Components</strong><br>
+        Let KLANG control supported sound parameters, such as filter
+        cutoff, envelope settings and effects. The available controls
+        depend on the instrument and its definition.
+      </p>
+
+      <p>
+        <strong>Synth Drum Player Components</strong><br>
+        Provide instrument-specific drum mappings for playing your
+        drum machine from KLANG.
+      </p>
+    </div>
+
+    <div class="resource-item">
+      <h3>1. Set Up Your KLANG FOLDER</h3>
+
+      <p>
+        Before adding downloads, you must create and select your
+        <strong>KLANG FOLDER through KLANG</strong>, so the application
+        can access it.
+      </p>
+
+      <p>
+        If you have already set this up, use your existing folder.
+      </p>
+
+      <p>
+        Follow the
+        <a href="https://klang.readme.io/docs/saving-and-loading"
+           target="_top">
+          Saving and Loading guide
+        </a>
+        for the folder setup procedure.
+      </p>
+    </div>
+
+    <div class="resource-item">
+      <h3>2. Add the Downloaded Files</h3>
+
+      <p>
+        Download the <strong>.json file</strong>. If the download is a
+        ZIP archive, unzip it first.
+      </p>
+
+      <p>
+        Place the file in the appropriate subfolder:
+      </p>
+
+      <div class="resource-path">
+        <span class="resource-path-label">
+          Synth CCs Components
+        </span>
+        <code>KLANG FOLDER &rarr; MIDI SYNTHS</code>
+      </div>
+
+      <div class="resource-path">
+        <span class="resource-path-label">
+          Synth Drum Player Components
+        </span>
+        <code>KLANG FOLDER &rarr; MIDI DRUM MACHINES</code>
+      </div>
+
+      <p>
+        Keep the file’s <strong>.json</strong> extension.
+      </p>
+    </div>
+
+    <div class="resource-item">
+      <h3>3. Restart KLANG</h3>
+
+      <p>
+        Quit and reopen KLANG so it can load the added files.
+        The new instrument should then be available in the
+        corresponding component selection.
+      </p>
+    </div>
+
+    <div class="resource-item">
+      <h3>4. Connect and Use Your Instrument</h3>
+
+      <p>
+        Add the relevant component to your machine and configure its
+        MIDI destination for your connected instrument.
+      </p>
+
+      <p>
+        The download supplies the instrument definition.
+        You still need a working MIDI connection to the hardware.
+      </p>
+
+      <ul>
+        <li>
+          <a href="https://klang.readme.io/docs/manage-klang-midi-devices"
+             target="_top">
+            Managing KLANG MIDI Devices
+          </a>
+          — configure your instrument’s MIDI connection.
+        </li>
+
+        <li>
+          <a href="https://klang.readme.io/docs/midi-synth"
+             target="_top">
+            MIDI Synths
+          </a>
+          — use synth components.
+        </li>
+
+        <li>
+          <a href="https://klang.readme.io/docs/midi-drum-player"
+             target="_top">
+            MIDI Drum Player
+          </a>
+          — play your drum machine.
+        </li>
+      </ul>
+    </div>
+
+    <div class="resource-panel resource-note">
+      <p>
+        <strong>Instrument not appearing?</strong><br>
+        Check that the file is unzipped, placed in the correct
+        subfolder of the KLANG FOLDER selected by the application,
+        and that you have restarted KLANG.
+      </p>
+    </div>
+
+    <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+  </div>
+</section>
 </section>
 </main>
 <footer>robot software. / KLANG</footer>
