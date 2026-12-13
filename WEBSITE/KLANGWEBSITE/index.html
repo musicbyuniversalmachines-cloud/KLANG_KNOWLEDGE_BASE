@@ -5,6 +5,45 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HOME — Robot Software / KLANG</title>
 <link rel="stylesheet" href="CSS/website.css">
+<style>
+/* Shared website style. Local CSS custom properties override defaults. */
+.robot-dos {
+  --dos-background-default: #000;
+  --dos-foreground-default: #49ed63;
+  background: var(--dos-background, var(--dos-background-default));
+  color: var(--dos-foreground, var(--dos-foreground-default));
+  font-family: var(--dos-font, 'Courier New', Courier, monospace);
+  box-sizing: border-box;
+  padding: var(--dos-section-padding, 32px clamp(12px,4vw,52px) 40px);
+  text-align: var(--dos-align, left);
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.robot-dos .dos-copy {
+  text-shadow: 0 0 5px var(--dos-glow, rgba(73,237,99,0.22));
+}
+.robot-dos .dos-heading,
+.robot-dos .dos-body {
+  color: inherit;
+  display: flex;
+  align-items: baseline;
+  gap: 0.8em;
+  font-family: inherit;
+}
+.robot-dos .dos-heading {
+  margin: 0 0 24px;
+  font-size: var(--dos-heading-size, clamp(19px,2.5vw,32px));
+  line-height: 1.4;
+  font-weight: 700;
+}
+.robot-dos .dos-body {
+  margin: 0;
+  font-size: var(--dos-body-size, clamp(16px,1.8vw,23px));
+  font-weight: 400;
+  line-height: 1.6;
+}
+.robot-dos .dos-prompt { flex: none; }
+</style>
 </head>
 <body>
 <header>
@@ -31,6 +70,13 @@
 <a href="https://apps.apple.com/app/id6814828173">DOWNLOAD KLANG</a>
 <a href="https://klang.readme.io/docs/getting-started">LEARN MORE</a>
 </div>
+<!-- SECTION_02: EXTENDED MIDI -->
+<section id="SECTION_02" aria-label="EXTENDED MIDI" class="robot-dos" style="--dos-foreground:#ed4949;--dos-glow:rgba(237,73,73,0.22);">
+  <div class="dos-copy" style="max-width:1100px;margin:0 auto;">
+    <h2 class="dos-heading"><span aria-hidden="true" class="dos-prompt">&gt;</span><span>EXTENDED MIDI</span></h2>
+    <p class="dos-body"><span aria-hidden="true" class="dos-prompt">&gt;</span><span>KLANG extends the idea of extended MIDI techniques into retro synthesis and behavioural software systems, using obsolete and conventional MIDI synthesizers to generate experimental sounds and interactions far beyond their original design.</span></p>
+  </div>
+</section>
 </section>
 </main>
 <footer>robot software. / KLANG</footer>
