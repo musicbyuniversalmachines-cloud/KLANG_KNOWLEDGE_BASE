@@ -72,6 +72,9 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 /* Foreground scrolls across the pinned hero, edge to edge. */
 .home-foreground { position:relative; z-index:5; background:var(--bg,#080808); }
 @media(prefers-reduced-motion:reduce) { .home-hero { position:relative; top:auto; } }
+.home-hero-video { position:absolute; inset:0; z-index:4; background:#000; opacity:0; pointer-events:none; transition:opacity 2000ms linear; overflow:hidden; }
+.home-hero-video.is-visible { opacity:1; pointer-events:auto; }
+.home-hero-video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
 </style>
 </head>
 <body>
@@ -96,6 +99,7 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
   <img class="home-hero-size" src="IMAGE_HOME_TOP/main_01.png" alt="" aria-hidden="true">
   <img class="home-hero-layer is-visible" src="IMAGE_HOME_TOP/main_01.png" alt="KLANG">
   <img class="home-hero-layer" alt="" aria-hidden="true">
+  <div class="home-hero-video" id="home-hero-video" aria-hidden="true"><div id="home-youtube-player"></div></div>
   <div class="home-hero-text" id="home-hero-text">
     <div class="home-hero-caption identity is-visible" data-slide="0">KLANG</div>
     <div class="home-hero-caption purpose" data-slide="1" aria-hidden="true">Analogue and<br>Retro Synth<br>Augmentation</div>
@@ -154,8 +158,65 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
     });
   }
   const loaded=images.map(src=>{const img=new Image();img.src=src;return img;});
+  const VIDEO_MS=20000;
+  const videoLayer=document.getElementById("home-hero-video");
+  let player=null, playerReady=false, videoActive=false, videoTimer, startupTimer;
+  function finishVideo(){
+    if(!videoActive)return;
+    videoActive=false;
+    clearTimeout(videoTimer);clearTimeout(startupTimer);
+    const first=layers[active];
+    first.style.transition="none";
+    first.src=images[0];
+    first.classList.add("is-visible");
+    index=0;
+    videoLayer.classList.remove("is-visible");
+    videoLayer.setAttribute("aria-hidden","true");
+    setTimeout(()=>{
+      try{player.pauseVideo();}catch(e){}
+      showCaption(0);
+      setTimeout(next,HOLD_MS);
+    },FADE_MS);
+  }
+  function startVideo(){
+    if(!playerReady){index=2;return false;}
+    videoActive=true;
+    showCaption(-1);
+    try{
+      player.mute();
+      player.seekTo(0,true);
+      player.playVideo();
+      startupTimer=setTimeout(finishVideo,8000);
+      return true;
+    }catch(e){finishVideo();return true;}
+  }
+  window.onYouTubeIframeAPIReady=function(){
+    player=new YT.Player("home-youtube-player",{
+      videoId:"HhPWqDumHpM",
+      playerVars:{autoplay:0,controls:1,playsinline:1,rel:0,origin:location.origin},
+      events:{
+        onReady:function(e){playerReady=true;e.target.mute();},
+        onStateChange:function(e){
+          if(!videoActive)return;
+          if(e.data===YT.PlayerState.PLAYING&&!videoLayer.classList.contains("is-visible")){
+            clearTimeout(startupTimer);
+            videoLayer.classList.add("is-visible");
+            videoLayer.removeAttribute("aria-hidden");
+            videoTimer=setTimeout(finishVideo,VIDEO_MS);
+          }else if(e.data===YT.PlayerState.ENDED){finishVideo();}
+        },
+        onError:function(){playerReady=false;finishVideo();}
+      }
+    });
+  };
+  if(!reduced.matches){
+    const api=document.createElement("script");
+    api.src="https://www.youtube.com/iframe_api";
+    document.head.appendChild(api);
+  }
   function next(){
     if(reduced.matches || document.hidden){setTimeout(next,HOLD_MS);return;}
+    if(index===2 && startVideo())return;
     const target=(index+1)%images.length;
     if(!loaded[target].complete || !loaded[target].naturalWidth){setTimeout(next,HOLD_MS);return;}
     showCaption(-1);
