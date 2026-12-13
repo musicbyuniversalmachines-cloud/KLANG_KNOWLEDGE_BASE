@@ -304,6 +304,20 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 #home > .robot-industrial .feature-intro-full .feature-copy { max-width:none; }
 #home > .robot-industrial .feature-title { overflow-wrap:anywhere; }
 #home > .robot-industrial .feature-footer { padding-left:0; padding-right:0; }
+/* Consistent HOME content guides across all restored section styles. */
+.home-foreground { --home-gutter:5%; --home-cream:#f1eee3; }
+.home-foreground > main { width:100%; max-width:none; margin:0; padding-left:var(--home-gutter); padding-right:var(--home-gutter); color:var(--home-cream); --fg:var(--home-cream); }
+.home-editorial { padding-left:var(--home-gutter); padding-right:var(--home-gutter); }
+.home-editorial p { max-width:none; margin:0; }
+#home > section { width:100%; box-sizing:border-box; }
+#home > .rs-machines, #home > .robot-live-feed, #home > section[aria-label="News"] { padding-left:0 !important; padding-right:0 !important; }
+#home > .rs-machines .inner, #home > .robot-live-feed .live-feed-inner { max-width:none; width:100%; margin:0; padding-left:0; padding-right:0; border-left:0; border-right:0; border-radius:0; }
+#home > section[aria-label="News"] > div { max-width:none !important; margin:0 !important; }
+#home > .robot-live-feed { --feed-foreground:var(--home-cream); }
+#home > .robot-industrial.robot-industrial-dark { --industrial-ink:var(--home-cream); --industrial-copy:var(--home-cream); }
+#home > .robot-industrial .feature-video { max-width:none; }
+.home-foreground > .robot-technical.klang-requirements { padding-left:var(--home-gutter); padding-right:var(--home-gutter); }
+.home-foreground > footer { padding-left:var(--home-gutter); padding-right:var(--home-gutter); }
 </style>
 </head>
 <body>
