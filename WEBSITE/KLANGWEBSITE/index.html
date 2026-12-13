@@ -49,7 +49,7 @@
 body > header { position:absolute; top:0; left:0; right:0; z-index:10; border:0; background:linear-gradient(to bottom,rgba(0,0,0,.48),transparent); }
 body > header nav a { color:#eee; text-shadow:0 1px 5px #000; }
 body > header nav a:hover, body > header nav a:focus-visible, body > header nav a[aria-current="page"] { color:#fff; }
-.home-hero { position:relative; width:100%; height:100vh; height:100svh; overflow:hidden; background:#000; isolation:isolate; }
+.home-hero { position:sticky; top:0; z-index:0; width:100%; height:100vh; height:100svh; overflow:hidden; background:#000; isolation:isolate; }
 @media(max-width:800px) { body > header nav { gap:8px; padding:12px 16px; } }
 .home-hero-size { display:none; }
 .home-hero-layer { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center center; background:#000; opacity:0; }
@@ -69,6 +69,9 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 .manifesto.is-visible .manifesto-reveal { animation:manifestoReveal 800ms ease 2500ms both; }
 @keyframes manifestoReveal { from { opacity:0; } to { opacity:1; } }
 @media(prefers-reduced-motion:reduce) { .manifesto.is-visible .manifesto-reveal { animation:none; opacity:1; } }
+/* Foreground scrolls across the pinned hero, edge to edge. */
+.home-foreground { position:relative; z-index:5; background:var(--bg,#080808); }
+@media(prefers-reduced-motion:reduce) { .home-hero { position:relative; top:auto; } }
 </style>
 </head>
 <body>
@@ -99,6 +102,7 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
     <div class="home-hero-caption manifesto" data-slide="2" aria-hidden="true"><div>BUILD A SIMPLE MUSIC MACHINE.</div><div class="manifesto-reveal">THEN HACK IT.</div></div>
   </div>
 </div>
+<div class="home-foreground">
 <main>
 <section class="page" id="home" aria-label="Home">
 
@@ -132,6 +136,7 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 </section>
 </main>
 <footer>robot software. / KLANG</footer>
+</div>
 <script>
 (function(){
   const images=["IMAGE_HOME_TOP/main_01.png","IMAGE_HOME_TOP/main_02.png","IMAGE_HOME_TOP/main_03.png"];
