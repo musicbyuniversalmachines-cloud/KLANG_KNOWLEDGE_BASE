@@ -319,6 +319,10 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 #home > .robot-industrial .feature-video { max-width:none; }
 .home-foreground > .robot-technical.klang-requirements { padding-left:var(--home-gutter); padding-right:var(--home-gutter); }
 .home-foreground > footer { padding-left:var(--home-gutter); padding-right:var(--home-gutter); }
+/* Unified HOME typography, based on the Obsolete Machines heading. */
+body { --home-font:Arial,Helvetica,sans-serif; }
+.home-foreground, .home-foreground *, .home-hero-text, .home-hero-text * { font-family:var(--home-font) !important; }
+.home-foreground .robot-dos { --dos-font:var(--home-font); }
 </style>
 </head>
 <body>
