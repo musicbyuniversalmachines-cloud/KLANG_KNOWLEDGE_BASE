@@ -5,6 +5,41 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CREATE — Robot Software / KLANG</title>
 <link rel="stylesheet" href="CSS/website.css?v=3">
+<style>
+/* STYLE_MINIMAL_REFERENCE — restrained white terminal with optional chromatic marker. */
+.robot-minimal-reference{box-sizing:border-box;width:100%;background:#000;color:#eee;font-family:"Courier New",Courier,monospace;padding:clamp(20px,3vw,40px) clamp(14px,4vw,52px);text-align:left;overflow-wrap:anywhere}
+.robot-minimal-reference *,.robot-minimal-reference *::before,.robot-minimal-reference *::after{box-sizing:border-box}
+.robot-minimal-reference .reference-inner{position:relative;max-width:1100px;margin:0 auto;border:1px solid #777;padding:clamp(24px,5vw,70px) clamp(48px,7vw,110px) clamp(24px,4vw,54px) clamp(24px,7vw,110px)}
+.robot-minimal-reference .reference-kicker{color:#eee;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:500;letter-spacing:.48em;margin:0 0 20px}
+.robot-minimal-reference .reference-title{color:#eee;font:400 clamp(25px,4vw,48px)/1.25 "Courier New",Courier,monospace;letter-spacing:.19em;margin:0 0 18px;text-transform:uppercase}
+.robot-minimal-reference .reference-subtitle{color:#aaa;font-size:14px;line-height:1.5;margin:0 0 18px}
+.robot-minimal-reference .reference-rule{width:100%;height:1px;background:#777;margin:0 0 24px}
+.robot-minimal-reference p,.robot-minimal-reference .reference-note{color:#ccc;font:400 clamp(14px,1.5vw,17px)/1.7 "Courier New",Courier,monospace;margin:0 0 18px}
+.robot-minimal-reference .reference-action-row{display:flex;flex-wrap:wrap;justify-content:flex-start;margin-top:28px}
+.robot-minimal-reference .reference-action{display:inline-flex;align-items:center;justify-content:space-between;gap:20px;max-width:100%;border:1px solid #aaa;background:transparent;color:#eee;padding:14px 22px;text-decoration:none;font:400 clamp(12px,1.3vw,14px)/1.4 "Courier New",Courier,monospace;letter-spacing:.15em;text-transform:uppercase}
+.robot-minimal-reference .reference-action:hover{background:#eee;color:#000}
+.robot-minimal-reference .reference-action:focus-visible{outline:2px solid #eee;outline-offset:4px}
+.robot-minimal-reference .reference-spectrum{position:absolute;right:clamp(14px,3vw,40px);top:clamp(24px,4vw,44px);bottom:clamp(24px,4vw,44px);width:9px;display:flex;flex-direction:column;gap:10px;max-height:340px}
+.robot-minimal-reference .reference-spectrum span{flex:1;min-height:12px;background:var(--marker)}
+@media(max-width:600px){.robot-minimal-reference .reference-inner{padding:26px 34px 26px 18px}.robot-minimal-reference .reference-title{letter-spacing:.1em}.robot-minimal-reference .reference-spectrum{right:12px;width:6px;gap:6px;max-height:180px}.robot-minimal-reference .reference-action{padding:12px;letter-spacing:.08em}}
+
+.robot-minimal-reference.reference-create h3{font:600 clamp(18px,2vw,25px)/1.4 "Courier New",Courier,monospace;color:#eee;margin:0 0 18px}
+.robot-minimal-reference.reference-create label{display:block;color:#eee;margin:0 0 10px;font-size:15px;font-weight:bold}
+.robot-minimal-reference.reference-create input,.robot-minimal-reference.reference-create textarea{display:block;width:100%;min-width:0;padding:15px;background:#111;color:#eee;border:1px solid #777;border-radius:0;font:inherit;font-size:16px;line-height:1.6;margin:0 0 16px}
+.robot-minimal-reference.reference-create textarea{min-height:240px;resize:vertical}
+.robot-minimal-reference.reference-create input::placeholder,.robot-minimal-reference.reference-create textarea::placeholder{color:#aaa;opacity:1}
+.robot-minimal-reference.reference-create input:focus,.robot-minimal-reference.reference-create textarea:focus{outline:2px solid #eee;outline-offset:2px}
+.robot-minimal-reference.reference-create .button-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.robot-minimal-reference.reference-create button.reference-action{cursor:pointer}
+.robot-minimal-reference.reference-create .status{color:#ccc;font-size:14px;margin-top:12px}
+.robot-minimal-reference.reference-create .status.error,.robot-minimal-reference.reference-create .klang-module-maker-status{color:#ff9999}
+.robot-minimal-reference.reference-create .instructions{margin-top:30px;padding-top:24px;border-top:1px solid #555}
+.robot-minimal-reference.reference-create p.helper{font-size:14px;color:#aaa}
+.robot-minimal-reference.reference-create ol{padding-left:2em;color:#ccc;font-size:clamp(14px,1.5vw,17px);line-height:1.7;margin:0 0 18px}
+.robot-minimal-reference.reference-create li{margin-bottom:8px}
+.robot-minimal-reference.reference-create a:not(.reference-action){color:#eee;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.robot-minimal-reference.reference-create .button-row .reference-action{width:100%}}
+</style>
 </head>
 <body>
 <header>
@@ -29,10 +64,533 @@
   <div class="page-intro">
     <div class="page-intro-copy">
       <h1 class="page-heading">CREATE</h1>
-      <div class="placeholder">PAGE TEMPLATE / CREATE</div>
+      <div class="placeholder" aria-hidden="true"></div>
     </div>
     <img class="page-intro-banner" src="IMAGES_BANNERS/bannerCreate_CROPPED.png" alt="KLANG create banner">
   </div>
+
+<!-- SECTION_CREATE_INTRO | LAYOUT_COPY | STYLE_MINIMAL_REFERENCE -->
+
+
+<section class="robot-minimal-reference reference-create" aria-label="Create for KLANG">
+  <div class="reference-inner">
+    <div class="reference-kicker">KLANG / CREATE</div>
+    <h2 class="reference-title">CREATE FOR KLANG</h2>
+    <div class="reference-rule"></div>
+    <p style="margin-bottom:18px;"><span>An experimental space for building new things for KLANG.</span></p>
+    <p style="margin-bottom:18px;"><span>This page is a work in progress. We're developing tools that let you create, generate and customise components, modules and data for use inside KLANG.</span></p>
+    <p><span>New tools and experiments will appear here as they become available. Some may change, others may disappear, and a few might turn into something useful.</span></p>
+    <div style="display:inline-block;margin-top:28px;padding-top:15px;border-top:1px solid currentColor;font-size:12px;font-weight:bold;letter-spacing:1.5px;">EXPERIMENTAL — WORK IN PROGRESS</div>
+      <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+  </div>
+</section>
+
+<!-- SECTION_CREATE_DATA_PACK | LAYOUT_COPY_FORM | STYLE_MINIMAL_REFERENCE -->
+
+
+<section class="robot-minimal-reference reference-create klang-data-maker" aria-label="Create a KLANG DATA pack">
+  
+
+  <div class="reference-inner">
+
+    <div class="reference-kicker">KLANG / CREATE</div>
+    <h2 class="reference-title">CREATE A KLANG DATA PACK ← this should work</h2>
+    <div class="reference-rule"></div>
+
+    <p>
+      Describe the numerical material you want to
+      create for KLANG. It can be a musical pattern,
+      modulation curve, stochastic process,
+      experimental dataset, or something entirely
+      of your own invention.
+    </p>
+
+    <div>
+      <label for="klang-data-description">
+        Describe your DATA pack
+      </label>
+
+      <textarea
+        id="klang-data-description"
+        rows="10"
+        placeholder="Describe the DATA you want to create...
+
+For example:
+
+Create a collection of slowly evolving modulation
+curves based on chaotic processes.
+
+The sequences should begin with relatively
+stable values before becoming increasingly
+unpredictable, occasionally returning to
+their original state."
+        required
+      ></textarea>
+
+      <p class="helper">
+        Describe the behaviour, structure, musical
+        purpose or mathematical processes you want.
+        ChatGPT will use the KLANG DATA specification
+        to construct the pack.
+      </p>
+
+      <div class="button-row">
+
+        <!-- SAFARI FIX: TARGET _TOP -->
+
+        <a
+          id="klang-data-create"
+          class="create-button reference-action"
+          href="#"
+          target="_top"
+        >
+          CREATE KLANG DATA PACK ↗
+        </a>
+
+        <button
+          id="klang-data-copy"
+          class="copy-button reference-action"
+          type="button"
+        >
+          COPY PROMPT
+        </button>
+
+      </div>
+
+      <div
+        class="status"
+        id="klang-data-status"
+        role="status"
+        aria-live="polite"
+      ></div>
+    </div>
+
+    <div class="instructions">
+      <h3>INSTALL YOUR DATA PACK</h3>
+
+      <p>
+        1. Describe the DATA you want to create.<br>
+        2. Generate your DATA pack using ChatGPT.<br>
+        3. Download the completed JSON file.<br>
+        4. Place it in your KLANG FOLDER's
+        DATA resources location.<br>
+        5. Restart KLANG to load the new material.
+      </p>
+    </div>
+
+      <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+  </div>
+
+  <script>
+  (function () {
+    const root = document.querySelector(
+      ".klang-data-maker"
+    );
+
+    if (!root) return;
+
+    const input = root.querySelector(
+      "#klang-data-description"
+    );
+
+    const createButton = root.querySelector(
+      "#klang-data-create"
+    );
+
+    const copyButton = root.querySelector(
+      "#klang-data-copy"
+    );
+
+    const status = root.querySelector(
+      "#klang-data-status"
+    );
+
+    const specification =
+      "https://raw.githubusercontent.com/" +
+      "musicbyuniversalmachines-cloud/" +
+      "KLANG_MD/main/" +
+      "KLANG_MAKE_DATA_PACK_WEB.md";
+
+    function buildPrompt(description) {
+      return `
+You are helping a user create a KLANG DATA pack.
+
+FIRST: READ THE KLANG SPECIFICATION
+
+Retrieve and read the complete Markdown document:
+
+${specification}
+
+This document defines the authoritative
+instructions for creating KLANG DATA packs.
+
+IMPORTANT:
+1. Read the complete Markdown before generating.
+2. Follow its JSON schema and naming conventions.
+3. Follow its limits, constraints and validation rules.
+4. Follow any further instructions contained in
+   the specification.
+5. Do not substitute a generic JSON format.
+6. If you cannot retrieve the Markdown, tell the
+   user and request the specification instead.
+7. Do not claim successful retrieval unless the
+   document was actually accessed and read.
+
+USER'S DATA PACK DESCRIPTION:
+
+${description}
+
+TASK:
+
+Use the KLANG DATA pack specification to
+interpret the user's description and generate
+a compatible DATA pack.
+
+Where the specification permits creative
+interpretation, develop the user's idea
+into interesting numerical material.
+
+If essential information is missing,
+ask the user for clarification.
+
+Generate the complete JSON file and
+provide it as a downloadable file.
+
+Before delivery, validate the resulting
+JSON and its sequence sizes against
+the KLANG specification.
+
+Explain how to install the completed
+DATA pack in KLANG.
+`.trim();
+    }
+
+    function getDescription() {
+      const description = input.value.trim();
+
+      if (!description) {
+        status.textContent =
+          "Please describe the DATA pack " +
+          "you want to create.";
+
+        status.classList.add("error");
+        input.focus();
+        return null;
+      }
+
+      return description;
+    }
+
+    function updateLink() {
+      const description = input.value.trim();
+
+      if (!description) {
+        createButton.href = "#";
+        return;
+      }
+
+      createButton.href =
+        "https://chatgpt.com/?q=" +
+        encodeURIComponent(
+          buildPrompt(description)
+        );
+    }
+
+    input.addEventListener(
+      "input",
+      function () {
+        updateLink();
+        status.textContent = "";
+        status.classList.remove("error");
+      }
+    );
+
+    createButton.addEventListener(
+      "click",
+      function (event) {
+        if (!getDescription()) {
+          event.preventDefault();
+          return;
+        }
+
+        updateLink();
+      }
+    );
+
+    async function copyText(text) {
+      if (
+        navigator.clipboard &&
+        window.isSecureContext
+      ) {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch (error) {
+          // Try fallback below.
+        }
+      }
+
+      const temporary =
+        document.createElement("textarea");
+
+      temporary.value = text;
+      temporary.style.position = "fixed";
+      temporary.style.left = "-9999px";
+      temporary.style.top = "0";
+      temporary.setAttribute("readonly", "");
+
+      document.body.appendChild(temporary);
+      temporary.focus();
+      temporary.select();
+
+      let copied = false;
+
+      try {
+        copied = document.execCommand("copy");
+      } catch (error) {
+        copied = false;
+      }
+
+      temporary.remove();
+      return copied;
+    }
+
+    copyButton.addEventListener(
+      "click",
+      async function () {
+        const description = getDescription();
+
+        if (!description) return;
+
+        const prompt = buildPrompt(description);
+
+        const copied = await copyText(prompt);
+
+        status.classList.remove("error");
+
+        if (copied) {
+          status.textContent =
+            "Prompt copied. Open ChatGPT and " +
+            "paste it into a new conversation.";
+        } else {
+          status.textContent =
+            "Clipboard access was blocked " +
+            "by your browser. Please check " +
+            "Safari's clipboard permissions.";
+
+          status.classList.add("error");
+        }
+      }
+    );
+
+    updateLink();
+  })();
+  </script>
+
+</section>
+
+<!-- SECTION_CREATE_MODULE | LAYOUT_COPY_FORM | STYLE_MINIMAL_REFERENCE -->
+
+
+<section class="robot-minimal-reference reference-create klang-module-maker" aria-label="Create a KLANG module">
+  
+
+  <div class="reference-inner">
+    <div class="reference-kicker">KLANG / CREATE</div>
+    <h2 class="reference-title">CREATE A KLANG MODULE</h2>
+    <div class="reference-rule"></div>
+
+    <p>
+      Create a Eurorack module definition for KLANG
+      using information from ModularGrid.
+    </p>
+
+    <form id="klang-module-form">
+      <label for="klang-module-url">
+        ModularGrid URL
+      </label>
+
+      <input
+        id="klang-module-url"
+        type="url"
+        placeholder="https://modulargrid.net/e/modules/view/..."
+        required
+      />
+
+      <button type="submit" class="reference-action">
+        CREATE KLANG MODULE ↗
+      </button>
+
+      <div class="status" id="klang-module-status"
+           role="status"></div>
+    </form>
+
+    <div class="instructions">
+      <h3>INSTALL YOUR MODULE</h3>
+      <p>
+        1. Generate your module JSON using ChatGPT.<br>
+        2. Download the JSON file.<br>
+        3. Place it in KLANG FOLDER / MODULES.<br>
+        4. Restart KLANG to load the module.
+      </p>
+    </div>
+      <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+  </div>
+
+  <script>
+  (function () {
+    const form = document.getElementById(
+      "klang-module-form"
+    );
+
+    const input = document.getElementById(
+      "klang-module-url"
+    );
+
+    const status = document.getElementById(
+      "klang-module-status"
+    );
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      status.textContent = "";
+
+      let url;
+
+      try {
+        url = new URL(input.value.trim());
+
+        const validHost =
+          /^(www\.)?modulargrid\.(net|com)$/i
+            .test(url.hostname);
+
+        if (
+          !["https:", "http:"].includes(url.protocol) ||
+          !validHost
+        ) {
+          throw new Error("Invalid ModularGrid URL");
+        }
+      } catch (error) {
+        status.textContent =
+          "Please enter a valid ModularGrid URL.";
+        return;
+      }
+
+      const prompt = `
+You are helping a user create a Eurorack
+module definition for KLANG.
+
+MODULARGRID SOURCE:
+${url.href}
+
+TASK:
+1. Examine the ModularGrid URL.
+2. Identify the module and manufacturer.
+3. Research authoritative manufacturer
+   documentation where available.
+4. Identify the module's inputs, outputs,
+   signal types and relevant specifications.
+5. Do not invent unverified connections.
+6. Use the KLANG MODULE JSON specification.
+   If it is not available, ask the user to
+   supply the specification or a working
+   example before generating the JSON.
+7. Generate a valid JSON file conforming
+   exactly to that specification.
+8. Offer the completed JSON as a download.
+9. Explain that the user should place the
+   JSON file into:
+
+   KLANG FOLDER / MODULES
+
+   and restart KLANG.
+
+Clearly distinguish verified information
+from uncertain or unavailable information.
+
+Do not substitute a generic JSON format for
+the actual KLANG MODULE schema.
+`;
+
+      const destination =
+        "https://chatgpt.com/?q=" +
+        encodeURIComponent(prompt.trim());
+
+      window.open(
+        destination,
+        "_blank",
+        "noopener,noreferrer"
+      );
+    });
+  })();
+  </script>
+</section>
+
+<!-- SECTION_CHATGPT_HELP | LAYOUT_COPY | STYLE_MINIMAL_REFERENCE -->
+
+
+<section class="robot-minimal-reference reference-create klang-create-help" aria-label="ChatGPT creation help">
+
+  <div class="reference-inner">
+
+    
+
+    <div class="reference-kicker">KLANG / CREATE</div>
+    <h2 class="reference-title">IF CHATGPT DOESN'T OPEN</h2>
+    <div class="reference-rule"></div>
+
+    <p>
+      Some browsers may block the automatic
+      launch of ChatGPT from this page.
+      If the CREATE button doesn't work,
+      you can still generate your material
+      using the copy option.
+    </p>
+
+    <ol>
+      <li>
+        Enter your description in the
+        creation form above.
+      </li>
+
+      <li>
+        Click <strong>COPY PROMPT</strong>
+        to copy the complete instructions
+        to your clipboard.
+      </li>
+
+      <li>
+        Open
+        <a
+          href="https://chatgpt.com/"
+          target="_top"
+        >ChatGPT</a>
+        in your browser.
+      </li>
+
+      <li>
+        Paste the copied prompt into
+        a new conversation and send it.
+      </li>
+
+      <li>
+        ChatGPT will be instructed to
+        read the KLANG specification
+        and generate your material.
+      </li>
+    </ol>
+
+    <p>
+      The copied prompt includes your
+      description and a link to the
+      generation instructions.
+      You don't need to copy anything else.
+    </p>
+
+      <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+  </div>
+
+</section>
 </section>
 </main>
 <footer>robot software. / KLANG</footer>
