@@ -325,6 +325,13 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 .home-foreground .robot-dos { --dos-font:var(--home-font); }
 /* Square release artwork, full content width beneath HOME actions. */
 .home-news-image { display:block; width:calc(100% + var(--home-gutter) + var(--home-gutter)); max-width:none; height:auto; aspect-ratio:1/1; object-fit:contain; margin:0 calc(-1 * var(--home-gutter)); border-radius:0; }
+/* Integrate download actions into the cream editorial introduction. */
+.home-editorial { padding-bottom:clamp(32px,4vw,64px); }
+.home-editorial .editorial-actions { display:flex; flex-wrap:wrap; gap:12px; margin:clamp(24px,4vw,56px) 0 0; padding:0; }
+.home-editorial .editorial-actions a { display:inline-flex; align-items:center; justify-content:center; background:#000; color:#f1eee3; border:1px solid #000; border-radius:0; padding:15px 24px; text-decoration:none; }
+.home-editorial .editorial-actions a:hover,.home-editorial .editorial-actions a:focus-visible { background:#f1eee3; color:#000; }
+.home-foreground > main { padding-top:0; }
+#home { padding-top:0; margin-top:0; }
 </style>
 </head>
 <body>
@@ -360,14 +367,15 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 <div class="home-foreground">
 <section class="home-editorial" aria-label="Introducing KLANG">
   <p>KLANG extends the idea of extended MIDI techniques into retro synthesis and behavioural software systems, using obsolete and conventional MIDI synthesizers to generate experimental sounds and interactions far beyond their original design.</p>
+<div class="actions editorial-actions">
+<a href="https://apps.apple.com/app/id6814828173">DOWNLOAD KLANG</a>
+<a href="https://klang.readme.io/docs/getting-started">LEARN MORE</a>
+</div>
 </section>
 <main>
 <section class="page" id="home" aria-label="Home">
 
-<div class="actions">
-<a href="https://apps.apple.com/app/id6814828173">DOWNLOAD KLANG</a>
-<a href="https://klang.readme.io/docs/getting-started">LEARN MORE</a>
-</div>
+
 <img class="home-news-image" src="IMAGES_NEWS/KLANG_NEWS_03.png" alt="KLANG 0.9.5 metalised — released" decoding="async">
 <section aria-label="Development news" style="background:#000;color:#f1eee3;line-height:1.6;">
 <article id="SECTION_DEVELOPMENT_NEWS" data-subsection="SUB2" style="border-top:1px solid #77756d;padding:40px 0 48px;">
