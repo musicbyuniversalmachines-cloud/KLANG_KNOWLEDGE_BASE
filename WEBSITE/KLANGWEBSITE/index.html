@@ -75,6 +75,9 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 .home-hero-video { position:absolute; inset:0; z-index:4; background:#000; opacity:0; pointer-events:none; transition:opacity 2000ms linear; overflow:hidden; }
 .home-hero-video.is-visible { opacity:1; pointer-events:auto; }
 .home-hero-video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.home-hero-caption.slogan { top:50%; bottom:auto; left:4vw; right:4vw; transform:translateY(-50%); text-align:center; }
+.slogan-kicker { font-size:clamp(14px,1.3vw,22px); font-weight:500; letter-spacing:.08em; margin-bottom:1.2rem; }
+.slogan-main { font-size:min(7.2vw,12svh); font-weight:700; line-height:.96; letter-spacing:-.05em; text-wrap:balance; }
 </style>
 </head>
 <body>
@@ -104,6 +107,7 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
     <div class="home-hero-caption identity is-visible" data-slide="0">KLANG</div>
     <div class="home-hero-caption purpose" data-slide="1" aria-hidden="true">Analogue and<br>Retro Synth<br>Augmentation</div>
     <div class="home-hero-caption manifesto" data-slide="2" aria-hidden="true"><div>BUILD A SIMPLE MUSIC MACHINE.</div><div class="manifesto-reveal">THEN HACK IT.</div></div>
+    <div class="home-hero-caption slogan" data-slide="3" aria-hidden="true"><div class="slogan-kicker">robot software.</div><div class="slogan-main">MUSIC BY UNIVERSAL MACHINES FOR UNIVERSAL MACHINES</div></div>
   </div>
 </div>
 <div class="home-foreground">
