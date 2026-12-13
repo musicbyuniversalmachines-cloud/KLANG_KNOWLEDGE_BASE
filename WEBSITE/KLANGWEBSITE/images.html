@@ -29,7 +29,7 @@
   <div class="image-gallery" aria-label="KLANG image gallery">
     <div class="gallery-row gallery-full" style="--columns:1">
       <div class="gallery-tile timed-gallery" id="timed-gallery" aria-label="Featured KLANG images">
-        <img id="timed-gallery-image" src="IMAGES_BANNERS/bannerCreate_CROPPED.png" alt="KLANG featured banner">
+        <img id="timed-gallery-image" src="IMAGES_KLANG/BANNER_IMAGES/Screenshot%25202026-04-06%2520at%252012.41.04-a9a45c7.png" alt="KLANG application screenshot 1">
         <button class="gallery-arrow gallery-prev" type="button" aria-label="Previous image">&lt;</button>
         <button class="gallery-arrow gallery-next" type="button" aria-label="Next image">&gt;</button>
       </div>
@@ -60,13 +60,13 @@
 (function(){
   const gallery=document.getElementById("timed-gallery");
   const img=document.getElementById("timed-gallery-image");
-  const images=["IMAGES_BANNERS/bannerCreate_CROPPED.png","IMAGES_BANNERS/bannerGuides_CROPPED.png","IMAGES_BANNERS/bannerIdeas_CROPPED.png","IMAGES_BANNERS/bannerResources_CROPPED.png"];
+  const images=["IMAGES_KLANG/BANNER_IMAGES/Screenshot%25202026-04-06%2520at%252012.41.04-a9a45c7.png","IMAGES_KLANG/BANNER_IMAGES/Screenshot%25202026-04-06%2520at%252012.41.04.png","IMAGES_KLANG/BANNER_IMAGES/Screenshot%25202026-04-21%2520at%252019.57.27.png","IMAGES_KLANG/BANNER_IMAGES/Screenshot%25202026-05-18%2520at%252010.12.56.png","IMAGES_KLANG/BANNER_IMAGES/Screenshot%25202026-08-03%2520at%252010.47.00.png","IMAGES_KLANG/BANNER_IMAGES/Screenshot%25202026-08-03%2520at%252011.01.05.png"];
   let index=0, timer;
   const reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
   function show(step){
     index=(index+step+images.length)%images.length;
     img.src=images[index];
-    img.alt="KLANG "+decodeURIComponent(images[index].split("/").pop()).replace(/^banner|_CROPPED\.png$/g,"")+" banner";
+    img.alt="KLANG application screenshot "+(index+1);
   }
   function stop(){clearInterval(timer);}
   function start(){stop();if(!reduced.matches&&!document.hidden&&!gallery.matches(":hover")&&!gallery.contains(document.activeElement))timer=setInterval(()=>show(1),5000);}
