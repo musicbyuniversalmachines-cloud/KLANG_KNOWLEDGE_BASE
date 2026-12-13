@@ -367,6 +367,14 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 .home-terminal .terminal-return { margin:0; }
 .home-terminal .terminal-character { display:block; width:100%; height:auto; max-width:none; margin:0; object-fit:contain; mix-blend-mode:lighten; }
 @media(max-width:720px) { #home > .home-terminal { grid-template-columns:1fr; } .home-terminal .terminal-character { width:65%; max-width:340px; justify-self:end; } }
+/* terminal-lines-reflow: each physical line receives its own prompt. */
+.home-terminal .terminal-copy { container-type:normal; }
+.home-terminal .terminal-paragraph { padding-left:0; }
+.home-terminal .terminal-paragraph::before { content:none; }
+.home-terminal .terminal-line { display:flex; gap:1ch; align-items:baseline; }
+.home-terminal .terminal-line > span:first-child { flex:none; }
+.home-terminal .terminal-line > span:last-child { min-width:0; overflow-wrap:anywhere; }
+.home-terminal h2.terminal-subheading { padding-left:6.5ch; }
 </style>
 </head>
 <body>
@@ -461,6 +469,42 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 </div>
 <img class="terminal-character" src="IMAGES/biug_smaller.png" alt="Collage of a smiling tape-machine character">
 </section>
+<script>
+(function(){
+ const root=document.querySelector('.home-terminal .terminal-copy');
+ if(!root)return;
+ const paragraphs=Array.from(root.querySelectorAll('.terminal-paragraph')).map(el=>({el,words:el.textContent.trim().split(/\s+/)}));
+ const canvas=document.createElement('canvas'), ctx=canvas.getContext('2d');
+ if(!ctx)return;
+ let lastWidth=0,lastFont='';
+ function layout(){
+   const style=getComputedStyle(root);
+   ctx.font=style.fontWeight+' '+style.fontSize+' '+style.fontFamily;
+   const width=root.clientWidth;
+   if(!width || (width===lastWidth && ctx.font===lastFont))return;
+   lastWidth=width;lastFont=ctx.font;
+   const limit=Math.min(width-ctx.measureText('>  ').width,ctx.measureText('M'.repeat(72)).width);
+   paragraphs.forEach(({el,words})=>{
+     const lines=[];let line='';
+     words.forEach(word=>{
+       const next=line?line+' '+word:word;
+       if(line && ctx.measureText(next).width>limit){lines.push(line);line=word;}else line=next;
+     });
+     if(line)lines.push(line);
+     el.replaceChildren(...lines.map(value=>{
+       const row=document.createElement('span');row.className='terminal-line';
+       const prompt=document.createElement('span');prompt.textContent='>';prompt.setAttribute('aria-hidden','true');
+       const copy=document.createElement('span');copy.textContent=value;
+       row.append(prompt,copy);return row;
+     }));
+   });
+ }
+ layout();
+ if(window.ResizeObserver)new ResizeObserver(layout).observe(root);
+ else window.addEventListener('resize',layout);
+ if(document.fonts)document.fonts.ready.then(layout);
+})();
+</script>
 
 <!-- RESTORED SECTION_04 -->
 <!-- SECTION_04 | LAYOUT_FEATURE_SHOWCASE_DOUBLE | STYLE_INDUSTRIAL_DARK | HEADLINE_SCALE_MONUMENTAL -->
