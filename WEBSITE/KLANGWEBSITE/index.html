@@ -64,6 +64,11 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 .home-hero-caption.identity { font-size:min(23vw,39svh); white-space:nowrap; }
 .home-hero-caption.purpose { font-size:min(9.5vw,18svh); font-weight:600; line-height:1.02; letter-spacing:-.045em; }
 @media(prefers-reduced-motion:reduce) { .home-hero-caption { transition:none; } }
+.home-hero-caption.manifesto { top:50%; bottom:auto; transform:translateY(-50%); text-align:center; font-size:clamp(18px,3.2vw,54px); line-height:1.2; letter-spacing:-.025em; }
+.manifesto-reveal { opacity:0; margin-top:.35em; }
+.manifesto.is-visible .manifesto-reveal { animation:manifestoReveal 800ms ease 2500ms both; }
+@keyframes manifestoReveal { from { opacity:0; } to { opacity:1; } }
+@media(prefers-reduced-motion:reduce) { .manifesto.is-visible .manifesto-reveal { animation:none; opacity:1; } }
 </style>
 </head>
 <body>
@@ -91,6 +96,7 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
   <div class="home-hero-text" id="home-hero-text">
     <div class="home-hero-caption identity is-visible" data-slide="0">KLANG</div>
     <div class="home-hero-caption purpose" data-slide="1" aria-hidden="true">Analogue and<br>Retro Synth<br>Augmentation</div>
+    <div class="home-hero-caption manifesto" data-slide="2" aria-hidden="true"><div>BUILD A SIMPLE MUSIC MACHINE.</div><div class="manifesto-reveal">THEN HACK IT.</div></div>
   </div>
 </div>
 <main>
