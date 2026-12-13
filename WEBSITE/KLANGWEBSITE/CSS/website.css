@@ -48,8 +48,8 @@ footer { border-top:1px solid var(--line); padding:24px 36px; color:var(--muted)
 @supports (width: 100cqw) { body { container-type:inline-size; } #images .image-gallery { width:100cqw; margin-left:calc(50% - 50cqw); } }
 
 /* Timed featured gallery */
-.gallery-row.gallery-full .timed-gallery { aspect-ratio:2.6/1; background:#080808; }
-.timed-gallery img { object-fit:contain; }
+.gallery-row.gallery-full .timed-gallery { aspect-ratio:auto; background:#080808; }
+.timed-gallery img { width:100%; height:auto; object-fit:contain; }
 .gallery-arrow { position:absolute; top:50%; transform:translateY(-50%); z-index:2; width:clamp(40px,5vw,72px); height:clamp(48px,7vw,96px); border:0; background:rgba(0,0,0,.38); color:#fff; font:400 clamp(28px,4vw,52px)/1 Arial,sans-serif; cursor:pointer; }
 .gallery-prev { left:0; }
 .gallery-next { right:0; }
