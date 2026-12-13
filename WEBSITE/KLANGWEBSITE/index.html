@@ -305,7 +305,8 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 #home > .robot-industrial .feature-title { overflow-wrap:anywhere; }
 #home > .robot-industrial .feature-footer { padding-left:0; padding-right:0; }
 /* Consistent HOME content guides across all restored section styles. */
-.home-foreground { --home-gutter:5%; --home-cream:#f1eee3; }
+.home-foreground { --home-gutter:calc(5% + 50px); --home-cream:#f1eee3; }
+@media(max-width:800px) { .home-foreground { --home-gutter:calc(5% + clamp(0px, 10vw - 32px, 50px)); } }
 .home-foreground > main { width:100%; max-width:none; margin:0; padding-left:var(--home-gutter); padding-right:var(--home-gutter); color:var(--home-cream); --fg:var(--home-cream); }
 .home-editorial { padding-left:var(--home-gutter); padding-right:var(--home-gutter); }
 .home-editorial p { max-width:none; margin:0; }
