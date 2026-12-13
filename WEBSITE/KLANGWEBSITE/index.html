@@ -285,6 +285,18 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 /* Full-width editorial statement immediately below the hero. */
 .home-editorial { background:#f1eee3; color:#000; padding:clamp(64px,8vw,128px) clamp(24px,5vw,96px); }
 .home-editorial p { max-width:1440px; margin:0 auto; font-family:Arial,Helvetica,sans-serif; font-size:clamp(26px,4.4vw,68px); font-weight:500; line-height:1.17; letter-spacing:-.04em; text-align:left; color:#000; }
+/* Full-width cream technical specification at the end of HOME. */
+.home-foreground > .robot-technical.klang-requirements { --technical-background:#f1eee3; --technical-copy:#000; --technical-accent:#000; --technical-rule:#bdb9ae; --technical-panel:transparent; background:#f1eee3; color:#000; width:100%; padding:clamp(48px,6vw,96px) 5%; }
+.home-foreground > .robot-technical.klang-requirements .klang-requirements__inner { max-width:none; width:100%; margin:0; }
+.home-foreground > .robot-technical.klang-requirements .technical-title { font:500 clamp(32px,4.4vw,68px)/1.12 Arial,Helvetica,sans-serif; letter-spacing:-.04em; border-bottom-color:#000; }
+.home-foreground > .robot-technical.klang-requirements .technical-kicker,
+.home-foreground > .robot-technical.klang-requirements .technical-footer,
+.home-foreground > .robot-technical.klang-requirements li::before,
+.home-foreground > .robot-technical.klang-requirements .klang-requirements__modules a::after { color:#000; }
+.home-foreground > .robot-technical.klang-requirements .klang-requirements__grid { gap:clamp(28px,4vw,64px); }
+.home-foreground > .robot-technical.klang-requirements .klang-requirements__modules li { background:transparent; border-radius:0; border-bottom:1px solid #bdb9ae; }
+.home-foreground > .robot-technical.klang-requirements .klang-requirements__modules a { padding:12px 0; }
+.home-foreground > .robot-technical.klang-requirements .technical-footer { padding:14px 0 0; border-top-color:#000; }
 </style>
 </head>
 <body>
@@ -432,62 +444,6 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 </div>
 </section>
 
-<!-- RESTORED SECTION_REQUIREMENTS -->
-<!-- SECTION_REQUIREMENTS | STYLE_TECHNICAL_REFERENCE | SECTION_ROLE_UTILITY | HEADLINE_SCALE_NORMAL -->
-
-
-<section class="robot-technical klang-requirements" aria-labelledby="klang-requirements-title">
-<div class="klang-requirements__inner">
-<p class="technical-kicker">KLANG / TECHNICAL REFERENCE</p>
-<h2 class="technical-title" id="klang-requirements-title">System requirements.</h2>
-<div class="klang-requirements__grid">
-<div class="klang-requirements__section">
-<p class="technical-kicker">01 / MINIMUM</p>
-<h3 class="technical-subtitle">Minimum requirements</h3>
-<ul>
-<li>Apple Silicon Mac (M1 or newer recommended)</li>
-<li>macOS Tahoe or later</li>
-<li>8 GB RAM minimum</li>
-<li>Metal-compatible graphics hardware</li>
-<li>MIDI interface or USB MIDI support (if using external devices)</li>
-<li>Internet connection required for updates and optional online features</li>
-</ul>
-</div>
-<div class="klang-requirements__divider"></div>
-<div class="klang-requirements__section">
-<p class="technical-kicker">02 / RECOMMENDED</p>
-<h3 class="technical-subtitle">Recommended requirements</h3>
-<ul>
-<li>Apple Silicon Mac with M2, M3, or newer processor</li>
-<li>16 GB RAM or higher</li>
-<li>SSD storage</li>
-<li>Dedicated audio interface with low-latency drivers</li>
-<li>Eurorack / MIDI hardware for hybrid system integration</li>
-<li>Multiple USB ports or powered USB hub for controller and device connectivity</li>
-</ul>
-</div>
-<div class="klang-requirements__divider"></div>
-<div class="klang-requirements__section">
-<p class="technical-kicker">03 / HARDWARE INTEGRATION</p>
-<h3 class="technical-subtitle">Using KLANG with Eurorack.</h3>
-<p>For use with analogue modular systems, a MIDI-to-CV interface module is required, such as the Expert Sleepers FH-2 or equivalent hardware.</p>
-<p>Some commonly used MIDI-to-CV modules compatible with Eurorack and hybrid modular systems include:</p>
-<ul class="klang-requirements__modules">
-<li><a href="https://www.expert-sleepers.co.uk/fh2.html" target="_blank" rel="noopener noreferrer">Expert Sleepers FH-2</a></li>
-<li><a href="https://jakescustomshop.com/product-category/midi-to-cv/" target="_blank" rel="noopener noreferrer">Jake's Custom Shop MIDI-to-CV Modules</a></li>
-<li><a href="https://bastl-instruments.com/instruments/1983" target="_blank" rel="noopener noreferrer">Bastl Instruments 1983</a></li>
-<li><a href="https://www.ericasynths.lv/shop/eurorack-modules/by-series/black-series/black-midi-cv-v2/" target="_blank" rel="noopener noreferrer">Erica Synths Black MIDI-CV V2</a></li>
-<li><a href="https://www.befaco.org/midi-thing-v2/" target="_blank" rel="noopener noreferrer">Befaco MIDI Thing V2</a></li>
-<li><a href="https://doepfer.de/a1903.htm" target="_blank" rel="noopener noreferrer">Doepfer A-190-3</a></li>
-<li><a href="https://intellijel.com/shop/eurorack/1u/midi-1u/" target="_blank" rel="noopener noreferrer">Intellijel MIDI 1U</a></li>
-<li><a href="https://endorphin.es/products/shuttle-control" target="_blank" rel="noopener noreferrer">Endorphin.es Shuttle Control</a></li>
-</ul>
-</div>
-</div>
-<footer class="technical-footer"><span>ROBOT SOFTWARE / KLANG</span><span>TECHNICAL SPECIFICATION</span></footer>
-</div>
-</section>
-
 <!-- RESTORED SECTION_FROM_THE_MACHINES -->
 <!-- SECTION_FROM_THE_MACHINES | STYLE_LIVE_FEED_FRAME | SECTION_ROLE_LIVE_FEED -->
 
@@ -577,6 +533,62 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 </script>
 </section>
 </main>
+<!-- RESTORED SECTION_REQUIREMENTS -->
+<!-- SECTION_REQUIREMENTS | STYLE_TECHNICAL_REFERENCE | SECTION_ROLE_UTILITY | HEADLINE_SCALE_NORMAL -->
+
+
+<section class="robot-technical klang-requirements" aria-labelledby="klang-requirements-title">
+<div class="klang-requirements__inner">
+<p class="technical-kicker">KLANG / TECHNICAL REFERENCE</p>
+<h2 class="technical-title" id="klang-requirements-title">System requirements.</h2>
+<div class="klang-requirements__grid">
+<div class="klang-requirements__section">
+<p class="technical-kicker">01 / MINIMUM</p>
+<h3 class="technical-subtitle">Minimum requirements</h3>
+<ul>
+<li>Apple Silicon Mac (M1 or newer recommended)</li>
+<li>macOS Tahoe or later</li>
+<li>8 GB RAM minimum</li>
+<li>Metal-compatible graphics hardware</li>
+<li>MIDI interface or USB MIDI support (if using external devices)</li>
+<li>Internet connection required for updates and optional online features</li>
+</ul>
+</div>
+<div class="klang-requirements__divider"></div>
+<div class="klang-requirements__section">
+<p class="technical-kicker">02 / RECOMMENDED</p>
+<h3 class="technical-subtitle">Recommended requirements</h3>
+<ul>
+<li>Apple Silicon Mac with M2, M3, or newer processor</li>
+<li>16 GB RAM or higher</li>
+<li>SSD storage</li>
+<li>Dedicated audio interface with low-latency drivers</li>
+<li>Eurorack / MIDI hardware for hybrid system integration</li>
+<li>Multiple USB ports or powered USB hub for controller and device connectivity</li>
+</ul>
+</div>
+<div class="klang-requirements__divider"></div>
+<div class="klang-requirements__section">
+<p class="technical-kicker">03 / HARDWARE INTEGRATION</p>
+<h3 class="technical-subtitle">Using KLANG with Eurorack.</h3>
+<p>For use with analogue modular systems, a MIDI-to-CV interface module is required, such as the Expert Sleepers FH-2 or equivalent hardware.</p>
+<p>Some commonly used MIDI-to-CV modules compatible with Eurorack and hybrid modular systems include:</p>
+<ul class="klang-requirements__modules">
+<li><a href="https://www.expert-sleepers.co.uk/fh2.html" target="_blank" rel="noopener noreferrer">Expert Sleepers FH-2</a></li>
+<li><a href="https://jakescustomshop.com/product-category/midi-to-cv/" target="_blank" rel="noopener noreferrer">Jake's Custom Shop MIDI-to-CV Modules</a></li>
+<li><a href="https://bastl-instruments.com/instruments/1983" target="_blank" rel="noopener noreferrer">Bastl Instruments 1983</a></li>
+<li><a href="https://www.ericasynths.lv/shop/eurorack-modules/by-series/black-series/black-midi-cv-v2/" target="_blank" rel="noopener noreferrer">Erica Synths Black MIDI-CV V2</a></li>
+<li><a href="https://www.befaco.org/midi-thing-v2/" target="_blank" rel="noopener noreferrer">Befaco MIDI Thing V2</a></li>
+<li><a href="https://doepfer.de/a1903.htm" target="_blank" rel="noopener noreferrer">Doepfer A-190-3</a></li>
+<li><a href="https://intellijel.com/shop/eurorack/1u/midi-1u/" target="_blank" rel="noopener noreferrer">Intellijel MIDI 1U</a></li>
+<li><a href="https://endorphin.es/products/shuttle-control" target="_blank" rel="noopener noreferrer">Endorphin.es Shuttle Control</a></li>
+</ul>
+</div>
+</div>
+<footer class="technical-footer"><span>ROBOT SOFTWARE / KLANG</span><span>TECHNICAL SPECIFICATION</span></footer>
+</div>
+</section>
+
 <footer>robot software. / KLANG</footer>
 </div>
 <script>
