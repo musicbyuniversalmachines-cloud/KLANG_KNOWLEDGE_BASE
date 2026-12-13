@@ -354,6 +354,19 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 .home-foreground .news-journal .journal-end .journal-serif { text-align:right; font-size:clamp(24px,3.6vw,64px); margin:12px 0 0; }
 .news-journal .journal-bottom { border-top:1px solid #111; border-bottom:0; padding:16px 0 0; font-weight:400; }
 @media(max-width:680px) { .news-journal .journal-lead,.news-journal .journal-grid { grid-template-columns:1fr; gap:24px; } .news-journal .journal-lead h2 { font-size:clamp(86px,25vw,170px); } .news-journal .journal-grid > div { border-left:0; border-top:1px solid #111; padding:20px 0 0; } .news-journal .journal-grid > div:first-child { border-top:0; padding-top:0; } }
+/* Unified cream terminal manifesto with enlarged collage. */
+#home > .home-terminal { display:grid; grid-template-columns:minmax(0, 2fr) minmax(0, 1fr); gap:clamp(24px,4vw,64px); align-items:start; background:transparent; color:#f1eee3; padding:clamp(48px,6vw,100px) 0; }
+.home-foreground .home-terminal, .home-foreground .home-terminal * { font-family:Menlo,"Courier New",monospace !important; font-size:clamp(13px,1.15vw,21px); font-weight:400; line-height:1.65; letter-spacing:0; }
+.home-terminal .terminal-copy { min-width:0; container-type:inline-size; }
+.home-terminal h2,.home-terminal p { position:relative; color:inherit; margin:0; padding-left:2ch; text-transform:none; }
+.home-terminal h2::before { content:">"; position:absolute; left:0; }
+.home-terminal h2.terminal-subheading { padding-left:6ch; }
+.home-terminal h2.terminal-subheading::before { content:"> > >"; }
+.home-terminal .terminal-paragraph { background:repeating-linear-gradient(transparent,transparent); }
+.home-terminal .terminal-paragraph::before { content:">"; position:absolute; left:0; }
+.home-terminal .terminal-return { margin:0; }
+.home-terminal .terminal-character { display:block; width:100%; height:auto; max-width:none; margin:0; object-fit:contain; mix-blend-mode:lighten; }
+@media(max-width:720px) { #home > .home-terminal { grid-template-columns:1fr; } .home-terminal .terminal-character { width:65%; max-width:340px; justify-self:end; } }
 </style>
 </head>
 <body>
@@ -431,37 +444,22 @@ body { --home-font:Arial,Helvetica,sans-serif; }
   </div>
 </section>
 
-<!-- SECTION_01: BUILD A SIMPLE MUSIC MACHINE -->
-<section id="SECTION_01" aria-label="KLANG introduction" class="robot-dos" style="--dos-foreground:#f1eee3;--dos-glow:transparent;">
-  <div data-layout="LAYOUT_COPY_IMAGE_RIGHT" style="width:100%;display:flex;flex-wrap:wrap;align-items:center;gap:clamp(16px,3vw,40px);">
-  <div class="dos-copy" style="flex:1 1 72%;min-width:min(100%,320px);">
-    <h2 class="dos-heading">
-      <span aria-hidden="true" class="dos-prompt">&gt;</span><span>BUILD A SIMPLE MUSIC MACHINE. THEN HACK IT.</span>
-    </h2>
-    <p class="dos-body">
-      <span aria-hidden="true" class="dos-prompt">&gt;</span><span>Start with a straightforward patch. Add modifiers, glitchers, signal extensions and materials. Transform* familiar behaviours into something unexpected—without rebuilding everything from scratch.</span>
-    </p>
-  </div>
-  <div style="flex:1 1 18%;min-width:120px;max-width:220px;margin:0 auto;text-align:center;">
-    <img src="IMAGES/biug_smaller.png" alt="Collage of a smiling tape-machine character" style="display:block;width:100%;height:auto;object-fit:contain;margin:auto;">
-  </div>
-  </div>
-</section>
-<!-- SECTION_02: EXTENDED MIDI -->
-<section id="SECTION_02" aria-label="EXTENDED MIDI" class="robot-dos" style="--dos-foreground:#f1eee3;--dos-glow:transparent;">
-  <div class="dos-copy" style="width:100%;">
-    <h2 class="dos-heading"><span aria-hidden="true" class="dos-prompt">&gt;</span><span>EXTENDED MIDI</span></h2>
-    <p class="dos-body"><span aria-hidden="true" class="dos-prompt">&gt;</span><span>KLANG extends the idea of extended MIDI techniques into retro synthesis and behavioural software systems, using obsolete and conventional MIDI synthesizers to generate experimental sounds and interactions far beyond their original design.</span></p>
-  </div>
-</section>
-<!-- RESTORED SECTION_03 -->
-<section aria-label="ANALOGUE MODULAR AND RETRO SYNTH AUGMENTATION" class="robot-dos" style="--dos-foreground:#f1eee3;--dos-glow:transparent;">
-  <div class="dos-copy" style="width:100%;">
-    <h2 class="dos-heading"><span aria-hidden="true" class="dos-prompt">&gt;</span><span>ANALOGUE MODULAR AND RETRO SYNTH AUGMENTATION</span></h2>
-    <p class="dos-body"><span aria-hidden="true" class="dos-prompt">&gt;</span><span>That means KLANG doesn't replace your modular system — it works with it. Processes can generate and transform control signals for your CV, while your modular system remains open to patching and hands-on control.</span></p>
-    <p class="dos-body" style="margin:16px 0 0;"><span aria-hidden="true" class="dos-prompt">&gt;</span><span>KLANG also includes custom components designed specifically for working with modular systems, solving some of the practical problems that arise when bringing software and CV together.</span></p>
-    <p class="dos-body" style="margin:16px 0 0;"><span aria-hidden="true" class="dos-prompt">&gt;</span><span>The result is a hybrid system: software processes working alongside the modules, controls and patches you already use.</span></p>
-  </div>
+<section id="SECTION_01" class="home-terminal" aria-label="KLANG introduction">
+<div class="terminal-copy">
+<h2>BUILD A SIMPLE MUSIC MACHINE. THEN HACK IT.</h2>
+<p class="terminal-paragraph">start with a straightforward patch. add modifiers, glitchers, signal extensions and materials. transform* familiar behaviours into something unexpected—without rebuilding everything from scratch.</p>
+<div class="terminal-return" aria-hidden="true">&gt;</div>
+<h2 id="SECTION_02" class="terminal-subheading">EXTENDED MIDI</h2>
+<p class="terminal-paragraph">klang extends the idea of extended midi techniques into retro synthesis and behavioural software systems, using obsolete and conventional midi synthesizers to generate experimental sounds and interactions far beyond their original design.</p>
+<div class="terminal-return" aria-hidden="true">&gt;</div>
+<h2 class="terminal-subheading">ANALOGUE MODULAR AND RETRO SYNTH AUGMENTATION</h2>
+<p class="terminal-paragraph">that means klang doesn't replace your modular system — it works with it. processes can generate and transform control signals for your cv, while your modular system remains open to patching and hands-on control.</p>
+<div class="terminal-return" aria-hidden="true">&gt;</div>
+<p class="terminal-paragraph">klang also includes custom components designed specifically for working with modular systems, solving some of the practical problems that arise when bringing software and cv together.</p>
+<div class="terminal-return" aria-hidden="true">&gt;</div>
+<p class="terminal-paragraph">the result is a hybrid system: software processes working alongside the modules, controls and patches you already use.</p>
+</div>
+<img class="terminal-character" src="IMAGES/biug_smaller.png" alt="Collage of a smiling tape-machine character">
 </section>
 
 <!-- RESTORED SECTION_04 -->
