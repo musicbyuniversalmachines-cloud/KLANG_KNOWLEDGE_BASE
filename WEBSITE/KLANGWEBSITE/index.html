@@ -54,7 +54,7 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 .home-hero-size { display:none; }
 .home-hero-layer { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center center; background:#000; opacity:0; }
 .home-hero-layer.is-visible { opacity:1; }
-.home-hero-text { position:absolute; inset:0; z-index:3; pointer-events:none; }
+.home-hero-text { position:absolute; inset:0; z-index:5; pointer-events:none; }
 @media(prefers-reduced-motion:reduce) { .home-hero-layer { transition:none !important; } }
 
 /* Independent hero typography, anchored to the lower left. */
@@ -158,12 +158,13 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
     });
   }
   const loaded=images.map(src=>{const img=new Image();img.src=src;return img;});
-  const VIDEO_MS=20000;
+  const VIDEO_MS=5000;
   const videoLayer=document.getElementById("home-hero-video");
   let player=null, playerReady=false, videoActive=false, videoTimer, startupTimer;
   function finishVideo(){
     if(!videoActive)return;
     videoActive=false;
+    showCaption(-1);
     clearTimeout(videoTimer);clearTimeout(startupTimer);
     const first=layers[active];
     first.style.transition="none";
@@ -209,6 +210,7 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
             clearTimeout(startupTimer);
             videoLayer.classList.add("is-visible");
             videoLayer.removeAttribute("aria-hidden");
+            showCaption(3);
             videoTimer=setTimeout(finishVideo,VIDEO_MS);
           }else if(e.data===YT.PlayerState.ENDED){finishVideo();}
         },
