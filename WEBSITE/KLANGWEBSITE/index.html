@@ -282,6 +282,9 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 @media(prefers-reduced-motion:reduce) {
     #klang-experiment-pulse .pulse-words.pulsing {animation:none;}
 }
+/* Full-width editorial statement immediately below the hero. */
+.home-editorial { background:#f1eee3; color:#000; padding:clamp(64px,8vw,128px) clamp(24px,5vw,96px); }
+.home-editorial p { max-width:1440px; margin:0 auto; font-family:Arial,Helvetica,sans-serif; font-size:clamp(26px,4.4vw,68px); font-weight:500; line-height:1.17; letter-spacing:-.04em; text-align:left; color:#000; }
 </style>
 </head>
 <body>
@@ -315,6 +318,9 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
   </div>
 </div>
 <div class="home-foreground">
+<section class="home-editorial" aria-label="Introducing KLANG">
+  <p>KLANG extends the idea of extended MIDI techniques into retro synthesis and behavioural software systems, using obsolete and conventional MIDI synthesizers to generate experimental sounds and interactions far beyond their original design.</p>
+</section>
 <main>
 <section class="page" id="home" aria-label="Home">
 
