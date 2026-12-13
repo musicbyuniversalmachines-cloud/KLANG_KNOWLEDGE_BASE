@@ -40,17 +40,17 @@
     </div>
     <div class="gallery-row gallery-full" style="--columns:1;margin:0;padding:0;gap:0;">
       <div class="gallery-video" style="width:100%;aspect-ratio:16/9;margin:0;padding:0;background:#000;">
-        <iframe src="https://www.youtube-nocookie.com/embed/1zqrB25g8_k?autoplay=1&amp;mute=1&amp;playsinline=1" title="KLANG video" loading="eager" allow="autoplay; accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen style="display:block;width:100%;height:100%;border:0;"></iframe>
+        <iframe id="gallery-video-1" src="https://www.youtube-nocookie.com/embed/1zqrB25g8_k?enablejsapi=1&amp;playsinline=1&amp;autoplay=0&amp;mute=1" title="KLANG video" loading="eager" allow="autoplay; accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen style="display:block;width:100%;height:100%;border:0;"></iframe>
       </div>
     </div>
     <div class="gallery-row gallery-full" style="--columns:1;margin:0;padding:0;gap:0;">
       <div class="gallery-video" style="width:100%;aspect-ratio:16/9;margin:0;padding:0;background:#000;">
-        <iframe src="https://www.youtube-nocookie.com/embed/OhWKGvfd_X8" title="KLANG video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen style="display:block;width:100%;height:100%;border:0;"></iframe>
+        <iframe id="gallery-video-2" src="https://www.youtube-nocookie.com/embed/OhWKGvfd_X8?enablejsapi=1&amp;playsinline=1&amp;autoplay=0&amp;mute=1" title="KLANG video" loading="eager" allow="autoplay; accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen style="display:block;width:100%;height:100%;border:0;"></iframe>
       </div>
     </div>
     <div class="gallery-row gallery-full" style="--columns:1;margin:0;padding:0;gap:0;">
       <div class="gallery-video" style="width:100%;aspect-ratio:16/9;margin:0;padding:0;background:#000;">
-        <iframe src="https://www.youtube-nocookie.com/embed/s8zK2gZbZ1I" title="KLANG video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen style="display:block;width:100%;height:100%;border:0;"></iframe>
+        <iframe id="gallery-video-3" src="https://www.youtube-nocookie.com/embed/s8zK2gZbZ1I?enablejsapi=1&amp;playsinline=1&amp;autoplay=0&amp;mute=1" title="KLANG video" loading="eager" allow="autoplay; accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen style="display:block;width:100%;height:100%;border:0;"></iframe>
       </div>
     </div>
     <!-- OTHER GALLERY LAYOUTS: retained for future use
@@ -100,6 +100,50 @@
   document.addEventListener("visibilitychange",start);
   images.forEach(src=>{const preload=new Image();preload.src=src;});
   start();
+})();
+</script>
+<script>
+(function(){
+  const frames=Array.from(document.querySelectorAll('.gallery-video iframe'));
+  if(!frames.length || !('IntersectionObserver' in window))return;
+  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+  const states=frames.map(frame=>({frame,player:null,ready:false,visible:false,active:false,started:false}));
+  function sync(state){
+    if(!state.ready)return;
+    const active=state.visible && !document.hidden && !reduced.matches;
+    if(active===state.active)return;
+    state.active=active;
+    if(active){
+      if(!state.started){state.player.mute();state.started=true;}
+      state.player.playVideo();
+    }else state.player.pauseVideo();
+  }
+  const galleryPlaybackObserver=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      const state=states.find(s=>s.frame===entry.target);
+      if(!state)return;
+      state.visible=entry.isIntersecting && entry.intersectionRect.height>=Math.min(entry.boundingClientRect.height,entry.rootBounds?entry.rootBounds.height:window.innerHeight)*0.5 && entry.intersectionRect.width>=entry.boundingClientRect.width*0.5;
+      sync(state);
+    });
+  },{threshold:Array.from({length:21},(_,i)=>i/20)});
+  states.forEach(state=>galleryPlaybackObserver.observe(state.frame));
+  document.addEventListener('visibilitychange',()=>states.forEach(sync));
+  if(reduced.addEventListener)reduced.addEventListener('change',()=>states.forEach(sync));
+  function init(){
+    states.forEach(state=>{
+      if(state.player)return;
+      state.player=new YT.Player(state.frame.id,{events:{
+        onReady:event=>{state.player=event.target;state.player.mute();state.ready=true;sync(state);},
+        onStateChange:event=>{if(event.data===YT.PlayerState.PLAYING && (!state.visible||document.hidden)){state.active=false;event.target.pauseVideo();}}
+      }});
+    });
+  }
+  if(window.YT && typeof YT.Player==='function')init();
+  else{
+    const previous=window.onYouTubeIframeAPIReady;
+    window.onYouTubeIframeAPIReady=function(){if(typeof previous==='function')previous();init();};
+    const script=document.createElement('script');script.src='https://www.youtube.com/iframe_api';script.async=true;document.head.appendChild(script);
+  }
 })();
 </script>
 </body>
