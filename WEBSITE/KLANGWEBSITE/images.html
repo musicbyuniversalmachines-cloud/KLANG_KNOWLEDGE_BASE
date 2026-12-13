@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IMAGES — Robot Software / KLANG</title>
-<link rel="stylesheet" href="CSS/website.css?v=5">
+<link rel="stylesheet" href="CSS/website.css?v=6">
 </head>
 <body>
 <header>
@@ -28,7 +28,11 @@
 <section class="page" id="images"><h1 class="page-heading">IMAGES</h1><div class="placeholder">PAGE TEMPLATE / IMAGES</div>
   <div class="image-gallery" aria-label="KLANG image gallery">
     <div class="gallery-row gallery-full" style="--columns:1">
-      <div class="gallery-tile"><img src="IMAGES/collage-a3c1fb6.png" alt="Temporary KLANG collage"></div>
+      <div class="gallery-tile timed-gallery" id="timed-gallery" aria-label="Featured KLANG images">
+        <img id="timed-gallery-image" src="IMAGES_BANNERS/bannerCreate_CROPPED.png" alt="KLANG featured banner">
+        <button class="gallery-arrow gallery-prev" type="button" aria-label="Previous image">&lt;</button>
+        <button class="gallery-arrow gallery-next" type="button" aria-label="Next image">&gt;</button>
+      </div>
     </div>
     <div class="gallery-row gallery-3" style="--columns:3">
       <div class="gallery-tile"><img src="IMAGES/collage-a3c1fb6.png" alt="Temporary KLANG collage" loading="lazy"></div>
@@ -52,5 +56,30 @@
 </section>
 </main>
 <footer>robot software. / KLANG</footer>
+<script>
+(function(){
+  const gallery=document.getElementById("timed-gallery");
+  const img=document.getElementById("timed-gallery-image");
+  const images=["IMAGES_BANNERS/bannerCreate_CROPPED.png","IMAGES_BANNERS/bannerGuides_CROPPED.png","IMAGES_BANNERS/bannerIdeas_CROPPED.png","IMAGES_BANNERS/bannerResources_CROPPED.png"];
+  let index=0, timer;
+  const reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
+  function show(step){
+    index=(index+step+images.length)%images.length;
+    img.src=images[index];
+    img.alt="KLANG "+decodeURIComponent(images[index].split("/").pop()).replace(/^banner|_CROPPED\.png$/g,"")+" banner";
+  }
+  function stop(){clearInterval(timer);}
+  function start(){stop();if(!reduced.matches&&!document.hidden&&!gallery.matches(":hover")&&!gallery.contains(document.activeElement))timer=setInterval(()=>show(1),5000);}
+  gallery.querySelector(".gallery-prev").addEventListener("click",()=>{show(-1);start();});
+  gallery.querySelector(".gallery-next").addEventListener("click",()=>{show(1);start();});
+  gallery.addEventListener("mouseenter",stop);
+  gallery.addEventListener("mouseleave",start);
+  gallery.addEventListener("focusin",stop);
+  gallery.addEventListener("focusout",()=>setTimeout(start,0));
+  document.addEventListener("visibilitychange",start);
+  images.forEach(src=>{const preload=new Image();preload.src=src;});
+  start();
+})();
+</script>
 </body>
 </html>
