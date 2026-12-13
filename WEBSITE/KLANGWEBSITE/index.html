@@ -43,6 +43,14 @@
   line-height: 1.6;
 }
 .robot-dos .dos-prompt { flex: none; }
+
+/* HOME hero: two image layers and independent future text layer. */
+.home-hero { position:relative; width:100%; overflow:hidden; background:#080808; isolation:isolate; }
+.home-hero-size { display:block; width:100%; height:auto; visibility:hidden; }
+.home-hero-layer { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; }
+.home-hero-layer.is-visible { opacity:1; }
+.home-hero-text { position:absolute; inset:0; z-index:3; pointer-events:none; }
+@media(prefers-reduced-motion:reduce) { .home-hero-layer { transition:none !important; } }
 </style>
 </head>
 <body>
@@ -63,9 +71,15 @@
 </div>
 </nav>
 </header>
+<div class="home-hero" id="home-hero">
+  <img class="home-hero-size" src="IMAGE_HOME_TOP/main_01.png" alt="" aria-hidden="true">
+  <img class="home-hero-layer is-visible" src="IMAGE_HOME_TOP/main_01.png" alt="KLANG">
+  <img class="home-hero-layer" alt="" aria-hidden="true">
+  <div class="home-hero-text" id="home-hero-text"></div>
+</div>
 <main>
 <section class="page" id="home" aria-label="Home">
-<img class="hero" src="IMAGES/collage-a3c1fb6.png" alt="KLANG collage">
+
 <div class="actions">
 <a href="https://apps.apple.com/app/id6814828173">DOWNLOAD KLANG</a>
 <a href="https://klang.readme.io/docs/getting-started">LEARN MORE</a>
@@ -96,5 +110,41 @@
 </section>
 </main>
 <footer>robot software. / KLANG</footer>
+<script>
+(function(){
+  const images=["IMAGE_HOME_TOP/main_01.png","IMAGE_HOME_TOP/main_02.png","IMAGE_HOME_TOP/main_03.png"];
+  const HOLD_MS=5000, FADE_MS=2000;
+  const layers=document.querySelectorAll("#home-hero .home-hero-layer");
+  const reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
+  let active=0,index=0;
+  const loaded=images.map(src=>{const img=new Image();img.src=src;return img;});
+  function next(){
+    if(reduced.matches || document.hidden){setTimeout(next,HOLD_MS);return;}
+    const target=(index+1)%images.length;
+    if(!loaded[target].complete || !loaded[target].naturalWidth){setTimeout(next,HOLD_MS);return;}
+    const outgoing=layers[active], incoming=layers[1-active];
+    incoming.style.transition="none";
+    incoming.style.zIndex="2";
+    outgoing.style.zIndex="1";
+    incoming.classList.remove("is-visible");
+    incoming.src=images[target];
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{
+      incoming.style.transition="opacity "+FADE_MS+"ms linear";
+      incoming.classList.add("is-visible");
+      setTimeout(()=>{
+        outgoing.style.transition="none";
+        outgoing.classList.remove("is-visible");
+        outgoing.setAttribute("aria-hidden","true");
+        outgoing.alt="";
+        incoming.removeAttribute("aria-hidden");
+        incoming.alt="KLANG";
+        active=1-active;index=target;
+        setTimeout(next,HOLD_MS);
+      },FADE_MS);
+    }));
+  }
+  setTimeout(next,HOLD_MS);
+})();
+</script>
 </body>
 </html>
