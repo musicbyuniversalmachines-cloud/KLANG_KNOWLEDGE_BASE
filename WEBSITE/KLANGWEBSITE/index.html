@@ -143,7 +143,7 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 </div>
 <script>
 (function(){
-  const images=["IMAGE_HOME_TOP/main_01.png","IMAGE_HOME_TOP/main_02.png","IMAGE_HOME_TOP/main_03.png"];
+  const images=["IMAGE_HOME_TOP/main_01.png","IMAGE_HOME_TOP/main_02.png","IMAGE_HOME_TOP/main_06.png"];
   const HOLD_MS=5000, FADE_MS=2000;
   const layers=document.querySelectorAll("#home-hero .home-hero-layer");
   const reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -183,10 +183,17 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
     videoActive=true;
     showCaption(-1);
     try{
-      player.mute();
+      player.unMute();
+      player.setVolume(100);
       player.seekTo(0,true);
       player.playVideo();
-      startupTimer=setTimeout(finishVideo,8000);
+      startupTimer=setTimeout(()=>{
+        if(!videoActive)return;
+        // Audible autoplay may be blocked; try muted playback rather than skip.
+        player.mute();
+        player.playVideo();
+        startupTimer=setTimeout(finishVideo,8000);
+      },4000);
       return true;
     }catch(e){finishVideo();return true;}
   }
@@ -195,7 +202,7 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
       videoId:"HhPWqDumHpM",
       playerVars:{autoplay:0,controls:1,playsinline:1,rel:0,origin:location.origin},
       events:{
-        onReady:function(e){playerReady=true;e.target.mute();},
+        onReady:function(e){playerReady=true;},
         onStateChange:function(e){
           if(!videoActive)return;
           if(e.data===YT.PlayerState.PLAYING&&!videoLayer.classList.contains("is-visible")){
