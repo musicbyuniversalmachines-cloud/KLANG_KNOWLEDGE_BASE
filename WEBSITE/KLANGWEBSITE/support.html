@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SUPPORT — Robot Software / KLANG</title>
 <link rel="stylesheet" href="CSS/website.css">
+<style>
+.support-divider { border:0; border-top:1px solid var(--line,#333); margin:0; }
+.support-contact { padding:clamp(80px,11vw,160px) 0 clamp(72px,10vw,144px); }
+.support-intro { font-size:clamp(18px,2.6vw,32px); font-weight:400; color:#ddd; margin:0 0 clamp(24px,4vw,56px); }
+.support-title { color:#777; font-size:clamp(52px,15vw,210px); font-weight:700; line-height:.92; letter-spacing:-.055em; margin:0 0 clamp(20px,3vw,38px); }
+.support-email { display:inline-block; max-width:100%; color:#fff; font-size:clamp(16px,3.25vw,40px); font-weight:400; line-height:1.35; text-decoration:underline; text-decoration-color:#777; text-underline-offset:.3em; overflow-wrap:anywhere; }
+.support-email:hover,.support-email:focus-visible { text-decoration-color:#fff; }
+</style>
 </head>
 <body>
 <header>
@@ -25,7 +33,12 @@
 </nav>
 </header>
 <main>
-<section class="page" id="support"><h1 class="page-heading">SUPPORT</h1><div class="placeholder">PAGE TEMPLATE / SUPPORT</div></section>
+<section class="page" id="support"><h1 class="page-heading">SUPPORT</h1><hr class="support-divider">
+  <div class="support-contact">
+    <p class="support-intro">For help and support.</p>
+    <h2 class="support-title">CONTACT</h2>
+    <a class="support-email" href="mailto:musicbyuniversalmachines@gmail.com">musicbyuniversalmachines@gmail.com</a>
+  </div></section>
 </main>
 <footer>robot software. / KLANG</footer>
 </body>
