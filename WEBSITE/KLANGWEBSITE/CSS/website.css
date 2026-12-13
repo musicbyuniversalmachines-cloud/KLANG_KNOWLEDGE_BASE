@@ -18,3 +18,14 @@ main { max-width:1440px; margin:auto; padding:36px; min-height:75vh; }
 footer { border-top:1px solid var(--line); padding:24px 36px; color:var(--muted); font-size:12px; }
 @media(max-width:1100px) { nav { gap:16px; padding:20px; } .menu { gap:12px; } }
 @media(max-width:800px) { nav { grid-template-columns:1fr; text-align:center; } nav .brand { grid-row:1; } .menu,.menu.right { justify-content:center; } main { padding:20px; } }
+
+/* Page introduction: heading left, cropped artwork right. */
+.page-intro { display:grid; grid-template-columns:minmax(0,42%) minmax(0,58%); align-items:start; }
+.page-intro-copy { min-width:0; }
+.page-intro .page-heading { font-size:clamp(36px, min(7vw, 8.5cqw), 100px); }
+.page-intro-copy { container-type:inline-size; }
+.page-intro-banner { display:block; width:100%; height:auto; margin-top:clamp(24px,4vw,64px); }
+@media(max-width:800px) {
+  .page-intro { grid-template-columns:1fr; }
+  .page-intro-banner { margin-top:12px; }
+}
