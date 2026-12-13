@@ -56,6 +56,14 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 .home-hero-layer.is-visible { opacity:1; }
 .home-hero-text { position:absolute; inset:0; z-index:3; pointer-events:none; }
 @media(prefers-reduced-motion:reduce) { .home-hero-layer { transition:none !important; } }
+
+/* Independent hero typography, anchored to the lower left. */
+.home-hero-text { color:#fff; font-family:Arial,Helvetica,sans-serif; }
+.home-hero-caption { position:absolute; left:4vw; right:4vw; bottom:7%; margin:0; opacity:0; transition:opacity 800ms ease; font-weight:700; letter-spacing:-.05em; line-height:.96; }
+.home-hero-caption.is-visible { opacity:1; }
+.home-hero-caption.identity { font-size:min(23vw,39svh); white-space:nowrap; }
+.home-hero-caption.purpose { font-size:min(9.5vw,18svh); font-weight:600; line-height:1.02; letter-spacing:-.045em; }
+@media(prefers-reduced-motion:reduce) { .home-hero-caption { transition:none; } }
 </style>
 </head>
 <body>
@@ -80,7 +88,10 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
   <img class="home-hero-size" src="IMAGE_HOME_TOP/main_01.png" alt="" aria-hidden="true">
   <img class="home-hero-layer is-visible" src="IMAGE_HOME_TOP/main_01.png" alt="KLANG">
   <img class="home-hero-layer" alt="" aria-hidden="true">
-  <div class="home-hero-text" id="home-hero-text"></div>
+  <div class="home-hero-text" id="home-hero-text">
+    <div class="home-hero-caption identity is-visible" data-slide="0">KLANG</div>
+    <div class="home-hero-caption purpose" data-slide="1" aria-hidden="true">Analogue and<br>Retro Synth<br>Augmentation</div>
+  </div>
 </div>
 <main>
 <section class="page" id="home" aria-label="Home">
@@ -122,11 +133,21 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
   const layers=document.querySelectorAll("#home-hero .home-hero-layer");
   const reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
   let active=0,index=0;
+  const captions=document.querySelectorAll("#home-hero-text .home-hero-caption");
+  function showCaption(slide){
+    captions.forEach(caption=>{
+      const visible=Number(caption.dataset.slide)===slide;
+      caption.classList.toggle("is-visible",visible);
+      if(visible)caption.removeAttribute("aria-hidden");
+      else caption.setAttribute("aria-hidden","true");
+    });
+  }
   const loaded=images.map(src=>{const img=new Image();img.src=src;return img;});
   function next(){
     if(reduced.matches || document.hidden){setTimeout(next,HOLD_MS);return;}
     const target=(index+1)%images.length;
     if(!loaded[target].complete || !loaded[target].naturalWidth){setTimeout(next,HOLD_MS);return;}
+    showCaption(-1);
     const outgoing=layers[active], incoming=layers[1-active];
     incoming.style.transition="none";
     incoming.style.zIndex="2";
@@ -144,6 +165,7 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
         incoming.removeAttribute("aria-hidden");
         incoming.alt="KLANG";
         active=1-active;index=target;
+        showCaption(index);
         setTimeout(next,HOLD_MS);
       },FADE_MS);
     }));
