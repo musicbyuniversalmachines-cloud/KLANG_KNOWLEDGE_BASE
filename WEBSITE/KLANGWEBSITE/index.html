@@ -332,6 +332,28 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 .home-editorial .editorial-actions a:hover,.home-editorial .editorial-actions a:focus-visible { background:#f1eee3; color:#000; }
 .home-foreground > main { padding-top:0; }
 #home { padding-top:0; margin-top:0; }
+/* DEVELOPMENT NEWS 003 — experimental arts journal. */
+#home > .news-journal { box-sizing:border-box; width:calc(100% + var(--home-gutter) + var(--home-gutter)); max-width:none; margin:0 calc(-1 * var(--home-gutter)); padding:clamp(24px,4vw,72px) clamp(20px,4vw,80px); background:#f1eee3; color:#111; text-align:left; line-height:1.45; }
+#home .news-journal * { box-sizing:border-box; color:inherit; }
+.news-journal #SECTION_DEVELOPMENT_NEWS { width:100%; margin:0; padding:0; }
+.news-journal .journal-masthead { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; border-bottom:1px solid #111; padding-bottom:16px; font-size:clamp(11px,1.05vw,17px); font-weight:700; }
+.news-journal .journal-lead { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:4%; align-items:center; padding:clamp(20px,3vw,56px) 0; }
+.news-journal .journal-lead h2 { font-size:clamp(64px,17vw,320px); font-weight:800; letter-spacing:-.075em; line-height:.87; margin:0; }
+.home-foreground .news-journal .journal-serif { font-family:Georgia,'Times New Roman',serif !important; font-style:italic; font-weight:400; font-size:clamp(28px,4.5vw,82px); line-height:1.05; letter-spacing:-.04em; margin:0 0 18px; }
+.news-journal .journal-label { font-size:clamp(11px,1vw,17px); font-weight:500; letter-spacing:.04em; margin:0 0 16px; }
+.news-journal .journal-intro { font-size:clamp(16px,1.6vw,28px); max-width:78ch; margin:0 0 clamp(24px,3vw,56px); }
+.news-journal .journal-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid #111; border-bottom:1px solid #111; padding:clamp(24px,3vw,48px) 0; }
+.news-journal .journal-grid > div { padding:0 clamp(16px,2vw,40px); border-left:1px solid #111; min-width:0; }
+.news-journal .journal-grid > div:first-child { padding-left:0; border-left:0; }
+.news-journal .journal-grid > div:last-child { padding-right:0; }
+.news-journal .journal-grid h3 { font-size:clamp(23px,3vw,52px); font-weight:700; line-height:1.06; letter-spacing:-.045em; margin:0 0 18px; overflow-wrap:anywhere; }
+.news-journal .journal-grid p:not(.journal-label) { font-size:clamp(15px,1.25vw,22px); margin:0 0 16px; }
+.news-journal .journal-secondary { margin-top:28px; }
+.news-journal .journal-end { padding:clamp(20px,3vw,48px) 0; }
+.news-journal .journal-end h3 { font-size:clamp(30px,8.4vw,155px); font-weight:800; line-height:.98; letter-spacing:-.055em; margin:0; overflow-wrap:anywhere; }
+.home-foreground .news-journal .journal-end .journal-serif { text-align:right; font-size:clamp(24px,3.6vw,64px); margin:12px 0 0; }
+.news-journal .journal-bottom { border-top:1px solid #111; border-bottom:0; padding:16px 0 0; font-weight:400; }
+@media(max-width:680px) { .news-journal .journal-lead,.news-journal .journal-grid { grid-template-columns:1fr; gap:24px; } .news-journal .journal-lead h2 { font-size:clamp(86px,25vw,170px); } .news-journal .journal-grid > div { border-left:0; border-top:1px solid #111; padding:20px 0 0; } .news-journal .journal-grid > div:first-child { border-top:0; padding-top:0; } }
 </style>
 </head>
 <body>
@@ -377,16 +399,21 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 
 
 <img class="home-news-image" src="IMAGES_NEWS/KLANG_NEWS_03.png" alt="KLANG 0.9.5 metalised — released" decoding="async">
-<section aria-label="Development news" style="background:#000;color:#f1eee3;line-height:1.6;">
-<article id="SECTION_DEVELOPMENT_NEWS" data-subsection="SUB2" style="border-top:1px solid #77756d;padding:40px 0 48px;">
-<p style="margin:0 0 12px;font-size:clamp(16px,1.8vw,23px);">&gt; DEVELOPMENT NEWS #3</p><h3 style="margin:0 0 26px;font-family:inherit;font-size:clamp(24px,3vw,38px);line-height:1.4;">0.9.5 Released</h3>
-<p>Released on the Mac App Store · 12 December 2026</p><p>KLANG 0.9.5 introduces a new Metal-powered graphical architecture, laying the foundations for more sophisticated musical and visual machines.</p>
-<h4 style="font-size:clamp(18px,2vw,24px);margin:32px 0 20px;">WHAT'S NEW IN 0.9.5</h4>
-<p style="margin:0 0 20px;"><strong>Metal rendering engine</strong><br>A unified GPU-powered canvas for KLANG's musical components and graphical interfaces.</p>
-<p style="margin:0 0 20px;"><strong>Visualisers and image processing</strong><br>Updated visualisation infrastructure and image processing, providing a foundation for further computational graphics experiments.</p>
-<p style="margin:0 0 20px;"><strong>Canvas and interaction</strong><br>Improvements to navigation, component interaction, wiring and visual consistency.</p>
-<p style="margin:0 0 20px;"><strong>Rendering optimisation</strong><br>Geometry caching and rendering improvements underpin the new graphical architecture.</p>
-<p>KLANG 0.9.5 is now available on the Mac App Store.</p>
+<section class="news-journal" aria-label="Development news">
+<article id="SECTION_DEVELOPMENT_NEWS" data-subsection="SUB2">
+<div class="journal-masthead"><span>ROBOT SOFTWARE.</span><span>12.12.2026 / DEVELOPMENT NEWS 003</span></div>
+<div class="journal-lead">
+<h2>0.9.5</h2>
+<div><p class="journal-serif">A new graphical architecture.</p><p class="journal-label">RELEASED ON THE MAC APP STORE</p></div>
+</div>
+<p class="journal-intro">KLANG 0.9.5 introduces a new Metal-powered graphical architecture, laying the foundations for more sophisticated musical and visual machines.</p>
+<div class="journal-grid">
+<div><p class="journal-label">01 / RENDERING</p><h3>Metal engine.</h3><p>A unified GPU-powered canvas for KLANG's musical components and graphical interfaces.</p></div>
+<div><p class="journal-label">02 / VISUAL SYSTEMS</p><h3>Visualisers<br>&amp; images.</h3><p>Updated visualisation infrastructure and image processing, providing a foundation for further computational graphics experiments.</p></div>
+<div><p class="journal-label">03 / INTERACTION</p><h3>Canvas.</h3><p>Improvements to navigation, component interaction, wiring and visual consistency.</p><p class="journal-label journal-secondary">04 / OPTIMISATION</p><h3>Geometry caching.</h3><p>Geometry caching and rendering improvements underpin the new graphical architecture.</p></div>
+</div>
+<div class="journal-end"><h3>MUSICAL MACHINES</h3><p class="journal-serif">and visual machines.</p></div>
+<div class="journal-masthead journal-bottom"><span>KLANG 0.9.5 IS NOW AVAILABLE ON THE MAC APP STORE.</span><span>ROBOT SOFTWARE / R&amp;D</span></div>
 </article>
 </section>
 
