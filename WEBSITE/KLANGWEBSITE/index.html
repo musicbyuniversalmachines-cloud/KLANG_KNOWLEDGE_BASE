@@ -78,6 +78,210 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 .home-hero-caption.slogan { top:50%; bottom:auto; left:4vw; right:4vw; transform:translateY(-50%); text-align:center; }
 .slogan-kicker { font-size:clamp(14px,1.3vw,22px); font-weight:500; letter-spacing:.08em; margin-bottom:1.2rem; }
 .slogan-main { font-size:min(7.2vw,12svh); font-weight:700; line-height:.96; letter-spacing:-.05em; text-wrap:balance; }
+
+/* Restored HOME section styles */
+/* Reusable industrial editorial style: scoped to selected compositions. */
+.robot-industrial {
+  --industrial-paper: #E6E3DB;
+  --industrial-ink: #222;
+  --industrial-accent: #bd4119;
+  --industrial-rule: #777;
+  box-sizing: border-box;
+  background: var(--industrial-paper);
+  color: var(--industrial-ink);
+  font-family: Arial, Helvetica, sans-serif;
+  padding: clamp(28px,4vw,56px) clamp(18px,5vw,76px);
+  text-shadow: none;
+  line-height: 1.6;
+}
+.robot-industrial * { box-sizing:border-box; }
+.robot-industrial .industrial-inner { max-width:1100px; margin:0 auto; }
+.robot-industrial .industrial-heading {
+  color:inherit; font-family:inherit; font-size:clamp(26px,3.4vw,44px);
+  line-height:1.2; font-weight:700; margin:0;
+  padding-bottom:24px; border-bottom:1px solid var(--industrial-rule);
+}
+.robot-industrial .industrial-prompt { color:var(--industrial-accent); margin-right:.4em; }
+.robot-industrial .industrial-release { text-align:center; padding:clamp(28px,4vw,56px) 0; border-bottom:1px solid var(--industrial-rule); }
+.robot-industrial .industrial-label {
+  color:inherit; font-size:clamp(12px,1.3vw,17px); letter-spacing:.23em;
+  font-weight:400; margin:0 0 18px;
+}
+.robot-industrial .industrial-label::after {
+  content:""; display:block; width:52px; height:2px;
+  margin:18px auto 0; background:var(--industrial-accent);
+}
+.robot-industrial .industrial-version {
+  color:inherit; font-family:inherit; font-weight:700; font-size:clamp(38px,6vw,72px);
+  line-height:1.1; letter-spacing:.015em; margin:0 0 36px;
+}
+.robot-industrial .industrial-action {
+  display:flex; align-items:center; justify-content:center; gap:20px;
+  max-width:900px; margin:24px auto; padding:19px 22px;
+  border:1px solid var(--industrial-ink); border-radius:0;
+  background:transparent; color:var(--industrial-ink); text-decoration:none;
+  font-family:inherit; font-weight:700; font-size:clamp(12px,1.3vw,17px);
+  letter-spacing:.12em; line-height:1.6;
+}
+.robot-industrial .industrial-action span:first-child { flex:1; }
+.robot-industrial .industrial-action .industrial-arrow { flex:none; font-size:28px; line-height:1; letter-spacing:0; font-weight:400; }
+.robot-industrial .industrial-action-primary { background:var(--industrial-accent); border-color:var(--industrial-accent); color:#fff; }
+.robot-industrial .industrial-action:hover { filter:brightness(.92); }
+.robot-industrial .industrial-action:focus-visible { outline:2px solid var(--industrial-ink); outline-offset:4px; }
+.robot-industrial .industrial-description { color:inherit; font-size:clamp(16px,1.8vw,23px); margin:30px auto; max-width:1000px; }
+@media(max-width:480px) { .robot-industrial .industrial-action { padding:15px 12px; letter-spacing:.06em; gap:10px; } }
+
+/* Industrial dark style, scoped to explicitly selected compositions. */
+.robot-industrial.robot-industrial-dark {
+  --industrial-paper:#080808;
+  --industrial-ink:#EEECE7;
+  --industrial-accent:#D34A35;
+  --industrial-rule:#444;
+  --industrial-copy:#aaa;
+  --industrial-muted:#888;
+  --industrial-image-background:#151515;
+}
+.robot-industrial.robot-industrial-dark.headline-monumental {
+  --headline-size:clamp(40px,8.5vw,110px);
+  --headline-weight:800;
+  --headline-leading:.98;
+  --headline-tracking:-.055em;
+}
+.robot-industrial.robot-industrial-dark .feature-kicker {letter-spacing:1.5px;}
+
+.robot-industrial.robot-feature-double .feature-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
+.robot-industrial.robot-feature-double .feature-intro {margin-bottom:30px;align-items:start;}
+.robot-industrial.robot-feature-double .feature-kicker {color:var(--industrial-accent,#bd4119);font-size:13px;letter-spacing:.045em;margin:0 0 14px;}
+.robot-industrial.robot-feature-double .feature-title {font:var(--headline-weight,400) var(--headline-size,clamp(28px,3.4vw,46px))/var(--headline-leading,1.12) Arial,Helvetica,sans-serif;letter-spacing:var(--headline-tracking,normal);color:inherit;margin:0;}
+.robot-industrial.robot-feature-double .feature-copy {font-size:clamp(16px,1.6vw,20px);line-height:1.55;color:var(--industrial-copy,#444);margin:0;}
+.robot-industrial.robot-feature-double figure {margin:0;min-width:0;}
+.robot-industrial.robot-feature-double img {display:block;width:100%;aspect-ratio:16/10;object-fit:contain;background:var(--industrial-image-background,#080808);border-radius:14px;}
+.robot-industrial.robot-feature-double figcaption {padding-top:12px;}
+.robot-industrial.robot-feature-double h3 {font:700 clamp(19px,2vw,25px)/1.25 Arial,Helvetica,sans-serif;color:inherit;margin:0 0 12px;}
+.robot-industrial.robot-feature-double .feature-footer {border-top:1px solid var(--industrial-rule,#777);margin-top:28px;padding-top:14px;display:flex;justify-content:space-between;gap:12px;font-size:12px;color:var(--industrial-muted,#555);}
+@media(max-width:680px){.robot-industrial.robot-feature-double .feature-grid{grid-template-columns:1fr;gap:24px;}}
+.robot-industrial.robot-feature-double .feature-intro.feature-intro-full {display:block;}
+.robot-industrial.robot-feature-double .feature-intro-full .feature-kicker {margin-bottom:24px;}
+.robot-industrial.robot-feature-double .feature-intro-full .feature-copy {max-width:650px;margin:24px 0 0;}
+.robot-industrial.robot-video-single .feature-kicker {color:var(--industrial-accent,#D34A35);font-size:13px;letter-spacing:1.5px;margin:0 0 24px;}
+.robot-industrial.robot-video-single .feature-title {font:var(--headline-weight,800) var(--headline-size,clamp(40px,8.5vw,110px))/var(--headline-leading,.98) Arial,Helvetica,sans-serif;letter-spacing:var(--headline-tracking,-.055em);color:inherit;margin:0;overflow-wrap:anywhere;}
+.robot-industrial.robot-video-single .feature-copy {color:var(--industrial-copy,#aaa);font-size:clamp(16px,3vw,25px);line-height:1.55;margin:24px 0 32px;}
+.robot-industrial.robot-video-single .feature-video {width:100%;max-width:900px;margin:0;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:var(--industrial-image-background,#151515);}
+.robot-industrial.robot-video-single .feature-footer {border-top:1px solid var(--industrial-rule,#444);margin-top:30px;padding-top:14px;display:flex;justify-content:space-between;gap:12px;font-size:12px;color:var(--industrial-muted,#888);}
+.rs-machines{background:#000;color:#49ed63;font:16px/1.6 "Courier New",Courier,monospace;padding:28px clamp(12px,4vw,52px);box-sizing:border-box;overflow-wrap:anywhere;text-align:left}
+.rs-machines *{box-sizing:border-box}.rs-machines .inner{max-width:1100px;margin:auto;border:1px solid #247b36;padding:clamp(14px,3vw,30px)}
+.rs-machines h2{font: bold clamp(22px,3vw,32px)/1.3 "Courier New",monospace;margin:12px 0;text-transform:uppercase;color:inherit}
+.rs-machines p{margin:12px 0;color:inherit}.rs-machines .meta{font-size:13px;color:#49ed63}.rs-machines .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}
+.rs-machines article{border:1px solid #247b36;padding:14px;min-width:0}.rs-machines h3{font-size:17px;text-transform:uppercase;margin:8px 0;color:inherit}.rs-machines a{color:inherit;text-decoration:underline;text-underline-offset:3px}.rs-machines a:hover,.rs-machines a:focus-visible{background:#49ed63;color:#000}.rs-machines figure{margin:24px 0}.rs-machines img{display:block;width:100%;height:auto;border:1px solid #247b36}.rs-machines figcaption{font-size:13px;margin-top:8px}.rs-machines .rule{border-top:3px double #247b36;margin:18px 0}.rs-machines .cursor{display:inline-block;width:.65em;height:1em;background:#49ed63;vertical-align:-.12em}@media(max-width:760px){.rs-machines .grid{grid-template-columns:1fr}}
+.robot-news-collage{background:#000;color:#eee;padding:0 0 32px;text-shadow:none}
+.robot-news-collage .robot-news-actions{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:18px 4.5% 0}
+.robot-news-collage .robot-news-actions a{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid #d8d2c6;color:#eee;background:#080808;padding:18px 22px;font:400 clamp(13px,1.6vw,20px)/1.4 "Courier New",monospace;letter-spacing:.12em;text-decoration:none;box-sizing:border-box}
+.robot-news-collage .robot-news-actions a:hover{background:#eee;color:#080808}
+.robot-news-collage .robot-news-actions a:focus-visible{outline:2px solid #eee;outline-offset:4px}
+@media(max-width:600px){.robot-news-collage .robot-news-actions{grid-template-columns:1fr;gap:10px;padding:12px 0 0}}
+/* STYLE_TECHNICAL_REFERENCE — restrained, reusable technical information styling */
+.robot-technical {
+  --technical-paper:#151515;
+  --technical-ink:#eee;
+  --technical-copy:#ccc;
+  --technical-accent:#D34A35;
+  --technical-rule:#444;
+  --technical-panel:#202020;
+  box-sizing:border-box;width:100%;padding:clamp(28px,4vw,56px) clamp(18px,5vw,76px);
+  background:var(--technical-paper);color:var(--technical-ink);
+  font-family:Arial,Helvetica,sans-serif;line-height:1.55;overflow-wrap:anywhere;
+}
+.robot-technical *, .robot-technical *::before, .robot-technical *::after{box-sizing:border-box}
+.robot-technical .technical-kicker{color:var(--technical-accent);font-size:13px;letter-spacing:.09em;margin:0 0 12px}
+.robot-technical .technical-title{font:700 clamp(26px,3.4vw,44px)/1.2 Arial,Helvetica,sans-serif;color:inherit;margin:0 0 28px;padding-bottom:20px;border-bottom:1px solid var(--technical-rule)}
+.robot-technical .technical-subtitle{font:700 clamp(18px,2vw,24px)/1.3 Arial,Helvetica,sans-serif;color:inherit;margin:0 0 18px}
+.robot-technical .technical-footer{border-top:1px solid var(--technical-rule);margin-top:28px;padding-top:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:11px;color:#999;letter-spacing:.04em}
+.robot-technical a{color:inherit;text-decoration:none}
+.robot-technical a:hover{text-decoration:underline}
+.robot-technical a:focus-visible{outline:2px solid var(--technical-accent);outline-offset:3px}
+
+.robot-technical.klang-requirements .klang-requirements__inner{max-width:1100px;margin:0 auto}
+.robot-technical.klang-requirements .klang-requirements__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 36px}
+.robot-technical.klang-requirements .klang-requirements__section{min-width:0}
+.robot-technical.klang-requirements .klang-requirements__divider{display:none}
+.robot-technical.klang-requirements .klang-requirements__grid>.klang-requirements__section:last-child{grid-column:1/-1;border-top:1px solid var(--technical-rule);padding-top:28px}
+.robot-technical.klang-requirements .klang-requirements__section p:not(.technical-kicker),.robot-technical.klang-requirements li{font-size:clamp(14px,1.6vw,17px);color:var(--technical-copy)}
+.robot-technical.klang-requirements .klang-requirements__section p:not(.technical-kicker){margin:0 0 18px}
+.robot-technical.klang-requirements ul{list-style:none;margin:0;padding:0}
+.robot-technical.klang-requirements li{position:relative;padding-left:1.6em;margin:0 0 12px}
+.robot-technical.klang-requirements li::before{content:"✓";position:absolute;left:0;color:#999}
+.robot-technical.klang-requirements .klang-requirements__modules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.robot-technical.klang-requirements .klang-requirements__modules li{padding:0;margin:0;background:var(--technical-panel);border-radius:4px}
+.robot-technical.klang-requirements .klang-requirements__modules li::before{content:none}
+.robot-technical.klang-requirements .klang-requirements__modules a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;height:100%}
+.robot-technical.klang-requirements .klang-requirements__modules a::after{content:"↗";color:#999;flex:none}
+@media(max-width:680px){.robot-technical.klang-requirements .klang-requirements__grid,.robot-technical.klang-requirements .klang-requirements__modules{grid-template-columns:1fr}.robot-technical.klang-requirements .klang-requirements__grid>.klang-requirements__section:last-child{grid-column:auto}}
+/* STYLE_LIVE_FEED_FRAME — framed social content, independent of feed provider. */
+.robot-live-feed {
+  --feed-background:#080808;
+  --feed-foreground:#f2f0eb;
+  --feed-muted:#bdbdbd;
+  --feed-accent:#D34A35;
+  --feed-rule:#666;
+  box-sizing:border-box;width:100%;padding:28px clamp(12px,4vw,52px);
+  background:#000;color:var(--feed-foreground);font-family:Arial,Helvetica,sans-serif;line-height:1.5;
+}
+.robot-live-feed *, .robot-live-feed *::before,.robot-live-feed *::after {box-sizing:border-box}
+.robot-live-feed .live-feed-inner {max-width:1100px;margin:0 auto;border:2px dashed #bcbcbc;border-radius:18px;padding:clamp(18px,3vw,34px);background:var(--feed-background)}
+.robot-live-feed .live-feed-kicker {font-size:13px;letter-spacing:.12em;margin:0 0 15px;color:var(--feed-foreground)}
+.robot-live-feed .live-feed-heading {display:flex;align-items:center;justify-content:space-between;gap:20px}
+.robot-live-feed .live-feed-title {font:800 clamp(30px,5.5vw,72px)/1.03 Arial,Helvetica,sans-serif;letter-spacing:-.04em;color:var(--feed-foreground);margin:0;overflow-wrap:anywhere}
+.robot-live-feed .live-feed-icon {width:clamp(32px,5vw,58px);height:auto;flex:none;color:inherit}
+.robot-live-feed .live-feed-action {display:inline-block;color:var(--feed-accent);font:800 clamp(20px,3.5vw,38px)/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.02em;text-decoration:underline;text-underline-offset:.16em;margin:14px 0 18px}
+.robot-live-feed .live-feed-action:hover,.robot-live-feed .live-feed-action:focus-visible {color:#fff}
+.robot-live-feed a:focus-visible {outline:2px solid currentColor;outline-offset:4px}
+.robot-live-feed .live-feed-intro {font-size:clamp(16px,1.8vw,21px);color:var(--feed-foreground);margin:0 0 20px}
+.robot-live-feed .live-feed-content {border-top:1px solid var(--feed-rule);padding-top:22px;min-width:0}
+.robot-live-feed .live-feed-footer {border-top:1px solid var(--feed-rule);margin-top:24px;padding-top:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--feed-muted);font-size:12px;letter-spacing:.08em}
+@media(max-width:680px){.robot-live-feed .live-feed-inner{border-radius:12px;padding:16px}.robot-live-feed .live-feed-heading{gap:10px}}
+
+.robot-live-feed .klang-juicer {width:100%;min-width:0;overflow:hidden;background:transparent;color:var(--feed-foreground);color-scheme:dark}
+.robot-live-feed .klang-juicer-glitch {width:100%;}
+/* Juicer content, where rendered in the host DOM rather than an isolated iframe. */
+.robot-live-feed .klang-juicer :is(.juicer-feed,.j-message,.j-message p,.j-poster,.j-poster a,.j-date,.j-text,.j-meta,.j-meta a,.j-poster h3) {color:var(--feed-foreground)!important}
+.robot-live-feed .klang-juicer :is(.j-message,.j-poster,.j-meta) {background:transparent!important}
+.robot-live-feed .klang-juicer :is(.j-message,.j-message p) {font-family:Arial,Helvetica,sans-serif}
+.robot-live-feed .klang-juicer .j-message a {color:var(--feed-foreground)!important;text-decoration:underline}
+.robot-live-feed .klang-juicer .j-poster .j-date {color:var(--feed-muted)!important}
+#klang-experiment-pulse {
+    box-sizing:border-box;
+    width:100%;
+    min-height:clamp(220px,38vw,340px);
+    padding:28px 12px;
+    background:#000;
+    color:#49ed63;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    font-family:"Courier New",Courier,monospace;
+    overflow:hidden;
+}
+#klang-experiment-pulse .pulse-words {
+    width:100%;
+    font-size:clamp(25px,6.5vw,76px);
+    font-weight:bold;
+    line-height:1.05;
+    overflow-wrap:normal;
+    opacity:1;
+}
+#klang-experiment-pulse .pulse-line {display:block;}
+#klang-experiment-pulse .pulse-words.pulsing {
+    animation:klang-experiment-beat .5s step-end infinite;
+}
+@keyframes klang-experiment-beat {
+    0% {opacity:1;}
+    50% {opacity:0;}
+    100% {opacity:1;}
+}
+@media(prefers-reduced-motion:reduce) {
+    #klang-experiment-pulse .pulse-words.pulsing {animation:none;}
+}
 </style>
 </head>
 <body>
@@ -141,6 +345,230 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
     <p class="dos-body"><span aria-hidden="true" class="dos-prompt">&gt;</span><span>KLANG extends the idea of extended MIDI techniques into retro synthesis and behavioural software systems, using obsolete and conventional MIDI synthesizers to generate experimental sounds and interactions far beyond their original design.</span></p>
   </div>
 </section>
+<!-- RESTORED SECTION_03 -->
+<section aria-label="ANALOGUE MODULAR AND RETRO SYNTH AUGMENTATION" class="robot-dos" style="--dos-foreground:#ed4949;--dos-glow:rgba(237,73,73,0.22);">
+  <div class="dos-copy" style="width:100%;">
+    <h2 class="dos-heading"><span aria-hidden="true" class="dos-prompt">&gt;</span><span>ANALOGUE MODULAR AND RETRO SYNTH AUGMENTATION</span></h2>
+    <p class="dos-body"><span aria-hidden="true" class="dos-prompt">&gt;</span><span>That means KLANG doesn't replace your modular system — it works with it. Processes can generate and transform control signals for your CV, while your modular system remains open to patching and hands-on control.</span></p>
+    <p class="dos-body" style="margin:16px 0 0;"><span aria-hidden="true" class="dos-prompt">&gt;</span><span>KLANG also includes custom components designed specifically for working with modular systems, solving some of the practical problems that arise when bringing software and CV together.</span></p>
+    <p class="dos-body" style="margin:16px 0 0;"><span aria-hidden="true" class="dos-prompt">&gt;</span><span>The result is a hybrid system: software processes working alongside the modules, controls and patches you already use.</span></p>
+  </div>
+</section>
+
+<!-- RESTORED SECTION_04 -->
+<!-- SECTION_04 | LAYOUT_FEATURE_SHOWCASE_DOUBLE | STYLE_INDUSTRIAL_DARK | HEADLINE_SCALE_MONUMENTAL -->
+
+
+
+<section aria-label="OBSOLETE MACHINES" class="robot-industrial robot-feature-double robot-industrial-dark headline-monumental">
+  <div class="industrial-inner">
+    <header class="feature-grid feature-intro feature-intro-full">
+      <div><p class="feature-kicker">KLANG / EXPERIMENTAL SYSTEMS</p><h2 class="feature-title">OBSOLETE<br>MACHINES.</h2></div>
+      <p class="feature-copy">What happens when a musical instrument is removed from its original context? Familiar machines become raw materials for unfamiliar systems. Yesterday's technology, tomorrow's peculiar music.</p>
+    </header>
+    <div class="feature-grid">
+      <figure><img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/WEBSITE/IMAGES/SCREEN_02.png" alt="KLANG wavetable editing interface"><figcaption><p class="feature-kicker">01 / MATERIALS IN MOTION</p><h3>Numbers become behaviours.</h3><p class="feature-copy">An arrangement of values becomes a musical material. Stretch it, interrupt it, deform it and send it somewhere unexpected.</p></figcaption></figure>
+      <figure><img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/WEBSITE/IMAGES/Screen_01.png" alt="KLANG extended MIDI system"><figcaption><p class="feature-kicker">02 / REPURPOSING TECHNOLOGY</p><h3>The machine is not finished.</h3><p class="feature-copy">Connect old instruments to new computational processes. Discover behaviours that their original designers never anticipated.</p></figcaption></figure>
+    </div>
+    <footer class="feature-footer"><span>ROBOT SOFTWARE / KLANG</span><span>01 — 02</span></footer>
+  </div>
+</section>
+
+<!-- RESTORED SECTION_05 -->
+<!-- SECTION_05 | LAYOUT_COPY_YOUTUBE_SINGLE | STYLE_INDUSTRIAL_DARK | HEADLINE_SCALE_MONUMENTAL -->
+
+
+
+<section aria-label="BUILD WEIRD MACHINES" class="robot-industrial robot-industrial-dark headline-monumental robot-video-single">
+  <div class="industrial-inner" data-layout="LAYOUT_COPY_YOUTUBE_SINGLE">
+    <header>
+      <p class="feature-kicker">KLANG / EXPERIMENTAL SYSTEMS</p>
+      <h2 class="feature-title">BUILD<br>WEIRD<br>MACHINES.</h2>
+      <p class="feature-copy">then play loud and annoy your neighbours</p>
+    </header>
+    <div class="feature-video" data-primitive="YOUTUBE_EMBED">
+      <iframe src="https://www.youtube-nocookie.com/embed/EETLkm1v1nw" title="KLANG video — Build Weird Machines" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen style="display:block;width:100%;height:100%;border:0;"></iframe>
+    </div>
+    <footer class="feature-footer"><span>ROBOT SOFTWARE / KLANG</span><span>05</span></footer>
+  </div>
+</section>
+
+<!-- RESTORED SECTION_06 -->
+<section aria-label="KLANG terminal statement 6" class="robot-dos" style="--dos-foreground:#ed4949;--dos-glow:rgba(237,73,73,0.22);--dos-section-padding:22px 0 30px;"><div style="width:100%;"><h3 class="dos-heading" style="margin:0;line-height:inherit;"><span aria-hidden="true" class="dos-prompt">&gt;</span><span>BUILD THE SYSTEM. TRANSFORM ITS BEHAVIOUR. THEN PERFORM THE RESULTING MACHINE.</span></h3><div aria-hidden="true" style="font-size:18px;margin-top:16px;">&gt; <span style="display:inline-block;background:currentColor;width:0.6em;height:0.95em;vertical-align:-0.12em;"></span></div></div></section>
+
+<!-- RESTORED SECTION_MACHINES_AS_MATERIAL -->
+<section class="rs-machines" aria-labelledby="rs-machines-title"><div class="inner">
+<div class="meta">&gt; KLANG / RESEARCH &amp; DEVELOPMENT</div><h2 id="rs-machines-title">&gt; Machines as material</h2><div class="rule"></div>
+<p>KLANG is a visual environment for constructing and performing hybrid musical systems using MIDI, control voltage and computational processes.</p><div class="grid"><article><div class="meta">[01]</div><h3>Extended MIDI techniques</h3><p>Explore how existing MIDI instruments can participate in evolving musical systems.</p><a href="https://github.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/blob/main/SEMANTIC_MIDI.md" target="_blank" rel="noopener noreferrer">&gt; READ DOCUMENT</a></article><article><div class="meta">[02]</div><h3>Machine as material</h3><p>Consider the behaviours of musical machines as compositional material.</p><a href="https://github.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/blob/main/MACHINE_AS_MATERIAL.md" target="_blank" rel="noopener noreferrer">&gt; READ DOCUMENT</a></article><article><div class="meta">[03]</div><h3>Musical event visualisation</h3><p>Explore graphical representations of musical activity and behaviour over time.</p><a href="https://github.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/blob/main/MUSICAL_EVENT_VISUALISATION.md" target="_blank" rel="noopener noreferrer">&gt; READ DOCUMENT</a></article></div>
+<figure><img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/IMAGES/PUBLICITY/KLANG_0_9_5_SUBMISSION_TEXT_TRIGGERS_20261211.png" alt="KLANG dark canvas with Text Trigger components announcing the 0.9.5 App Store submission" loading="lazy"><figcaption>From the visual archive — KLANG 0.9.5 submission announcement, 11 December 2026. Submission is not release confirmation.</figcaption></figure>
+<div class="rule"></div><div class="meta">01 — GitHub-driven website content | 12 December 2026</div><p aria-hidden="true">&gt; <span class="cursor"></span></p></div></section>
+
+<!-- RESTORED SECTION_INITIAL_PUBLIC_RELEASE -->
+<section aria-label="News" style="background:#000;color:#49ed63;font-family:'Courier New',Courier,monospace;box-sizing:border-box;padding:32px clamp(12px,4vw,52px) 40px;text-align:left;line-height:1.6;overflow-wrap:anywhere;">
+<div style="max-width:1100px;margin:0 auto;text-shadow:0 0 5px rgba(73,237,99,0.22);">
+<h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;">NEWS</h2>
+
+<article id="SECTION_DEVELOPMENT_NEWS" data-subsection="SUB2" style="border-top:1px solid #297b38;padding:40px 0 48px;">
+<p style="margin:0 0 12px;font-size:clamp(16px,1.8vw,23px);">&gt; DEVELOPMENT NEWS #3</p><h3 style="margin:0 0 26px;font-family:inherit;font-size:clamp(24px,3vw,38px);line-height:1.4;">0.9.5 Released</h3>
+<p>Released on the Mac App Store · 12 December 2026</p><p>KLANG 0.9.5 introduces a new Metal-powered graphical architecture, laying the foundations for more sophisticated musical and visual machines.</p>
+<h4 style="font-size:clamp(18px,2vw,24px);margin:32px 0 20px;">WHAT'S NEW IN 0.9.5</h4>
+<p style="margin:0 0 20px;"><strong>Metal rendering engine</strong><br>A unified GPU-powered canvas for KLANG's musical components and graphical interfaces.</p>
+<p style="margin:0 0 20px;"><strong>Visualisers and image processing</strong><br>Updated visualisation infrastructure and image processing, providing a foundation for further computational graphics experiments.</p>
+<p style="margin:0 0 20px;"><strong>Canvas and interaction</strong><br>Improvements to navigation, component interaction, wiring and visual consistency.</p>
+<p style="margin:0 0 20px;"><strong>Rendering optimisation</strong><br>Geometry caching and rendering improvements underpin the new graphical architecture.</p>
+<p>KLANG 0.9.5 is now available on the Mac App Store.</p>
+</article>
+<article id="SECTION_RANDOM_CAT_EXPERIMENT" data-subsection="SUB3" style="border-top:1px solid #297b38;padding:40px 0;text-align:center;">
+<p style="margin:0 0 12px;font-size:clamp(16px,1.8vw,23px);">WEBSITE EXPERIMENT</p><h3 style="margin:0 0 26px;font-family:inherit;font-size:clamp(24px,3vw,38px);line-height:1.4;">Random Cat Experiment</h3><p>An experiment in conversational website construction.</p>
+<p>A new kitten every day</p>
+<img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/IMAGES/EXPERIMENTS/random_cat_experiment.png" alt="Random Cat Experiment — daily generated cat artwork" loading="lazy" style="display:block;width:min(100%,420px);height:auto;margin:24px auto 0;">
+</article>
+</div>
+</section>
+
+<!-- RESTORED SECTION_REQUIREMENTS -->
+<!-- SECTION_REQUIREMENTS | STYLE_TECHNICAL_REFERENCE | SECTION_ROLE_UTILITY | HEADLINE_SCALE_NORMAL -->
+
+
+<section class="robot-technical klang-requirements" aria-labelledby="klang-requirements-title">
+<div class="klang-requirements__inner">
+<p class="technical-kicker">KLANG / TECHNICAL REFERENCE</p>
+<h2 class="technical-title" id="klang-requirements-title">System requirements.</h2>
+<div class="klang-requirements__grid">
+<div class="klang-requirements__section">
+<p class="technical-kicker">01 / MINIMUM</p>
+<h3 class="technical-subtitle">Minimum requirements</h3>
+<ul>
+<li>Apple Silicon Mac (M1 or newer recommended)</li>
+<li>macOS Tahoe or later</li>
+<li>8 GB RAM minimum</li>
+<li>Metal-compatible graphics hardware</li>
+<li>MIDI interface or USB MIDI support (if using external devices)</li>
+<li>Internet connection required for updates and optional online features</li>
+</ul>
+</div>
+<div class="klang-requirements__divider"></div>
+<div class="klang-requirements__section">
+<p class="technical-kicker">02 / RECOMMENDED</p>
+<h3 class="technical-subtitle">Recommended requirements</h3>
+<ul>
+<li>Apple Silicon Mac with M2, M3, or newer processor</li>
+<li>16 GB RAM or higher</li>
+<li>SSD storage</li>
+<li>Dedicated audio interface with low-latency drivers</li>
+<li>Eurorack / MIDI hardware for hybrid system integration</li>
+<li>Multiple USB ports or powered USB hub for controller and device connectivity</li>
+</ul>
+</div>
+<div class="klang-requirements__divider"></div>
+<div class="klang-requirements__section">
+<p class="technical-kicker">03 / HARDWARE INTEGRATION</p>
+<h3 class="technical-subtitle">Using KLANG with Eurorack.</h3>
+<p>For use with analogue modular systems, a MIDI-to-CV interface module is required, such as the Expert Sleepers FH-2 or equivalent hardware.</p>
+<p>Some commonly used MIDI-to-CV modules compatible with Eurorack and hybrid modular systems include:</p>
+<ul class="klang-requirements__modules">
+<li><a href="https://www.expert-sleepers.co.uk/fh2.html" target="_blank" rel="noopener noreferrer">Expert Sleepers FH-2</a></li>
+<li><a href="https://jakescustomshop.com/product-category/midi-to-cv/" target="_blank" rel="noopener noreferrer">Jake's Custom Shop MIDI-to-CV Modules</a></li>
+<li><a href="https://bastl-instruments.com/instruments/1983" target="_blank" rel="noopener noreferrer">Bastl Instruments 1983</a></li>
+<li><a href="https://www.ericasynths.lv/shop/eurorack-modules/by-series/black-series/black-midi-cv-v2/" target="_blank" rel="noopener noreferrer">Erica Synths Black MIDI-CV V2</a></li>
+<li><a href="https://www.befaco.org/midi-thing-v2/" target="_blank" rel="noopener noreferrer">Befaco MIDI Thing V2</a></li>
+<li><a href="https://doepfer.de/a1903.htm" target="_blank" rel="noopener noreferrer">Doepfer A-190-3</a></li>
+<li><a href="https://intellijel.com/shop/eurorack/1u/midi-1u/" target="_blank" rel="noopener noreferrer">Intellijel MIDI 1U</a></li>
+<li><a href="https://endorphin.es/products/shuttle-control" target="_blank" rel="noopener noreferrer">Endorphin.es Shuttle Control</a></li>
+</ul>
+</div>
+</div>
+<footer class="technical-footer"><span>ROBOT SOFTWARE / KLANG</span><span>TECHNICAL SPECIFICATION</span></footer>
+</div>
+</section>
+
+<!-- RESTORED SECTION_FROM_THE_MACHINES -->
+<!-- SECTION_FROM_THE_MACHINES | STYLE_LIVE_FEED_FRAME | SECTION_ROLE_LIVE_FEED -->
+
+
+<section class="robot-live-feed klang-section" aria-labelledby="klang-live-feed-title">
+  <div class="live-feed-inner">
+    <p class="live-feed-kicker">KLANG / LIVE FEED</p>
+    <header class="live-feed-heading">
+      <h2 id="klang-live-feed-title" class="live-feed-title">FROM THE MACHINES</h2>
+      <svg class="live-feed-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><rect x="5" y="5" width="38" height="38" rx="10"/><circle cx="24" cy="24" r="9"/><circle cx="35" cy="13" r="1.5" fill="currentColor" stroke="none"/></svg>
+    </header>
+    <a class="live-feed-action" href="https://www.instagram.com/robot_software_/" target="_top">→ MORE ON INSTAGRAM</a>
+    <p class="live-feed-intro">Recent fragments from the studio — KLANG development, machine experiments, interface studies and small works in progress.</p>
+    <div class="live-feed-content">
+      <div class="klang-juicer">
+        <div class="klang-juicer-glitch">
+          <script type="text/javascript" src="https://www.juicer.io/embed/robot_software_/embed-code.js" async defer></script>
+        </div>
+      </div>
+    </div>
+    <footer class="live-feed-footer"><span>ROBOT SOFTWARE / KLANG</span><span>INSTAGRAM FEED</span></footer>
+  </div>
+</section>
+
+<!-- RESTORED SECTION_LIVE_JAVASCRIPT -->
+<section id="klang-experiment-pulse" aria-label="We are experimenting">
+
+<div class="pulse-words" aria-hidden="true">
+<span class="pulse-line">WE ARE</span>
+<span class="pulse-line">EXPERIMENTING</span>
+</div>
+</section>
+<script>
+(function(){
+    const root=document.getElementById("klang-experiment-pulse");
+    if(!root)return;
+    const words=root.querySelector(".pulse-words");
+    const reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
+    if(reduced.matches)return;
+    const GREEN="#49ed63";
+    const colors=["#ff6464","#ffd75f","#61cfff","#da8cff","#ff9e55","#ffffff"];
+    const arrangements=[
+        ["WE ARE","EXPERIMENTING"],
+        ["WE ARE"],
+        ["WE ARE","WE ARE","WE ARE"],
+        ["WE","ARE","EXPERIMENTING"],
+        ["EXPERIMENTING","WE ARE"],
+        ["WE","WE ARE","EXPERIMENTING"],
+        ["ARE WE","EXPERIMENTING"],
+        ["EXPERIMENTING"],
+        ["WE ARE","WE ARE","EXPERIMENTING"],
+        ["WE ARE EXPERIMENTING"]
+    ];
+    const pick=a=>a[Math.floor(Math.random()*a.length)];
+    let last=0, pulse=0, nextColor=9+Math.floor(Math.random()*8);
+    function arrange(){
+        let index;
+        do{index=Math.floor(Math.random()*arrangements.length);}while(index===last);
+        last=index;
+        const lines=arrangements[index].map(line=>{
+            const span=document.createElement("span");
+            span.className="pulse-line";
+            span.textContent=line;
+            return span;
+        });
+        words.replaceChildren(...lines);
+        words.style.fontSize=arrangements[index].some(s=>s.length>16)
+            ?"clamp(18px,5vw,58px)":"";
+    }
+    words.classList.add("pulsing");
+    const timer=setInterval(()=>{
+        if(!root.isConnected || reduced.matches){
+            clearInterval(timer);
+            words.classList.remove("pulsing");
+            words.style.color=GREEN;
+            return;
+        }
+        pulse++;
+        if(pulse%4===0)arrange();
+        words.style.color=GREEN;
+        if(pulse===nextColor){
+            words.style.color=pick(colors);
+            nextColor=pulse+9+Math.floor(Math.random()*8);
+        }
+    },500);
+})();
+</script>
 </section>
 </main>
 <footer>robot software. / KLANG</footer>
