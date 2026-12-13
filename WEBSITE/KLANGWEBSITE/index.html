@@ -324,7 +324,7 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 .home-foreground, .home-foreground *, .home-hero-text, .home-hero-text * { font-family:var(--home-font) !important; }
 .home-foreground .robot-dos { --dos-font:var(--home-font); }
 /* Square release artwork, full content width beneath HOME actions. */
-.home-news-image { display:block; width:100%; max-width:none; height:auto; aspect-ratio:1/1; object-fit:contain; margin:0; border-radius:0; }
+.home-news-image { display:block; width:calc(100% + var(--home-gutter) + var(--home-gutter)); max-width:none; height:auto; aspect-ratio:1/1; object-fit:contain; margin:0 calc(-1 * var(--home-gutter)); border-radius:0; }
 </style>
 </head>
 <body>
