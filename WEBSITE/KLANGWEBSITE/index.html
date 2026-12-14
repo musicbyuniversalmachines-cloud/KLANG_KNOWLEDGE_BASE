@@ -776,13 +776,12 @@ body { --home-font:Arial,Helvetica,sans-serif; }
     videoActive=true;
     showCaption(-1);
     try{
-      player.unMute();
-      player.setVolume(100);
+      player.mute();
       player.seekTo(0,true);
       player.playVideo();
       startupTimer=setTimeout(()=>{
         if(!videoActive)return;
-        // Audible autoplay may be blocked; try muted playback rather than skip.
+        // Retry muted playback before skipping.
         player.mute();
         player.playVideo();
         startupTimer=setTimeout(finishVideo,8000);
@@ -795,7 +794,7 @@ body { --home-font:Arial,Helvetica,sans-serif; }
       videoId:"2RIRSw3Ebdk",
       playerVars:{autoplay:0,controls:1,playsinline:1,rel:0,origin:location.origin},
       events:{
-        onReady:function(e){playerReady=true;},
+        onReady:function(e){e.target.mute();playerReady=true;},
         onStateChange:function(e){
           if(!videoActive)return;
           if(e.data===YT.PlayerState.PLAYING&&!videoLayer.classList.contains("is-visible")){
