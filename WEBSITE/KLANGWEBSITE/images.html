@@ -13,7 +13,9 @@
 .gallery-video-controls button { display:grid; place-items:center; width:44px; height:44px; padding:10px; border:0; border-radius:0; background:rgba(8,8,8,.8); color:#f1eee3; cursor:pointer; }
 .gallery-video-controls button:hover,.gallery-video-controls button:focus-visible { background:#f1eee3; color:#080808; }
 .gallery-video-controls svg { width:24px; height:24px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
-.gallery-monumental-overlay { position:absolute; inset:0; display:grid; place-items:center; padding:4%; box-sizing:border-box; pointer-events:none; z-index:1; color:#f1eee3; text-align:center; font-family:Arial,Helvetica,sans-serif; font-weight:700; font-size:clamp(16px,6.5vw,140px); line-height:.98; letter-spacing:-.05em; }
+.gallery-monumental-overlay { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:4%; box-sizing:border-box; pointer-events:none; z-index:1; color:#f1eee3; text-align:center; font-family:Arial,Helvetica,sans-serif; }
+.gallery-monumental-overlay .overlay-main { font-weight:700; font-size:clamp(16px,6.5vw,140px); line-height:.98; letter-spacing:-.05em; }
+.gallery-monumental-overlay .overlay-sub { margin-top:clamp(8px,1.5vw,22px); max-width:900px; font-weight:400; font-size:clamp(11px,1.35vw,24px); line-height:1.35; letter-spacing:-.01em; }
 </style>
 </head>
 <body>
@@ -111,7 +113,8 @@
         Your browser does not support HTML video.
       </video>
       <div class="gallery-monumental-overlay">
-        <div>Daisy, Daisy,<br>Give me your answer, do!</div>
+        <div class="overlay-main">Daisy, Daisy,<br>Give me your answer, do!</div>
+        <div class="overlay-sub">A Daisy Daisy experiment in pitch-tracking FM-like modulation, using KLANG’s MODULATE Signal Modifier with Intellijel 1U analogue VCOs.</div>
       </div>
       <div class="gallery-video-controls">
         <button type="button" data-play aria-label="Play video"></button>
