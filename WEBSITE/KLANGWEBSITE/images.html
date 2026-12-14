@@ -13,6 +13,7 @@
 .gallery-video-controls button { display:grid; place-items:center; width:44px; height:44px; padding:10px; border:0; border-radius:0; background:rgba(8,8,8,.8); color:#f1eee3; cursor:pointer; }
 .gallery-video-controls button:hover,.gallery-video-controls button:focus-visible { background:#f1eee3; color:#080808; }
 .gallery-video-controls svg { width:24px; height:24px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+.gallery-monumental-overlay { position:absolute; inset:0; display:grid; place-items:center; padding:4%; box-sizing:border-box; pointer-events:none; z-index:1; color:#f1eee3; text-align:center; font-family:Arial,Helvetica,sans-serif; font-weight:700; font-size:clamp(16px,6.5vw,140px); line-height:.98; letter-spacing:-.05em; }
 </style>
 </head>
 <body>
@@ -109,6 +110,9 @@
         <source src="MORE_KLANG_VIDEOS/DAISY.mov">
         Your browser does not support HTML video.
       </video>
+      <div class="gallery-monumental-overlay">
+        <div>Daisy, Daisy,<br>Give me your answer, do!</div>
+      </div>
       <div class="gallery-video-controls">
         <button type="button" data-play aria-label="Play video"></button>
         <button type="button" data-sound aria-label="Turn sound on"></button>
