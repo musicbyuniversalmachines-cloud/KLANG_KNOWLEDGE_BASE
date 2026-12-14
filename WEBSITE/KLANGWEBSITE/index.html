@@ -393,6 +393,12 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 .gallery-video-controls button:hover,.gallery-video-controls button:focus-visible { background:#f1eee3; color:#080808; }
 .gallery-video-controls svg { width:24px; height:24px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
 </style>
+<style>
+body > header .hero-store-row { display:flex; justify-content:flex-end; width:100%; max-width:1600px; margin:0 auto; padding:12px 5% 0; box-sizing:border-box; }
+body > header .hero-store-link { display:inline-flex; align-items:center; justify-content:space-between; gap:30px; background:#f1eee3; color:#080808; padding:14px 22px; min-width:170px; box-sizing:border-box; font:600 18px/1.2 Arial,Helvetica,sans-serif; letter-spacing:-.025em; text-decoration:none; }
+body > header .hero-store-link:hover,body > header .hero-store-link:focus-visible { background:#080808; color:#f1eee3; outline:1px solid #f1eee3; }
+@media(max-width:800px){body > header .hero-store-row{padding:8px 16px 0;}body > header .hero-store-link{font-size:14px;min-width:130px;padding:10px 14px;gap:16px;}}
+</style>
 </head>
 <body>
 <header>
@@ -411,6 +417,7 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 <a href="about.html">ABOUT</a>
 </div>
 </nav>
+<div class="hero-store-row"><a class="hero-store-link" href="https://apps.apple.com/app/id6814828173" aria-label="Get KLANG on the Mac App Store">App Store <span aria-hidden="true">↗</span></a></div>
 </header>
 <div class="home-hero" id="home-hero">
   <img class="home-hero-size" src="IMAGE_HOME_TOP/main_01.png" alt="" aria-hidden="true">
