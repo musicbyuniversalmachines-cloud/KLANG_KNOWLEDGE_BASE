@@ -10,7 +10,7 @@ For current operation and release availability, prefer the official user guide a
 - [User Guide](https://klang.readme.io/)
 - [Mac App Store](https://apps.apple.com/app/id6814828173)
 - [Product introduction](https://robotsoftware.co.uk/KLANG.md)
-- [Combined knowledge archive](https://robotsoftware.co.uk/llms-full.md)
+- [Combined knowledge archive](https://robotsoftware.co.uk/llms-full.txt)
 
 ## Knowledge archive
 
