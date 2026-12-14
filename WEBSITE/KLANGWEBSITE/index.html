@@ -394,11 +394,16 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 .gallery-video-controls svg { width:24px; height:24px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
 </style>
 <style>
-body > header .hero-store-row { display:flex; justify-content:flex-start; width:100%; max-width:1440px; margin:0 auto; padding:12px 36px 0; box-sizing:border-box; }
-body > header .hero-store-link { display:inline-flex; align-items:center; justify-content:space-between; gap:30px; background:#f1eee3; color:#080808; padding:14px 22px; min-width:170px; box-sizing:border-box; font:600 18px/1.2 Arial,Helvetica,sans-serif; letter-spacing:-.025em; text-decoration:none; }
-body > header .hero-store-link:hover,body > header .hero-store-link:focus-visible { background:#080808; color:#f1eee3; outline:1px solid #f1eee3; }
-@media(max-width:1100px){body > header .hero-store-row{padding-left:20px;padding-right:20px;}}
-@media(max-width:800px){body > header .hero-store-row{padding:8px 16px 0;}body > header .hero-store-link{font-size:14px;min-width:130px;padding:10px 14px;gap:16px;}}
+.home-hero-caption.identity .hero-store-row { display:flex; justify-content:flex-start; margin:0 0 clamp(20px,2.5vw,44px) .5vw; padding:0; }
+.home-hero-caption.identity .hero-store-link { display:inline-flex; align-items:center; justify-content:space-between; gap:30px; background:#f1eee3; color:#080808; padding:14px 22px; min-width:170px; box-sizing:border-box; font:600 18px/1.2 Arial,Helvetica,sans-serif; letter-spacing:-.025em; text-decoration:none; }
+.home-hero-caption.identity .hero-store-link:hover,.home-hero-caption.identity .hero-store-link:focus-visible { background:#080808; color:#f1eee3; outline:1px solid #f1eee3; }
+
+@media(max-width:800px){.home-hero-caption.identity .hero-store-link{font-size:14px;min-width:130px;padding:10px 14px;gap:16px;}}
+</style>
+<style>
+.home-hero-caption.identity .hero-store-link { pointer-events:none; }
+.home-hero-caption.identity.is-visible .hero-store-link { pointer-events:auto; }
+.home-hero-caption.identity:not(.is-visible) .hero-store-row { visibility:hidden; }
 </style>
 </head>
 <body>
@@ -418,7 +423,7 @@ body > header .hero-store-link:hover,body > header .hero-store-link:focus-visibl
 <a href="about.html">ABOUT</a>
 </div>
 </nav>
-<div class="hero-store-row"><a class="hero-store-link" href="https://apps.apple.com/app/id6814828173" aria-label="Get KLANG on the Mac App Store">App Store <span aria-hidden="true">↗</span></a></div>
+
 </header>
 <div class="home-hero" id="home-hero">
   <img class="home-hero-size" src="IMAGE_HOME_TOP/main_01.png" alt="" aria-hidden="true">
@@ -426,7 +431,7 @@ body > header .hero-store-link:hover,body > header .hero-store-link:focus-visibl
   <img class="home-hero-layer" alt="" aria-hidden="true">
   <div class="home-hero-video" id="home-hero-video" aria-hidden="true"><div id="home-youtube-player"></div></div>
   <div class="home-hero-text" id="home-hero-text">
-    <div class="home-hero-caption identity is-visible" data-slide="0">KLANG</div>
+    <div class="home-hero-caption identity is-visible" data-slide="0"><div class="hero-store-row"><a class="hero-store-link" href="https://apps.apple.com/app/id6814828173" aria-label="Get KLANG on the Mac App Store">App Store <span aria-hidden="true">↗</span></a></div><div>KLANG</div></div>
     <div class="home-hero-caption purpose" data-slide="1" aria-hidden="true">Analogue and<br>Retro Synth<br>Augmentation</div>
     <div class="home-hero-caption manifesto" data-slide="2" aria-hidden="true"><div>BUILD A SIMPLE MUSIC MACHINE.</div><div class="manifesto-reveal">THEN HACK IT.</div></div>
     <div class="home-hero-caption slogan" data-slide="3" aria-hidden="true"><div class="slogan-kicker">robot software.</div><div class="slogan-main">MUSIC BY UNIVERSAL MACHINES FOR UNIVERSAL MACHINES</div></div>
