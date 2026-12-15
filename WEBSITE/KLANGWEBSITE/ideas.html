@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="CSS/website.css?v=3">
 <style>
 /* IDEAS: static WebGL particle image. */
-.ideas-particle-image { margin:clamp(60px,9vw,130px) auto 80px; width:min(100%,760px); }
+.ideas-particle-image { margin:clamp(60px,9vw,130px) auto 80px; padding-top:100px; width:min(100%,760px); }
 .ideas-particle-image canvas { display:block; width:100%; height:auto; aspect-ratio:726 / 626; background:#080808; }
 .ideas-particle-image [role="status"] { color:#aaa; font:13px/1.5 monospace; margin:12px 0 0; }
 .ideas-particle-image [role="status"]:empty { display:none; }
@@ -42,7 +42,7 @@
   </div>
   <!-- IDEAS PARTICLE EXPERIMENT | STATIC WEBGL | SOURCE: LIGHTBULB IMAGE -->
   <figure class="ideas-particle-image">
-    <canvas id="ideas-particles" width="726" height="626" role="img" aria-label="A glowing amber lightbulb rendered as thousands of square coloured particles."></canvas>
+    <canvas id="ideas-particles" width="726" height="626" role="img" aria-label="A glowing amber lightbulb rendered as thousands of small circular coloured particles."></canvas>
     <div id="ideas-particle-status" role="status"></div>
   </figure>
 </section>
@@ -91,7 +91,11 @@
     const fragment = makeShader(gl, gl.FRAGMENT_SHADER, `
       precision mediump float;
       varying vec3 vColor;
-      void main() { gl_FragColor = vec4(vColor, 1.0); }
+      void main() {
+        vec2 offset = gl_PointCoord - vec2(0.5);
+        if (dot(offset, offset) > 0.25) discard;
+        gl_FragColor = vec4(vColor, 1.0);
+      }
     `);
     const program = gl.createProgram();
     gl.attachShader(program, vertex);
@@ -130,7 +134,7 @@
       gl.vertexAttribPointer(position, 2, gl.FLOAT, false, 20, 0);
       gl.enableVertexAttribArray(color);
       gl.vertexAttribPointer(color, 3, gl.FLOAT, false, 20, 8);
-      const pixelSize = Math.min(canvas.width / image.gridWidth, canvas.height / image.gridHeight) * image.particleSize;
+      const pixelSize = Math.min(canvas.width / image.gridWidth, canvas.height / image.gridHeight) * image.particleSize * 0.5;
       gl.uniform1f(size, Math.max(sizeRange[0], Math.min(sizeRange[1], pixelSize)));
       gl.drawArrays(gl.POINTS, 0, image.particles.length);
     };
@@ -145,10 +149,12 @@
       ctx.fillRect(0, 0, canvas.width, canvas.height);
       const dx = canvas.width / image.gridWidth;
       const dy = canvas.height / image.gridHeight;
-      const side = Math.min(dx, dy) * image.particleSize;
+      const diameter = Math.min(dx, dy) * image.particleSize * 0.5;
       for (const [x, y, r, g, b] of image.particles) {
         ctx.fillStyle = "rgb(" + r + "," + g + "," + b + ")";
-        ctx.fillRect((x + 0.5) * dx - side / 2, (y + 0.5) * dy - side / 2, side, side);
+        ctx.beginPath();
+        ctx.arc((x + 0.5) * dx, (y + 0.5) * dy, diameter / 2, 0, Math.PI * 2);
+        ctx.fill();
       }
     };
   }
