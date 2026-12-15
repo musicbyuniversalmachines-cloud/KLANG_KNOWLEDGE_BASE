@@ -69,7 +69,7 @@
   // Pass 2: strong random flicks excite the particles, then decay to the rest wobble.
   const wobble = Object.freeze({
     centerX: 0.0, centerY: -0.40, // filament centre in clip space
-    maxCells: 0.27,              // maximum displacement, in grid-cell widths
+    maxCells: 0.0,              // maximum displacement, in grid-cell widths
     speedX: 0.95, speedY: 0.71, // radians per second, deliberately slow
     glow: 0.035
   });
@@ -80,7 +80,7 @@
     attack: 0.065,
     duration: 0.85,
     decay: 5.5,
-    maxCells: 1.5, // extra displacement at strength 10
+    maxCells: 0.0, // movement disabled for brightness-only experiment
     maxGlow: 19 / 3  // extra brightness at strength 10
   });
 
