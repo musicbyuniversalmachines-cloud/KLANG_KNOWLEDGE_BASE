@@ -103,6 +103,30 @@
   .robot-editorial-test.reference-resources .download-footer { gap:16px; }
 }
 
+
+/* Align the right edge of each action row with the start of column three above.
+   Keep the horizontal rule full width; release the limit on smaller displays. */
+@media(min-width:901px) {
+  .robot-editorial-test.reference-resources .editorial-download-row {
+    --download-column-gap:clamp(20px,3.2vw,48px);
+    display:grid;
+    grid-template-columns:minmax(0,1.05fr) minmax(0,1fr) minmax(0,1fr) 8px;
+    column-gap:var(--download-column-gap);
+    row-gap:0;
+  }
+  .robot-editorial-test.reference-resources .editorial-download-row > :not(.editorial-spectrum) {
+    grid-column:1/3;
+    margin-right:calc(0px - var(--download-column-gap));
+    min-width:0;
+  }
+  .robot-editorial-test.reference-resources .editorial-download-row .editorial-copy {
+    width:auto;
+  }
+  .robot-editorial-test.reference-resources .editorial-download-feature {
+    padding-right:0;
+  }
+}
+
 </style>
 </head>
 <body>
