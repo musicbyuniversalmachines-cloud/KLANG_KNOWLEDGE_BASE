@@ -66,7 +66,7 @@
   const background = 8 / 255;
 
   // Pass 1: small, slow, continuous shimmer. The JSON remains the rest pose.
-  // Pass 2: weighted random flicks excite the particles, then decay to the rest wobble.
+  // Pass 2: strong random flicks excite the particles, then decay to the rest wobble.
   const wobble = Object.freeze({
     centerX: 0.0, centerY: -0.40, // filament centre in clip space
     maxCells: 0.27,              // maximum displacement, in grid-cell widths
@@ -74,8 +74,9 @@
     glow: 0.035
   });
   const flick = Object.freeze({
-    intervalMs: 1000,
-    weights: [82, 5, 3.5, 2.5, 2, 1.5, 1.2, 1, 0.8, 0.5], // levels 1–10, total 100
+    minIntervalMs: 2000,
+    maxIntervalMs: 3000,
+    strengths: [10, 20, 30], // equal probability, stronger impulses
     attack: 0.065,
     duration: 0.85,
     decay: 5.5,
@@ -84,12 +85,10 @@
   });
 
   function pickFlickStrength(random = Math.random()) {
-    let choice = random * 100;
-    for (let i = 0; i < flick.weights.length; i++) {
-      choice -= flick.weights[i];
-      if (choice < 0) return i + 1;
-    }
-    return 10;
+    return flick.strengths[Math.min(flick.strengths.length - 1, Math.floor(random * flick.strengths.length))];
+  }
+  function pickFlickInterval() {
+    return flick.minIntervalMs + Math.random() * (flick.maxIntervalMs - flick.minIntervalMs);
   }
 
   function flickEnvelope(age, strength) {
@@ -262,7 +261,7 @@
     let visible = true;
     let frameId = 0;
     let lastDraw = -Infinity;
-    let nextFlickAt = start + flick.intervalMs;
+    let nextFlickAt = start + pickFlickInterval();
     let flickAt = -Infinity;
     let flickStrength = 0;
     const contextReady = () => !gl || !gl.isContextLost();
@@ -281,8 +280,8 @@
       if (now >= nextFlickAt) {
         flickAt = now;
         flickStrength = pickFlickStrength();
-        // Keep a roughly one-second cadence without replaying missed events.
-        nextFlickAt = now + flick.intervalMs;
+        // Choose a new 2–3 second gap without replaying missed events.
+        nextFlickAt = now + pickFlickInterval();
       }
       // The GPU animates only uniform values; the CPU fallback is capped at 24fps.
       if (gl || now - lastDraw >= 1000 / 24) {
@@ -298,7 +297,7 @@
         frameId = 0;
         flickAt = -Infinity;
         flickStrength = 0;
-        nextFlickAt = performance.now() + flick.intervalMs;
+        nextFlickAt = performance.now() + pickFlickInterval();
       }
     }
     function resize() {
