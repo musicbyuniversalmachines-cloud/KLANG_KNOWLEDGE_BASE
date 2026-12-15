@@ -168,6 +168,23 @@
   padding-top:0;
 }
 
+
+/* Single-resource numbering experiment: allow the prose to flow around 01. */
+.robot-editorial-test.reference-resources .resource-number-test {
+  float:left;
+  color:#a63d00;
+  font:900 clamp(92px,11vw,150px)/.88 Arial,Helvetica,sans-serif;
+  letter-spacing:-.075em;
+  margin:0 28px 12px 0;
+}
+@media(max-width:560px) {
+  .robot-editorial-test.reference-resources .resource-number-test {
+    font-size:84px;
+    margin-right:16px;
+    margin-bottom:6px;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -234,6 +251,7 @@
   <div class="editorial-download-row">
     <h3>Synth CC Components - More Synth Support</h3>
     <div class="editorial-copy">
+      <span class="resource-number-test" aria-hidden="true">01</span>
       <p>
         Control your synthesiser's parameters from KLANG
         using MIDI Control Change (CC) messages.
