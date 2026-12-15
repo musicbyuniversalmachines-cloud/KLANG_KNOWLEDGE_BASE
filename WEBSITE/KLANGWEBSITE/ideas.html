@@ -71,6 +71,7 @@
     centerX: -0.02, centerY: -0.67, // lower filament centre in clip space
     maxCells: 0.0,              // maximum displacement, in grid-cell widths
     speedX: 0.95, speedY: 0.71, // radians per second, deliberately slow
+    minGlow: 0.25, // resting brightness multiplier
     glow: 0.035
   });
   const flick = Object.freeze({
@@ -81,7 +82,7 @@
     duration: 0.85,
     decay: 5.5,
     maxCells: 0.0, // movement disabled for brightness-only experiment
-    maxGlow: 19 / 3  // extra brightness at strength 10
+    maxGlow: (20 - wobble.minGlow) / 3  // extra brightness at strength 10
   });
 
   function pickFlickStrength(random = Math.random()) {
@@ -127,6 +128,7 @@
       uniform vec2 uCell;
       uniform vec2 uCentre;
       uniform vec4 uBehaviour;
+      uniform float uMinGlow;
       uniform vec4 uFlick; // normalized pulse, pulse age, extra cells, extra glow
       varying vec3 vColor;
       void main() {
@@ -144,7 +146,7 @@
           sin(uFlick.y * 18.0 + phase * 2.3),
           cos(uFlick.y * 15.0 + phase * 1.9)
         ) * excitation * uFlick.z * uCell;
-        float glow = 1.0 + uBehaviour.w * falloff * uMotion * sin(uTime * 0.63 + phase)
+        float glow = uMinGlow * (1.0 + uBehaviour.w * falloff * uMotion * sin(uTime * 0.63 + phase))
           + excitation * uFlick.w;
         gl_Position = vec4(aPosition + offset, 0.0, 1.0);
         gl_PointSize = uSize;
@@ -189,6 +191,7 @@
     const cell = gl.getUniformLocation(program, "uCell");
     const centre = gl.getUniformLocation(program, "uCentre");
     const behaviour = gl.getUniformLocation(program, "uBehaviour");
+    const minGlow = gl.getUniformLocation(program, "uMinGlow");
     const flickUniform = gl.getUniformLocation(program, "uFlick");
     const sizeRange = gl.getParameter(gl.ALIASED_POINT_SIZE_RANGE);
 
@@ -209,6 +212,7 @@
       gl.uniform2f(cell, 2 / image.gridWidth, 2 / image.gridHeight);
       gl.uniform2f(centre, wobble.centerX, wobble.centerY);
       gl.uniform4f(behaviour, wobble.maxCells, wobble.speedX, wobble.speedY, wobble.glow);
+      gl.uniform1f(minGlow, wobble.minGlow);
       gl.uniform4f(flickUniform, pulse, age, flick.maxCells, flick.maxGlow);
       gl.drawArrays(gl.POINTS, 0, image.particles.length);
     };
@@ -237,7 +241,7 @@
           Math.sin(age * 18 + phase * 2.3) * excitation * flick.maxCells) * dx;
         const oy = -(Math.cos(seconds * wobble.speedY + phase * 1.7) * amplitude +
           Math.cos(age * 15 + phase * 1.9) * excitation * flick.maxCells) * dy;
-        const glow = 1 + wobble.glow * falloff * Math.sin(seconds * 0.63 + phase) + excitation * flick.maxGlow;
+        const glow = wobble.minGlow * (1 + wobble.glow * falloff * Math.sin(seconds * 0.63 + phase)) + excitation * flick.maxGlow;
         const channel = value => Math.min(255, Math.round(value * glow));
         ctx.fillStyle = "rgb(" + channel(r) + "," + channel(g) + "," + channel(b) + ")";
         ctx.beginPath();
