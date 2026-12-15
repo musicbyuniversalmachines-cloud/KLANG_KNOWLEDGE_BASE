@@ -6,38 +6,68 @@
 <title>RESOURCES — Robot Software / KLANG</title>
 <link rel="stylesheet" href="CSS/website.css?v=3">
 <style>
-/* STYLE_MINIMAL_REFERENCE — restrained white terminal with optional chromatic marker. */
-.robot-minimal-reference{box-sizing:border-box;width:100%;background:#000;color:#eee;font-family:"Courier New",Courier,monospace;padding:clamp(20px,3vw,40px) clamp(14px,4vw,52px);text-align:left;overflow-wrap:anywhere}
-.robot-minimal-reference *,.robot-minimal-reference *::before,.robot-minimal-reference *::after{box-sizing:border-box}
-.robot-minimal-reference .reference-inner{position:relative;max-width:1100px;margin:0 auto;border:1px solid #777;padding:clamp(24px,5vw,70px) clamp(48px,7vw,110px) clamp(24px,4vw,54px) clamp(24px,7vw,110px)}
-.robot-minimal-reference .reference-kicker{color:#eee;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:500;letter-spacing:.48em;margin:0 0 20px}
-.robot-minimal-reference .reference-title{color:#eee;font:400 clamp(25px,4vw,48px)/1.25 "Courier New",Courier,monospace;letter-spacing:.19em;margin:0 0 18px;text-transform:uppercase}
-.robot-minimal-reference .reference-subtitle{color:#aaa;font-size:14px;line-height:1.5;margin:0 0 18px}
-.robot-minimal-reference .reference-rule{width:100%;height:1px;background:#777;margin:0 0 24px}
-.robot-minimal-reference p,.robot-minimal-reference .reference-note{color:#ccc;font:400 clamp(14px,1.5vw,17px)/1.7 "Courier New",Courier,monospace;margin:0 0 18px}
-.robot-minimal-reference .reference-action-row{display:flex;flex-wrap:wrap;justify-content:flex-start;margin-top:28px}
-.robot-minimal-reference .reference-action{display:inline-flex;align-items:center;justify-content:space-between;gap:20px;max-width:100%;border:1px solid #aaa;background:transparent;color:#eee;padding:14px 22px;text-decoration:none;font:400 clamp(12px,1.3vw,14px)/1.4 "Courier New",Courier,monospace;letter-spacing:.15em;text-transform:uppercase}
-.robot-minimal-reference .reference-action:hover{background:#eee;color:#000}
-.robot-minimal-reference .reference-action:focus-visible{outline:2px solid #eee;outline-offset:4px}
-.robot-minimal-reference .reference-spectrum{position:absolute;right:clamp(14px,3vw,40px);top:clamp(24px,4vw,44px);bottom:clamp(24px,4vw,44px);width:9px;display:flex;flex-direction:column;gap:10px;max-height:340px}
-.robot-minimal-reference .reference-spectrum span{flex:1;min-height:12px;background:var(--marker)}
-@media(max-width:600px){.robot-minimal-reference .reference-inner{padding:26px 34px 26px 18px}.robot-minimal-reference .reference-title{letter-spacing:.1em}.robot-minimal-reference .reference-spectrum{right:12px;width:6px;gap:6px;max-height:180px}.robot-minimal-reference .reference-action{padding:12px;letter-spacing:.08em}}
+/* STYLE_EDITORIAL_TEST — open editorial layout, adapted from the Guides page. */
+.robot-editorial-test { background:#000; color:#eee; padding:clamp(22px,3vw,48px) clamp(16px,2.5vw,36px); text-align:left; }
+.robot-editorial-test .editorial-grid { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr) minmax(0,1fr) 8px; gap:clamp(20px,3.2vw,48px); align-items:start; border-top:1px solid #888; padding-top:clamp(24px,3vw,42px); }
+.robot-editorial-test .editorial-heading,.robot-editorial-test .editorial-copy { min-width:0; }
+.robot-editorial-test .editorial-kicker { font:500 14px/1.3 Arial,Helvetica,sans-serif; letter-spacing:.48em; margin:0 0 22px; }
+.robot-editorial-test .editorial-title { color:#eee; font:400 clamp(27px,3.4vw,48px)/1.14 "Courier New",Courier,monospace; letter-spacing:.12em; margin:0 0 24px; }
+.robot-editorial-test .editorial-title span { display:block; }
+.robot-editorial-test .editorial-subtitle { color:#aaa; font:400 14px/1.6 "Courier New",Courier,monospace; margin:0; }
+.robot-editorial-test .editorial-rule { height:1px; background:#777; margin:18px 0 24px; }
+.robot-editorial-test .editorial-action { display:inline-flex; align-items:center; justify-content:space-between; gap:18px; border:1px solid #aaa; padding:14px 20px; max-width:100%; color:#eee; background:transparent; text-decoration:none; font:400 13px/1.4 "Courier New",Courier,monospace; letter-spacing:.12em; }
+.robot-editorial-test .editorial-action:hover { background:#eee; color:#000; }
+.robot-editorial-test .editorial-action:focus-visible { outline:2px solid #eee; outline-offset:4px; }
+.robot-editorial-test .editorial-copy h3 { color:#eee; font:600 clamp(16px,1.5vw,20px)/1.35 Arial,Helvetica,sans-serif; margin:0 0 8px; }
+.robot-editorial-test .editorial-copy p { color:#ccc; font:400 clamp(15px,1.5vw,19px)/1.6 Arial,Helvetica,sans-serif; margin:0 0 28px; }
+.robot-editorial-test .editorial-copy p:last-child { margin-bottom:0; }
+.robot-editorial-test .editorial-spectrum { display:flex; flex-direction:column; gap:9px; width:8px; }
+.robot-editorial-test .editorial-spectrum span { display:block; height:42px; background:var(--marker); }
+@media(max-width:900px) {
+  .robot-editorial-test .editorial-grid { grid-template-columns:minmax(0,1fr) minmax(0,1fr) 6px; gap:24px; }
+  .robot-editorial-test .editorial-heading { grid-column:1/3; }
+  .robot-editorial-test .editorial-title span { display:inline; }
+  .robot-editorial-test .editorial-spectrum { grid-column:3; grid-row:1/3; width:6px; }
+}
+@media(max-width:560px) {
+  .robot-editorial-test .editorial-grid { grid-template-columns:minmax(0,1fr) 6px; gap:23px 18px; }
+  .robot-editorial-test .editorial-heading { grid-column:1; }
+  .robot-editorial-test .editorial-copy { grid-column:1; }
+  .robot-editorial-test .editorial-spectrum { grid-column:2; grid-row:1/4; }
+  .robot-editorial-test .editorial-spectrum span { height:29px; }
+}
 
-.robot-minimal-reference.reference-resources h3{font:600 clamp(18px,2vw,25px)/1.4 "Courier New",Courier,monospace;color:#eee;margin:0 0 18px}
-.robot-minimal-reference.reference-resources .resource-item{border-top:1px solid #555;margin-top:30px;padding-top:26px}
-.robot-minimal-reference.reference-resources .resource-actions{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0}
-.robot-minimal-reference.reference-resources .resource-actions-right{justify-content:flex-end}
-.robot-minimal-reference.reference-resources .resource-folder,.robot-minimal-reference.reference-resources .resource-path,.robot-minimal-reference.reference-resources .resource-panel{padding:14px 16px;background:#111;border:1px solid #555;color:#eee;font-size:14px;overflow-wrap:anywhere}
-.robot-minimal-reference.reference-resources .resource-folder{border-left:3px solid #aaa}
-.robot-minimal-reference.reference-resources .resource-panel,.robot-minimal-reference.reference-resources .resource-path{margin:18px 0}
-.robot-minimal-reference.reference-resources .resource-path-label{display:block;color:#aaa;margin-bottom:8px}
-.robot-minimal-reference.reference-resources .resource-note{margin-top:28px;color:#aaa}
-.robot-minimal-reference.reference-resources .resource-panel p:last-child{margin-bottom:0}
-.robot-minimal-reference.reference-resources .resource-panel strong,.robot-minimal-reference.reference-resources strong{color:#eee}
-.robot-minimal-reference.reference-resources a:not(.reference-action){color:#eee;text-decoration:underline;text-underline-offset:3px}
-.robot-minimal-reference.reference-resources li{color:#ccc;margin:10px 0;font-size:clamp(14px,1.5vw,17px);line-height:1.7}
-.robot-minimal-reference.reference-resources .resource-lead{font-size:clamp(17px,2vw,22px);color:#eee}
-@media(max-width:600px){.robot-minimal-reference.reference-resources .resource-actions{align-items:stretch;flex-direction:column}.robot-minimal-reference.reference-resources .resource-actions .reference-action{width:100%}}
+
+/* Adaptation for longer headings and links. */
+.robot-editorial-test .editorial-title { font-size:clamp(24px,2.8vw,40px); overflow-wrap:break-word; letter-spacing:.08em; text-transform:uppercase; }
+.robot-editorial-test .editorial-kicker { letter-spacing:.28em; font-size:13px; line-height:1.6; }
+.robot-editorial-test .reference-action { display:inline-flex; align-items:center; justify-content:space-between; gap:12px; border:1px solid #aaa; padding:14px 18px; max-width:100%; color:#eee; background:transparent; text-decoration:none; font:400 13px/1.4 "Courier New",Courier,monospace; letter-spacing:.10em; text-transform:uppercase; overflow-wrap:anywhere; }
+.robot-editorial-test .reference-action:hover { background:#eee; color:#000; }
+.robot-editorial-test .reference-action:focus-visible { outline:2px solid #eee; outline-offset:4px; }
+.robot-editorial-test .editorial-copy a:not(.reference-action) { color:#eee; text-decoration:underline; text-underline-offset:3px; overflow-wrap:anywhere; }
+.robot-editorial-test .editorial-copy ol,.robot-editorial-test .editorial-copy ul { color:#ccc; font:400 clamp(15px,1.5vw,19px)/1.6 Arial,Helvetica,sans-serif; padding-left:1.4em; margin:0 0 20px; }
+.robot-editorial-test .editorial-copy li { margin:0 0 8px; }
+.robot-editorial-test .editorial-heading h3 { color:#eee; font:600 clamp(18px,1.8vw,24px)/1.35 Arial,Helvetica,sans-serif; margin:0 0 14px; }
+.robot-editorial-test .editorial-heading p { color:#ccc; font:400 clamp(15px,1.5vw,19px)/1.6 Arial,Helvetica,sans-serif; margin:0 0 16px; }
+.robot-editorial-test .editorial-heading .editorial-subtitle { font:400 14px/1.6 "Courier New",Courier,monospace; color:#aaa; }
+
+.robot-editorial-test.reference-resources .editorial-subrow { border-top:1px solid #444; margin-top:32px; padding-top:28px; }
+.robot-editorial-test.reference-resources .resource-actions { display:flex; flex-direction:column; align-items:flex-start; gap:12px; margin-top:18px; }
+.robot-editorial-test.reference-resources .resource-folder,.robot-editorial-test.reference-resources .resource-path,.robot-editorial-test.reference-resources .resource-panel { padding:12px 14px; background:#111; border:1px solid #555; color:#eee; font-size:14px; overflow-wrap:anywhere; }
+.robot-editorial-test.reference-resources .resource-folder { border-left:3px solid #aaa; font:400 13px/1.5 "Courier New",Courier,monospace; }
+.robot-editorial-test.reference-resources .resource-path { margin:0 0 16px; }
+.robot-editorial-test.reference-resources .resource-path-label { display:block; color:#aaa; margin-bottom:8px; }
+.robot-editorial-test.reference-resources .resource-panel { margin-bottom:18px; }
+.robot-editorial-test.reference-resources .resource-panel p:last-child { margin-bottom:0; }
+.robot-editorial-test.reference-resources strong { color:#eee; }
+.robot-editorial-test.reference-resources .resource-note { color:#aaa; }
+.robot-editorial-test.reference-resources .resource-lead { font-size:clamp(16px,1.6vw,21px); }
+@media(max-width:560px){ .robot-editorial-test.reference-resources .editorial-subrow { margin-top:24px; padding-top:22px; } }
+
+
+.robot-editorial-test.reference-resources .resource-actions p { font-size:14px; margin:0; }
+
+@media(min-width:901px) { .robot-editorial-test.reference-resources .editorial-spectrum { grid-column:4; } }
 </style>
 </head>
 <body>
@@ -68,34 +98,51 @@
     <img class="page-intro-banner" src="IMAGES_BANNERS/bannerResources_CROPPED.png" alt="KLANG resources banner">
   </div>
 
-<!-- RESOURCES_SECTION_1 | LAYOUT_COPY_LOCATION_ACTION | STYLE_MINIMAL_REFERENCE -->
+<!-- RESOURCES_SECTION_1 | LAYOUT_COPY_LOCATION_ACTION | STYLE_EDITORIAL_TEST -->
 
 
-<section class="robot-minimal-reference reference-resources" aria-labelledby="klang-resources-title">
-  <div class="reference-inner">
-    <div class="reference-kicker">KLANG / RESOURCES</div>
-    <h2 class="reference-title" id="klang-resources-title">More Resources for KLANG</h2>
-    <div class="reference-rule"></div>
-    <p><strong class="resource-lead">Extend KLANG with an expanding collection of
+<section class="robot-editorial-test reference-resources" aria-labelledby="klang-resources-title">
+  <div class="editorial-grid">
+    <div class="editorial-heading">
+      <div class="editorial-kicker">KLANG / RESOURCES</div>
+      <h2 class="editorial-title" id="klang-resources-title">More Resources for KLANG</h2>
+      <div class="editorial-rule"></div>
+      
+    </div>
+    <div class="editorial-copy">
+      <p><strong class="resource-lead">Extend KLANG with an expanding collection of
       downloadable instruments, components, definitions
       and creative materials.</strong></p>
-    <p>
+      <p>
       From MIDI synthesiser and drum machine support to
       numerical sequences, patterns and experimental data,
       these resources introduce new possibilities for
       building, controlling and performing musical systems.
     </p>
-    <p>
+    </div>
+    <div class="editorial-copy">
+      <p>
       Download the resources you need, add them to your
       KLANG Folder, and make them part of your own
       evolving musical environment.
       New resources and collections will be added
       as KLANG develops.
     </p>
-
-    <!-- SYNTH CC COMPONENTS -->
-    <div class="resource-item">
+    </div>
+    <div class="editorial-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+  </div>
+  <div class="editorial-grid editorial-subrow">
+    <div class="editorial-heading">
       <h3>Synth CC Components - More Synth Support</h3>
+      <div class="resource-actions">
+        <p>Add the downloaded component files to:</p>
+        <div class="resource-folder">KLANG FOLDER &rarr; MIDI SYNTHS</div>
+        <a class="reference-action"
+           href="https://drive.google.com/drive/folders/17l_Ld9QKQk9ehzU3v2dSNkJZG2mmAcMs?usp=share_link"
+           target="_top">Take me to the Drive</a>
+      </div>
+    </div>
+    <div class="editorial-copy">
       <p>
         Control your synthesiser's parameters from KLANG
         using MIDI Control Change (CC) messages.
@@ -110,6 +157,8 @@
         it needs to know something about the instrument
         it is controlling.
       </p>
+    </div>
+    <div class="editorial-copy">
       <p>
         These are not just standard MIDI CC specification
         files. They provide KLANG with semantic knowledge
@@ -130,18 +179,22 @@
         The new components will then be available
         to add to your musical systems.
       </p>
-      <p>Add the downloaded component files to:</p>
+      
+    </div>
+    
+  </div>
+  <div class="editorial-grid editorial-subrow">
+    <div class="editorial-heading">
+      <h3>Synth Drum Player Components</h3>
       <div class="resource-actions">
-        <div class="resource-folder">KLANG FOLDER &rarr; MIDI SYNTHS</div>
+        <p>Download the component files and add them to:</p>
+        <div class="resource-folder">KLANG FOLDER &rarr; MIDI DRUM MACHINES</div>
         <a class="reference-action"
-           href="https://drive.google.com/drive/folders/17l_Ld9QKQk9ehzU3v2dSNkJZG2mmAcMs?usp=share_link"
+           href="https://drive.google.com/drive/folders/1wThf-Se0vHjgug4kV7s_rnuUGGbqXn7s?usp=share_link"
            target="_top">Take me to the Drive</a>
       </div>
     </div>
-
-    <!-- DRUM PLAYER COMPONENTS -->
-    <div class="resource-item">
-      <h3>Synth Drum Player Components</h3>
+    <div class="editorial-copy">
       <p>
         Build patterns, trigger sounds and perform
         with your drum machines directly from KLANG.
@@ -153,6 +206,8 @@
         triggering systems to interact with your
         drum machines.
       </p>
+    </div>
+    <div class="editorial-copy">
       <p>
         Combine rhythmic structures with KLANG's
         modulation and processing systems to develop
@@ -165,18 +220,25 @@
         Digitakt, Digitakt II, Syntakt,
         Model:Cycles and Nord Drum 2.
       </p>
-      <p>Download the component files and add them to:</p>
+      
+    </div>
+    
+  </div>
+  <div class="editorial-grid editorial-subrow">
+    <div class="editorial-heading">
+      <h3>Materials + Data</h3>
       <div class="resource-actions">
-        <div class="resource-folder">KLANG FOLDER &rarr; MIDI DRUM MACHINES</div>
+        <p>
+        Download the JSON material collections
+        and add them to:
+      </p>
+        <div class="resource-folder">KLANG FOLDER &rarr; MATERIALS</div>
         <a class="reference-action"
-           href="https://drive.google.com/drive/folders/1wThf-Se0vHjgug4kV7s_rnuUGGbqXn7s?usp=share_link"
+           href="https://drive.google.com/drive/folders/1Mv8y_L2D8DryUAaaLNkFteZLCe1_kxwv?usp=share_link"
            target="_top">Take me to the Drive</a>
       </div>
     </div>
-
-    <!-- MATERIALS / DATA PRESETS -->
-    <div class="resource-item">
-      <h3>Materials + Data</h3>
+    <div class="editorial-copy">
       <p>
         Extend KLANG's library of creative materials
         with downloadable collections of numerical
@@ -197,6 +259,8 @@
         to drive MIDI, control voltage and musical
         processes.
       </p>
+    </div>
+    <div class="editorial-copy">
       <p class="resource-examples">
         <strong>Examples include:</strong>
         weather systems, droughts, earthquakes,
@@ -210,82 +274,100 @@
         Equally, simple data can become complex through
         the processes you build around it.
       </p>
-      <p>
-        Download the JSON material collections
-        and add them to:
-      </p>
-      <div class="resource-actions">
-        <div class="resource-folder">KLANG FOLDER &rarr; MATERIALS</div>
-        <a class="reference-action"
-           href="https://drive.google.com/drive/folders/1Mv8y_L2D8DryUAaaLNkFteZLCe1_kxwv?usp=share_link"
-           target="_top">Take me to the Drive</a>
-      </div>
+      
     </div>
-
-    <!-- GENERAL KLANG RESOURCES -->
-    <div class="resource-item">
+    
+  </div>
+  <div class="editorial-grid editorial-subrow">
+    <div class="editorial-heading">
       <h3>General KLANG Resources</h3>
-      <p>
-        Explore additional resources for KLANG,
-        including example files, experimental
-        materials, supporting documents and
-        other downloadable content.
-      </p>
-      <p>
-        This collection provides a home for
-        additional resources, experiments and
-        examples as KLANG continues to develop.
-      </p>
       <div class="resource-actions resource-actions-right">
         <a class="reference-action"
            href="https://drive.google.com/drive/folders/1MN-Yz8MjOxeejGvrxcs4h88aB_4BAd58?usp=share_link"
            target="_top">Take me to the Drive</a>
       </div>
     </div>
-
-    <!-- INSTALLATION NOTE -->
-    <p class="resource-note">
+    <div class="editorial-copy">
+      <p>
+        Explore additional resources for KLANG,
+        including example files, experimental
+        materials, supporting documents and
+        other downloadable content.
+      </p>
+    </div>
+    <div class="editorial-copy">
+      <p>
+        This collection provides a home for
+        additional resources, experiments and
+        examples as KLANG continues to develop.
+      </p>
+    </div>
+    
+  </div>
+  <div class="editorial-grid editorial-subrow">
+    <div class="editorial-heading"><h3>Installation note</h3></div>
+    <div class="editorial-copy">
+      <p class="resource-note">
       Keep downloaded files in their original .json format.
       If the downloads are compressed, unzip them first.
       Restart KLANG after adding the files to load your
       new components and materials.
     </p>
-    <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+    </div>
+    
+    
   </div>
 </section>
 
-<!-- RESOURCES_SECTION_2 | LAYOUT_COPY_LOCATION_ACTION | STYLE_MINIMAL_REFERENCE -->
+<!-- RESOURCES_SECTION_2 | LAYOUT_COPY_LOCATION_ACTION | STYLE_EDITORIAL_TEST -->
 
 
-<section class="robot-minimal-reference reference-resources" aria-labelledby="klang-shader-resources-title">
-  <div class="reference-inner">
-    <div class="reference-kicker">KLANG / RESOURCES</div>
-    <h2 class="reference-title" id="klang-shader-resources-title">Shaders + Models for KLANG</h2>
-    <div class="reference-rule"></div>
-    <p>
+<section class="robot-editorial-test reference-resources" aria-labelledby="klang-shader-resources-title">
+  <div class="editorial-grid">
+    <div class="editorial-heading">
+      <div class="editorial-kicker">KLANG / RESOURCES</div>
+      <h2 class="editorial-title" id="klang-shader-resources-title">Shaders + Models for KLANG</h2>
+      <div class="editorial-rule"></div>
+      
+    </div>
+    <div class="editorial-copy">
+      <p>
       <strong class="resource-lead">
         Extend KLANG into image processing,
         visual music and three-dimensional
         mathematical visualisation.
       </strong>
     </p>
-    <p>
+      <p>
       Download collections of shaders and models
       that can be used with KLANG's visual components.
       These introduce new ways to transform images,
       generate visual structures and connect
       musical processes with moving imagery.
     </p>
-    <p>
+    </div>
+    <div class="editorial-copy">
+      <p>
       Like KLANG's musical materials, these
       resources can be combined with modulation,
       sequencing and other behaviours to create
       evolving visual machines.
     </p>
-
-    <!-- SHADERS -->
-    <div class="resource-item">
+    </div>
+    <div class="editorial-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+  </div>
+  <div class="editorial-grid editorial-subrow">
+    <div class="editorial-heading">
       <h3>Image Processing Shaders</h3>
+      <div class="resource-actions">
+        <p>Download the shader definitions and add them to:</p>
+        <div class="resource-folder">KLANG FOLDER &rarr; METAL SHADERS</div>
+        <a class="reference-action"
+           href="https://drive.google.com/drive/folders/1dv7c_v1M36BzZdrvjokjxXMhu0-CqkSC?usp=sharing"
+           target="_top">Take me to the Drive</a>
+      </div>
+    </div>
+    <div class="editorial-copy">
       <p>
         Extend KLANG's Metal image-processing
         components with downloadable shader
@@ -297,6 +379,8 @@
         controlled by KLANG's existing modulation,
         timing and sequencing systems.
       </p>
+    </div>
+    <div class="editorial-copy">
       <p>
         Rather than simply applying a fixed visual
         effect, connect a shader to a musical machine
@@ -310,18 +394,22 @@
         displacement, noise, geometric deformation,
         feedback-like effects and animated textures.
       </p>
-      <p>Download the shader definitions and add them to:</p>
+      
+    </div>
+    
+  </div>
+  <div class="editorial-grid editorial-subrow">
+    <div class="editorial-heading">
+      <h3>XYZ Models + Visualisations</h3>
       <div class="resource-actions">
+        <p>Download the model definitions and add them to:</p>
         <div class="resource-folder">KLANG FOLDER &rarr; METAL SHADERS</div>
         <a class="reference-action"
-           href="https://drive.google.com/drive/folders/1dv7c_v1M36BzZdrvjokjxXMhu0-CqkSC?usp=sharing"
+           href="https://drive.google.com/drive/folders/1wRv1gQumTmjodOkb7VKtjzMwgzKQGiEC?usp=share_link"
            target="_top">Take me to the Drive</a>
       </div>
     </div>
-
-    <!-- XYZ MODELS -->
-    <div class="resource-item">
-      <h3>XYZ Models + Visualisations</h3>
+    <div class="editorial-copy">
       <p>
         Explore mathematical models that generate
         three-dimensional structures, trajectories
@@ -340,6 +428,8 @@
         behaviours to change how the structures
         develop over time.
       </p>
+    </div>
+    <div class="editorial-copy">
       <p>
         The relationship can also work in the
         opposite direction: numerical structures
@@ -354,18 +444,16 @@
         geometric transformations and mathematical
         experiments.
       </p>
-      <p>Download the model definitions and add them to:</p>
-      <div class="resource-actions">
-        <div class="resource-folder">KLANG FOLDER &rarr; METAL SHADERS</div>
-        <a class="reference-action"
-           href="https://drive.google.com/drive/folders/1wRv1gQumTmjodOkb7VKtjzMwgzKQGiEC?usp=share_link"
-           target="_top">Take me to the Drive</a>
-      </div>
+      
     </div>
-
-    <!-- EXTENSIBILITY -->
-    <div class="resource-item">
+    
+  </div>
+  <div class="editorial-grid editorial-subrow">
+    <div class="editorial-heading">
       <h3>Make Your Own</h3>
+      
+    </div>
+    <div class="editorial-copy">
       <p>
         KLANG's visual resources are designed
         to be extensible. Shader and model
@@ -373,6 +461,8 @@
         and shared without having to rebuild
         the KLANG application.
       </p>
+    </div>
+    <div class="editorial-copy">
       <p>
         We are also experimenting with AI-assisted
         generation using prompts and specification
@@ -385,112 +475,118 @@
         connect it to a machine and see what happens.
       </p>
     </div>
-
-    <!-- INSTALLATION NOTE -->
-    <p class="resource-note">
+    
+  </div>
+  <div class="editorial-grid editorial-subrow">
+    <div class="editorial-heading"><h3>Installation note</h3></div>
+    <div class="editorial-copy">
+      <p class="resource-note">
       Keep downloaded definitions in their original
       .json format. If the downloads are compressed,
       unzip them first. Restart KLANG after installing
       new resources if they do not appear immediately.
     </p>
-    <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+    </div>
+    
+    
   </div>
 </section>
 
-<!-- RESOURCES_SECTION_3 | LAYOUT_COPY_ACTION | STYLE_MINIMAL_REFERENCE -->
+<!-- RESOURCES_SECTION_3 | LAYOUT_COPY_ACTION | STYLE_EDITORIAL_TEST -->
 
 
-<section class="robot-minimal-reference reference-resources"
+<section class="robot-editorial-test reference-resources"
          aria-labelledby="klang-install-title">
-  <div class="reference-inner">
-    <div class="reference-kicker">KLANG / RESOURCES</div>
-
-    <h2 class="reference-title" id="klang-install-title">
+  <div class="editorial-grid">
+    <div class="editorial-heading">
+      <div class="editorial-kicker">KLANG / RESOURCES</div>
+      <h2 class="editorial-title" id="klang-install-title">
       How to Add Components to KLANG
     </h2>
-    <div class="reference-rule"></div>
-
-    <p>
-      Before installing additional MIDI Synth or
-      Drum Player components, you need to set up
-      your KLANG Folder. This is where KLANG stores
-      and loads your downloaded components.
-    </p>
-
-    <a class="reference-action"
+      <div class="editorial-rule"></div>
+      <a class="reference-action"
        href="https://klang.readme.io/docs/making-klang-folder"
        target="_blank"
        rel="noopener noreferrer">
       MAKING A KLANG FOLDER AND WHERE TO PUT THE DOWNLOADED FILES &rarr;
     </a>
-
-    <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+    </div>
+    <div class="editorial-copy">
+      <p>
+      Before installing additional MIDI Synth or
+      Drum Player components, you need to set up
+      your KLANG Folder. This is where KLANG stores
+      and loads your downloaded components.
+    </p>
+    </div>
+    
+    <div class="editorial-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
   </div>
 </section>
 
-<!-- RESOURCES_SECTION_4 | LAYOUT_COPY | STYLE_MINIMAL_REFERENCE -->
+<!-- RESOURCES_SECTION_4 | LAYOUT_COPY | STYLE_EDITORIAL_TEST -->
 
 
-<section class="robot-minimal-reference reference-resources">
-  <div class="reference-inner">
-
-    <div class="reference-kicker">
+<section class="robot-editorial-test reference-resources">
+  <div class="editorial-grid">
+    <div class="editorial-heading">
+      <div class="editorial-kicker">
       RESOURCES IN ACTION
     </div>
-
-    <h2 class="reference-title">WHAT CAN YOU DO WITH THESE RESOURCES?</h2>
-    <div class="reference-rule"></div>
-
-    
-
-    <p>
+      <h2 class="editorial-title">WHAT CAN YOU DO WITH THESE RESOURCES?</h2>
+      <div class="editorial-rule"></div>
+      <div class="editorial-subtitle">
+      EXPERIMENT WITH MIDI CC &darr;
+    </div>
+    </div>
+    <div class="editorial-copy">
+      <p>
       The examples below show how KLANG uses MIDI CC
       components to manipulate synthesiser parameters,
       build evolving patterns and transform sounds
       in real time.
     </p>
-
-    <p>
+    </div>
+    <div class="editorial-copy">
+      <p>
       These demonstrations use the Korg Volca Drum or an old Yamaha MU128,
       but the same techniques can be explored with
       other supported MIDI instruments using their
       corresponding CC definitions.
     </p>
-
-    <div class="reference-note">
-      EXPERIMENT WITH MIDI CC &darr;
     </div>
-
-    <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+    <div class="editorial-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
   </div>
 </section>
 
-<!-- RESOURCES_SECTION_5 | LAYOUT_COPY | STYLE_MINIMAL_REFERENCE -->
+<!-- RESOURCES_SECTION_5 | LAYOUT_COPY | STYLE_EDITORIAL_TEST -->
 
 
-<section class="robot-minimal-reference reference-resources"
+<section class="robot-editorial-test reference-resources"
          aria-labelledby="klang-download-help-title">
-  <div class="reference-inner">
-    <div class="reference-kicker">KLANG / RESOURCES</div>
-
-    <h2 class="reference-title" id="klang-download-help-title">
+  <div class="editorial-grid">
+    <div class="editorial-heading">
+      <div class="editorial-kicker">KLANG / RESOURCES</div>
+      <h2 class="editorial-title" id="klang-download-help-title">
       Using the Downloadable MIDI Components
     </h2>
-    <div class="reference-rule"></div>
-
-    <p>
+      <div class="editorial-rule"></div>
+      
+    </div>
+    <div class="editorial-copy">
+      <p>
       Add support for your instruments by downloading MIDI
       <strong>.json files</strong> and placing them in your
       <strong>KLANG FOLDER</strong>.
     </p>
-
-    <p>
+      <p>
       These files describe an instrument’s MIDI controls or drum
       mappings so KLANG can work with that hardware. Download the
       files for the instruments you want to use.
     </p>
-
-    <div class="resource-panel">
+    </div>
+    <div class="editorial-copy">
+      <div class="resource-panel">
       <p>
         <strong>Synth CCs Components</strong><br>
         Let KLANG control supported sound parameters, such as filter
@@ -504,20 +600,25 @@
         drum machine from KLANG.
       </p>
     </div>
-
-    <div class="resource-item">
+    </div>
+    <div class="editorial-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+  </div>
+  <div class="editorial-grid editorial-subrow">
+    <div class="editorial-heading">
       <h3>1. Set Up Your KLANG FOLDER</h3>
-
+      
+    </div>
+    <div class="editorial-copy">
       <p>
         Before adding downloads, you must create and select your
         <strong>KLANG FOLDER through KLANG</strong>, so the application
         can access it.
       </p>
-
+    </div>
+    <div class="editorial-copy">
       <p>
         If you have already set this up, use your existing folder.
       </p>
-
       <p>
         Follow the
         <a href="https://klang.readme.io/docs/saving-and-loading"
@@ -527,61 +628,72 @@
         for the folder setup procedure.
       </p>
     </div>
-
-    <div class="resource-item">
+    
+  </div>
+  <div class="editorial-grid editorial-subrow">
+    <div class="editorial-heading">
       <h3>2. Add the Downloaded Files</h3>
-
+      
+    </div>
+    <div class="editorial-copy">
       <p>
         Download the <strong>.json file</strong>. If the download is a
         ZIP archive, unzip it first.
       </p>
-
       <p>
         Place the file in the appropriate subfolder:
       </p>
-
+    </div>
+    <div class="editorial-copy">
       <div class="resource-path">
         <span class="resource-path-label">
           Synth CCs Components
         </span>
         <code>KLANG FOLDER &rarr; MIDI SYNTHS</code>
       </div>
-
       <div class="resource-path">
         <span class="resource-path-label">
           Synth Drum Player Components
         </span>
         <code>KLANG FOLDER &rarr; MIDI DRUM MACHINES</code>
       </div>
-
       <p>
         Keep the file’s <strong>.json</strong> extension.
       </p>
     </div>
-
-    <div class="resource-item">
+    
+  </div>
+  <div class="editorial-grid editorial-subrow">
+    <div class="editorial-heading">
       <h3>3. Restart KLANG</h3>
-
+      
+    </div>
+    <div class="editorial-copy">
       <p>
         Quit and reopen KLANG so it can load the added files.
         The new instrument should then be available in the
         corresponding component selection.
       </p>
     </div>
-
-    <div class="resource-item">
+    
+    
+  </div>
+  <div class="editorial-grid editorial-subrow">
+    <div class="editorial-heading">
       <h3>4. Connect and Use Your Instrument</h3>
-
+      
+    </div>
+    <div class="editorial-copy">
       <p>
         Add the relevant component to your machine and configure its
         MIDI destination for your connected instrument.
       </p>
-
       <p>
         The download supplies the instrument definition.
         You still need a working MIDI connection to the hardware.
       </p>
-
+    </div>
+    <div class="editorial-copy">
       <ul>
         <li>
           <a href="https://klang.readme.io/docs/manage-klang-midi-devices"
@@ -608,8 +720,12 @@
         </li>
       </ul>
     </div>
-
-    <div class="resource-panel resource-note">
+    
+  </div>
+  <div class="editorial-grid editorial-subrow">
+    <div class="editorial-heading"><h3>Troubleshooting</h3></div>
+    <div class="editorial-copy">
+      <div class="resource-panel resource-note">
       <p>
         <strong>Instrument not appearing?</strong><br>
         Check that the file is unzipped, placed in the correct
@@ -617,8 +733,9 @@
         and that you have restarted KLANG.
       </p>
     </div>
-
-    <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+    </div>
+    
+    
   </div>
 </section>
 </section>
