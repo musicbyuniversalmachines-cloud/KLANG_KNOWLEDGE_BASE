@@ -6,39 +6,67 @@
 <title>CREATE — Robot Software / KLANG</title>
 <link rel="stylesheet" href="CSS/website.css?v=3">
 <style>
-/* STYLE_MINIMAL_REFERENCE — restrained white terminal with optional chromatic marker. */
-.robot-minimal-reference{box-sizing:border-box;width:100%;background:#000;color:#eee;font-family:"Courier New",Courier,monospace;padding:clamp(20px,3vw,40px) clamp(14px,4vw,52px);text-align:left;overflow-wrap:anywhere}
-.robot-minimal-reference *,.robot-minimal-reference *::before,.robot-minimal-reference *::after{box-sizing:border-box}
-.robot-minimal-reference .reference-inner{position:relative;max-width:1100px;margin:0 auto;border:1px solid #777;padding:clamp(24px,5vw,70px) clamp(48px,7vw,110px) clamp(24px,4vw,54px) clamp(24px,7vw,110px)}
-.robot-minimal-reference .reference-kicker{color:#eee;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:500;letter-spacing:.48em;margin:0 0 20px}
-.robot-minimal-reference .reference-title{color:#eee;font:400 clamp(25px,4vw,48px)/1.25 "Courier New",Courier,monospace;letter-spacing:.19em;margin:0 0 18px;text-transform:uppercase}
-.robot-minimal-reference .reference-subtitle{color:#aaa;font-size:14px;line-height:1.5;margin:0 0 18px}
-.robot-minimal-reference .reference-rule{width:100%;height:1px;background:#777;margin:0 0 24px}
-.robot-minimal-reference p,.robot-minimal-reference .reference-note{color:#ccc;font:400 clamp(14px,1.5vw,17px)/1.7 "Courier New",Courier,monospace;margin:0 0 18px}
-.robot-minimal-reference .reference-action-row{display:flex;flex-wrap:wrap;justify-content:flex-start;margin-top:28px}
-.robot-minimal-reference .reference-action{display:inline-flex;align-items:center;justify-content:space-between;gap:20px;max-width:100%;border:1px solid #aaa;background:transparent;color:#eee;padding:14px 22px;text-decoration:none;font:400 clamp(12px,1.3vw,14px)/1.4 "Courier New",Courier,monospace;letter-spacing:.15em;text-transform:uppercase}
-.robot-minimal-reference .reference-action:hover{background:#eee;color:#000}
-.robot-minimal-reference .reference-action:focus-visible{outline:2px solid #eee;outline-offset:4px}
-.robot-minimal-reference .reference-spectrum{position:absolute;right:clamp(14px,3vw,40px);top:clamp(24px,4vw,44px);bottom:clamp(24px,4vw,44px);width:9px;display:flex;flex-direction:column;gap:10px;max-height:340px}
-.robot-minimal-reference .reference-spectrum span{flex:1;min-height:12px;background:var(--marker)}
-@media(max-width:600px){.robot-minimal-reference .reference-inner{padding:26px 34px 26px 18px}.robot-minimal-reference .reference-title{letter-spacing:.1em}.robot-minimal-reference .reference-spectrum{right:12px;width:6px;gap:6px;max-height:180px}.robot-minimal-reference .reference-action{padding:12px;letter-spacing:.08em}}
+/* STYLE_EDITORIAL_TEST — open editorial layout, adapted from the Guides page. */
+.robot-editorial-test { background:#000; color:#eee; padding:clamp(22px,3vw,48px) clamp(16px,2.5vw,36px); text-align:left; }
+.robot-editorial-test .editorial-grid { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr) minmax(0,1fr) 8px; gap:clamp(20px,3.2vw,48px); align-items:start; border-top:1px solid #888; padding-top:clamp(24px,3vw,42px); }
+.robot-editorial-test .editorial-heading,.robot-editorial-test .editorial-copy { min-width:0; }
+.robot-editorial-test .editorial-kicker { font:500 14px/1.3 Arial,Helvetica,sans-serif; letter-spacing:.48em; margin:0 0 22px; }
+.robot-editorial-test .editorial-title { color:#eee; font:400 clamp(27px,3.4vw,48px)/1.14 "Courier New",Courier,monospace; letter-spacing:.12em; margin:0 0 24px; }
+.robot-editorial-test .editorial-title span { display:block; }
+.robot-editorial-test .editorial-subtitle { color:#aaa; font:400 14px/1.6 "Courier New",Courier,monospace; margin:0; }
+.robot-editorial-test .editorial-rule { height:1px; background:#777; margin:18px 0 24px; }
+.robot-editorial-test .editorial-action { display:inline-flex; align-items:center; justify-content:space-between; gap:18px; border:1px solid #aaa; padding:14px 20px; max-width:100%; color:#eee; background:transparent; text-decoration:none; font:400 13px/1.4 "Courier New",Courier,monospace; letter-spacing:.12em; }
+.robot-editorial-test .editorial-action:hover { background:#eee; color:#000; }
+.robot-editorial-test .editorial-action:focus-visible { outline:2px solid #eee; outline-offset:4px; }
+.robot-editorial-test .editorial-copy h3 { color:#eee; font:600 clamp(16px,1.5vw,20px)/1.35 Arial,Helvetica,sans-serif; margin:0 0 8px; }
+.robot-editorial-test .editorial-copy p { color:#ccc; font:400 clamp(15px,1.5vw,19px)/1.6 Arial,Helvetica,sans-serif; margin:0 0 28px; }
+.robot-editorial-test .editorial-copy p:last-child { margin-bottom:0; }
+.robot-editorial-test .editorial-spectrum { display:flex; flex-direction:column; gap:9px; width:8px; }
+.robot-editorial-test .editorial-spectrum span { display:block; height:42px; background:var(--marker); }
+@media(max-width:900px) {
+  .robot-editorial-test .editorial-grid { grid-template-columns:minmax(0,1fr) minmax(0,1fr) 6px; gap:24px; }
+  .robot-editorial-test .editorial-heading { grid-column:1/3; }
+  .robot-editorial-test .editorial-title span { display:inline; }
+  .robot-editorial-test .editorial-spectrum { grid-column:3; grid-row:1/3; width:6px; }
+}
+@media(max-width:560px) {
+  .robot-editorial-test .editorial-grid { grid-template-columns:minmax(0,1fr) 6px; gap:23px 18px; }
+  .robot-editorial-test .editorial-heading { grid-column:1; }
+  .robot-editorial-test .editorial-copy { grid-column:1; }
+  .robot-editorial-test .editorial-spectrum { grid-column:2; grid-row:1/4; }
+  .robot-editorial-test .editorial-spectrum span { height:29px; }
+}
 
-.robot-minimal-reference.reference-create h3{font:600 clamp(18px,2vw,25px)/1.4 "Courier New",Courier,monospace;color:#eee;margin:0 0 18px}
-.robot-minimal-reference.reference-create label{display:block;color:#eee;margin:0 0 10px;font-size:15px;font-weight:bold}
-.robot-minimal-reference.reference-create input,.robot-minimal-reference.reference-create textarea{display:block;width:100%;min-width:0;padding:15px;background:#111;color:#eee;border:1px solid #777;border-radius:0;font:inherit;font-size:16px;line-height:1.6;margin:0 0 16px}
-.robot-minimal-reference.reference-create textarea{min-height:240px;resize:vertical}
-.robot-minimal-reference.reference-create input::placeholder,.robot-minimal-reference.reference-create textarea::placeholder{color:#aaa;opacity:1}
-.robot-minimal-reference.reference-create input:focus,.robot-minimal-reference.reference-create textarea:focus{outline:2px solid #eee;outline-offset:2px}
-.robot-minimal-reference.reference-create .button-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.robot-minimal-reference.reference-create button.reference-action{cursor:pointer}
-.robot-minimal-reference.reference-create .status{color:#ccc;font-size:14px;margin-top:12px}
-.robot-minimal-reference.reference-create .status.error,.robot-minimal-reference.reference-create .klang-module-maker-status{color:#ff9999}
-.robot-minimal-reference.reference-create .instructions{margin-top:30px;padding-top:24px;border-top:1px solid #555}
-.robot-minimal-reference.reference-create p.helper{font-size:14px;color:#aaa}
-.robot-minimal-reference.reference-create ol{padding-left:2em;color:#ccc;font-size:clamp(14px,1.5vw,17px);line-height:1.7;margin:0 0 18px}
-.robot-minimal-reference.reference-create li{margin-bottom:8px}
-.robot-minimal-reference.reference-create a:not(.reference-action){color:#eee;text-decoration:underline;text-underline-offset:3px}
-@media(max-width:600px){.robot-minimal-reference.reference-create .button-row .reference-action{width:100%}}
+
+/* Adaptation for longer headings and links. */
+.robot-editorial-test .editorial-title { font-size:clamp(24px,2.8vw,40px); overflow-wrap:break-word; letter-spacing:.08em; text-transform:uppercase; }
+.robot-editorial-test .editorial-kicker { letter-spacing:.28em; font-size:13px; line-height:1.6; }
+.robot-editorial-test .reference-action { display:inline-flex; align-items:center; justify-content:space-between; gap:12px; border:1px solid #aaa; padding:14px 18px; max-width:100%; color:#eee; background:transparent; text-decoration:none; font:400 13px/1.4 "Courier New",Courier,monospace; letter-spacing:.10em; text-transform:uppercase; overflow-wrap:anywhere; }
+.robot-editorial-test .reference-action:hover { background:#eee; color:#000; }
+.robot-editorial-test .reference-action:focus-visible { outline:2px solid #eee; outline-offset:4px; }
+.robot-editorial-test .editorial-copy a:not(.reference-action) { color:#eee; text-decoration:underline; text-underline-offset:3px; overflow-wrap:anywhere; }
+.robot-editorial-test .editorial-copy ol,.robot-editorial-test .editorial-copy ul { color:#ccc; font:400 clamp(15px,1.5vw,19px)/1.6 Arial,Helvetica,sans-serif; padding-left:1.4em; margin:0 0 20px; }
+.robot-editorial-test .editorial-copy li { margin:0 0 8px; }
+.robot-editorial-test .editorial-heading h3 { color:#eee; font:600 clamp(18px,1.8vw,24px)/1.35 Arial,Helvetica,sans-serif; margin:0 0 14px; }
+.robot-editorial-test .editorial-heading p { color:#ccc; font:400 clamp(15px,1.5vw,19px)/1.6 Arial,Helvetica,sans-serif; margin:0 0 16px; }
+.robot-editorial-test .editorial-heading .editorial-subtitle { font:400 14px/1.6 "Courier New",Courier,monospace; color:#aaa; }
+
+.robot-editorial-test.reference-create .editorial-form { grid-column:2/4; min-width:0; }
+.robot-editorial-test.reference-create label { display:block; color:#eee; margin:0 0 10px; font:600 16px/1.4 Arial,Helvetica,sans-serif; }
+.robot-editorial-test.reference-create input,.robot-editorial-test.reference-create textarea { display:block; width:100%; min-width:0; padding:15px; background:#111; color:#eee; border:1px solid #777; border-radius:0; font:400 16px/1.6 Arial,Helvetica,sans-serif; margin:0 0 16px; }
+.robot-editorial-test.reference-create textarea { min-height:240px; resize:vertical; }
+.robot-editorial-test.reference-create input::placeholder,.robot-editorial-test.reference-create textarea::placeholder { color:#aaa; opacity:1; }
+.robot-editorial-test.reference-create input:focus,.robot-editorial-test.reference-create textarea:focus { outline:2px solid #eee; outline-offset:2px; }
+.robot-editorial-test.reference-create .button-row { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+.robot-editorial-test.reference-create button.reference-action { cursor:pointer; }
+.robot-editorial-test.reference-create .status { color:#ccc; font-size:14px; margin-top:12px; }
+.robot-editorial-test.reference-create .status.error,.robot-editorial-test.reference-create #klang-module-status { color:#ff9999; }
+.robot-editorial-test.reference-create .instructions { margin-top:26px; padding-top:24px; border-top:1px solid #555; }
+.robot-editorial-test.reference-create p.helper { font-size:14px; color:#aaa; }
+.robot-editorial-test.reference-create .work-in-progress { display:block; color:#aaa; font:400 12px/1.5 "Courier New",Courier,monospace; letter-spacing:.08em; }
+@media(max-width:900px) { .robot-editorial-test.reference-create .editorial-form { grid-column:1/3; } }
+@media(max-width:560px) { .robot-editorial-test.reference-create .editorial-form { grid-column:1; } .robot-editorial-test.reference-create .button-row .reference-action { width:100%; } }
+
 </style>
 </head>
 <body>
@@ -69,42 +97,43 @@
     <img class="page-intro-banner" src="IMAGES_BANNERS/bannerCreate_CROPPED.png" alt="KLANG create banner">
   </div>
 
-<!-- SECTION_CREATE_INTRO | LAYOUT_COPY | STYLE_MINIMAL_REFERENCE -->
+<!-- SECTION_CREATE_INTRO | LAYOUT_COPY | STYLE_EDITORIAL_TEST -->
 
 
-<section class="robot-minimal-reference reference-create" aria-label="Create for KLANG">
-  <div class="reference-inner">
-    <div class="reference-kicker">KLANG / CREATE</div>
-    <h2 class="reference-title">CREATE FOR KLANG</h2>
-    <div class="reference-rule"></div>
-    <p style="margin-bottom:18px;"><span>An experimental space for building new things for KLANG.</span></p>
-    <p style="margin-bottom:18px;"><span>This page is a work in progress. We're developing tools that let you create, generate and customise components, modules and data for use inside KLANG.</span></p>
-    <p><span>New tools and experiments will appear here as they become available. Some may change, others may disappear, and a few might turn into something useful.</span></p>
-    <div style="display:inline-block;margin-top:28px;padding-top:15px;border-top:1px solid currentColor;font-size:12px;font-weight:bold;letter-spacing:1.5px;">EXPERIMENTAL — WORK IN PROGRESS</div>
-      <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+<section class="robot-editorial-test reference-create" aria-label="Create for KLANG">
+  <div class="editorial-grid">
+    <div class="editorial-heading">
+      <div class="editorial-kicker">KLANG / CREATE</div>
+      <h2 class="editorial-title">CREATE FOR KLANG</h2>
+      <div class="editorial-rule"></div>
+      <span class="work-in-progress">EXPERIMENTAL — WORK IN PROGRESS</span>
+    </div>
+    <div class="editorial-copy"><h3>Build new things</h3><p style="margin-bottom:18px;"><span>An experimental space for building new things for KLANG.</span></p><p style="margin-bottom:18px;"><span>This page is a work in progress. We're developing tools that let you create, generate and customise components, modules and data for use inside KLANG.</span></p></div>
+    <div class="editorial-copy"><h3>An evolving collection</h3><p><span>New tools and experiments will appear here as they become available. Some may change, others may disappear, and a few might turn into something useful.</span></p></div>
+    <div class="editorial-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
   </div>
+
 </section>
 
-<!-- SECTION_CREATE_DATA_PACK | LAYOUT_COPY_FORM | STYLE_MINIMAL_REFERENCE -->
+<!-- SECTION_CREATE_DATA_PACK | LAYOUT_COPY_FORM | STYLE_EDITORIAL_TEST -->
 
 
-<section class="robot-minimal-reference reference-create klang-data-maker" aria-label="Create a KLANG DATA pack">
-  
-
-  <div class="reference-inner">
-
-    <div class="reference-kicker">KLANG / CREATE</div>
-    <h2 class="reference-title">CREATE A KLANG DATA PACK ← this should work</h2>
-    <div class="reference-rule"></div>
-
-    <p>
+<section class="robot-editorial-test reference-create klang-data-maker" aria-label="Create a KLANG DATA pack">
+  <div class="editorial-grid">
+    <div class="editorial-heading">
+      <div class="editorial-kicker">KLANG / CREATE</div>
+      <h2 class="editorial-title">CREATE A KLANG DATA PACK</h2>
+      <div class="editorial-rule"></div>
+      <p class="editorial-subtitle">← this should work</p>
+      <p>
       Describe the numerical material you want to
       create for KLANG. It can be a musical pattern,
       modulation curve, stochastic process,
       experimental dataset, or something entirely
       of your own invention.
     </p>
-
+    </div>
+    <div class="editorial-copy editorial-form">
     <div>
       <label for="klang-data-description">
         Describe your DATA pack
@@ -177,11 +206,11 @@ their original state."
         5. Restart KLANG to load the new material.
       </p>
     </div>
-
-      <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+    </div>
+    
+    <div class="editorial-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
   </div>
-
-  <script>
+<script>
   (function () {
     const root = document.querySelector(
       ".klang-data-maker"
@@ -386,25 +415,23 @@ DATA pack in KLANG.
     updateLink();
   })();
   </script>
-
 </section>
 
-<!-- SECTION_CREATE_MODULE | LAYOUT_COPY_FORM | STYLE_MINIMAL_REFERENCE -->
+<!-- SECTION_CREATE_MODULE | LAYOUT_COPY_FORM | STYLE_EDITORIAL_TEST -->
 
 
-<section class="robot-minimal-reference reference-create klang-module-maker" aria-label="Create a KLANG module">
-  
-
-  <div class="reference-inner">
-    <div class="reference-kicker">KLANG / CREATE</div>
-    <h2 class="reference-title">CREATE A KLANG MODULE</h2>
-    <div class="reference-rule"></div>
-
-    <p>
+<section class="robot-editorial-test reference-create klang-module-maker" aria-label="Create a KLANG module">
+  <div class="editorial-grid">
+    <div class="editorial-heading">
+      <div class="editorial-kicker">KLANG / CREATE</div>
+      <h2 class="editorial-title">CREATE A KLANG MODULE</h2>
+      <div class="editorial-rule"></div>
+      <p>
       Create a Eurorack module definition for KLANG
       using information from ModularGrid.
     </p>
-
+    </div>
+    <div class="editorial-copy editorial-form">
     <form id="klang-module-form">
       <label for="klang-module-url">
         ModularGrid URL
@@ -434,10 +461,11 @@ DATA pack in KLANG.
         4. Restart KLANG to load the module.
       </p>
     </div>
-      <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+    </div>
+    
+    <div class="editorial-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
   </div>
-
-  <script>
+<script>
   (function () {
     const form = document.getElementById(
       "klang-module-form"
@@ -526,28 +554,30 @@ the actual KLANG MODULE schema.
   </script>
 </section>
 
-<!-- SECTION_CHATGPT_HELP | LAYOUT_COPY | STYLE_MINIMAL_REFERENCE -->
+<!-- SECTION_CHATGPT_HELP | LAYOUT_COPY | STYLE_EDITORIAL_TEST -->
 
 
-<section class="robot-minimal-reference reference-create klang-create-help" aria-label="ChatGPT creation help">
-
-  <div class="reference-inner">
-
-    
-
-    <div class="reference-kicker">KLANG / CREATE</div>
-    <h2 class="reference-title">IF CHATGPT DOESN'T OPEN</h2>
-    <div class="reference-rule"></div>
-
-    <p>
+<section class="robot-editorial-test reference-create klang-create-help" aria-label="ChatGPT creation help">
+  <div class="editorial-grid">
+    <div class="editorial-heading">
+      <div class="editorial-kicker">KLANG / CREATE</div>
+      <h2 class="editorial-title">IF CHATGPT DOESN'T OPEN</h2>
+      <div class="editorial-rule"></div>
+      
+    </div>
+    <div class="editorial-copy"><h3>Use the copy option</h3><p>
       Some browsers may block the automatic
       launch of ChatGPT from this page.
       If the CREATE button doesn't work,
       you can still generate your material
       using the copy option.
-    </p>
-
-    <ol>
+    </p><p>
+      The copied prompt includes your
+      description and a link to the
+      generation instructions.
+      You don't need to copy anything else.
+    </p></div>
+    <div class="editorial-copy"><h3>Copy and paste the prompt</h3><ol>
       <li>
         Enter your description in the
         creation form above.
@@ -578,16 +608,8 @@ the actual KLANG MODULE schema.
         read the KLANG specification
         and generate your material.
       </li>
-    </ol>
-
-    <p>
-      The copied prompt includes your
-      description and a link to the
-      generation instructions.
-      You don't need to copy anything else.
-    </p>
-
-      <div class="reference-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
+    </ol></div>
+    <div class="editorial-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
   </div>
 
 </section>
