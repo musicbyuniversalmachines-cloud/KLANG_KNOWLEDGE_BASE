@@ -398,8 +398,17 @@ body { --home-font:Arial,Helvetica,sans-serif; }
   transition:opacity .8s ease;
 }
 #random-cat-screensaver canvas { display:block; width:100%; height:100%; }
+#random-cat-screensaver .random-cat-hypno-text {
+  position:absolute; inset:0; display:grid; place-items:center;
+  box-sizing:border-box; padding:5vw; text-align:center;
+  color:#f1eee3; font:900 clamp(36px,9vw,180px)/.98 Arial,Helvetica,sans-serif;
+  letter-spacing:-.055em; text-shadow:0 3px 22px rgba(0,0,0,.85);
+  opacity:0; transition:opacity 1.5s ease-in-out; pointer-events:none;
+}
+#random-cat-screensaver .random-cat-hypno-text.is-visible { opacity:1; }
 @media(prefers-reduced-motion:reduce) {
-  #random-cat-screensaver,#random-cat-screensaver.is-active { transition:none; }
+  #random-cat-screensaver,#random-cat-screensaver.is-active,
+  #random-cat-screensaver .random-cat-hypno-text { transition:none; }
 }
 
 </style>
@@ -615,11 +624,14 @@ body { --home-font:Arial,Helvetica,sans-serif; }
   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
   const layers=[],maxLayers=32;
   const IDLE_TIMEOUT_MS=30000;
+  const HYPNO_MESSAGES=['YOU LIKE CATS','YOU LIKE KLANG','YOU WANT TO BUY IT'];
+  const HYPNO_DELAY_MS=30000,HYPNO_FADE_MS=1500,HYPNO_HOLD_MS=3000,HYPNO_GAP_MS=750,HYPNO_REPEAT_MS=60000;
   const overlay=document.createElement('div');
   overlay.id='random-cat-screensaver';overlay.setAttribute('aria-hidden','true');
   const overlayCanvas=document.createElement('canvas');overlay.appendChild(overlayCanvas);
+  const hypnoText=document.createElement('div');hypnoText.className='random-cat-hypno-text';overlay.appendChild(hypnoText);
   const overlayCtx=overlayCanvas.getContext('2d');document.body.appendChild(overlay);
-  let idleActive=false,idleTimer=0,overlayW=1,overlayH=1;
+  let idleActive=false,idleTimer=0,hypnoTimer=0,overlayW=1,overlayH=1;
   let visible=false,paused=reduced.matches,frame=0,last=0,w=1,h=1,lastRequest=-Infinity,pending=false,burst=1,burstUntil=0,serial=0;
   const rand=(a,b)=>a+Math.random()*(b-a);
   const seed=new Image();seed.src="IMAGES_KITTEN/Cheerful%20Crayon%20Kitten%20with%20Heart.png";
@@ -682,15 +694,32 @@ body { --home-font:Arial,Helvetica,sans-serif; }
   seed.onload=()=>{if(!layers.length)add(seed);};
   if(seed.complete&&seed.naturalWidth&&!layers.length)add(seed);
   button.addEventListener('click',()=>{paused=!paused;sync();});
+  function stopHypno(){
+    clearTimeout(hypnoTimer);hypnoTimer=0;
+    hypnoText.classList.remove('is-visible');hypnoText.textContent='';
+  }
+  function showHypnoMessage(index){
+    if(!idleActive||document.hidden)return;
+    hypnoText.textContent=HYPNO_MESSAGES[index];hypnoText.classList.add('is-visible');
+    hypnoTimer=setTimeout(()=>{
+      if(!idleActive||document.hidden)return;
+      hypnoText.classList.remove('is-visible');
+      const next=(index+1)%HYPNO_MESSAGES.length;
+      hypnoTimer=setTimeout(()=>showHypnoMessage(next),HYPNO_FADE_MS+(next===0?HYPNO_REPEAT_MS:HYPNO_GAP_MS));
+    },HYPNO_FADE_MS+HYPNO_HOLD_MS);
+  }
+  function startHypno(){
+    stopHypno();hypnoTimer=setTimeout(()=>showHypnoMessage(0),HYPNO_DELAY_MS);
+  }
   function disarmIdle(){clearTimeout(idleTimer);idleTimer=0;}
   function showIdle(){
     idleTimer=0;
     if(document.hidden||!overlayCtx)return;
-    idleActive=true;sizeOverlay();draw();overlay.classList.add('is-active');sync();
+    idleActive=true;sizeOverlay();draw();overlay.classList.add('is-active');startHypno();sync();
   }
   function hideIdle(){
     if(!idleActive)return;
-    idleActive=false;overlay.classList.remove('is-active');sync();
+    idleActive=false;stopHypno();overlay.classList.remove('is-active');sync();
   }
   function armIdle(){
     disarmIdle();
