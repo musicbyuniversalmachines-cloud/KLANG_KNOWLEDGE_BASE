@@ -386,6 +386,22 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 #home .robot-live-feed .live-feed-action { background:#f1eee3; color:#080808; text-decoration:none; padding:12px 20px; }
 #home .robot-live-feed .live-feed-action:hover,
 #home .robot-live-feed .live-feed-action:focus-visible { background:#080808; color:#f1eee3; text-decoration:none; outline:1px solid #f1eee3; }
+
+/* HOME-only idle experiment: shared cat layers, viewport-sized overlay. */
+#random-cat-screensaver {
+  position:fixed; inset:0; z-index:2147483000;
+  background:#080808; opacity:0; visibility:hidden; pointer-events:none;
+  transition:opacity .8s ease, visibility 0s linear .8s;
+}
+#random-cat-screensaver.is-active {
+  opacity:1; visibility:visible; pointer-events:auto;
+  transition:opacity .8s ease;
+}
+#random-cat-screensaver canvas { display:block; width:100%; height:100%; }
+@media(prefers-reduced-motion:reduce) {
+  #random-cat-screensaver,#random-cat-screensaver.is-active { transition:none; }
+}
+
 </style>
 <style>
 .gallery-video-controls { position:absolute; right:16px; bottom:16px; display:flex; gap:4px; z-index:2; }
@@ -598,6 +614,12 @@ body { --home-font:Arial,Helvetica,sans-serif; }
   const ctx=canvas.getContext('2d');if(!ctx)return;
   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
   const layers=[],maxLayers=32;
+  const IDLE_TIMEOUT_MS=30000;
+  const overlay=document.createElement('div');
+  overlay.id='random-cat-screensaver';overlay.setAttribute('aria-hidden','true');
+  const overlayCanvas=document.createElement('canvas');overlay.appendChild(overlayCanvas);
+  const overlayCtx=overlayCanvas.getContext('2d');document.body.appendChild(overlay);
+  let idleActive=false,idleTimer=0,overlayW=1,overlayH=1;
   let visible=false,paused=reduced.matches,frame=0,last=0,w=1,h=1,lastRequest=-Infinity,pending=false,burst=1,burstUntil=0,serial=0;
   const rand=(a,b)=>a+Math.random()*(b-a);
   const seed=new Image();seed.src="IMAGES_KITTEN/Cheerful%20Crayon%20Kitten%20with%20Heart.png";
@@ -609,7 +631,7 @@ body { --home-font:Arial,Helvetica,sans-serif; }
   }
   function add(img){
     if(layers.length>=maxLayers)layers.shift();
-    layers.push({img,angle:rand(-Math.PI,Math.PI),speed:rand(-.65,.65),size:rand(.28,.78),alpha:rand(.25,.9),x:rand(.30,.70),y:rand(.30,.70)});
+    layers.push({img,angle:rand(-Math.PI,Math.PI),speed:rand(-.65,.65),size:rand(.28,.78),alpha:rand(.25,.9)});
     draw();
   }
   function requestCat(now){
@@ -622,17 +644,29 @@ body { --home-font:Arial,Helvetica,sans-serif; }
     img.onload=()=>settle(true);img.onerror=()=>settle(false);
     img.src='https://cataas.com/cat?width=480&height=480&t='+Date.now()+'-'+(++serial);
   }
-  function draw(){
-    ctx.fillStyle='#080808';ctx.fillRect(0,0,w,h);
+  function drawInto(target,width,height){
+    target.fillStyle='#080808';target.fillRect(0,0,width,height);
     for(const l of layers){
-      const size=Math.min(w,h)*l.size,ratio=l.img.naturalWidth/l.img.naturalHeight;
+      const size=Math.min(width,height)*l.size,ratio=l.img.naturalWidth/l.img.naturalHeight;
       if(!ratio)continue;
       const iw=ratio>=1?size:size*ratio,ih=ratio>=1?size/ratio:size;
-      ctx.save();ctx.translate(w*l.x,h*l.y);ctx.rotate(l.angle);ctx.globalAlpha=l.alpha;
-      ctx.drawImage(l.img,-iw/2,-ih/2,iw,ih);ctx.restore();
+      // All images rotate about the same shared canvas centre.
+      target.save();target.translate(width/2,height/2);target.rotate(l.angle);target.globalAlpha=l.alpha;
+      target.drawImage(l.img,-iw/2,-ih/2,iw,ih);target.restore();
     }
   }
-  function running(){return visible&&!paused&&!document.hidden;}
+  function draw(){
+    drawInto(ctx,w,h);
+    if(idleActive&&overlayCtx)drawInto(overlayCtx,overlayW,overlayH);
+  }
+  function sizeOverlay(){
+    if(!overlayCtx)return;
+    const rect=overlay.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);
+    overlayW=Math.max(1,rect.width);overlayH=Math.max(1,rect.height);
+    overlayCanvas.width=Math.round(overlayW*dpr);overlayCanvas.height=Math.round(overlayH*dpr);
+    overlayCtx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  function running(){return (visible||idleActive)&&!paused&&!document.hidden;}
   function tick(now){
     frame=0;if(!running())return;
     const dt=last?Math.min((now-last)/1000,.05):0;last=now;
@@ -648,7 +682,38 @@ body { --home-font:Arial,Helvetica,sans-serif; }
   seed.onload=()=>{if(!layers.length)add(seed);};
   if(seed.complete&&seed.naturalWidth&&!layers.length)add(seed);
   button.addEventListener('click',()=>{paused=!paused;sync();});
-  document.addEventListener('visibilitychange',sync);
+  function disarmIdle(){clearTimeout(idleTimer);idleTimer=0;}
+  function showIdle(){
+    idleTimer=0;
+    if(document.hidden||!overlayCtx)return;
+    idleActive=true;sizeOverlay();draw();overlay.classList.add('is-active');sync();
+  }
+  function hideIdle(){
+    if(!idleActive)return;
+    idleActive=false;overlay.classList.remove('is-active');sync();
+  }
+  function armIdle(){
+    disarmIdle();
+    if(!document.hidden&&overlayCtx)idleTimer=setTimeout(showIdle,IDLE_TIMEOUT_MS);
+  }
+  function onActivity(event){
+    const wasIdle=idleActive;
+    if(wasIdle){
+      hideIdle();
+      if(event.cancelable&&['wheel','touchmove','pointerdown','touchstart','keydown'].includes(event.type)&&!event.metaKey&&!event.ctrlKey)event.preventDefault();
+    }
+    armIdle();
+  }
+  ['pointermove','pointerdown','wheel','touchstart','touchmove','keydown','scroll'].forEach(type=>{
+    window.addEventListener(type,onActivity,{capture:true,passive:!['wheel','touchmove','touchstart','pointerdown','keydown'].includes(type)});
+  });
+  window.addEventListener('resize',()=>{if(idleActive){sizeOverlay();draw();}});
+  document.addEventListener('visibilitychange',()=>{
+    if(document.hidden){disarmIdle();hideIdle();}
+    else armIdle();
+    sync();
+  });
+  armIdle();
   if(reduced.addEventListener)reduced.addEventListener('change',()=>{paused=reduced.matches;sync();});
   if(window.ResizeObserver)new ResizeObserver(resize).observe(stage);else window.addEventListener('resize',resize);
   if(window.IntersectionObserver)new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();},{threshold:0}).observe(stage);
