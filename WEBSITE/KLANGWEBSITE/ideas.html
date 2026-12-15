@@ -66,13 +66,40 @@
   const background = 8 / 255;
 
   // Pass 1: small, slow, continuous shimmer. The JSON remains the rest pose.
-  // Future flick events can add transient displacement and brightness here.
+  // Pass 2: weighted random flicks excite the particles, then decay to the rest wobble.
   const wobble = Object.freeze({
     centerX: 0.0, centerY: -0.40, // filament centre in clip space
     maxCells: 0.27,              // maximum displacement, in grid-cell widths
     speedX: 0.95, speedY: 0.71, // radians per second, deliberately slow
     glow: 0.035
   });
+  const flick = Object.freeze({
+    intervalMs: 1000,
+    weights: [82, 5, 3.5, 2.5, 2, 1.5, 1.2, 1, 0.8, 0.5], // levels 1–10, total 100
+    attack: 0.065,
+    duration: 0.85,
+    decay: 5.5,
+    maxCells: 1.5, // extra displacement at strength 10
+    maxGlow: 0.60  // extra brightness at strength 10
+  });
+
+  function pickFlickStrength(random = Math.random()) {
+    let choice = random * 100;
+    for (let i = 0; i < flick.weights.length; i++) {
+      choice -= flick.weights[i];
+      if (choice < 0) return i + 1;
+    }
+    return 10;
+  }
+
+  function flickEnvelope(age, strength) {
+    if (age < 0 || age >= flick.duration) return 0;
+    const attack = Math.min(1, age / flick.attack);
+    const rise = attack * attack * (3 - 2 * attack);
+    const settle = Math.exp(-flick.decay * Math.max(0, age - flick.attack));
+    const end = Math.min(1, (flick.duration - age) / 0.16);
+    return (strength / 10) * rise * settle * end;
+  }
   function fitCanvas() {
     const ratio = Math.min(window.devicePixelRatio || 1, 2);
     const width = Math.max(1, Math.round(canvas.getBoundingClientRect().width * ratio));
@@ -101,6 +128,7 @@
       uniform vec2 uCell;
       uniform vec2 uCentre;
       uniform vec4 uBehaviour;
+      uniform vec4 uFlick; // normalized pulse, pulse age, extra cells, extra glow
       varying vec3 vColor;
       void main() {
         float distanceFromCentre = length((aPosition - uCentre) * vec2(1.0, 0.8623));
@@ -112,7 +140,13 @@
           sin(uTime * uBehaviour.y + phase),
           cos(uTime * uBehaviour.z + phase * 1.7)
         ) * amplitude * uCell;
-        float glow = 1.0 + uBehaviour.w * falloff * uMotion * sin(uTime * 0.63 + phase);
+        float excitation = uFlick.x * falloff * uMotion;
+        offset += vec2(
+          sin(uFlick.y * 18.0 + phase * 2.3),
+          cos(uFlick.y * 15.0 + phase * 1.9)
+        ) * excitation * uFlick.z * uCell;
+        float glow = 1.0 + uBehaviour.w * falloff * uMotion * sin(uTime * 0.63 + phase)
+          + excitation * uFlick.w;
         gl_Position = vec4(aPosition + offset, 0.0, 1.0);
         gl_PointSize = uSize;
         vColor = clamp(aColor * glow, 0.0, 1.0);
@@ -156,9 +190,10 @@
     const cell = gl.getUniformLocation(program, "uCell");
     const centre = gl.getUniformLocation(program, "uCentre");
     const behaviour = gl.getUniformLocation(program, "uBehaviour");
+    const flickUniform = gl.getUniformLocation(program, "uFlick");
     const sizeRange = gl.getParameter(gl.ALIASED_POINT_SIZE_RANGE);
 
-    return (seconds, enabled) => {
+    return (seconds, enabled, pulse, age) => {
       gl.viewport(0, 0, canvas.width, canvas.height);
       gl.clearColor(background, background, background, 1);
       gl.clear(gl.COLOR_BUFFER_BIT);
@@ -175,6 +210,7 @@
       gl.uniform2f(cell, 2 / image.gridWidth, 2 / image.gridHeight);
       gl.uniform2f(centre, wobble.centerX, wobble.centerY);
       gl.uniform4f(behaviour, wobble.maxCells, wobble.speedX, wobble.speedY, wobble.glow);
+      gl.uniform4f(flickUniform, pulse, age, flick.maxCells, flick.maxGlow);
       gl.drawArrays(gl.POINTS, 0, image.particles.length);
     };
   }
@@ -182,7 +218,7 @@
   function makeCanvasFallback(image) {
     const ctx = canvas.getContext("2d");
     if (!ctx) throw new Error("No graphics context available.");
-    return (seconds, enabled) => {
+    return (seconds, enabled, pulse, age) => {
       ctx.fillStyle = "#080808";
       ctx.fillRect(0, 0, canvas.width, canvas.height);
       const dx = canvas.width / image.gridWidth;
@@ -197,9 +233,12 @@
         const seed = Math.sin(px * 12.9898 + py * 78.233) * 43758.5453;
         const phase = (seed - Math.floor(seed)) * Math.PI * 2;
         const amplitude = wobble.maxCells * falloff;
-        const ox = Math.sin(seconds * wobble.speedX + phase) * amplitude * dx;
-        const oy = -Math.cos(seconds * wobble.speedY + phase * 1.7) * amplitude * dy;
-        const glow = 1 + wobble.glow * falloff * Math.sin(seconds * 0.63 + phase);
+        const excitation = pulse * falloff;
+        const ox = (Math.sin(seconds * wobble.speedX + phase) * amplitude +
+          Math.sin(age * 18 + phase * 2.3) * excitation * flick.maxCells) * dx;
+        const oy = -(Math.cos(seconds * wobble.speedY + phase * 1.7) * amplitude +
+          Math.cos(age * 15 + phase * 1.9) * excitation * flick.maxCells) * dy;
+        const glow = 1 + wobble.glow * falloff * Math.sin(seconds * 0.63 + phase) + excitation * flick.maxGlow;
         const channel = value => Math.min(255, Math.round(value * glow));
         ctx.fillStyle = "rgb(" + channel(r) + "," + channel(g) + "," + channel(b) + ")";
         ctx.beginPath();
@@ -223,15 +262,28 @@
     let visible = true;
     let frameId = 0;
     let lastDraw = -Infinity;
+    let nextFlickAt = start + flick.intervalMs;
+    let flickAt = -Infinity;
+    let flickStrength = 0;
     const contextReady = () => !gl || !gl.isContextLost();
     const canAnimate = () => visible && !document.hidden && !reduced.matches && contextReady();
 
     function draw(now) {
-      if (contextReady()) render((now - start) / 1000, !reduced.matches);
+      if (!contextReady()) return;
+      const enabled = !reduced.matches;
+      const age = Number.isFinite(flickAt) ? Math.max(0, (now - flickAt) / 1000) : 0;
+      const pulse = enabled ? flickEnvelope(age, flickStrength) : 0;
+      render((now - start) / 1000, enabled, pulse, age);
     }
     function frame(now) {
       frameId = 0;
       if (!canAnimate()) return;
+      if (now >= nextFlickAt) {
+        flickAt = now;
+        flickStrength = pickFlickStrength();
+        // Keep a roughly one-second cadence without replaying missed events.
+        nextFlickAt = now + flick.intervalMs;
+      }
       // The GPU animates only uniform values; the CPU fallback is capped at 24fps.
       if (gl || now - lastDraw >= 1000 / 24) {
         draw(now);
@@ -244,6 +296,9 @@
       if (!canAnimate() && frameId) {
         cancelAnimationFrame(frameId);
         frameId = 0;
+        flickAt = -Infinity;
+        flickStrength = 0;
+        nextFlickAt = performance.now() + flick.intervalMs;
       }
     }
     function resize() {
