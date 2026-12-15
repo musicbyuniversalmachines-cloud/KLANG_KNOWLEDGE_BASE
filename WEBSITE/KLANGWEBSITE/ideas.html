@@ -6,7 +6,7 @@
 <title>IDEAS — Robot Software / KLANG</title>
 <link rel="stylesheet" href="CSS/website.css?v=3">
 <style>
-/* IDEAS: static WebGL particle image. */
+/* IDEAS: WebGL lightbulb — gentle radial particle wobble. */
 .ideas-particle-image { margin:60px auto 80px; width:min(100%,760px); }
 .ideas-particle-image canvas { display:block; width:100%; height:auto; aspect-ratio:726 / 626; background:#080808; }
 .ideas-particle-image [role="status"] { color:#aaa; font:13px/1.5 monospace; margin:12px 0 0; }
@@ -47,7 +47,7 @@
     </div>
     <img class="page-intro-banner" src="IMAGES_BANNERS/bannerIdeas_CROPPED.png" alt="KLANG ideas banner">
   </div>
-  <!-- IDEAS PARTICLE EXPERIMENT | STATIC WEBGL | SOURCE: LIGHTBULB IMAGE -->
+  <!-- IDEAS PARTICLE EXPERIMENT | WEBGL WOBBLE PASS 1 | SOURCE: LIGHTBULB IMAGE -->
   <h2 class="ideas-progress-heading">page in progress</h2>
   <figure class="ideas-particle-image">
     <canvas id="ideas-particles" width="726" height="626" role="img" aria-label="A glowing amber lightbulb rendered as thousands of small circular coloured particles."></canvas>
@@ -65,7 +65,14 @@
   const source = "./IDEAS_LIGHTBULB_PARTICLES.json";
   const background = 8 / 255;
 
-  // Particles are static. Render only after loading, or when the canvas resizes.
+  // Pass 1: small, slow, continuous shimmer. The JSON remains the rest pose.
+  // Future flick events can add transient displacement and brightness here.
+  const wobble = Object.freeze({
+    centerX: 0.0, centerY: -0.40, // filament centre in clip space
+    maxCells: 0.27,              // maximum displacement, in grid-cell widths
+    speedX: 0.95, speedY: 0.71, // radians per second, deliberately slow
+    glow: 0.035
+  });
   function fitCanvas() {
     const ratio = Math.min(window.devicePixelRatio || 1, 2);
     const width = Math.max(1, Math.round(canvas.getBoundingClientRect().width * ratio));
@@ -89,11 +96,26 @@
       attribute vec2 aPosition;
       attribute vec3 aColor;
       uniform float uSize;
+      uniform float uTime;
+      uniform float uMotion;
+      uniform vec2 uCell;
+      uniform vec2 uCentre;
+      uniform vec4 uBehaviour;
       varying vec3 vColor;
       void main() {
-        gl_Position = vec4(aPosition, 0.0, 1.0);
+        float distanceFromCentre = length((aPosition - uCentre) * vec2(1.0, 0.8623));
+        float falloff = 1.0 - smoothstep(0.08, 0.98, distanceFromCentre);
+        float seed = fract(sin(dot(aPosition, vec2(12.9898, 78.233))) * 43758.5453);
+        float phase = seed * 6.2831853;
+        float amplitude = uBehaviour.x * falloff * uMotion;
+        vec2 offset = vec2(
+          sin(uTime * uBehaviour.y + phase),
+          cos(uTime * uBehaviour.z + phase * 1.7)
+        ) * amplitude * uCell;
+        float glow = 1.0 + uBehaviour.w * falloff * uMotion * sin(uTime * 0.63 + phase);
+        gl_Position = vec4(aPosition + offset, 0.0, 1.0);
         gl_PointSize = uSize;
-        vColor = aColor;
+        vColor = clamp(aColor * glow, 0.0, 1.0);
       }
     `);
     const fragment = makeShader(gl, gl.FRAGMENT_SHADER, `
@@ -129,10 +151,14 @@
     const position = gl.getAttribLocation(program, "aPosition");
     const color = gl.getAttribLocation(program, "aColor");
     const size = gl.getUniformLocation(program, "uSize");
+    const time = gl.getUniformLocation(program, "uTime");
+    const motion = gl.getUniformLocation(program, "uMotion");
+    const cell = gl.getUniformLocation(program, "uCell");
+    const centre = gl.getUniformLocation(program, "uCentre");
+    const behaviour = gl.getUniformLocation(program, "uBehaviour");
     const sizeRange = gl.getParameter(gl.ALIASED_POINT_SIZE_RANGE);
 
-    return () => {
-      fitCanvas();
+    return (seconds, enabled) => {
       gl.viewport(0, 0, canvas.width, canvas.height);
       gl.clearColor(background, background, background, 1);
       gl.clear(gl.COLOR_BUFFER_BIT);
@@ -144,6 +170,11 @@
       gl.vertexAttribPointer(color, 3, gl.FLOAT, false, 20, 8);
       const pixelSize = Math.min(canvas.width / image.gridWidth, canvas.height / image.gridHeight) * image.particleSize * 0.5;
       gl.uniform1f(size, Math.max(sizeRange[0], Math.min(sizeRange[1], pixelSize)));
+      gl.uniform1f(time, seconds);
+      gl.uniform1f(motion, enabled ? 1 : 0);
+      gl.uniform2f(cell, 2 / image.gridWidth, 2 / image.gridHeight);
+      gl.uniform2f(centre, wobble.centerX, wobble.centerY);
+      gl.uniform4f(behaviour, wobble.maxCells, wobble.speedX, wobble.speedY, wobble.glow);
       gl.drawArrays(gl.POINTS, 0, image.particles.length);
     };
   }
@@ -151,17 +182,28 @@
   function makeCanvasFallback(image) {
     const ctx = canvas.getContext("2d");
     if (!ctx) throw new Error("No graphics context available.");
-    return () => {
-      fitCanvas();
+    return (seconds, enabled) => {
       ctx.fillStyle = "#080808";
       ctx.fillRect(0, 0, canvas.width, canvas.height);
       const dx = canvas.width / image.gridWidth;
       const dy = canvas.height / image.gridHeight;
       const diameter = Math.min(dx, dy) * image.particleSize * 0.5;
       for (const [x, y, r, g, b] of image.particles) {
-        ctx.fillStyle = "rgb(" + r + "," + g + "," + b + ")";
+        const px = (x + 0.5) / image.gridWidth * 2 - 1;
+        const py = 1 - (y + 0.5) / image.gridHeight * 2;
+        const distance = Math.hypot(px - wobble.centerX, (py - wobble.centerY) * 0.8623);
+        const t = Math.max(0, Math.min(1, (distance - 0.08) / 0.90));
+        const falloff = enabled ? 1 - t * t * (3 - 2 * t) : 0;
+        const seed = Math.sin(px * 12.9898 + py * 78.233) * 43758.5453;
+        const phase = (seed - Math.floor(seed)) * Math.PI * 2;
+        const amplitude = wobble.maxCells * falloff;
+        const ox = Math.sin(seconds * wobble.speedX + phase) * amplitude * dx;
+        const oy = -Math.cos(seconds * wobble.speedY + phase * 1.7) * amplitude * dy;
+        const glow = 1 + wobble.glow * falloff * Math.sin(seconds * 0.63 + phase);
+        const channel = value => Math.min(255, Math.round(value * glow));
+        ctx.fillStyle = "rgb(" + channel(r) + "," + channel(g) + "," + channel(b) + ")";
         ctx.beginPath();
-        ctx.arc((x + 0.5) * dx, (y + 0.5) * dy, diameter / 2, 0, Math.PI * 2);
+        ctx.arc((x + 0.5) * dx + ox, (y + 0.5) * dy + oy, diameter / 2, 0, Math.PI * 2);
         ctx.fill();
       }
     };
@@ -176,19 +218,64 @@
     }
     const gl = canvas.getContext("webgl", {alpha:false, antialias:false});
     let render = gl ? makeWebGLRenderer(gl, image) : makeCanvasFallback(image);
-    render();
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const start = performance.now();
+    let visible = true;
+    let frameId = 0;
+    let lastDraw = -Infinity;
+    const contextReady = () => !gl || !gl.isContextLost();
+    const canAnimate = () => visible && !document.hidden && !reduced.matches && contextReady();
+
+    function draw(now) {
+      if (contextReady()) render((now - start) / 1000, !reduced.matches);
+    }
+    function frame(now) {
+      frameId = 0;
+      if (!canAnimate()) return;
+      // The GPU animates only uniform values; the CPU fallback is capped at 24fps.
+      if (gl || now - lastDraw >= 1000 / 24) {
+        draw(now);
+        lastDraw = now;
+      }
+      frameId = requestAnimationFrame(frame);
+    }
+    function updateLoop() {
+      if (canAnimate() && !frameId) frameId = requestAnimationFrame(frame);
+      if (!canAnimate() && frameId) {
+        cancelAnimationFrame(frameId);
+        frameId = 0;
+      }
+    }
+    function resize() {
+      fitCanvas();
+      draw(performance.now());
+    }
+
+    resize();
+    updateLoop();
     if (gl) {
-      canvas.addEventListener("webglcontextlost", event => event.preventDefault());
+      canvas.addEventListener("webglcontextlost", event => { event.preventDefault(); updateLoop(); });
       canvas.addEventListener("webglcontextrestored", () => {
         render = makeWebGLRenderer(gl, image);
-        render();
+        resize();
+        updateLoop();
       });
     }
     if ("ResizeObserver" in window) {
-      new ResizeObserver(() => { if (!gl || !gl.isContextLost()) render(); }).observe(canvas);
+      new ResizeObserver(resize).observe(canvas);
     } else {
-      window.addEventListener("resize", () => { if (!gl || !gl.isContextLost()) render(); });
+      window.addEventListener("resize", resize);
     }
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(entries => {
+        visible = entries[0].isIntersecting;
+        updateLoop();
+      }).observe(canvas);
+    }
+    document.addEventListener("visibilitychange", updateLoop);
+    function motionChanged() { draw(performance.now()); updateLoop(); }
+    if (reduced.addEventListener) reduced.addEventListener("change", motionChanged);
+    else if (reduced.addListener) reduced.addListener(motionChanged);
   }
 
   initialise().catch(error => {
