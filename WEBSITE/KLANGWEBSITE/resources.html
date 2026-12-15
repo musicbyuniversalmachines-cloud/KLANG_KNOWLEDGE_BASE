@@ -138,6 +138,28 @@
   top:0;
 }
 
+
+/* Installation notes — monumental headline from the home-page design language. */
+.robot-editorial-test.reference-resources .editorial-installation-note {
+  border-top:1px solid #444;
+  margin-top:32px;
+  padding-top:28px;
+  padding-bottom:200px;
+}
+.robot-editorial-test.reference-resources .editorial-installation-note h3 {
+  color:#eee;
+  font:800 clamp(40px,8.5vw,110px)/.98 Arial,Helvetica,sans-serif;
+  letter-spacing:-.055em;
+  margin:0 0 24px;
+  overflow-wrap:break-word;
+}
+.robot-editorial-test.reference-resources .editorial-installation-note .editorial-copy {
+  max-width:calc((100% - 8px - 3 * clamp(20px,3.2vw,48px)) * 1.05 / 3.05);
+}
+@media(max-width:900px) {
+  .robot-editorial-test.reference-resources .editorial-installation-note .editorial-copy { max-width:100%; }
+}
+
 </style>
 </head>
 <body>
@@ -358,18 +380,14 @@
            target="_top">Take me to the Drive &rarr;</a>
     </div>
   </div>
-  <div class="editorial-grid editorial-subrow">
-    <div class="editorial-heading"><h3>Installation note</h3></div>
-    <div class="editorial-copy">
-      <p class="resource-note">
+  <div class="editorial-installation-note">
+    <h3>Installation note</h3>
+    <div class="editorial-copy"><p class="resource-note">
       Keep downloaded files in their original .json format.
       If the downloads are compressed, unzip them first.
       Restart KLANG after adding the files to load your
       new components and materials.
-    </p>
-    </div>
-    
-    
+    </p></div>
   </div>
 </section>
 
@@ -523,18 +541,14 @@
     </div>
     
   </div>
-  <div class="editorial-grid editorial-subrow">
-    <div class="editorial-heading"><h3>Installation note</h3></div>
-    <div class="editorial-copy">
-      <p class="resource-note">
+  <div class="editorial-installation-note">
+    <h3>Installation note</h3>
+    <div class="editorial-copy"><p class="resource-note">
       Keep downloaded definitions in their original
       .json format. If the downloads are compressed,
       unzip them first. Restart KLANG after installing
       new resources if they do not appear immediately.
-    </p>
-    </div>
-    
-    
+    </p></div>
   </div>
 </section>
 
