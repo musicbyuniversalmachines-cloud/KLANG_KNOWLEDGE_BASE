@@ -625,7 +625,8 @@ body { --home-font:Arial,Helvetica,sans-serif; }
   const layers=[],maxLayers=32;
   const IDLE_TIMEOUT_MS=30000;
   const HYPNO_MESSAGES=['YOU LIKE CATS','YOU LIKE KLANG','YOU WANT TO BUY IT'];
-  const HYPNO_DELAY_MS=30000,HYPNO_FADE_MS=1500,HYPNO_HOLD_MS=3000,HYPNO_GAP_MS=750,HYPNO_REPEAT_MS=60000;
+  const HYPNO_DELAY_MS=30000,HYPNO_FADE_MS=1500,HYPNO_HOLD_MS=3000,HYPNO_GAP_MS=750;
+  const HYPNO_OUTRO_MS=5000,HERO_HOLD_MS=30000,OVERLAY_FADE_MS=800;
   const overlay=document.createElement('div');
   overlay.id='random-cat-screensaver';overlay.setAttribute('aria-hidden','true');
   const overlayCanvas=document.createElement('canvas');overlay.appendChild(overlayCanvas);
@@ -704,8 +705,16 @@ body { --home-font:Arial,Helvetica,sans-serif; }
     hypnoTimer=setTimeout(()=>{
       if(!idleActive||document.hidden)return;
       hypnoText.classList.remove('is-visible');
-      const next=(index+1)%HYPNO_MESSAGES.length;
-      hypnoTimer=setTimeout(()=>showHypnoMessage(next),HYPNO_FADE_MS+(next===0?HYPNO_REPEAT_MS:HYPNO_GAP_MS));
+      const next=index+1;
+      if(next<HYPNO_MESSAGES.length){
+        hypnoTimer=setTimeout(()=>showHypnoMessage(next),HYPNO_FADE_MS+HYPNO_GAP_MS);
+      }else{
+        hypnoTimer=setTimeout(()=>{
+          if(!idleActive||document.hidden)return;
+          hideIdle();
+          armIdle(HERO_HOLD_MS+(reduced.matches?0:OVERLAY_FADE_MS));
+        },HYPNO_FADE_MS+HYPNO_OUTRO_MS);
+      }
     },HYPNO_FADE_MS+HYPNO_HOLD_MS);
   }
   function startHypno(){
@@ -721,9 +730,9 @@ body { --home-font:Arial,Helvetica,sans-serif; }
     if(!idleActive)return;
     idleActive=false;stopHypno();overlay.classList.remove('is-active');sync();
   }
-  function armIdle(){
+  function armIdle(delay=IDLE_TIMEOUT_MS){
     disarmIdle();
-    if(!document.hidden&&overlayCtx)idleTimer=setTimeout(showIdle,IDLE_TIMEOUT_MS);
+    if(!document.hidden&&overlayCtx)idleTimer=setTimeout(showIdle,delay);
   }
   function onActivity(event){
     const wasIdle=idleActive;
