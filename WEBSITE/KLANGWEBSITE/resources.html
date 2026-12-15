@@ -68,6 +68,41 @@
 .robot-editorial-test.reference-resources .resource-actions p { font-size:14px; margin:0; }
 
 @media(min-width:901px) { .robot-editorial-test.reference-resources .editorial-spectrum { grid-column:4; } }
+
+/* Full-width copy / bottom-right action variant for resource download rows. */
+.robot-editorial-test.reference-resources .editorial-download-row {
+  border-top:1px solid #444; margin-top:32px; padding-top:28px;
+}
+.robot-editorial-test.reference-resources .editorial-download-row h3 {
+  color:#eee; font:600 clamp(18px,1.8vw,24px)/1.35 Arial,Helvetica,sans-serif;
+  margin:0 0 18px;
+}
+.robot-editorial-test.reference-resources .editorial-download-row .editorial-copy { width:100%; }
+.robot-editorial-test.reference-resources .download-footer {
+  display:flex; justify-content:space-between; align-items:flex-end;
+  flex-wrap:wrap; gap:18px 28px; margin-top:28px;
+}
+.robot-editorial-test.reference-resources .download-location { min-width:0; max-width:100%; }
+.robot-editorial-test.reference-resources .download-location p {
+  color:#ccc; font:400 14px/1.5 Arial,Helvetica,sans-serif; margin:0 0 8px;
+}
+.robot-editorial-test.reference-resources .download-footer .reference-action {
+  margin-left:auto; flex:0 1 auto; text-align:left; max-width:100%;
+}
+.robot-editorial-test.reference-resources .editorial-download-feature {
+  position:relative; border-top-color:#888; margin-top:0;
+  padding-top:clamp(24px,3vw,42px); padding-right:clamp(25px,3.5vw,52px);
+}
+.robot-editorial-test.reference-resources .editorial-download-feature .editorial-spectrum {
+  position:absolute; right:0; top:clamp(24px,3vw,42px); bottom:0; height:fit-content;
+}
+.robot-editorial-test.reference-resources .editorial-download-feature .editorial-spectrum span { height:clamp(18px,2vw,30px); }
+@media(max-width:560px) {
+  .robot-editorial-test.reference-resources .editorial-download-row { margin-top:24px; padding-top:22px; }
+  .robot-editorial-test.reference-resources .editorial-download-feature { margin-top:0; }
+  .robot-editorial-test.reference-resources .download-footer { gap:16px; }
+}
+
 </style>
 </head>
 <body>
@@ -131,17 +166,8 @@
     </div>
     <div class="editorial-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
   </div>
-  <div class="editorial-grid editorial-subrow">
-    <div class="editorial-heading">
-      <h3>Synth CC Components - More Synth Support</h3>
-      <div class="resource-actions">
-        <p>Add the downloaded component files to:</p>
-        <div class="resource-folder">KLANG FOLDER &rarr; MIDI SYNTHS</div>
-        <a class="reference-action"
-           href="https://drive.google.com/drive/folders/17l_Ld9QKQk9ehzU3v2dSNkJZG2mmAcMs?usp=share_link"
-           target="_top">Take me to the Drive</a>
-      </div>
-    </div>
+  <div class="editorial-download-row">
+    <h3>Synth CC Components - More Synth Support</h3>
     <div class="editorial-copy">
       <p>
         Control your synthesiser's parameters from KLANG
@@ -157,8 +183,6 @@
         it needs to know something about the instrument
         it is controlling.
       </p>
-    </div>
-    <div class="editorial-copy">
       <p>
         These are not just standard MIDI CC specification
         files. They provide KLANG with semantic knowledge
@@ -179,21 +203,19 @@
         The new components will then be available
         to add to your musical systems.
       </p>
-      
     </div>
-    
-  </div>
-  <div class="editorial-grid editorial-subrow">
-    <div class="editorial-heading">
-      <h3>Synth Drum Player Components</h3>
-      <div class="resource-actions">
-        <p>Download the component files and add them to:</p>
-        <div class="resource-folder">KLANG FOLDER &rarr; MIDI DRUM MACHINES</div>
-        <a class="reference-action"
-           href="https://drive.google.com/drive/folders/1wThf-Se0vHjgug4kV7s_rnuUGGbqXn7s?usp=share_link"
-           target="_top">Take me to the Drive</a>
+    <div class="download-footer">
+      <div class="download-location">
+        <p>Add the downloaded component files to:</p>
+        <div class="resource-folder">KLANG FOLDER &rarr; MIDI SYNTHS</div>
       </div>
+      <a class="reference-action"
+           href="https://drive.google.com/drive/folders/17l_Ld9QKQk9ehzU3v2dSNkJZG2mmAcMs?usp=share_link"
+           target="_top">Take me to the Drive &rarr;</a>
     </div>
+  </div>
+  <div class="editorial-download-row">
+    <h3>Synth Drum Player Components</h3>
     <div class="editorial-copy">
       <p>
         Build patterns, trigger sounds and perform
@@ -206,8 +228,6 @@
         triggering systems to interact with your
         drum machines.
       </p>
-    </div>
-    <div class="editorial-copy">
       <p>
         Combine rhythmic structures with KLANG's
         modulation and processing systems to develop
@@ -220,24 +240,19 @@
         Digitakt, Digitakt II, Syntakt,
         Model:Cycles and Nord Drum 2.
       </p>
-      
     </div>
-    
-  </div>
-  <div class="editorial-grid editorial-subrow">
-    <div class="editorial-heading">
-      <h3>Materials + Data</h3>
-      <div class="resource-actions">
-        <p>
-        Download the JSON material collections
-        and add them to:
-      </p>
-        <div class="resource-folder">KLANG FOLDER &rarr; MATERIALS</div>
-        <a class="reference-action"
-           href="https://drive.google.com/drive/folders/1Mv8y_L2D8DryUAaaLNkFteZLCe1_kxwv?usp=share_link"
-           target="_top">Take me to the Drive</a>
+    <div class="download-footer">
+      <div class="download-location">
+        <p>Download the component files and add them to:</p>
+        <div class="resource-folder">KLANG FOLDER &rarr; MIDI DRUM MACHINES</div>
       </div>
+      <a class="reference-action"
+           href="https://drive.google.com/drive/folders/1wThf-Se0vHjgug4kV7s_rnuUGGbqXn7s?usp=share_link"
+           target="_top">Take me to the Drive &rarr;</a>
     </div>
+  </div>
+  <div class="editorial-download-row">
+    <h3>Materials + Data</h3>
     <div class="editorial-copy">
       <p>
         Extend KLANG's library of creative materials
@@ -259,8 +274,6 @@
         to drive MIDI, control voltage and musical
         processes.
       </p>
-    </div>
-    <div class="editorial-copy">
       <p class="resource-examples">
         <strong>Examples include:</strong>
         weather systems, droughts, earthquakes,
@@ -274,19 +287,22 @@
         Equally, simple data can become complex through
         the processes you build around it.
       </p>
-      
     </div>
-    
-  </div>
-  <div class="editorial-grid editorial-subrow">
-    <div class="editorial-heading">
-      <h3>General KLANG Resources</h3>
-      <div class="resource-actions resource-actions-right">
-        <a class="reference-action"
-           href="https://drive.google.com/drive/folders/1MN-Yz8MjOxeejGvrxcs4h88aB_4BAd58?usp=share_link"
-           target="_top">Take me to the Drive</a>
+    <div class="download-footer">
+      <div class="download-location">
+        <p>
+        Download the JSON material collections
+        and add them to:
+      </p>
+        <div class="resource-folder">KLANG FOLDER &rarr; MATERIALS</div>
       </div>
+      <a class="reference-action"
+           href="https://drive.google.com/drive/folders/1Mv8y_L2D8DryUAaaLNkFteZLCe1_kxwv?usp=share_link"
+           target="_top">Take me to the Drive &rarr;</a>
     </div>
+  </div>
+  <div class="editorial-download-row">
+    <h3>General KLANG Resources</h3>
     <div class="editorial-copy">
       <p>
         Explore additional resources for KLANG,
@@ -294,15 +310,18 @@
         materials, supporting documents and
         other downloadable content.
       </p>
-    </div>
-    <div class="editorial-copy">
       <p>
         This collection provides a home for
         additional resources, experiments and
         examples as KLANG continues to develop.
       </p>
     </div>
-    
+    <div class="download-footer">
+      
+      <a class="reference-action"
+           href="https://drive.google.com/drive/folders/1MN-Yz8MjOxeejGvrxcs4h88aB_4BAd58?usp=share_link"
+           target="_top">Take me to the Drive &rarr;</a>
+    </div>
   </div>
   <div class="editorial-grid editorial-subrow">
     <div class="editorial-heading"><h3>Installation note</h3></div>
@@ -356,17 +375,8 @@
     </div>
     <div class="editorial-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
   </div>
-  <div class="editorial-grid editorial-subrow">
-    <div class="editorial-heading">
-      <h3>Image Processing Shaders</h3>
-      <div class="resource-actions">
-        <p>Download the shader definitions and add them to:</p>
-        <div class="resource-folder">KLANG FOLDER &rarr; METAL SHADERS</div>
-        <a class="reference-action"
-           href="https://drive.google.com/drive/folders/1dv7c_v1M36BzZdrvjokjxXMhu0-CqkSC?usp=sharing"
-           target="_top">Take me to the Drive</a>
-      </div>
-    </div>
+  <div class="editorial-download-row">
+    <h3>Image Processing Shaders</h3>
     <div class="editorial-copy">
       <p>
         Extend KLANG's Metal image-processing
@@ -379,8 +389,6 @@
         controlled by KLANG's existing modulation,
         timing and sequencing systems.
       </p>
-    </div>
-    <div class="editorial-copy">
       <p>
         Rather than simply applying a fixed visual
         effect, connect a shader to a musical machine
@@ -394,21 +402,19 @@
         displacement, noise, geometric deformation,
         feedback-like effects and animated textures.
       </p>
-      
     </div>
-    
-  </div>
-  <div class="editorial-grid editorial-subrow">
-    <div class="editorial-heading">
-      <h3>XYZ Models + Visualisations</h3>
-      <div class="resource-actions">
-        <p>Download the model definitions and add them to:</p>
+    <div class="download-footer">
+      <div class="download-location">
+        <p>Download the shader definitions and add them to:</p>
         <div class="resource-folder">KLANG FOLDER &rarr; METAL SHADERS</div>
-        <a class="reference-action"
-           href="https://drive.google.com/drive/folders/1wRv1gQumTmjodOkb7VKtjzMwgzKQGiEC?usp=share_link"
-           target="_top">Take me to the Drive</a>
       </div>
+      <a class="reference-action"
+           href="https://drive.google.com/drive/folders/1dv7c_v1M36BzZdrvjokjxXMhu0-CqkSC?usp=sharing"
+           target="_top">Take me to the Drive &rarr;</a>
     </div>
+  </div>
+  <div class="editorial-download-row">
+    <h3>XYZ Models + Visualisations</h3>
     <div class="editorial-copy">
       <p>
         Explore mathematical models that generate
@@ -428,8 +434,6 @@
         behaviours to change how the structures
         develop over time.
       </p>
-    </div>
-    <div class="editorial-copy">
       <p>
         The relationship can also work in the
         opposite direction: numerical structures
@@ -444,9 +448,16 @@
         geometric transformations and mathematical
         experiments.
       </p>
-      
     </div>
-    
+    <div class="download-footer">
+      <div class="download-location">
+        <p>Download the model definitions and add them to:</p>
+        <div class="resource-folder">KLANG FOLDER &rarr; METAL SHADERS</div>
+      </div>
+      <a class="reference-action"
+           href="https://drive.google.com/drive/folders/1wRv1gQumTmjodOkb7VKtjzMwgzKQGiEC?usp=share_link"
+           target="_top">Take me to the Drive &rarr;</a>
+    </div>
   </div>
   <div class="editorial-grid editorial-subrow">
     <div class="editorial-heading">
@@ -497,20 +508,11 @@
 
 <section class="robot-editorial-test reference-resources"
          aria-labelledby="klang-install-title">
-  <div class="editorial-grid">
-    <div class="editorial-heading">
-      <div class="editorial-kicker">KLANG / RESOURCES</div>
-      <h2 class="editorial-title" id="klang-install-title">
+  <div class="editorial-download-row editorial-download-feature">
+    <div class="editorial-kicker">KLANG / RESOURCES</div>
+    <h2 class="editorial-title" id="klang-install-title">
       How to Add Components to KLANG
     </h2>
-      <div class="editorial-rule"></div>
-      <a class="reference-action"
-       href="https://klang.readme.io/docs/making-klang-folder"
-       target="_blank"
-       rel="noopener noreferrer">
-      MAKING A KLANG FOLDER AND WHERE TO PUT THE DOWNLOADED FILES &rarr;
-    </a>
-    </div>
     <div class="editorial-copy">
       <p>
       Before installing additional MIDI Synth or
@@ -519,7 +521,14 @@
       and loads your downloaded components.
     </p>
     </div>
-    
+    <div class="download-footer">
+      <a class="reference-action"
+       href="https://klang.readme.io/docs/making-klang-folder"
+       target="_blank"
+       rel="noopener noreferrer">
+      MAKING A KLANG FOLDER AND WHERE TO PUT THE DOWNLOADED FILES &rarr;
+    </a>
+    </div>
     <div class="editorial-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
   </div>
 </section>
