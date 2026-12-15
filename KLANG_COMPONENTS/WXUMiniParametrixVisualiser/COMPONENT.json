@@ -1,0 +1,33 @@
+{
+  "class": "WXUMiniParametrixVisualiser",
+  "name": "Paravis",
+  "menu": "Surface",
+  "menuGroup": "Modifiable Generators",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniParametrixVisualiser",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_PARAMETRIX_VISUALISER",
+  "sourceFamilies": [
+    "SURFACE_PARAMETRIX_VISUALISER"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUMiniParametrixVisualiser",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Paravis",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": null
+    },
+    {
+      "name": "ParaVis",
+      "menu": "Surface",
+      "menuGroup": "Generators",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

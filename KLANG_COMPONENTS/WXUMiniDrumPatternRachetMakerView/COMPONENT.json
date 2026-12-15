@@ -1,0 +1,28 @@
+{
+  "class": "WXUMiniDrumPatternRachetMakerView",
+  "name": "Trigger Meta: MIDI Fill / Rachet",
+  "menu": "Modifiers",
+  "menuGroup": "Surface Trigger Extensions",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniDrumPatternRachetMakerView",
+  "superclass": "WXUMini_Extension_HackBasic",
+  "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+  "sourceFamilies": [
+    "SURFACE_SEMANTIC_TRANSFORMERS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [
+    "WXUMini_Extension_HackBasic_META_TRIGGERS"
+  ],
+  "registrations": [
+    {
+      "name": "Trigger Meta: MIDI Fill / Rachet",
+      "menu": "Modifiers",
+      "menuGroup": "Surface Trigger Extensions",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

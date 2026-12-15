@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniDrumPatternView",
+  "name": "Drum Pattern Matrix",
+  "menu": "Surface",
+  "menuGroup": "Patterns",
+  "type": "SURFACE",
+  "library": "DRUMS",
+  "knowledgeRef": "WXUMiniDrumPatternView",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_GENERATOR_TYPES",
+  "sourceFamilies": [
+    "SURFACE_GENERATOR_TYPES"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUMiniDrumPatternView",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Drum Pattern Matrix",
+      "menu": "Surface",
+      "menuGroup": "Patterns",
+      "type": "SURFACE",
+      "library": "DRUMS"
+    }
+  ]
+}

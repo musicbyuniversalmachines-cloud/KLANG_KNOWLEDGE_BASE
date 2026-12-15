@@ -1,0 +1,28 @@
+{
+  "class": "WXUMini_TriggerExtension_Fan",
+  "name": "Trigger Meta: Fan",
+  "menu": "Modifiers",
+  "menuGroup": "Surface Trigger Extensions",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMini_TriggerExtension_Fan",
+  "superclass": "WXUMini_Extension_HackBasic",
+  "sourceFamily": "SURFACE_EXTENSIONS",
+  "sourceFamilies": [
+    "SURFACE_EXTENSIONS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [
+    "WXUMini_Extension_HackBasic_META_TRIGGERS"
+  ],
+  "registrations": [
+    {
+      "name": "Trigger Meta: Fan",
+      "menu": "Modifiers",
+      "menuGroup": "Surface Trigger Extensions",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

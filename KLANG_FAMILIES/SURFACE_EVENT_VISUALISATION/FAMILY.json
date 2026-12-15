@@ -1,0 +1,9 @@
+{
+  "familyRef": "SURFACE_EVENT_VISUALISATION",
+  "registeredComponents": [
+    "WXUMiniEventLinearVisualiserView",
+    "WXUMiniEventRadialVisualiserView",
+    "WXUMiniEventVisualiserView"
+  ],
+  "status": "SOURCE_CLASSIFICATION_ONLY"
+}

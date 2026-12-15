@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniSliderConnectorView",
+  "name": "Slider Connex Properties",
+  "menu": "Controls",
+  "menuGroup": "Surface Extension Controls",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniSliderConnectorView",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+  "sourceFamilies": [
+    "SURFACE_CONTROLLER_ADDITIONS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Slider Connex Properties",
+      "menu": "Controls",
+      "menuGroup": "Surface Extension Controls",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

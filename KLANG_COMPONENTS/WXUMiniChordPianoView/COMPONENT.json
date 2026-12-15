@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniChordPianoView",
+  "name": "MIDI Keyboard In (Chord)",
+  "menu": "MIDI In",
+  "menuGroup": "MIDI Keyboard In",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniChordPianoView",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_MIDI_CONTROLLERS",
+  "sourceFamilies": [
+    "SURFACE_MIDI_CONTROLLERS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "MIDI Keyboard In (Chord)",
+      "menu": "MIDI In",
+      "menuGroup": "MIDI Keyboard In",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

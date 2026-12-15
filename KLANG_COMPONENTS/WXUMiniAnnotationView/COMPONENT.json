@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniAnnotationView",
+  "name": "Annotate",
+  "menu": "Surface",
+  "menuGroup": "Materials",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniAnnotationView",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_ANNOTATING",
+  "sourceFamilies": [
+    "SURFACE_ANNOTATING"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Annotate",
+      "menu": "Surface",
+      "menuGroup": "Materials",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

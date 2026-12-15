@@ -1,0 +1,24 @@
+{
+  "class": "WXUGridKnobDisplay",
+  "name": "4x4 Knob Grid : Midi In Controller",
+  "menu": "MIDI In",
+  "menuGroup": "MIDI In CC Controls",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUGridKnobDisplay",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "4x4 Knob Grid : Midi In Controller",
+      "menu": "MIDI In",
+      "menuGroup": "MIDI In CC Controls",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

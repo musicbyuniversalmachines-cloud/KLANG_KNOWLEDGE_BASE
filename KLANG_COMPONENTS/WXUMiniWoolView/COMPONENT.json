@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniWoolView",
+  "name": "Wool",
+  "menu": "Surface",
+  "menuGroup": "Generators",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniWoolView",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_GENERATOR_TYPES",
+  "sourceFamilies": [
+    "SURFACE_GENERATOR_TYPES"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUMiniWoolView",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Wool",
+      "menu": "Surface",
+      "menuGroup": "Generators",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "familyRef": "SURFACE_TRIGGER_TYPES",
+  "registeredComponents": [
+    "WXUMiniBigBangButtonSurface",
+    "WXUMiniCountDownTriggerSurface",
+    "WXUMiniMultiTriggerPatternTriggerView",
+    "WXUMiniSimplePPQTriggerSurface",
+    "WXUMiniSimpleTimerTriggerSurface"
+  ],
+  "status": "SOURCE_CLASSIFICATION_ONLY"
+}

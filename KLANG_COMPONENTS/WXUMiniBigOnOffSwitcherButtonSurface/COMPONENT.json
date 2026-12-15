@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniBigOnOffSwitcherButtonSurface",
+  "name": "Switcher - Active",
+  "menu": "Controls",
+  "menuGroup": "CONTROLS",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniBigOnOffSwitcherButtonSurface",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+  "sourceFamilies": [
+    "SURFACE_CONTROLLER_ADDITIONS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Switcher - Active",
+      "menu": "Controls",
+      "menuGroup": "CONTROLS",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

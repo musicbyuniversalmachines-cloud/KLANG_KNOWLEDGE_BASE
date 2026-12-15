@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniMaterialTransformerTextNumbersNumbersRepeatSpan",
+  "name": "Text Repeat Span",
+  "menu": "Material Mods",
+  "menuGroup": "Text Numbers",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniMaterialTransformerTextNumbersNumbersRepeatSpan",
+  "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+  "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+  "sourceFamilies": [
+    "SURFACE_MATERIAL_MODIFIERS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Text Repeat Span",
+      "menu": "Material Mods",
+      "menuGroup": "Text Numbers",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniMaterialMutateWaveStutter",
+  "name": "Stutter",
+  "menu": "Material Mods",
+  "menuGroup": "Wavetable Modifiers (non-destructive)",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniMaterialMutateWaveStutter",
+  "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+  "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+  "sourceFamilies": [
+    "SURFACE_MATERIAL_MODIFIERS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Stutter",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

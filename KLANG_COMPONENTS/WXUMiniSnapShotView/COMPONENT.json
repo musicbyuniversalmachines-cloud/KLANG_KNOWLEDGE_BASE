@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniSnapShotView",
+  "name": "Snapshot Store",
+  "menu": "Surface",
+  "menuGroup": "Materials",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniSnapShotView",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+  "sourceFamilies": [
+    "SURFACE_CONTROLLER_ADDITIONS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Snapshot Store",
+      "menu": "Surface",
+      "menuGroup": "Materials",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

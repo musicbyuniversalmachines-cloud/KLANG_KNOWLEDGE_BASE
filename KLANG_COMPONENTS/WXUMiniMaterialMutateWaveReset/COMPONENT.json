@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniMaterialMutateWaveReset",
+  "name": "Reset",
+  "menu": "Material Mods",
+  "menuGroup": "Apply / Reset",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniMaterialMutateWaveReset",
+  "superclass": "WXUMiniMaterialMutate_Basic_Surface",
+  "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+  "sourceFamilies": [
+    "SURFACE_MATERIAL_MODIFIERS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Reset",
+      "menu": "Material Mods",
+      "menuGroup": "Apply / Reset",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

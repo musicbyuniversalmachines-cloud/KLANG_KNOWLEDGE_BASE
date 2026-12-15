@@ -1,0 +1,7 @@
+{
+  "familyRef": "SURFACE_CORE_GRAPHICS",
+  "registeredComponents": [
+    "WXUMiniEventVisualiserView"
+  ],
+  "status": "SOURCE_CLASSIFICATION_ONLY"
+}

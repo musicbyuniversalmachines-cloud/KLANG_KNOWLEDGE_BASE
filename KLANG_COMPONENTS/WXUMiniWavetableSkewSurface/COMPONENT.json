@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniWavetableSkewSurface",
+  "name": "Wavetable Skew",
+  "menu": "Material Mods",
+  "menuGroup": "Wavetable Modifiers (non-destructive)",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniWavetableSkewSurface",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+  "sourceFamilies": [
+    "SURFACE_MATERIAL_MODIFIERS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Wavetable Skew",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

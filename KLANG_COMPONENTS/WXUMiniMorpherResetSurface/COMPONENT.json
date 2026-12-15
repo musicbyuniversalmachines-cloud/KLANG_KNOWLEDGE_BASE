@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniMorpherResetSurface",
+  "name": "Reset",
+  "menu": "Modifiers",
+  "menuGroup": "Morpher Parameter Modifiers",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniMorpherResetSurface",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+  "sourceFamilies": [
+    "SURFACE_SEMANTIC_TRANSFORMERS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Reset",
+      "menu": "Modifiers",
+      "menuGroup": "Morpher Parameter Modifiers",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "class": "WXUMiniKlangMutatorDurationShuffleSurface",
+  "name": "Klang Structure Remix",
+  "menu": "Modifiers",
+  "menuGroup": "Klang Mutators",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniKlangMutatorDurationShuffleSurface",
+  "superclass": "WXUMiniKlangMutatorBasicSurface",
+  "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+  "sourceFamilies": [
+    "SURFACE_SEMANTIC_TRANSFORMERS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [
+    "WXUMiniKlangMutatorBasicSurface"
+  ],
+  "registrations": [
+    {
+      "name": "Klang Structure Remix",
+      "menu": "Modifiers",
+      "menuGroup": "Klang Mutators",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

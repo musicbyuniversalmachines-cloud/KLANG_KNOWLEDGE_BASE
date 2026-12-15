@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniSimpleTimerTriggerSurface",
+  "name": "Simple Trigger",
+  "menu": "Surface",
+  "menuGroup": "Triggers",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniSimpleTimerTriggerSurface",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_TRIGGER_TYPES",
+  "sourceFamilies": [
+    "SURFACE_TRIGGER_TYPES"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUMiniSimpleTimerTriggerSurface",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Simple Trigger",
+      "menu": "Surface",
+      "menuGroup": "Triggers",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

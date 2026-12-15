@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniMaterialTransformerTextNumbersRemoveRepeats",
+  "name": "Text Remove Repeats",
+  "menu": "Material Mods",
+  "menuGroup": "Text Numbers",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniMaterialTransformerTextNumbersRemoveRepeats",
+  "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+  "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+  "sourceFamilies": [
+    "SURFACE_MATERIAL_MODIFIERS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Text Remove Repeats",
+      "menu": "Material Mods",
+      "menuGroup": "Text Numbers",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

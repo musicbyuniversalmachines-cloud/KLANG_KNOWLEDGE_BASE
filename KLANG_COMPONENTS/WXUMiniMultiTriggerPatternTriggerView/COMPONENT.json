@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniMultiTriggerPatternTriggerView",
+  "name": "Multi Pattern Trigger",
+  "menu": "Surface",
+  "menuGroup": "Patterns",
+  "type": "SURFACE",
+  "library": "PATTERN",
+  "knowledgeRef": "WXUMiniMultiTriggerPatternTriggerView",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_TRIGGER_TYPES",
+  "sourceFamilies": [
+    "SURFACE_TRIGGER_TYPES"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUMiniMultiTriggerPatternTriggerView",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Multi Pattern Trigger",
+      "menu": "Surface",
+      "menuGroup": "Patterns",
+      "type": "SURFACE",
+      "library": "PATTERN"
+    }
+  ]
+}

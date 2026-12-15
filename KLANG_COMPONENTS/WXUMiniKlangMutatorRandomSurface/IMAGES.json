@@ -1,0 +1,8 @@
+{
+  "status": "REFERENCED",
+  "imageRef": null,
+  "sharedImageRefs": [
+    "WXUMiniKlangMutatorBasicSurface"
+  ],
+  "root": "../../KLANG_IMAGES/"
+}

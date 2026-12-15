@@ -1,0 +1,28 @@
+{
+  "class": "WXUMini_Extension_TriggerSurpressor",
+  "name": "Extension: Trigger Glitcher",
+  "menu": "Glitchers",
+  "menuGroup": "Behaviour Glitchers",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMini_Extension_TriggerSurpressor",
+  "superclass": "WXUMini_Extension_HackBasic",
+  "sourceFamily": "SURFACE_EXTENSIONS",
+  "sourceFamilies": [
+    "SURFACE_EXTENSIONS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [
+    "WXUMini_Extension_HackBasic_GLITCHERS"
+  ],
+  "registrations": [
+    {
+      "name": "Extension: Trigger Glitcher",
+      "menu": "Glitchers",
+      "menuGroup": "Behaviour Glitchers",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

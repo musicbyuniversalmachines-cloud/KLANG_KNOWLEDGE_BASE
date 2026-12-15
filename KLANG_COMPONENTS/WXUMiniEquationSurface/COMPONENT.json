@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniEquationSurface",
+  "name": "Equation Surface",
+  "menu": "Surface",
+  "menuGroup": "Modifiable Generators",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniEquationSurface",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_GENERATOR_TYPES",
+  "sourceFamilies": [
+    "SURFACE_GENERATOR_TYPES"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUMiniEquationSurface",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Equation Surface",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

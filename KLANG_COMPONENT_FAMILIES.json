@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "families": [
+    {
+      "familyRef": "SURFACE_ANNOTATING",
+      "registeredComponents": [
+        "WXUMiniAnnotationView"
+      ],
+      "headerClassCount": 1
+    },
+    {
+      "familyRef": "SURFACE_BLANK_CANVAS",
+      "registeredComponents": [],
+      "headerClassCount": 1
+    },
+    {
+      "familyRef": "SURFACE_COMPONANTS_WIDGETS",
+      "registeredComponents": [],
+      "headerClassCount": 16
+    },
+    {
+      "familyRef": "SURFACE_CONTROLLER_ADDITIONS",
+      "registeredComponents": [
+        "WXUMiniBigOnOffButtonSurface",
+        "WXUMiniBigOnOffSwitcherButtonSurface",
+        "WXUMiniButtonAssignView",
+        "WXUMiniDialConnectorView",
+        "WXUMiniFineRangeControlSurface",
+        "WXUMiniMaterialResourceView",
+        "WXUMiniMetalTextureSequencerView",
+        "WXUMiniParametrixActiveConnectorView",
+        "WXUMiniParametrixControlConnectorView",
+        "WXUMiniParametrixSnapShotsView",
+        "WXUMiniSINGLESliderWithMappersView",
+        "WXUMiniSliderConnectorView",
+        "WXUMiniSliderWithMappersView",
+        "WXUMiniSnapShotView",
+        "WXUMiniWaveMixerView",
+        "WXUMiniWaveSequencerView"
+      ],
+      "headerClassCount": 20
+    },
+    {
+      "familyRef": "SURFACE_CORE_GRAPHICS",
+      "registeredComponents": [
+        "WXUMiniEventVisualiserView"
+      ],
+      "headerClassCount": 3
+    },
+    {
+      "familyRef": "SURFACE_EVENT_VISUALISATION",
+      "registeredComponents": [
+        "WXUMiniEventLinearVisualiserView",
+        "WXUMiniEventRadialVisualiserView",
+        "WXUMiniEventVisualiserView"
+      ],
+      "headerClassCount": 27
+    },
+    {
+      "familyRef": "SURFACE_EXTENSIONS",
+      "registeredComponents": [
+        "WXUMini_BeatGlitch_Behaviour_Modify_Surface",
+        "WXUMini_Drift_Behaviour_Modify_Surface",
+        "WXUMini_Extension_DurationHacker",
+        "WXUMini_Extension_RangeHacker",
+        "WXUMini_Extension_Signal_BitCrush",
+        "WXUMini_Extension_Signal_Compression",
+        "WXUMini_Extension_Signal_Crackle",
+        "WXUMini_Extension_Signal_DeadZone",
+        "WXUMini_Extension_Signal_Drift",
+        "WXUMini_Extension_Signal_Exponential",
+        "WXUMini_Extension_Signal_Feedback",
+        "WXUMini_Extension_Signal_Flutter",
+        "WXUMini_Extension_Signal_Fractalise",
+        "WXUMini_Extension_Signal_Grain",
+        "WXUMini_Extension_Signal_HardClip",
+        "WXUMini_Extension_Signal_Hysteresis",
+        "WXUMini_Extension_Signal_Invert",
+        "WXUMini_Extension_Signal_MidiVelocity",
+        "WXUMini_Extension_Signal_Mirror",
+        "WXUMini_Extension_Signal_Modulate",
+        "WXUMini_Extension_Signal_Momentum",
+        "WXUMini_Extension_Signal_Noise",
+        "WXUMini_Extension_Signal_OneVoltOct",
+        "WXUMini_Extension_Signal_Pulse",
+        "WXUMini_Extension_Signal_Quantise",
+        "WXUMini_Extension_Signal_RandomDistribututions",
+        "WXUMini_Extension_Signal_Rectify",
+        "WXUMini_Extension_Signal_ReverbEchos",
+        "WXUMini_Extension_Signal_SampleAndHold",
+        "WXUMini_Extension_Signal_SampleHold",
+        "WXUMini_Extension_Signal_Sign",
+        "WXUMini_Extension_Signal_Slew",
+        "WXUMini_Extension_Signal_SoftClip",
+        "WXUMini_Extension_Signal_TimeWarp",
+        "WXUMini_Extension_Signal_Transpose",
+        "WXUMini_Extension_Signal_Vibrato",
+        "WXUMini_Extension_Signal_WaveFold",
+        "WXUMini_Extension_Signal_WindowGate",
+        "WXUMini_Extension_Signal_Wrap",
+        "WXUMini_Extension_Timepoint_Glitcher",
+        "WXUMini_Extension_TriggerSurpressor",
+        "WXUMini_Extension_VelocityHacker",
+        "WXUMini_GlitchPulses_Behaviour_Modify_Surface",
+        "WXUMini_TriggerExtension_ArpegChord",
+        "WXUMini_TriggerExtension_Chord",
+        "WXUMini_TriggerExtension_Cluster",
+        "WXUMini_TriggerExtension_Echo",
+        "WXUMini_TriggerExtension_Fan",
+        "WXUMini_TriggerExtension_Linear",
+        "WXUMini_TriggerExtension_Mordent",
+        "WXUMini_TriggerExtension_Scatter",
+        "WXUMini_TriggerExtension_Spiral",
+        "WXUMini_TriggerExtension_Trill",
+        "WXUMini_TriggerExtension_Turn"
+      ],
+      "headerClassCount": 67
+    },
+    {
+      "familyRef": "SURFACE_GENERATOR_TYPES",
+      "registeredComponents": [
+        "WXUMiniADSRTriggerSurface",
+        "WXUMiniCalculatorSurfaceView",
+        "WXUMiniClockNumbersView",
+        "WXUMiniDrumPatternView",
+        "WXUMiniEquationSurface",
+        "WXUMiniMonophonicSequenceEditorView",
+        "WXUMiniSliderTriggerSurface",
+        "WXUMiniTextFieldNumberTriggerView",
+        "WXUMiniTextFieldPatternTriggerView",
+        "WXUMiniTrackerSequencerView",
+        "WXUMiniUserPlotTriggerSurface",
+        "WXUMiniWoolView"
+      ],
+      "headerClassCount": 23
+    },
+    {
+      "familyRef": "SURFACE_GRID_SEQUENCERS",
+      "registeredComponents": [],
+      "headerClassCount": 2
+    },
+    {
+      "familyRef": "SURFACE_MATERIAL_MODIFIERS",
+      "registeredComponents": [
+        "WXUMiniMaterialMutateWaveApply",
+        "WXUMiniMaterialMutateWaveChunk",
+        "WXUMiniMaterialMutateWaveMirrorChunk",
+        "WXUMiniMaterialMutateWaveReset",
+        "WXUMiniMaterialMutateWaveReverseChunk",
+        "WXUMiniMaterialMutateWaveShuffler",
+        "WXUMiniMaterialMutateWaveStutter",
+        "WXUMiniMaterialTransformerDrumPatternFillIn",
+        "WXUMiniMaterialTransformerDrumPatternOrnaments",
+        "WXUMiniMaterialTransformerDrumPatternShifter",
+        "WXUMiniMaterialTransformerDrumPatternThinOut",
+        "WXUMiniMaterialTransformerTextNumbersNumbersCollapseGradient",
+        "WXUMiniMaterialTransformerTextNumbersNumbersCompressVocabulary",
+        "WXUMiniMaterialTransformerTextNumbersNumbersInsertSpan",
+        "WXUMiniMaterialTransformerTextNumbersNumbersMirrorInsert",
+        "WXUMiniMaterialTransformerTextNumbersNumbersRepeatSpan",
+        "WXUMiniMaterialTransformerTextNumbersNumbersSmoothInsert",
+        "WXUMiniMaterialTransformerTextNumbersNumbersSwapSpans",
+        "WXUMiniMaterialTransformerTextNumbersNumbersValueSubstitute",
+        "WXUMiniMaterialTransformerTextNumbersRemoveRepeats",
+        "WXUMiniMaterialTransformerWaveElastic",
+        "WXUMiniMaterialTransformerWaveFade",
+        "WXUMiniMaterialTransformerWaveHold",
+        "WXUMiniMaterialTransformerWaveOrganic",
+        "WXUMiniMaterialTransformerWavePercussive",
+        "WXUMiniMaterialTransformerWaveQuantizer",
+        "WXUMiniMaterialTransformerWaveRanger",
+        "WXUMiniMaterialTransformerWaveRing",
+        "WXUMiniMaterialTransformerWaveSnappy",
+        "WXUMiniMaterialTransformerWaveSwell",
+        "WXUMiniWavetableSkewSurface"
+      ],
+      "headerClassCount": 35
+    },
+    {
+      "familyRef": "SURFACE_MIDI_CONTROLLERS",
+      "registeredComponents": [
+        "WXMusicPianoPlayView",
+        "WXUMiniChordPianoView"
+      ],
+      "headerClassCount": 6
+    },
+    {
+      "familyRef": "SURFACE_OPENGL_COMPONANTS",
+      "registeredComponents": [],
+      "headerClassCount": 38
+    },
+    {
+      "familyRef": "SURFACE_OTHER_DEV",
+      "registeredComponents": [],
+      "headerClassCount": 7
+    },
+    {
+      "familyRef": "SURFACE_PARAMETRIX_VISUALISER",
+      "registeredComponents": [
+        "WXUMiniParametrixVisualiser"
+      ],
+      "headerClassCount": 10
+    },
+    {
+      "familyRef": "SURFACE_PLUGGINS",
+      "registeredComponents": [
+        "WXUMiniEventProcessorView"
+      ],
+      "headerClassCount": 4
+    },
+    {
+      "familyRef": "SURFACE_SEMANTIC_TRANSFORMERS",
+      "registeredComponents": [
+        "WXUMiniDiceRandomSurface",
+        "WXUMiniDrumPatternRachetMakerView",
+        "WXUMiniFasterPropertyModifySurface",
+        "WXUMiniFlipPropertyModifySurface",
+        "WXUMiniKlangMutatorBagDurationShuffleSurface",
+        "WXUMiniKlangMutatorDurationShuffleSurface",
+        "WXUMiniKlangMutatorRandomSurface",
+        "WXUMiniKlangMutatorShuffleSurface",
+        "WXUMiniKlangMutatorTimeClockSkewSurface",
+        "WXUMiniMorpherResetSurface",
+        "WXUMiniNarrowPropertyModifySurface",
+        "WXUMiniPropertyActivationSurface",
+        "WXUMiniPropertyRangeSurface",
+        "WXUMiniShiftPropertyModifySurface",
+        "WXUMiniSlowerPropertyModifySurface",
+        "WXUMiniWidenPropertyModifySurface"
+      ],
+      "headerClassCount": 19
+    },
+    {
+      "familyRef": "SURFACE_SUBVIEWS",
+      "registeredComponents": [],
+      "headerClassCount": 22
+    },
+    {
+      "familyRef": "SURFACE_TRIGGER_TYPES",
+      "registeredComponents": [
+        "WXUMiniBigBangButtonSurface",
+        "WXUMiniCountDownTriggerSurface",
+        "WXUMiniMultiTriggerPatternTriggerView",
+        "WXUMiniSimplePPQTriggerSurface",
+        "WXUMiniSimpleTimerTriggerSurface"
+      ],
+      "headerClassCount": 5
+    },
+    {
+      "familyRef": "SURFACE_VISUALISERS",
+      "registeredComponents": [
+        "WXUMiniImageProcessingVisualiserView",
+        "WXUMiniVisualiserView"
+      ],
+      "headerClassCount": 17
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "familyRef": "SURFACE_SEMANTIC_TRANSFORMERS",
+  "registeredComponents": [
+    "WXUMiniDiceRandomSurface",
+    "WXUMiniDrumPatternRachetMakerView",
+    "WXUMiniFasterPropertyModifySurface",
+    "WXUMiniFlipPropertyModifySurface",
+    "WXUMiniKlangMutatorBagDurationShuffleSurface",
+    "WXUMiniKlangMutatorDurationShuffleSurface",
+    "WXUMiniKlangMutatorRandomSurface",
+    "WXUMiniKlangMutatorShuffleSurface",
+    "WXUMiniKlangMutatorTimeClockSkewSurface",
+    "WXUMiniMorpherResetSurface",
+    "WXUMiniNarrowPropertyModifySurface",
+    "WXUMiniPropertyActivationSurface",
+    "WXUMiniPropertyRangeSurface",
+    "WXUMiniShiftPropertyModifySurface",
+    "WXUMiniSlowerPropertyModifySurface",
+    "WXUMiniWidenPropertyModifySurface"
+  ],
+  "status": "SOURCE_CLASSIFICATION_ONLY"
+}

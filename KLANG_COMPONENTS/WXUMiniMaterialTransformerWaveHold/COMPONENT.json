@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniMaterialTransformerWaveHold",
+  "name": "Hold",
+  "menu": "Material Mods",
+  "menuGroup": "Wavetable Modifiers (non-destructive)",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniMaterialTransformerWaveHold",
+  "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+  "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+  "sourceFamilies": [
+    "SURFACE_MATERIAL_MODIFIERS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Hold",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

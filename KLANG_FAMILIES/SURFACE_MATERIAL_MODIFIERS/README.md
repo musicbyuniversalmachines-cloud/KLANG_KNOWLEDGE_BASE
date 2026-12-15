@@ -1,0 +1,37 @@
+# SURFACE_MATERIAL_MODIFIERS
+
+Implementation family extracted from the ZIP directory structure. Its musical meaning and shared implementation behaviour remain to be reviewed.
+
+## Registered components
+
+- [Apply](../../KLANG_COMPONENTS/WXUMiniMaterialMutateWaveApply/)
+- [Chunk Shuffle](../../KLANG_COMPONENTS/WXUMiniMaterialMutateWaveChunk/)
+- [Mirror Chunks](../../KLANG_COMPONENTS/WXUMiniMaterialMutateWaveMirrorChunk/)
+- [Reset](../../KLANG_COMPONENTS/WXUMiniMaterialMutateWaveReset/)
+- [Reverse Chunks](../../KLANG_COMPONENTS/WXUMiniMaterialMutateWaveReverseChunk/)
+- [Shuffler](../../KLANG_COMPONENTS/WXUMiniMaterialMutateWaveShuffler/)
+- [Stutter](../../KLANG_COMPONENTS/WXUMiniMaterialMutateWaveStutter/)
+- [Drum Pattern Filler](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerDrumPatternFillIn/)
+- [Drum Pattern Ornamentor](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerDrumPatternOrnaments/)
+- [Drum Pattern Shifter](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerDrumPatternShifter/)
+- [Drum Pattern Thinner](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerDrumPatternThinOut/)
+- [Text Collapse Gradient](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerTextNumbersNumbersCollapseGradient/)
+- [Text Compress Vocabulary](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerTextNumbersNumbersCompressVocabulary/)
+- [Text Insert Span](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerTextNumbersNumbersInsertSpan/)
+- [Text Mirror Insert](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerTextNumbersNumbersMirrorInsert/)
+- [Text Repeat Span](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerTextNumbersNumbersRepeatSpan/)
+- [Text Smooth Insert](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerTextNumbersNumbersSmoothInsert/)
+- [Text Swap Spans](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerTextNumbersNumbersSwapSpans/)
+- [Text Value Substitute](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerTextNumbersNumbersValueSubstitute/)
+- [Text Remove Repeats](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerTextNumbersRemoveRepeats/)
+- [Elastic](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerWaveElastic/)
+- [Fade](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerWaveFade/)
+- [Hold](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerWaveHold/)
+- [Organic](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerWaveOrganic/)
+- [Attack](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerWavePercussive/)
+- [Quantize](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerWaveQuantizer/)
+- [Ranges](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerWaveRanger/)
+- [Ring](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerWaveRing/)
+- [Snappy](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerWaveSnappy/)
+- [Swell](../../KLANG_COMPONENTS/WXUMiniMaterialTransformerWaveSwell/)
+- [Wavetable Skew](../../KLANG_COMPONENTS/WXUMiniWavetableSkewSurface/)

@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniParametrixActiveConnectorView",
+  "name": "Parametrix Active Control",
+  "menu": "Controls",
+  "menuGroup": "Parametrix Extension Controls",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniParametrixActiveConnectorView",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+  "sourceFamilies": [
+    "SURFACE_CONTROLLER_ADDITIONS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Parametrix Active Control",
+      "menu": "Controls",
+      "menuGroup": "Parametrix Extension Controls",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

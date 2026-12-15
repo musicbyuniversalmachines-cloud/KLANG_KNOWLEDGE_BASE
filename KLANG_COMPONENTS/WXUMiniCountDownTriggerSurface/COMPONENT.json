@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniCountDownTriggerSurface",
+  "name": "Countdown",
+  "menu": "Surface",
+  "menuGroup": "Triggers",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniCountDownTriggerSurface",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_TRIGGER_TYPES",
+  "sourceFamilies": [
+    "SURFACE_TRIGGER_TYPES"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Countdown",
+      "menu": "Surface",
+      "menuGroup": "Triggers",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

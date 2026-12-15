@@ -1,0 +1,7 @@
+{
+  "familyRef": "SURFACE_PARAMETRIX_VISUALISER",
+  "registeredComponents": [
+    "WXUMiniParametrixVisualiser"
+  ],
+  "status": "SOURCE_CLASSIFICATION_ONLY"
+}

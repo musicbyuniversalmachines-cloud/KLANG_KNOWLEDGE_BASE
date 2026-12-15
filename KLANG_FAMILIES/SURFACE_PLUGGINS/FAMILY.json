@@ -1,0 +1,7 @@
+{
+  "familyRef": "SURFACE_PLUGGINS",
+  "registeredComponents": [
+    "WXUMiniEventProcessorView"
+  ],
+  "status": "SOURCE_CLASSIFICATION_ONLY"
+}

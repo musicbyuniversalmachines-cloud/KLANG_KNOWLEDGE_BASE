@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniCalculatorSurfaceView",
+  "name": "Generator Surface",
+  "menu": "Surface",
+  "menuGroup": "Modifiable Generators",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniCalculatorSurfaceView",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_GENERATOR_TYPES",
+  "sourceFamilies": [
+    "SURFACE_GENERATOR_TYPES"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUMiniCalculatorSurfaceView",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Generator Surface",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniBigBangButtonSurface",
+  "name": "Big Bang Trigger",
+  "menu": "Surface",
+  "menuGroup": "Triggers",
+  "type": "SURFACE",
+  "library": "PATTERN",
+  "knowledgeRef": "WXUMiniBigBangButtonSurface",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_TRIGGER_TYPES",
+  "sourceFamilies": [
+    "SURFACE_TRIGGER_TYPES"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Big Bang Trigger",
+      "menu": "Surface",
+      "menuGroup": "Triggers",
+      "type": "SURFACE",
+      "library": "PATTERN"
+    }
+  ]
+}

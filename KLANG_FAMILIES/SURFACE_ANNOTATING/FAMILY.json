@@ -1,0 +1,7 @@
+{
+  "familyRef": "SURFACE_ANNOTATING",
+  "registeredComponents": [
+    "WXUMiniAnnotationView"
+  ],
+  "status": "SOURCE_CLASSIFICATION_ONLY"
+}

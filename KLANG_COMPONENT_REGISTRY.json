@@ -1,0 +1,3942 @@
+{
+  "schemaVersion": 1,
+  "knowledgeRoot": "KLANG_COMPONENTS",
+  "imageRoot": "KLANG_IMAGES",
+  "familyRoot": "KLANG_FAMILIES",
+  "components": [
+    {
+      "class": "WXUMiniSimpleTimerTriggerSurface",
+      "name": "Simple Trigger",
+      "menu": "Surface",
+      "menuGroup": "Triggers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniSimpleTimerTriggerSurface",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_TRIGGER_TYPES",
+      "sourceFamilies": [
+        "SURFACE_TRIGGER_TYPES"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniSimpleTimerTriggerSurface",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Simple Trigger",
+          "menu": "Surface",
+          "menuGroup": "Triggers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniSimplePPQTriggerSurface",
+      "name": "Simple Pulse",
+      "menu": "Surface",
+      "menuGroup": "Triggers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniSimplePPQTriggerSurface",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_TRIGGER_TYPES",
+      "sourceFamilies": [
+        "SURFACE_TRIGGER_TYPES"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniSimplePPQTriggerSurface",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Simple Pulse",
+          "menu": "Surface",
+          "menuGroup": "Triggers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniCountDownTriggerSurface",
+      "name": "Countdown",
+      "menu": "Surface",
+      "menuGroup": "Triggers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniCountDownTriggerSurface",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_TRIGGER_TYPES",
+      "sourceFamilies": [
+        "SURFACE_TRIGGER_TYPES"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Countdown",
+          "menu": "Surface",
+          "menuGroup": "Triggers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniBigBangButtonSurface",
+      "name": "Big Bang Trigger",
+      "menu": "Surface",
+      "menuGroup": "Triggers",
+      "type": "SURFACE",
+      "library": "PATTERN",
+      "knowledgeRef": "WXUMiniBigBangButtonSurface",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_TRIGGER_TYPES",
+      "sourceFamilies": [
+        "SURFACE_TRIGGER_TYPES"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Big Bang Trigger",
+          "menu": "Surface",
+          "menuGroup": "Triggers",
+          "type": "SURFACE",
+          "library": "PATTERN"
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMultiTriggerPatternTriggerView",
+      "name": "Multi Pattern Trigger",
+      "menu": "Surface",
+      "menuGroup": "Patterns",
+      "type": "SURFACE",
+      "library": "PATTERN",
+      "knowledgeRef": "WXUMiniMultiTriggerPatternTriggerView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_TRIGGER_TYPES",
+      "sourceFamilies": [
+        "SURFACE_TRIGGER_TYPES"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniMultiTriggerPatternTriggerView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Multi Pattern Trigger",
+          "menu": "Surface",
+          "menuGroup": "Patterns",
+          "type": "SURFACE",
+          "library": "PATTERN"
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniDrumPatternView",
+      "name": "Drum Pattern Matrix",
+      "menu": "Surface",
+      "menuGroup": "Patterns",
+      "type": "SURFACE",
+      "library": "DRUMS",
+      "knowledgeRef": "WXUMiniDrumPatternView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_GENERATOR_TYPES",
+      "sourceFamilies": [
+        "SURFACE_GENERATOR_TYPES"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniDrumPatternView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Drum Pattern Matrix",
+          "menu": "Surface",
+          "menuGroup": "Patterns",
+          "type": "SURFACE",
+          "library": "DRUMS"
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMonophonicSequenceEditorView",
+      "name": "Mono Sequencer",
+      "menu": "Surface",
+      "menuGroup": "Patterns",
+      "type": "SURFACE",
+      "library": "NOTES",
+      "knowledgeRef": "WXUMiniMonophonicSequenceEditorView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_GENERATOR_TYPES",
+      "sourceFamilies": [
+        "SURFACE_GENERATOR_TYPES"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniMonophonicSequenceEditorView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Mono Sequencer",
+          "menu": "Surface",
+          "menuGroup": "Patterns",
+          "type": "SURFACE",
+          "library": "NOTES"
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniCalculatorSurfaceView",
+      "name": "Generator Surface",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniCalculatorSurfaceView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_GENERATOR_TYPES",
+      "sourceFamilies": [
+        "SURFACE_GENERATOR_TYPES"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniCalculatorSurfaceView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Generator Surface",
+          "menu": "Surface",
+          "menuGroup": "Modifiable Generators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniEquationSurface",
+      "name": "Equation Surface",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniEquationSurface",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_GENERATOR_TYPES",
+      "sourceFamilies": [
+        "SURFACE_GENERATOR_TYPES"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniEquationSurface",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Equation Surface",
+          "menu": "Surface",
+          "menuGroup": "Modifiable Generators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniEventProcessorView",
+      "name": "Responder Surface",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniEventProcessorView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_PLUGGINS",
+      "sourceFamilies": [
+        "SURFACE_PLUGGINS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniEventProcessorView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Responder Surface",
+          "menu": "Surface",
+          "menuGroup": "Modifiable Generators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniParametrixVisualiser",
+      "name": "Paravis",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniParametrixVisualiser",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_PARAMETRIX_VISUALISER",
+      "sourceFamilies": [
+        "SURFACE_PARAMETRIX_VISUALISER"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniParametrixVisualiser",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Paravis",
+          "menu": "Surface",
+          "menuGroup": "Modifiable Generators",
+          "type": "SURFACE",
+          "library": null
+        },
+        {
+          "name": "ParaVis",
+          "menu": "Surface",
+          "menuGroup": "Generators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniEventLinearVisualiserView",
+      "name": "Linear Surface",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniEventLinearVisualiserView",
+      "superclass": "WXUMiniEventVisualiserView",
+      "sourceFamily": "SURFACE_EVENT_VISUALISATION",
+      "sourceFamilies": [
+        "SURFACE_EVENT_VISUALISATION"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Linear Surface",
+          "menu": "Surface",
+          "menuGroup": "Modifiable Generators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniEventVisualiserView",
+      "name": "Events Surface",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniEventVisualiserView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": null,
+      "sourceFamilies": [
+        "SURFACE_CORE_GRAPHICS",
+        "SURFACE_EVENT_VISUALISATION"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Events Surface",
+          "menu": "Surface",
+          "menuGroup": "Modifiable Generators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniEventRadialVisualiserView",
+      "name": "Radial Surface",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniEventRadialVisualiserView",
+      "superclass": "WXUMiniEventVisualiserView",
+      "sourceFamily": "SURFACE_EVENT_VISUALISATION",
+      "sourceFamilies": [
+        "SURFACE_EVENT_VISUALISATION"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Radial Surface",
+          "menu": "Surface",
+          "menuGroup": "Modifiable Generators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniUserPlotTriggerSurface",
+      "name": "Slow Wave Table",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": "PLOTS",
+      "knowledgeRef": "WXUMiniUserPlotTriggerSurface",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_GENERATOR_TYPES",
+      "sourceFamilies": [
+        "SURFACE_GENERATOR_TYPES"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniUserPlotTriggerSurface",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Slow Wave Table",
+          "menu": "Surface",
+          "menuGroup": "Modifiable Generators",
+          "type": "SURFACE",
+          "library": "PLOTS"
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniADSRTriggerSurface",
+      "name": "Multi-Stage EG Surface",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": "ADSR",
+      "knowledgeRef": "WXUMiniADSRTriggerSurface",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_GENERATOR_TYPES",
+      "sourceFamilies": [
+        "SURFACE_GENERATOR_TYPES"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniADSRTriggerSurface",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Multi-Stage EG Surface",
+          "menu": "Surface",
+          "menuGroup": "Modifiable Generators",
+          "type": "SURFACE",
+          "library": "ADSR"
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniSliderTriggerSurface",
+      "name": "Box Slider Surface",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": "NUMBERS",
+      "knowledgeRef": "WXUMiniSliderTriggerSurface",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_GENERATOR_TYPES",
+      "sourceFamilies": [
+        "SURFACE_GENERATOR_TYPES"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniSliderTriggerSurface",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Box Slider Surface",
+          "menu": "Surface",
+          "menuGroup": "Modifiable Generators",
+          "type": "SURFACE",
+          "library": "NUMBERS"
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniTrackerSequencerView",
+      "name": "Tracker Sequencer",
+      "menu": "Surface",
+      "menuGroup": "Generators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniTrackerSequencerView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_GENERATOR_TYPES",
+      "sourceFamilies": [
+        "SURFACE_GENERATOR_TYPES"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Tracker Sequencer",
+          "menu": "Surface",
+          "menuGroup": "Generators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniTextFieldNumberTriggerView",
+      "name": "Number Surface",
+      "menu": "Surface",
+      "menuGroup": "Generators",
+      "type": "SURFACE",
+      "library": "NUMBERS",
+      "knowledgeRef": "WXUMiniTextFieldNumberTriggerView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_GENERATOR_TYPES",
+      "sourceFamilies": [
+        "SURFACE_GENERATOR_TYPES"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniTextFieldNumberTriggerView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Number Surface",
+          "menu": "Surface",
+          "menuGroup": "Generators",
+          "type": "SURFACE",
+          "library": "NUMBERS"
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniTextFieldPatternTriggerView",
+      "name": "Text Surface",
+      "menu": "Surface",
+      "menuGroup": "Generators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniTextFieldPatternTriggerView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_GENERATOR_TYPES",
+      "sourceFamilies": [
+        "SURFACE_GENERATOR_TYPES"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniTextFieldPatternTriggerView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Text Surface",
+          "menu": "Surface",
+          "menuGroup": "Generators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniWoolView",
+      "name": "Wool",
+      "menu": "Surface",
+      "menuGroup": "Generators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniWoolView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_GENERATOR_TYPES",
+      "sourceFamilies": [
+        "SURFACE_GENERATOR_TYPES"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniWoolView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Wool",
+          "menu": "Surface",
+          "menuGroup": "Generators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniClockNumbersView",
+      "name": "Clocks",
+      "menu": "Surface",
+      "menuGroup": "Generators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniClockNumbersView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_GENERATOR_TYPES",
+      "sourceFamilies": [
+        "SURFACE_GENERATOR_TYPES"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniClockNumbersView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Clocks",
+          "menu": "Surface",
+          "menuGroup": "Generators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniVisualiserView",
+      "name": "Data Visualiser",
+      "menu": "Surface",
+      "menuGroup": "Generators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniVisualiserView",
+      "superclass": "WXUMiniMetalVisualiserBasicView",
+      "sourceFamily": "SURFACE_VISUALISERS",
+      "sourceFamilies": [
+        "SURFACE_VISUALISERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniVisualiserView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Data Visualiser",
+          "menu": "Surface",
+          "menuGroup": "Generators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniImageProcessingVisualiserView",
+      "name": "Image Processor",
+      "menu": "Surface",
+      "menuGroup": "Generators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniImageProcessingVisualiserView",
+      "superclass": "WXUMiniTextureProcessingBasicView",
+      "sourceFamily": "SURFACE_VISUALISERS",
+      "sourceFamilies": [
+        "SURFACE_VISUALISERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniImageProcessingVisualiserView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Image Processor",
+          "menu": "Surface",
+          "menuGroup": "Generators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMetalTextureSequencerView",
+      "name": "Texture Sequencer",
+      "menu": "Surface",
+      "menuGroup": "Generators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMetalTextureSequencerView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+      "sourceFamilies": [
+        "SURFACE_CONTROLLER_ADDITIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUMiniMetalTextureSequencerView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Texture Sequencer",
+          "menu": "Surface",
+          "menuGroup": "Generators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialResourceView",
+      "name": "Material Store",
+      "menu": "Surface",
+      "menuGroup": "Materials",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialResourceView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+      "sourceFamilies": [
+        "SURFACE_CONTROLLER_ADDITIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Material Store",
+          "menu": "Surface",
+          "menuGroup": "Materials",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniSnapShotView",
+      "name": "Snapshot Store",
+      "menu": "Surface",
+      "menuGroup": "Materials",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniSnapShotView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+      "sourceFamilies": [
+        "SURFACE_CONTROLLER_ADDITIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Snapshot Store",
+          "menu": "Surface",
+          "menuGroup": "Materials",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniParametrixSnapShotsView",
+      "name": "Parametrix Store and Ping",
+      "menu": "Surface",
+      "menuGroup": "Materials",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniParametrixSnapShotsView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+      "sourceFamilies": [
+        "SURFACE_CONTROLLER_ADDITIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Parametrix Store and Ping",
+          "menu": "Surface",
+          "menuGroup": "Materials",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniAnnotationView",
+      "name": "Annotate",
+      "menu": "Surface",
+      "menuGroup": "Materials",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniAnnotationView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_ANNOTATING",
+      "sourceFamilies": [
+        "SURFACE_ANNOTATING"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Annotate",
+          "menu": "Surface",
+          "menuGroup": "Materials",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_TriggerExtension_Cluster",
+      "name": "Trigger Meta: Midi Clusters",
+      "menu": "Modifiers",
+      "menuGroup": "Surface Trigger Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_TriggerExtension_Cluster",
+      "superclass": "WXUMini_Extension_HackBasic",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ],
+      "registrations": [
+        {
+          "name": "Trigger Meta: Midi Clusters",
+          "menu": "Modifiers",
+          "menuGroup": "Surface Trigger Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_TriggerExtension_Chord",
+      "name": "Trigger Meta: Midi Chord",
+      "menu": "Modifiers",
+      "menuGroup": "Surface Trigger Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_TriggerExtension_Chord",
+      "superclass": "WXUMini_Extension_HackBasic",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ],
+      "registrations": [
+        {
+          "name": "Trigger Meta: Midi Chord",
+          "menu": "Modifiers",
+          "menuGroup": "Surface Trigger Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_TriggerExtension_ArpegChord",
+      "name": "Trigger Meta: Midi Arpeg",
+      "menu": "Modifiers",
+      "menuGroup": "Surface Trigger Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_TriggerExtension_ArpegChord",
+      "superclass": "WXUMini_Extension_HackBasic",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ],
+      "registrations": [
+        {
+          "name": "Trigger Meta: Midi Arpeg",
+          "menu": "Modifiers",
+          "menuGroup": "Surface Trigger Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniDrumPatternRachetMakerView",
+      "name": "Trigger Meta: MIDI Fill / Rachet",
+      "menu": "Modifiers",
+      "menuGroup": "Surface Trigger Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniDrumPatternRachetMakerView",
+      "superclass": "WXUMini_Extension_HackBasic",
+      "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+      "sourceFamilies": [
+        "SURFACE_SEMANTIC_TRANSFORMERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ],
+      "registrations": [
+        {
+          "name": "Trigger Meta: MIDI Fill / Rachet",
+          "menu": "Modifiers",
+          "menuGroup": "Surface Trigger Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_TriggerExtension_Trill",
+      "name": "Trigger Meta: MIDI Trill",
+      "menu": "Modifiers",
+      "menuGroup": "Surface Trigger Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_TriggerExtension_Trill",
+      "superclass": "WXUMini_Extension_HackBasic",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ],
+      "registrations": [
+        {
+          "name": "Trigger Meta: MIDI Trill",
+          "menu": "Modifiers",
+          "menuGroup": "Surface Trigger Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_TriggerExtension_Mordent",
+      "name": "Trigger Meta: MIDI Mordent",
+      "menu": "Modifiers",
+      "menuGroup": "Surface Trigger Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_TriggerExtension_Mordent",
+      "superclass": "WXUMini_Extension_HackBasic",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ],
+      "registrations": [
+        {
+          "name": "Trigger Meta: MIDI Mordent",
+          "menu": "Modifiers",
+          "menuGroup": "Surface Trigger Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_TriggerExtension_Turn",
+      "name": "Trigger Meta: MIDI Turn",
+      "menu": "Modifiers",
+      "menuGroup": "Surface Trigger Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_TriggerExtension_Turn",
+      "superclass": "WXUMini_Extension_HackBasic",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ],
+      "registrations": [
+        {
+          "name": "Trigger Meta: MIDI Turn",
+          "menu": "Modifiers",
+          "menuGroup": "Surface Trigger Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_TriggerExtension_Linear",
+      "name": "Trigger Meta: Linears",
+      "menu": "Modifiers",
+      "menuGroup": "Surface Trigger Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_TriggerExtension_Linear",
+      "superclass": "WXUMini_Extension_HackBasic",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ],
+      "registrations": [
+        {
+          "name": "Trigger Meta: Linears",
+          "menu": "Modifiers",
+          "menuGroup": "Surface Trigger Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_TriggerExtension_Echo",
+      "name": "Trigger Meta: Echo",
+      "menu": "Modifiers",
+      "menuGroup": "Surface Trigger Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_TriggerExtension_Echo",
+      "superclass": "WXUMini_Extension_HackBasic",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ],
+      "registrations": [
+        {
+          "name": "Trigger Meta: Echo",
+          "menu": "Modifiers",
+          "menuGroup": "Surface Trigger Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_TriggerExtension_Fan",
+      "name": "Trigger Meta: Fan",
+      "menu": "Modifiers",
+      "menuGroup": "Surface Trigger Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_TriggerExtension_Fan",
+      "superclass": "WXUMini_Extension_HackBasic",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ],
+      "registrations": [
+        {
+          "name": "Trigger Meta: Fan",
+          "menu": "Modifiers",
+          "menuGroup": "Surface Trigger Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_TriggerExtension_Spiral",
+      "name": "Trigger Meta: Spiral",
+      "menu": "Modifiers",
+      "menuGroup": "Surface Trigger Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_TriggerExtension_Spiral",
+      "superclass": "WXUMini_Extension_HackBasic",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ],
+      "registrations": [
+        {
+          "name": "Trigger Meta: Spiral",
+          "menu": "Modifiers",
+          "menuGroup": "Surface Trigger Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_TriggerExtension_Scatter",
+      "name": "Trigger Meta: Scatter",
+      "menu": "Modifiers",
+      "menuGroup": "Surface Trigger Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_TriggerExtension_Scatter",
+      "superclass": "WXUMini_Extension_HackBasic",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ],
+      "registrations": [
+        {
+          "name": "Trigger Meta: Scatter",
+          "menu": "Modifiers",
+          "menuGroup": "Surface Trigger Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniKlangMutatorRandomSurface",
+      "name": "Klang Structure Mutator",
+      "menu": "Modifiers",
+      "menuGroup": "Klang Mutators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniKlangMutatorRandomSurface",
+      "superclass": "WXUMiniKlangMutatorBasicSurface",
+      "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+      "sourceFamilies": [
+        "SURFACE_SEMANTIC_TRANSFORMERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniKlangMutatorBasicSurface"
+      ],
+      "registrations": [
+        {
+          "name": "Klang Structure Mutator",
+          "menu": "Modifiers",
+          "menuGroup": "Klang Mutators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniKlangMutatorShuffleSurface",
+      "name": "Klang Structure Shuffle",
+      "menu": "Modifiers",
+      "menuGroup": "Klang Mutators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniKlangMutatorShuffleSurface",
+      "superclass": "WXUMiniKlangMutatorBasicSurface",
+      "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+      "sourceFamilies": [
+        "SURFACE_SEMANTIC_TRANSFORMERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniKlangMutatorBasicSurface"
+      ],
+      "registrations": [
+        {
+          "name": "Klang Structure Shuffle",
+          "menu": "Modifiers",
+          "menuGroup": "Klang Mutators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniKlangMutatorDurationShuffleSurface",
+      "name": "Klang Structure Remix",
+      "menu": "Modifiers",
+      "menuGroup": "Klang Mutators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniKlangMutatorDurationShuffleSurface",
+      "superclass": "WXUMiniKlangMutatorBasicSurface",
+      "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+      "sourceFamilies": [
+        "SURFACE_SEMANTIC_TRANSFORMERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniKlangMutatorBasicSurface"
+      ],
+      "registrations": [
+        {
+          "name": "Klang Structure Remix",
+          "menu": "Modifiers",
+          "menuGroup": "Klang Mutators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniKlangMutatorBagDurationShuffleSurface",
+      "name": "Klang Structure Bag",
+      "menu": "Modifiers",
+      "menuGroup": "Klang Mutators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniKlangMutatorBagDurationShuffleSurface",
+      "superclass": "WXUMiniKlangMutatorBasicSurface",
+      "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+      "sourceFamilies": [
+        "SURFACE_SEMANTIC_TRANSFORMERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniKlangMutatorBasicSurface"
+      ],
+      "registrations": [
+        {
+          "name": "Klang Structure Bag",
+          "menu": "Modifiers",
+          "menuGroup": "Klang Mutators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniKlangMutatorTimeClockSkewSurface",
+      "name": "Klang Structure Pull-Morphing",
+      "menu": "Modifiers",
+      "menuGroup": "Klang Mutators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniKlangMutatorTimeClockSkewSurface",
+      "superclass": "WXUMiniKlangMutatorBasicSurface",
+      "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+      "sourceFamilies": [
+        "SURFACE_SEMANTIC_TRANSFORMERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniKlangMutatorBasicSurface"
+      ],
+      "registrations": [
+        {
+          "name": "Klang Structure Pull-Morphing",
+          "menu": "Modifiers",
+          "menuGroup": "Klang Mutators",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMorpherResetSurface",
+      "name": "Reset",
+      "menu": "Modifiers",
+      "menuGroup": "Morpher Parameter Modifiers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMorpherResetSurface",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+      "sourceFamilies": [
+        "SURFACE_SEMANTIC_TRANSFORMERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Reset",
+          "menu": "Modifiers",
+          "menuGroup": "Morpher Parameter Modifiers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniDiceRandomSurface",
+      "name": "Mutate",
+      "menu": "Modifiers",
+      "menuGroup": "Morpher Parameter Modifiers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniDiceRandomSurface",
+      "superclass": "WXUMiniPropertyMutatorBasicSurface",
+      "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+      "sourceFamilies": [
+        "SURFACE_SEMANTIC_TRANSFORMERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniPropertyMutatorBasicSurface"
+      ],
+      "registrations": [
+        {
+          "name": "Mutate",
+          "menu": "Modifiers",
+          "menuGroup": "Morpher Parameter Modifiers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniWidenPropertyModifySurface",
+      "name": "Widen",
+      "menu": "Modifiers",
+      "menuGroup": "Morpher Parameter Modifiers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniWidenPropertyModifySurface",
+      "superclass": "WXUMiniPropertyMutatorBasicSurface",
+      "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+      "sourceFamilies": [
+        "SURFACE_SEMANTIC_TRANSFORMERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniPropertyMutatorBasicSurface"
+      ],
+      "registrations": [
+        {
+          "name": "Widen",
+          "menu": "Modifiers",
+          "menuGroup": "Morpher Parameter Modifiers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniNarrowPropertyModifySurface",
+      "name": "Narrow",
+      "menu": "Modifiers",
+      "menuGroup": "Morpher Parameter Modifiers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniNarrowPropertyModifySurface",
+      "superclass": "WXUMiniPropertyMutatorBasicSurface",
+      "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+      "sourceFamilies": [
+        "SURFACE_SEMANTIC_TRANSFORMERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniPropertyMutatorBasicSurface"
+      ],
+      "registrations": [
+        {
+          "name": "Narrow",
+          "menu": "Modifiers",
+          "menuGroup": "Morpher Parameter Modifiers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniFlipPropertyModifySurface",
+      "name": "Flip",
+      "menu": "Modifiers",
+      "menuGroup": "Morpher Parameter Modifiers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniFlipPropertyModifySurface",
+      "superclass": "WXUMiniPropertyMutatorBasicSurface",
+      "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+      "sourceFamilies": [
+        "SURFACE_SEMANTIC_TRANSFORMERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniPropertyMutatorBasicSurface"
+      ],
+      "registrations": [
+        {
+          "name": "Flip",
+          "menu": "Modifiers",
+          "menuGroup": "Morpher Parameter Modifiers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniShiftPropertyModifySurface",
+      "name": "Shift",
+      "menu": "Modifiers",
+      "menuGroup": "Morpher Parameter Modifiers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniShiftPropertyModifySurface",
+      "superclass": "WXUMiniPropertyMutatorBasicSurface",
+      "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+      "sourceFamilies": [
+        "SURFACE_SEMANTIC_TRANSFORMERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniPropertyMutatorBasicSurface"
+      ],
+      "registrations": [
+        {
+          "name": "Shift",
+          "menu": "Modifiers",
+          "menuGroup": "Morpher Parameter Modifiers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniSlowerPropertyModifySurface",
+      "name": "Slower",
+      "menu": "Modifiers",
+      "menuGroup": "Morpher Parameter Modifiers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniSlowerPropertyModifySurface",
+      "superclass": "WXUMiniPropertyMutatorBasicSurface",
+      "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+      "sourceFamilies": [
+        "SURFACE_SEMANTIC_TRANSFORMERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniPropertyMutatorBasicSurface"
+      ],
+      "registrations": [
+        {
+          "name": "Slower",
+          "menu": "Modifiers",
+          "menuGroup": "Morpher Parameter Modifiers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniFasterPropertyModifySurface",
+      "name": "Faster",
+      "menu": "Modifiers",
+      "menuGroup": "Morpher Parameter Modifiers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniFasterPropertyModifySurface",
+      "superclass": "WXUMiniPropertyMutatorBasicSurface",
+      "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+      "sourceFamilies": [
+        "SURFACE_SEMANTIC_TRANSFORMERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniPropertyMutatorBasicSurface"
+      ],
+      "registrations": [
+        {
+          "name": "Faster",
+          "menu": "Modifiers",
+          "menuGroup": "Morpher Parameter Modifiers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniPropertyRangeSurface",
+      "name": "Range Mutate",
+      "menu": "Modifiers",
+      "menuGroup": "Morpher Parameter Modifiers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniPropertyRangeSurface",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+      "sourceFamilies": [
+        "SURFACE_SEMANTIC_TRANSFORMERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Range Mutate",
+          "menu": "Modifiers",
+          "menuGroup": "Morpher Parameter Modifiers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Drift_Behaviour_Modify_Surface",
+      "name": "Drifter Modify",
+      "menu": "Modifiers",
+      "menuGroup": "Time-based Morpher Parameter Modifiers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Drift_Behaviour_Modify_Surface",
+      "superclass": "WXUMini_Behaviour_TimeBased_Modify_Base_Surface",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Behaviour_TimeBased_Modify_Base_Surface"
+      ],
+      "registrations": [
+        {
+          "name": "Drifter Modify",
+          "menu": "Modifiers",
+          "menuGroup": "Time-based Morpher Parameter Modifiers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_GlitchPulses_Behaviour_Modify_Surface",
+      "name": "Glitch Pulses Modify",
+      "menu": "Modifiers",
+      "menuGroup": "Time-based Morpher Parameter Modifiers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_GlitchPulses_Behaviour_Modify_Surface",
+      "superclass": "WXUMini_Behaviour_TimeBased_Modify_Base_Surface",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Behaviour_TimeBased_Modify_Base_Surface"
+      ],
+      "registrations": [
+        {
+          "name": "Glitch Pulses Modify",
+          "menu": "Modifiers",
+          "menuGroup": "Time-based Morpher Parameter Modifiers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_BeatGlitch_Behaviour_Modify_Surface",
+      "name": "Beat Glitch Modify",
+      "menu": "Modifiers",
+      "menuGroup": "Time-based Morpher Parameter Modifiers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_BeatGlitch_Behaviour_Modify_Surface",
+      "superclass": "WXUMini_Behaviour_TimeBased_Modify_Base_Surface",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Behaviour_TimeBased_Modify_Base_Surface"
+      ],
+      "registrations": [
+        {
+          "name": "Beat Glitch Modify",
+          "menu": "Modifiers",
+          "menuGroup": "Time-based Morpher Parameter Modifiers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Noise",
+      "name": "Extension: Signal Noise",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Noise",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Noise",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Vibrato",
+      "name": "Extension: Signal Vibrato",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Vibrato",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Vibrato",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Modulate",
+      "name": "Extension: Signal Modulate",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Modulate",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Modulate",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Drift",
+      "name": "Extension: Signal Drift",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Drift",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Drift",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Flutter",
+      "name": "Extension: Signal Flutter",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Flutter",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Flutter",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Momentum",
+      "name": "Extension: Signal Momentum",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Momentum",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Momentum",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Grain",
+      "name": "Extension: Signal Grain",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Grain",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Grain",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Crackle",
+      "name": "Extension: Signal Crackle",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Crackle",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Crackle",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Pulse",
+      "name": "Extension: Signal Pulse Pops",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Pulse",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Pulse Pops",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Transpose",
+      "name": "Extension: Signal Transpose",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Transpose",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Transpose",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_SampleAndHold",
+      "name": "Extension: Signal S&H",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_SampleAndHold",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal S&H",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Compression",
+      "name": "Extension: Signal Compression",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Compression",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Compression",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_RandomDistribututions",
+      "name": "Extension: Signal Randoms",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_RandomDistribututions",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Randoms",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Fractalise",
+      "name": "Extension: Signal Fractalizer",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Fractalise",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Fractalizer",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_TimeWarp",
+      "name": "Extension: Signal Time Warp",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_TimeWarp",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Time Warp",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_ReverbEchos",
+      "name": "Extension: Signal Reverb Echos",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_ReverbEchos",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Reverb Echos",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_SoftClip",
+      "name": "Extension: Signal Soft Clip",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_SoftClip",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Soft Clip",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_HardClip",
+      "name": "Extension: Signal Hard Clip",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_HardClip",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Hard Clip",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_WaveFold",
+      "name": "Extension: Signal Wave Fold",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_WaveFold",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Wave Fold",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Wrap",
+      "name": "Extension: Signal Wrap",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Wrap",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Wrap",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_DeadZone",
+      "name": "Extension: Signal Dead Zone",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_DeadZone",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Dead Zone",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Quantise",
+      "name": "Extension: Signal Quantise",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Quantise",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Quantise",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Rectify",
+      "name": "Extension: Signal Rectify",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Rectify",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Rectify",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Invert",
+      "name": "Extension: Signal Invert",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Invert",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Invert",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Exponential",
+      "name": "Extension: Signal Exponential",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Exponential",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Exponential",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_WindowGate",
+      "name": "Extension: Signal Window Gate",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_WindowGate",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Window Gate",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Sign",
+      "name": "Extension: Signal Sign",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Sign",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Sign",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Mirror",
+      "name": "Extension: Signal Mirror",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Mirror",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Mirror",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Hysteresis",
+      "name": "Extension: Signal Hysteresis",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Hysteresis",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Hysteresis",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Slew",
+      "name": "Extension: Signal Slew",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Slew",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Slew",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_SampleHold",
+      "name": "Extension: Signal Sample & Hold",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_SampleHold",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Sample & Hold",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_BitCrush",
+      "name": "Extension: Signal Bit Crush",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_BitCrush",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Bit Crush",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_Feedback",
+      "name": "Extension: Signal Feedback",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_Feedback",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Feedback",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_MidiVelocity",
+      "name": "Extension: Signal Velocity",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_MidiVelocity",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal Velocity",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Signal_OneVoltOct",
+      "name": "Extension: Signal 1V/Oct",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Signal_OneVoltOct",
+      "superclass": "WXUMini_Extension_Signal_Base",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Signal 1V/Oct",
+          "menu": "Signals",
+          "menuGroup": "Signal Extensions",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_TriggerSurpressor",
+      "name": "Extension: Trigger Glitcher",
+      "menu": "Glitchers",
+      "menuGroup": "Behaviour Glitchers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_TriggerSurpressor",
+      "superclass": "WXUMini_Extension_HackBasic",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_GLITCHERS"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Trigger Glitcher",
+          "menu": "Glitchers",
+          "menuGroup": "Behaviour Glitchers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_DurationHacker",
+      "name": "Extension: Duration Glitcher",
+      "menu": "Glitchers",
+      "menuGroup": "Behaviour Glitchers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_DurationHacker",
+      "superclass": "WXUMini_Extension_HackBasic",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_GLITCHERS"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Duration Glitcher",
+          "menu": "Glitchers",
+          "menuGroup": "Behaviour Glitchers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_Timepoint_Glitcher",
+      "name": "Extension: Timepoint Glitcher",
+      "menu": "Glitchers",
+      "menuGroup": "Behaviour Glitchers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_Timepoint_Glitcher",
+      "superclass": "WXUMini_Extension_HackBasic",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_GLITCHERS"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Timepoint Glitcher",
+          "menu": "Glitchers",
+          "menuGroup": "Behaviour Glitchers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_RangeHacker",
+      "name": "Extension: Range Glitcher",
+      "menu": "Glitchers",
+      "menuGroup": "Behaviour Glitchers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_RangeHacker",
+      "superclass": "WXUMini_Extension_HackBasic",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_GLITCHERS"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Range Glitcher",
+          "menu": "Glitchers",
+          "menuGroup": "Behaviour Glitchers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMini_Extension_VelocityHacker",
+      "name": "Extension: Velocity Glitcher",
+      "menu": "Glitchers",
+      "menuGroup": "Behaviour Glitchers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMini_Extension_VelocityHacker",
+      "superclass": "WXUMini_Extension_HackBasic",
+      "sourceFamily": "SURFACE_EXTENSIONS",
+      "sourceFamilies": [
+        "SURFACE_EXTENSIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_GLITCHERS"
+      ],
+      "registrations": [
+        {
+          "name": "Extension: Velocity Glitcher",
+          "menu": "Glitchers",
+          "menuGroup": "Behaviour Glitchers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniWavetableSkewSurface",
+      "name": "Wavetable Skew",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniWavetableSkewSurface",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Wavetable Skew",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Modifiers (non-destructive)",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialMutateWaveShuffler",
+      "name": "Shuffler",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialMutateWaveShuffler",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Shuffler",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Modifiers (non-destructive)",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialMutateWaveStutter",
+      "name": "Stutter",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialMutateWaveStutter",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Stutter",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Modifiers (non-destructive)",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialMutateWaveReverseChunk",
+      "name": "Reverse Chunks",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialMutateWaveReverseChunk",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Reverse Chunks",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Modifiers (non-destructive)",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialMutateWaveMirrorChunk",
+      "name": "Mirror Chunks",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialMutateWaveMirrorChunk",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Mirror Chunks",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Modifiers (non-destructive)",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialMutateWaveChunk",
+      "name": "Chunk Shuffle",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialMutateWaveChunk",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Chunk Shuffle",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Modifiers (non-destructive)",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerWavePercussive",
+      "name": "Attack",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerWavePercussive",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Attack",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Modifiers (non-destructive)",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerWaveOrganic",
+      "name": "Organic",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerWaveOrganic",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Organic",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Modifiers (non-destructive)",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerWaveElastic",
+      "name": "Elastic",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerWaveElastic",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Elastic",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Modifiers (non-destructive)",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerWaveSnappy",
+      "name": "Snappy",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerWaveSnappy",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Snappy",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Modifiers (non-destructive)",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerWaveSwell",
+      "name": "Swell",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerWaveSwell",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Swell",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Modifiers (non-destructive)",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerWaveRing",
+      "name": "Ring",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerWaveRing",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Ring",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Modifiers (non-destructive)",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerWaveHold",
+      "name": "Hold",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerWaveHold",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Hold",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Modifiers (non-destructive)",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerWaveFade",
+      "name": "Fade",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerWaveFade",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Fade",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Modifiers (non-destructive)",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerWaveQuantizer",
+      "name": "Quantize",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerWaveQuantizer",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Quantize",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Modifiers (non-destructive)",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerWaveRanger",
+      "name": "Ranges",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Modifiers (non-destructive)",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerWaveRanger",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Ranges",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Modifiers (non-destructive)",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniWaveMixerView",
+      "name": "Wave Table Mix Generator",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Material Modifiers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniWaveMixerView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+      "sourceFamilies": [
+        "SURFACE_CONTROLLER_ADDITIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Wave Table Mix Generator",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Material Modifiers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniWaveSequencerView",
+      "name": "Wave Table Sequencer",
+      "menu": "Material Mods",
+      "menuGroup": "Wavetable Material Modifiers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniWaveSequencerView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+      "sourceFamilies": [
+        "SURFACE_CONTROLLER_ADDITIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Wave Table Sequencer",
+          "menu": "Material Mods",
+          "menuGroup": "Wavetable Material Modifiers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerDrumPatternFillIn",
+      "name": "Drum Pattern Filler",
+      "menu": "Material Mods",
+      "menuGroup": "Drum Patterns",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerDrumPatternFillIn",
+      "superclass": "WXUMiniMaterialTransformerDrumPattern",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Drum Pattern Filler",
+          "menu": "Material Mods",
+          "menuGroup": "Drum Patterns",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerDrumPatternThinOut",
+      "name": "Drum Pattern Thinner",
+      "menu": "Material Mods",
+      "menuGroup": "Drum Patterns",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerDrumPatternThinOut",
+      "superclass": "WXUMiniMaterialTransformerDrumPattern",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Drum Pattern Thinner",
+          "menu": "Material Mods",
+          "menuGroup": "Drum Patterns",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerDrumPatternOrnaments",
+      "name": "Drum Pattern Ornamentor",
+      "menu": "Material Mods",
+      "menuGroup": "Drum Patterns",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerDrumPatternOrnaments",
+      "superclass": "WXUMiniMaterialTransformerDrumPattern",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Drum Pattern Ornamentor",
+          "menu": "Material Mods",
+          "menuGroup": "Drum Patterns",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerDrumPatternShifter",
+      "name": "Drum Pattern Shifter",
+      "menu": "Material Mods",
+      "menuGroup": "Drum Patterns",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerDrumPatternShifter",
+      "superclass": "WXUMiniMaterialTransformerDrumPattern",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Drum Pattern Shifter",
+          "menu": "Material Mods",
+          "menuGroup": "Drum Patterns",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerTextNumbersNumbersInsertSpan",
+      "name": "Text Insert Span",
+      "menu": "Material Mods",
+      "menuGroup": "Text Numbers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerTextNumbersNumbersInsertSpan",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Text Insert Span",
+          "menu": "Material Mods",
+          "menuGroup": "Text Numbers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerTextNumbersNumbersRepeatSpan",
+      "name": "Text Repeat Span",
+      "menu": "Material Mods",
+      "menuGroup": "Text Numbers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerTextNumbersNumbersRepeatSpan",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Text Repeat Span",
+          "menu": "Material Mods",
+          "menuGroup": "Text Numbers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerTextNumbersNumbersSwapSpans",
+      "name": "Text Swap Spans",
+      "menu": "Material Mods",
+      "menuGroup": "Text Numbers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerTextNumbersNumbersSwapSpans",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Text Swap Spans",
+          "menu": "Material Mods",
+          "menuGroup": "Text Numbers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerTextNumbersNumbersMirrorInsert",
+      "name": "Text Mirror Insert",
+      "menu": "Material Mods",
+      "menuGroup": "Text Numbers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerTextNumbersNumbersMirrorInsert",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Text Mirror Insert",
+          "menu": "Material Mods",
+          "menuGroup": "Text Numbers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerTextNumbersNumbersSmoothInsert",
+      "name": "Text Smooth Insert",
+      "menu": "Material Mods",
+      "menuGroup": "Text Numbers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerTextNumbersNumbersSmoothInsert",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Text Smooth Insert",
+          "menu": "Material Mods",
+          "menuGroup": "Text Numbers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerTextNumbersNumbersCollapseGradient",
+      "name": "Text Collapse Gradient",
+      "menu": "Material Mods",
+      "menuGroup": "Text Numbers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerTextNumbersNumbersCollapseGradient",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Text Collapse Gradient",
+          "menu": "Material Mods",
+          "menuGroup": "Text Numbers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerTextNumbersNumbersValueSubstitute",
+      "name": "Text Value Substitute",
+      "menu": "Material Mods",
+      "menuGroup": "Text Numbers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerTextNumbersNumbersValueSubstitute",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Text Value Substitute",
+          "menu": "Material Mods",
+          "menuGroup": "Text Numbers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerTextNumbersNumbersCompressVocabulary",
+      "name": "Text Compress Vocabulary",
+      "menu": "Material Mods",
+      "menuGroup": "Text Numbers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerTextNumbersNumbersCompressVocabulary",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Text Compress Vocabulary",
+          "menu": "Material Mods",
+          "menuGroup": "Text Numbers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialTransformerTextNumbersRemoveRepeats",
+      "name": "Text Remove Repeats",
+      "menu": "Material Mods",
+      "menuGroup": "Text Numbers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialTransformerTextNumbersRemoveRepeats",
+      "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Text Remove Repeats",
+          "menu": "Material Mods",
+          "menuGroup": "Text Numbers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialMutateWaveApply",
+      "name": "Apply",
+      "menu": "Material Mods",
+      "menuGroup": "Apply / Reset",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialMutateWaveApply",
+      "superclass": "WXUMiniMaterialMutate_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Apply",
+          "menu": "Material Mods",
+          "menuGroup": "Apply / Reset",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniMaterialMutateWaveReset",
+      "name": "Reset",
+      "menu": "Material Mods",
+      "menuGroup": "Apply / Reset",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniMaterialMutateWaveReset",
+      "superclass": "WXUMiniMaterialMutate_Basic_Surface",
+      "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+      "sourceFamilies": [
+        "SURFACE_MATERIAL_MODIFIERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Reset",
+          "menu": "Material Mods",
+          "menuGroup": "Apply / Reset",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniBigOnOffButtonSurface",
+      "name": "On / Off",
+      "menu": "Controls",
+      "menuGroup": "CONTROLS",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniBigOnOffButtonSurface",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+      "sourceFamilies": [
+        "SURFACE_CONTROLLER_ADDITIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "On / Off",
+          "menu": "Controls",
+          "menuGroup": "CONTROLS",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniBigOnOffSwitcherButtonSurface",
+      "name": "Switcher - Active",
+      "menu": "Controls",
+      "menuGroup": "CONTROLS",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniBigOnOffSwitcherButtonSurface",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+      "sourceFamilies": [
+        "SURFACE_CONTROLLER_ADDITIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Switcher - Active",
+          "menu": "Controls",
+          "menuGroup": "CONTROLS",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniSINGLESliderWithMappersView",
+      "name": "Slider + Mapper",
+      "menu": "Controls",
+      "menuGroup": "Controls -> Inputs",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniSINGLESliderWithMappersView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+      "sourceFamilies": [
+        "SURFACE_CONTROLLER_ADDITIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Slider + Mapper",
+          "menu": "Controls",
+          "menuGroup": "Controls -> Inputs",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniSliderWithMappersView",
+      "name": "Slider Macro",
+      "menu": "Controls",
+      "menuGroup": "Controls -> Inputs",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniSliderWithMappersView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+      "sourceFamilies": [
+        "SURFACE_CONTROLLER_ADDITIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Slider Macro",
+          "menu": "Controls",
+          "menuGroup": "Controls -> Inputs",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniButtonAssignView",
+      "name": "Tap Assigner : Value to Property",
+      "menu": "Controls",
+      "menuGroup": "Controls -> Inputs",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniButtonAssignView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+      "sourceFamilies": [
+        "SURFACE_CONTROLLER_ADDITIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Tap Assigner : Value to Property",
+          "menu": "Controls",
+          "menuGroup": "Controls -> Inputs",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniFineRangeControlSurface",
+      "name": "Fine Range Control",
+      "menu": "Controls",
+      "menuGroup": "Surface Extension Controls",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniFineRangeControlSurface",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+      "sourceFamilies": [
+        "SURFACE_CONTROLLER_ADDITIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Fine Range Control",
+          "menu": "Controls",
+          "menuGroup": "Surface Extension Controls",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniSliderConnectorView",
+      "name": "Slider Connex Properties",
+      "menu": "Controls",
+      "menuGroup": "Surface Extension Controls",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniSliderConnectorView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+      "sourceFamilies": [
+        "SURFACE_CONTROLLER_ADDITIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Slider Connex Properties",
+          "menu": "Controls",
+          "menuGroup": "Surface Extension Controls",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniDialConnectorView",
+      "name": "Dial Connex Properties",
+      "menu": "Controls",
+      "menuGroup": "Surface Extension Controls",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniDialConnectorView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+      "sourceFamilies": [
+        "SURFACE_CONTROLLER_ADDITIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Dial Connex Properties",
+          "menu": "Controls",
+          "menuGroup": "Surface Extension Controls",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniPropertyActivationSurface",
+      "name": "Activation Matrix - Patterns",
+      "menu": "Controls",
+      "menuGroup": "Surface Modifiers",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniPropertyActivationSurface",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+      "sourceFamilies": [
+        "SURFACE_SEMANTIC_TRANSFORMERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Activation Matrix - Patterns",
+          "menu": "Controls",
+          "menuGroup": "Surface Modifiers",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniParametrixControlConnectorView",
+      "name": "Parametrix Range Control",
+      "menu": "Controls",
+      "menuGroup": "Parametrix Extension Controls",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniParametrixControlConnectorView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+      "sourceFamilies": [
+        "SURFACE_CONTROLLER_ADDITIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Parametrix Range Control",
+          "menu": "Controls",
+          "menuGroup": "Parametrix Extension Controls",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniParametrixActiveConnectorView",
+      "name": "Parametrix Active Control",
+      "menu": "Controls",
+      "menuGroup": "Parametrix Extension Controls",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniParametrixActiveConnectorView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+      "sourceFamilies": [
+        "SURFACE_CONTROLLER_ADDITIONS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Parametrix Active Control",
+          "menu": "Controls",
+          "menuGroup": "Parametrix Extension Controls",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUGridKnobDisplay",
+      "name": "4x4 Knob Grid : Midi In Controller",
+      "menu": "MIDI In",
+      "menuGroup": "MIDI In CC Controls",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUGridKnobDisplay",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "4x4 Knob Grid : Midi In Controller",
+          "menu": "MIDI In",
+          "menuGroup": "MIDI In CC Controls",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUGridButtonDisplay",
+      "name": "4x4 Button Grid : Midi In Controller",
+      "menu": "MIDI In",
+      "menuGroup": "MIDI In CC Controls",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUGridButtonDisplay",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "4x4 Button Grid : Midi In Controller",
+          "menu": "MIDI In",
+          "menuGroup": "MIDI In CC Controls",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXMusicPianoPlayView",
+      "name": "MIDI Keyboard In (Mono)",
+      "menu": "MIDI In",
+      "menuGroup": "MIDI Keyboard In",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXMusicPianoPlayView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_MIDI_CONTROLLERS",
+      "sourceFamilies": [
+        "SURFACE_MIDI_CONTROLLERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXMusicPianoPlayView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "MIDI Keyboard In (Mono)",
+          "menu": "MIDI In",
+          "menuGroup": "MIDI Keyboard In",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    },
+    {
+      "class": "WXUMiniChordPianoView",
+      "name": "MIDI Keyboard In (Chord)",
+      "menu": "MIDI In",
+      "menuGroup": "MIDI Keyboard In",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniChordPianoView",
+      "superclass": "WXUTimeLineSurfaceControllerView",
+      "sourceFamily": "SURFACE_MIDI_CONTROLLERS",
+      "sourceFamilies": [
+        "SURFACE_MIDI_CONTROLLERS"
+      ],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "MIDI Keyboard In (Chord)",
+          "menu": "MIDI In",
+          "menuGroup": "MIDI Keyboard In",
+          "type": "SURFACE",
+          "library": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniEventProcessorView",
+  "name": "Responder Surface",
+  "menu": "Surface",
+  "menuGroup": "Modifiable Generators",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniEventProcessorView",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_PLUGGINS",
+  "sourceFamilies": [
+    "SURFACE_PLUGGINS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUMiniEventProcessorView",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Responder Surface",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "class": "WXMusicPianoPlayView",
+  "name": "MIDI Keyboard In (Mono)",
+  "menu": "MIDI In",
+  "menuGroup": "MIDI Keyboard In",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXMusicPianoPlayView",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_MIDI_CONTROLLERS",
+  "sourceFamilies": [
+    "SURFACE_MIDI_CONTROLLERS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXMusicPianoPlayView",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "MIDI Keyboard In (Mono)",
+      "menu": "MIDI In",
+      "menuGroup": "MIDI Keyboard In",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

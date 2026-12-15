@@ -1,0 +1,967 @@
+{
+  "schemaVersion": 1,
+  "scope": "Header declarations in supplied ZIP; graph may be incomplete",
+  "classes": {
+    "ASSEMBLAGELayerOpenGLES2UserPaintView": [
+      "NSView"
+    ],
+    "WXADSRDesignerView": [
+      "WXUSystemView"
+    ],
+    "WXEquationCoordinator": [
+      "NSObject"
+    ],
+    "WXFileURLDropHelper": [
+      "NSObject"
+    ],
+    "WXImageDropHelper": [
+      "NSObject"
+    ],
+    "WXKlangSnapShot": [
+      "WXGangBangPersistedObject"
+    ],
+    "WXMidiEventEchoTriggerMetaModel": [
+      "WXTriggerMetaModel"
+    ],
+    "WXMidiEventFanTriggerMetaModel": [
+      "WXTriggerMetaModel"
+    ],
+    "WXMidiEventLinearTriggerMetaModel": [
+      "WXTriggerMetaModel"
+    ],
+    "WXMidiEventScatterTriggerMetaModel": [
+      "WXTriggerMetaModel"
+    ],
+    "WXMidiEventSpiralTriggerMetaModel": [
+      "WXTriggerMetaModel"
+    ],
+    "WXMusicPianoPlayView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXMusicPianoPlayViewBasic": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXU2DBrushRenderer": [
+      "WXUBasicVertexRenderer"
+    ],
+    "WXUADSRModelRenderer": [
+      "WXUBasicVertexRenderer"
+    ],
+    "WXUADSROpenGLView": [
+      "SurfaceOpenGLView"
+    ],
+    "WXUBasicRenderer": [
+      "NSObject"
+    ],
+    "WXUBasicTextInputView": [
+      "WXUSystemView"
+    ],
+    "WXUBasicVertexRenderer": [
+      "WXUBasicRenderer"
+    ],
+    "WXUButtonAssignView": [
+      "WXUSystemView"
+    ],
+    "WXUButtonRenderAssignView": [
+      "WXURenderDragView"
+    ],
+    "WXUClockNumberObject": [
+      "NSObject"
+    ],
+    "WXUClockNumbersMetalView": [
+      "WXKlangRenderBase"
+    ],
+    "WXUDrumEventHistoryModel": [
+      "NSObject"
+    ],
+    "WXUDrumPatternRenderer": [
+      "WXUBasicVertexRenderer"
+    ],
+    "WXUGangBangTriggerMetaObjectMakerEcho": [
+      "WXUGangBangTriggerMetaObjectMaker"
+    ],
+    "WXUGangBangTriggerMetaObjectMakerFan": [
+      "WXUGangBangTriggerMetaObjectMaker"
+    ],
+    "WXUGangBangTriggerMetaObjectMakerLinear": [
+      "WXUGangBangTriggerMetaObjectMaker"
+    ],
+    "WXUGangBangTriggerMetaObjectMakerScatter": [
+      "WXUGangBangTriggerMetaObjectMaker"
+    ],
+    "WXUGangBangTriggerMetaObjectMakerSpiral": [
+      "WXUGangBangTriggerMetaObjectMaker"
+    ],
+    "WXUGlutTextRender": [
+      "NSObject"
+    ],
+    "WXUHitPatternView": [
+      "WXUSystemView"
+    ],
+    "WXUHorizontalMinMaxRenderer": [
+      "WXUBasicVertexRenderer"
+    ],
+    "WXUHorizontalSliderFieldBank": [
+      "WXUSystemView"
+    ],
+    "WXUImageWellWithTexture": [
+      "NSView"
+    ],
+    "WXUIntechTapProcessRow": [
+      "WXUSystemView"
+    ],
+    "WXUIntechTapProcessView": [
+      "WXUSystemView"
+    ],
+    "WXUKeyConnectorTriggerView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUKeypadInputControlView": [
+      "WXUSystemView"
+    ],
+    "WXUKlangEventProcessorModel": [
+      "NSObject"
+    ],
+    "WXUKlangMetalComponentFactory": [
+      "NSObject"
+    ],
+    "WXUKlangSimple3DModel": [
+      "NSObject"
+    ],
+    "WXUKlangSimple3DModelFactory": [
+      "NSObject"
+    ],
+    "WXUKlangSimple3DModelLine": [
+      "NSObject"
+    ],
+    "WXUKlangSimple3DModelPoint": [
+      "NSObject"
+    ],
+    "WXUMacroKnobToMidiView": [
+      "WXUSystemView"
+    ],
+    "WXUMapperPeakView": [
+      "NSView"
+    ],
+    "WXUMaterialThumbRepProvider": [
+      "NSObject"
+    ],
+    "WXUMetalImageProcessingView": [
+      "MTKView"
+    ],
+    "WXUMetalShaderFactory": [
+      "NSObject"
+    ],
+    "WXUMetalVideoProcessingMetalView": [
+      "WXUMetalTextureProcessingBasicView"
+    ],
+    "WXUMetalXYZRenderer": [
+      "NSObject"
+    ],
+    "WXUMetalXYZView": [
+      "MTKView"
+    ],
+    "WXUMidiNoteMapper": [
+      "NSObject"
+    ],
+    "WXUMinMaxHandleView": [
+      "WXUSystemView"
+    ],
+    "WXUMiniADSRTriggerSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniAIWaveMakerView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniAnnotationView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniBigBangButtonSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniBigMultiOnOffButtonSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniBigOnOffButtonSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniBigOnOffSwitcherButtonSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniBlankCanvasSurfaceView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniBoxSliderOpenGLView": [
+      "SurfaceOpenGLView"
+    ],
+    "WXUMiniButtonAssignView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniCalculatorSurfaceView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniChordPianoView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniClockEvent": [
+      "WXUScheduledProcess"
+    ],
+    "WXUMiniClockNumbersView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniContainerView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniCountDownTriggerSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniDialConnectorView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniDiceRandomSurface": [
+      "WXUMiniPropertyMutatorBasicSurface"
+    ],
+    "WXUMiniDrumPatternOpenGLView": [
+      "SurfaceOpenGLView"
+    ],
+    "WXUMiniDrumPatternRachetMakerView": [
+      "WXUMini_Extension_HackBasic"
+    ],
+    "WXUMiniDrumPatternView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniDrumSequenceMetalView": [
+      "WXURenderMetalMovableView"
+    ],
+    "WXUMiniEquationSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniEventLinearVisualiserView": [
+      "WXUMiniEventVisualiserView"
+    ],
+    "WXUMiniEventProcessorView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniEventRadialVisualiserView": [
+      "WXUMiniEventVisualiserView"
+    ],
+    "WXUMiniEventVisualiserView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniFasterPropertyModifySurface": [
+      "WXUMiniPropertyMutatorBasicSurface"
+    ],
+    "WXUMiniFineRangeControlSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniFlipPropertyModifySurface": [
+      "WXUMiniPropertyMutatorBasicSurface"
+    ],
+    "WXUMiniGridSequencerView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniGridValueView": [
+      "NSView"
+    ],
+    "WXUMiniGroupView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniImageProcessingVisualiserView": [
+      "WXUMiniTextureProcessingBasicView"
+    ],
+    "WXUMiniKlangMutatorBagDurationShuffleSurface": [
+      "WXUMiniKlangMutatorBasicSurface"
+    ],
+    "WXUMiniKlangMutatorBasicSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniKlangMutatorDurationShuffleSurface": [
+      "WXUMiniKlangMutatorBasicSurface"
+    ],
+    "WXUMiniKlangMutatorRandomSurface": [
+      "WXUMiniKlangMutatorBasicSurface"
+    ],
+    "WXUMiniKlangMutatorShuffleSurface": [
+      "WXUMiniKlangMutatorBasicSurface"
+    ],
+    "WXUMiniKlangMutatorTimeClockSkewSurface": [
+      "WXUMiniKlangMutatorBasicSurface"
+    ],
+    "WXUMiniMapperView": [
+      "WXUSystemWithPersistedModelView"
+    ],
+    "WXUMiniMaterialMutateWaveApply": [
+      "WXUMiniMaterialMutate_Basic_Surface"
+    ],
+    "WXUMiniMaterialMutateWaveChunk": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialMutateWaveMirrorChunk": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialMutateWaveReset": [
+      "WXUMiniMaterialMutate_Basic_Surface"
+    ],
+    "WXUMiniMaterialMutateWaveReverseChunk": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialMutateWaveShuffler": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialMutateWaveStutter": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialMutate_Basic_Surface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniMaterialResourceView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniMaterialTransformerDrumPattern": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerDrumPatternFillIn": [
+      "WXUMiniMaterialTransformerDrumPattern"
+    ],
+    "WXUMiniMaterialTransformerDrumPatternOrnaments": [
+      "WXUMiniMaterialTransformerDrumPattern"
+    ],
+    "WXUMiniMaterialTransformerDrumPatternShifter": [
+      "WXUMiniMaterialTransformerDrumPattern"
+    ],
+    "WXUMiniMaterialTransformerDrumPatternThinOut": [
+      "WXUMiniMaterialTransformerDrumPattern"
+    ],
+    "WXUMiniMaterialTransformerTextNumbersNumbersCollapseGradient": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerTextNumbersNumbersCompressVocabulary": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerTextNumbersNumbersInsertSpan": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerTextNumbersNumbersMirrorInsert": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerTextNumbersNumbersRepeatSpan": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerTextNumbersNumbersSmoothInsert": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerTextNumbersNumbersSwapSpans": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerTextNumbersNumbersValueSubstitute": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerTextNumbersRemoveRepeats": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerWaveBouncy": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerWaveElastic": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerWaveFade": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerWaveHold": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerWaveOrganic": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerWavePercussive": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerWaveQuantizer": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerWaveRanger": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerWaveRing": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerWaveSnappy": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformerWaveSwell": [
+      "WXUMiniMaterialTransformer_Basic_Surface"
+    ],
+    "WXUMiniMaterialTransformer_Basic_Surface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniMeshView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniMetalTextureSequencerView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniMetalVisualiserBasicView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniMidiControllerSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniMonophonicSequenceEditorView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniMorpherMutateSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniMorpherResetSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniMultiInputCoordinatorSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniMultiTriggerPatternTriggerView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniNarrowPropertyModifySurface": [
+      "WXUMiniPropertyMutatorBasicSurface"
+    ],
+    "WXUMiniNoteInTimeOpenGLView": [
+      "SurfaceOpenGLView"
+    ],
+    "WXUMiniOPENGLTESTTriggerView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniParametrixActiveConnectorView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniParametrixControlConnectorView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniParametrixGeneratorDropView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniParametrixSnapShotsView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniParametrixVisualiser": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniPatternRowModel": [
+      "WXGangBangPersistedObject"
+    ],
+    "WXUMiniPatternSequenceEditorView": [
+      "WXUSystemView"
+    ],
+    "WXUMiniPatternSequenceInTimeView": [
+      "WXUBasicVertexRenderer"
+    ],
+    "WXUMiniPolyPianoMidiKeyboardVew": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniPropertyActivationSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniPropertyMutatorBasicSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniPropertyRangeSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniResponderSurfaceView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniSINGLESliderWithMappersView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniShiftPropertyModifySurface": [
+      "WXUMiniPropertyMutatorBasicSurface"
+    ],
+    "WXUMiniSimplePPQTriggerSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniSimpleTimerTriggerSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniSliderConnectorView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniSliderSequencerTriggerView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniSliderTriggerSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniSliderWithMappersView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniSlowerPropertyModifySurface": [
+      "WXUMiniPropertyMutatorBasicSurface"
+    ],
+    "WXUMiniSnapShotView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniTESTOpenGLView": [
+      "SurfaceOpenGLView"
+    ],
+    "WXUMiniTextFieldNumberTriggerView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniTextFieldPatternTriggerView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniTextureProcessingBasicView": [
+      "WXUMiniMetalVisualiserBasicView"
+    ],
+    "WXUMiniTimeLineDrumPatternOpenGLView": [
+      "SurfaceOpenGLView"
+    ],
+    "WXUMiniTimeLineMonoSeqOpenGLView": [
+      "SurfaceOpenGLView"
+    ],
+    "WXUMiniTrackerSequencerRow": [
+      "WXUSystemView"
+    ],
+    "WXUMiniTrackerSequencerView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniUserPlotTriggerSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniVideoProcessingVisualiserView": [
+      "WXUMiniTextureProcessingBasicView"
+    ],
+    "WXUMiniVisualiserView": [
+      "WXUMiniMetalVisualiserBasicView"
+    ],
+    "WXUMiniWaveMixerView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniWaveSequencerView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniWavetableSkewSurface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMiniWidenPropertyModifySurface": [
+      "WXUMiniPropertyMutatorBasicSurface"
+    ],
+    "WXUMiniWoolView": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMini_BLANK_View": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMini_BeatGlitch_Behaviour_Modify_Surface": [
+      "WXUMini_Behaviour_TimeBased_Modify_Base_Surface"
+    ],
+    "WXUMini_Behaviour_TimeBased_Modify_Base_Surface": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMini_Drift_Behaviour_Modify_Surface": [
+      "WXUMini_Behaviour_TimeBased_Modify_Base_Surface"
+    ],
+    "WXUMini_Extension_DurationHacker": [
+      "WXUMini_Extension_HackBasic"
+    ],
+    "WXUMini_Extension_HackBasic": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMini_Extension_RangeHacker": [
+      "WXUMini_Extension_HackBasic"
+    ],
+    "WXUMini_Extension_Signal_Base": [
+      "WXUTimeLineSurfaceControllerView"
+    ],
+    "WXUMini_Extension_Signal_BitCrush": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Compression": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Crackle": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_DeadZone": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Drift": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Exponential": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Feedback": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Flutter": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Fractalise": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Grain": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_HardClip": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Hysteresis": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Invert": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_MidiVelocity": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Mirror": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Modulate": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Momentum": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Noise": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_OneVoltOct": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Pulse": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Quantise": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_RandomDistribututions": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Rectify": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_ReverbEchos": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_SampleAndHold": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_SampleHold": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Sign": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Slew": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_SoftClip": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_TimeWarp": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Transpose": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Vibrato": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_WaveFold": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_WindowGate": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Signal_Wrap": [
+      "WXUMini_Extension_Signal_Base"
+    ],
+    "WXUMini_Extension_Timepoint_Glitcher": [
+      "WXUMini_Extension_HackBasic"
+    ],
+    "WXUMini_Extension_TriggerSurpressor": [
+      "WXUMini_Extension_HackBasic"
+    ],
+    "WXUMini_Extension_VelocityHacker": [
+      "WXUMini_Extension_HackBasic"
+    ],
+    "WXUMini_GlitchPulses_Behaviour_Modify_Surface": [
+      "WXUMini_Behaviour_TimeBased_Modify_Base_Surface"
+    ],
+    "WXUMini_TriggerExtension_ArpegChord": [
+      "WXUMini_Extension_HackBasic"
+    ],
+    "WXUMini_TriggerExtension_Chord": [
+      "WXUMini_Extension_HackBasic"
+    ],
+    "WXUMini_TriggerExtension_Cluster": [
+      "WXUMini_Extension_HackBasic"
+    ],
+    "WXUMini_TriggerExtension_Echo": [
+      "WXUMini_Extension_HackBasic"
+    ],
+    "WXUMini_TriggerExtension_Fan": [
+      "WXUMini_Extension_HackBasic"
+    ],
+    "WXUMini_TriggerExtension_Linear": [
+      "WXUMini_Extension_HackBasic"
+    ],
+    "WXUMini_TriggerExtension_Mordent": [
+      "WXUMini_Extension_HackBasic"
+    ],
+    "WXUMini_TriggerExtension_Scatter": [
+      "WXUMini_Extension_HackBasic"
+    ],
+    "WXUMini_TriggerExtension_Spiral": [
+      "WXUMini_Extension_HackBasic"
+    ],
+    "WXUMini_TriggerExtension_Trill": [
+      "WXUMini_Extension_HackBasic"
+    ],
+    "WXUMini_TriggerExtension_Turn": [
+      "WXUMini_Extension_HackBasic"
+    ],
+    "WXUMonoSequencerOpenGLView": [
+      "SurfaceOpenGLView"
+    ],
+    "WXUMultiMiniMapperView": [
+      "WXUSystemView"
+    ],
+    "WXUMultiPatternRenderer": [
+      "WXUBasicVertexRenderer"
+    ],
+    "WXUMultiPatternTriggerOpenGLView": [
+      "SurfaceOpenGLView"
+    ],
+    "WXUNoteSequenceRender": [
+      "WXUBasicVertexRenderer"
+    ],
+    "WXUNoteSequenceTimeLineOpenGLView": [
+      "SurfaceOpenGLView"
+    ],
+    "WXUNoteSequenceView": [
+      "WXUSystemView"
+    ],
+    "WXUNumberBlockRenderer": [
+      "WXUBasicVertexRenderer"
+    ],
+    "WXUNumberSequenceAsBlocksView": [
+      "WXUSystemView"
+    ],
+    "WXUNumberSequencePlotterRenderer": [
+      "WXUBasicVertexRenderer"
+    ],
+    "WXUNumberSequenceSliderSetRender": [
+      "WXUBasicVertexRenderer"
+    ],
+    "WXUNumbersEditView": [
+      "WXUSystemView"
+    ],
+    "WXUPianoRollSequencerView": [
+      "WXUSystemView"
+    ],
+    "WXUPitchClassSequenceRender": [
+      "WXUBasicVertexRenderer"
+    ],
+    "WXUPlayIndexRenderer": [
+      "WXUBasicVertexRenderer"
+    ],
+    "WXUPlotterOpenGLView": [
+      "SurfaceOpenGLView"
+    ],
+    "WXUPolledPlotterBarcodeRender": [
+      "WXUPolledPlotterVisualiserRender"
+    ],
+    "WXUPolledPlotterBarsRender": [
+      "WXUPolledPlotterVisualiserRender"
+    ],
+    "WXUPolledPlotterDotMatrixRender": [
+      "WXUPolledPlotterVisualiserRender"
+    ],
+    "WXUPolledPlotterLineRender": [
+      "WXUPolledPlotterVisualiserRender"
+    ],
+    "WXUPolledPlotterOrbitRender": [
+      "WXUPolledPlotterVisualiserRender"
+    ],
+    "WXUPolledPlotterPixelFieldRender": [
+      "WXUPolledPlotterVisualiserRender"
+    ],
+    "WXUPolledPlotterStructureRender": [
+      "WXUPolledPlotterVisualiserRender"
+    ],
+    "WXUPolledPlotterTerrainRender": [
+      "WXUPolledPlotterVisualiserRender"
+    ],
+    "WXUPolledPlotterVisualiserRender": [
+      "WXKlangRenderBase"
+    ],
+    "WXURenderDrumPlot": [
+      "WXURenderPlotBase"
+    ],
+    "WXURenderEventEnergyBands": [
+      "WXURenderEventEnergyElementBase"
+    ],
+    "WXURenderEventEnergyElementBase": [
+      "WXURenderEventVisualiserElementBase"
+    ],
+    "WXURenderEventEnergyField": [
+      "WXURenderEventVisualiserElementBase"
+    ],
+    "WXURenderEventEnergyParticleClusters": [
+      "WXURenderEventEnergyElementBase"
+    ],
+    "WXURenderEventEnergyStructures": [
+      "WXURenderEventEnergyElementBase"
+    ],
+    "WXURenderEventRadialField": [
+      "WXURenderEventEnergyField"
+    ],
+    "WXURenderEventRadialGeometry": [
+      "WXURenderEventEnergyElementBase"
+    ],
+    "WXURenderEventRadialTrends": [
+      "WXURenderEventEnergyElementBase"
+    ],
+    "WXURenderEventVisualiserCompositor": [
+      "WXKlangRenderBase"
+    ],
+    "WXURenderEventVisualiserElementBase": [
+      "WXKlangRenderBase"
+    ],
+    "WXURenderEventVisualiserNames": [
+      "WXURenderEventVisualiserElementBase"
+    ],
+    "WXURenderEventVisualiserPlotTimePitch": [
+      "WXURenderEventVisualiserElementBase"
+    ],
+    "WXURenderEventVisualiserStatus": [
+      "WXURenderEventVisualiserElementBase"
+    ],
+    "WXURenderEventVisualiserTimelineLinear": [
+      "WXURenderEventVisualiserElementBase"
+    ],
+    "WXURenderImageWellWithTexture": [
+      "WXURenderDragView"
+    ],
+    "WXURenderMaterialDragView": [
+      "WXURenderDragView"
+    ],
+    "WXURenderMetalWireVisualiser": [
+      "WXURenderMetalWire"
+    ],
+    "WXURenderMiniMapperThumbView": [
+      "WXURenderDragView"
+    ],
+    "WXURenderParametrixSnapGridItemView": [
+      "WXURenderDragView"
+    ],
+    "WXURenderVisualiserConnectorDrag": [
+      "WXURenderDispatchDragView"
+    ],
+    "WXURenderXYPlotter": [
+      "WXKlangRenderBase"
+    ],
+    "WXURenderXYZPlotter": [
+      "WXURenderXYPlotter"
+    ],
+    "WXUScrollerBasicRenderer": [
+      "WXUBasicVertexRenderer"
+    ],
+    "WXUShaderOpenGLView": [
+      "SurfaceOpenGLView"
+    ],
+    "WXUSimpleMachineListeningTimeBaseAnaliser": [
+      "NSObject"
+    ],
+    "WXUSimpleMachineListeningTimeBaseAnaliserDensity": [
+      "WXUSimpleMachineListeningTimeBaseAnaliser"
+    ],
+    "WXUSimpleMachineListeningTimeBaseAnaliserPitch": [
+      "WXUSimpleMachineListeningTimeBaseAnaliser"
+    ],
+    "WXUSimpleMachineListeningTimeBaseAnaliserVelocity": [
+      "WXUSimpleMachineListeningTimeBaseAnaliser"
+    ],
+    "WXUSliderBankRenderer": [
+      "WXUBasicVertexRenderer"
+    ],
+    "WXUSliderSequenceOpenGLView": [
+      "SurfaceOpenGLView"
+    ],
+    "WXUSnapButtonRenderGridItemView": [
+      "WXURenderDragView"
+    ],
+    "WXUSpatialPlotModel": [
+      "NSObject"
+    ],
+    "WXUSurfaceEveryKlangView": [
+      "WXUSystemView"
+    ],
+    "WXUSurfaceInterface": [
+      "NSObject"
+    ],
+    "WXUSymbolSelectorView": [
+      "WXUSystemView"
+    ],
+    "WXUTextEditsView": [
+      "WXUSystemView"
+    ],
+    "WXUTextFieldsEditsView": [
+      "WXUSystemView"
+    ],
+    "WXUTextNumbersEditsView": [
+      "WXUSystemView"
+    ],
+    "WXUTimeLineEventConnectorView": [
+      "LVLightViewBasic"
+    ],
+    "WXUTimeLineRulerOpenGLView": [
+      "SurfaceOpenGLView"
+    ],
+    "WXUTimeLineTopTimeRenderer": [
+      "WXUBasicVertexRenderer"
+    ],
+    "WXUTimelinePlotOpenGLView": [
+      "SurfaceOpenGLView"
+    ],
+    "WXUTrackerEditsView": [
+      "WXUSystemView"
+    ],
+    "WXUTrackerOpenGLView": [
+      "SurfaceOpenGLView"
+    ],
+    "WXUTrackerRowRenderer": [
+      "WXUBasicVertexRenderer"
+    ],
+    "WXUVerticalMinMaxHandleView": [
+      "WXUSystemView"
+    ],
+    "WXUVerticalSliderFieldBank": [
+      "WXUSystemView"
+    ],
+    "WXUVerticalSliderSequencerBank": [
+      "WXUSystemView"
+    ],
+    "WXUVerticleNoteNameRenderer": [
+      "WXUBasicRenderer"
+    ],
+    "WXUVerticlePianoRenderer": [
+      "WXUBasicVertexRenderer"
+    ],
+    "WXUVisualiserDestinations": [
+      "WXGangBangPersistedObject"
+    ],
+    "WXUVisualiserEventList": [
+      "NSObject"
+    ],
+    "WXUVisualiserEventModel": [
+      "WXGangBangPersistedObject"
+    ]
+  },
+  "unresolvedRegisteredClasses": [
+    "WXUGridKnobDisplay",
+    "WXUGridButtonDisplay"
+  ]
+}

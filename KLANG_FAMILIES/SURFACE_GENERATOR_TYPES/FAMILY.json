@@ -1,0 +1,18 @@
+{
+  "familyRef": "SURFACE_GENERATOR_TYPES",
+  "registeredComponents": [
+    "WXUMiniADSRTriggerSurface",
+    "WXUMiniCalculatorSurfaceView",
+    "WXUMiniClockNumbersView",
+    "WXUMiniDrumPatternView",
+    "WXUMiniEquationSurface",
+    "WXUMiniMonophonicSequenceEditorView",
+    "WXUMiniSliderTriggerSurface",
+    "WXUMiniTextFieldNumberTriggerView",
+    "WXUMiniTextFieldPatternTriggerView",
+    "WXUMiniTrackerSequencerView",
+    "WXUMiniUserPlotTriggerSurface",
+    "WXUMiniWoolView"
+  ],
+  "status": "SOURCE_CLASSIFICATION_ONLY"
+}

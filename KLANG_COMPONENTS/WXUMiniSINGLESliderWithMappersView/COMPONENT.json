@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniSINGLESliderWithMappersView",
+  "name": "Slider + Mapper",
+  "menu": "Controls",
+  "menuGroup": "Controls -> Inputs",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniSINGLESliderWithMappersView",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+  "sourceFamilies": [
+    "SURFACE_CONTROLLER_ADDITIONS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Slider + Mapper",
+      "menu": "Controls",
+      "menuGroup": "Controls -> Inputs",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

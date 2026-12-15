@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniParametrixControlConnectorView",
+  "name": "Parametrix Range Control",
+  "menu": "Controls",
+  "menuGroup": "Parametrix Extension Controls",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniParametrixControlConnectorView",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+  "sourceFamilies": [
+    "SURFACE_CONTROLLER_ADDITIONS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Parametrix Range Control",
+      "menu": "Controls",
+      "menuGroup": "Parametrix Extension Controls",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

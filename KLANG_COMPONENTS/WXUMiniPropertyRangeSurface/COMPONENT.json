@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniPropertyRangeSurface",
+  "name": "Range Mutate",
+  "menu": "Modifiers",
+  "menuGroup": "Morpher Parameter Modifiers",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniPropertyRangeSurface",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+  "sourceFamilies": [
+    "SURFACE_SEMANTIC_TRANSFORMERS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Range Mutate",
+      "menu": "Modifiers",
+      "menuGroup": "Morpher Parameter Modifiers",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniMaterialTransformerDrumPatternOrnaments",
+  "name": "Drum Pattern Ornamentor",
+  "menu": "Material Mods",
+  "menuGroup": "Drum Patterns",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniMaterialTransformerDrumPatternOrnaments",
+  "superclass": "WXUMiniMaterialTransformerDrumPattern",
+  "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+  "sourceFamilies": [
+    "SURFACE_MATERIAL_MODIFIERS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Drum Pattern Ornamentor",
+      "menu": "Material Mods",
+      "menuGroup": "Drum Patterns",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

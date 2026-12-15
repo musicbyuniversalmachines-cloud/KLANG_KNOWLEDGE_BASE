@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniSliderWithMappersView",
+  "name": "Slider Macro",
+  "menu": "Controls",
+  "menuGroup": "Controls -> Inputs",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniSliderWithMappersView",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+  "sourceFamilies": [
+    "SURFACE_CONTROLLER_ADDITIONS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Slider Macro",
+      "menu": "Controls",
+      "menuGroup": "Controls -> Inputs",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

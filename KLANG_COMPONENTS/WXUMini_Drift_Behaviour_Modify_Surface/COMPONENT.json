@@ -1,0 +1,28 @@
+{
+  "class": "WXUMini_Drift_Behaviour_Modify_Surface",
+  "name": "Drifter Modify",
+  "menu": "Modifiers",
+  "menuGroup": "Time-based Morpher Parameter Modifiers",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMini_Drift_Behaviour_Modify_Surface",
+  "superclass": "WXUMini_Behaviour_TimeBased_Modify_Base_Surface",
+  "sourceFamily": "SURFACE_EXTENSIONS",
+  "sourceFamilies": [
+    "SURFACE_EXTENSIONS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [
+    "WXUMini_Behaviour_TimeBased_Modify_Base_Surface"
+  ],
+  "registrations": [
+    {
+      "name": "Drifter Modify",
+      "menu": "Modifiers",
+      "menuGroup": "Time-based Morpher Parameter Modifiers",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

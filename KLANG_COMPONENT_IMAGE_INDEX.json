@@ -1,0 +1,723 @@
+{
+  "schemaVersion": 1,
+  "components": {
+    "WXUMiniSimpleTimerTriggerSurface": {
+      "imageRef": "WXUMiniSimpleTimerTriggerSurface",
+      "sharedImageRefs": []
+    },
+    "WXUMiniSimplePPQTriggerSurface": {
+      "imageRef": "WXUMiniSimplePPQTriggerSurface",
+      "sharedImageRefs": []
+    },
+    "WXUMiniCountDownTriggerSurface": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniBigBangButtonSurface": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMultiTriggerPatternTriggerView": {
+      "imageRef": "WXUMiniMultiTriggerPatternTriggerView",
+      "sharedImageRefs": []
+    },
+    "WXUMiniDrumPatternView": {
+      "imageRef": "WXUMiniDrumPatternView",
+      "sharedImageRefs": []
+    },
+    "WXUMiniMonophonicSequenceEditorView": {
+      "imageRef": "WXUMiniMonophonicSequenceEditorView",
+      "sharedImageRefs": []
+    },
+    "WXUMiniCalculatorSurfaceView": {
+      "imageRef": "WXUMiniCalculatorSurfaceView",
+      "sharedImageRefs": []
+    },
+    "WXUMiniEquationSurface": {
+      "imageRef": "WXUMiniEquationSurface",
+      "sharedImageRefs": []
+    },
+    "WXUMiniEventProcessorView": {
+      "imageRef": "WXUMiniEventProcessorView",
+      "sharedImageRefs": []
+    },
+    "WXUMiniParametrixVisualiser": {
+      "imageRef": "WXUMiniParametrixVisualiser",
+      "sharedImageRefs": []
+    },
+    "WXUMiniEventLinearVisualiserView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniEventVisualiserView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniEventRadialVisualiserView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniUserPlotTriggerSurface": {
+      "imageRef": "WXUMiniUserPlotTriggerSurface",
+      "sharedImageRefs": []
+    },
+    "WXUMiniADSRTriggerSurface": {
+      "imageRef": "WXUMiniADSRTriggerSurface",
+      "sharedImageRefs": []
+    },
+    "WXUMiniSliderTriggerSurface": {
+      "imageRef": "WXUMiniSliderTriggerSurface",
+      "sharedImageRefs": []
+    },
+    "WXUMiniTrackerSequencerView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniTextFieldNumberTriggerView": {
+      "imageRef": "WXUMiniTextFieldNumberTriggerView",
+      "sharedImageRefs": []
+    },
+    "WXUMiniTextFieldPatternTriggerView": {
+      "imageRef": "WXUMiniTextFieldPatternTriggerView",
+      "sharedImageRefs": []
+    },
+    "WXUMiniWoolView": {
+      "imageRef": "WXUMiniWoolView",
+      "sharedImageRefs": []
+    },
+    "WXUMiniClockNumbersView": {
+      "imageRef": "WXUMiniClockNumbersView",
+      "sharedImageRefs": []
+    },
+    "WXUMiniVisualiserView": {
+      "imageRef": "WXUMiniVisualiserView",
+      "sharedImageRefs": []
+    },
+    "WXUMiniImageProcessingVisualiserView": {
+      "imageRef": "WXUMiniImageProcessingVisualiserView",
+      "sharedImageRefs": []
+    },
+    "WXUMiniMetalTextureSequencerView": {
+      "imageRef": "WXUMiniMetalTextureSequencerView",
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialResourceView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniSnapShotView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniParametrixSnapShotsView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniAnnotationView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMini_TriggerExtension_Cluster": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ]
+    },
+    "WXUMini_TriggerExtension_Chord": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ]
+    },
+    "WXUMini_TriggerExtension_ArpegChord": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ]
+    },
+    "WXUMiniDrumPatternRachetMakerView": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ]
+    },
+    "WXUMini_TriggerExtension_Trill": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ]
+    },
+    "WXUMini_TriggerExtension_Mordent": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ]
+    },
+    "WXUMini_TriggerExtension_Turn": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ]
+    },
+    "WXUMini_TriggerExtension_Linear": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ]
+    },
+    "WXUMini_TriggerExtension_Echo": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ]
+    },
+    "WXUMini_TriggerExtension_Fan": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ]
+    },
+    "WXUMini_TriggerExtension_Spiral": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ]
+    },
+    "WXUMini_TriggerExtension_Scatter": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_META_TRIGGERS"
+      ]
+    },
+    "WXUMiniKlangMutatorRandomSurface": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniKlangMutatorBasicSurface"
+      ]
+    },
+    "WXUMiniKlangMutatorShuffleSurface": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniKlangMutatorBasicSurface"
+      ]
+    },
+    "WXUMiniKlangMutatorDurationShuffleSurface": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniKlangMutatorBasicSurface"
+      ]
+    },
+    "WXUMiniKlangMutatorBagDurationShuffleSurface": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniKlangMutatorBasicSurface"
+      ]
+    },
+    "WXUMiniKlangMutatorTimeClockSkewSurface": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniKlangMutatorBasicSurface"
+      ]
+    },
+    "WXUMiniMorpherResetSurface": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniDiceRandomSurface": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniPropertyMutatorBasicSurface"
+      ]
+    },
+    "WXUMiniWidenPropertyModifySurface": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniPropertyMutatorBasicSurface"
+      ]
+    },
+    "WXUMiniNarrowPropertyModifySurface": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniPropertyMutatorBasicSurface"
+      ]
+    },
+    "WXUMiniFlipPropertyModifySurface": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniPropertyMutatorBasicSurface"
+      ]
+    },
+    "WXUMiniShiftPropertyModifySurface": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniPropertyMutatorBasicSurface"
+      ]
+    },
+    "WXUMiniSlowerPropertyModifySurface": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniPropertyMutatorBasicSurface"
+      ]
+    },
+    "WXUMiniFasterPropertyModifySurface": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMiniPropertyMutatorBasicSurface"
+      ]
+    },
+    "WXUMiniPropertyRangeSurface": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMini_Drift_Behaviour_Modify_Surface": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Behaviour_TimeBased_Modify_Base_Surface"
+      ]
+    },
+    "WXUMini_GlitchPulses_Behaviour_Modify_Surface": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Behaviour_TimeBased_Modify_Base_Surface"
+      ]
+    },
+    "WXUMini_BeatGlitch_Behaviour_Modify_Surface": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Behaviour_TimeBased_Modify_Base_Surface"
+      ]
+    },
+    "WXUMini_Extension_Signal_Noise": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Vibrato": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Modulate": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Drift": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Flutter": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Momentum": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Grain": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Crackle": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Pulse": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Transpose": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_SampleAndHold": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Compression": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_RandomDistribututions": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Fractalise": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_TimeWarp": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_ReverbEchos": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_SoftClip": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_HardClip": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_WaveFold": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Wrap": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_DeadZone": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Quantise": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Rectify": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Invert": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Exponential": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_WindowGate": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Sign": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Mirror": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Hysteresis": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Slew": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_SampleHold": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_BitCrush": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_Feedback": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_MidiVelocity": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_Signal_OneVoltOct": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_Signal_Base"
+      ]
+    },
+    "WXUMini_Extension_TriggerSurpressor": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_GLITCHERS"
+      ]
+    },
+    "WXUMini_Extension_DurationHacker": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_GLITCHERS"
+      ]
+    },
+    "WXUMini_Extension_Timepoint_Glitcher": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_GLITCHERS"
+      ]
+    },
+    "WXUMini_Extension_RangeHacker": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_GLITCHERS"
+      ]
+    },
+    "WXUMini_Extension_VelocityHacker": {
+      "imageRef": null,
+      "sharedImageRefs": [
+        "WXUMini_Extension_HackBasic_GLITCHERS"
+      ]
+    },
+    "WXUMiniWavetableSkewSurface": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialMutateWaveShuffler": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialMutateWaveStutter": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialMutateWaveReverseChunk": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialMutateWaveMirrorChunk": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialMutateWaveChunk": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerWavePercussive": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerWaveOrganic": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerWaveElastic": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerWaveSnappy": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerWaveSwell": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerWaveRing": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerWaveHold": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerWaveFade": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerWaveQuantizer": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerWaveRanger": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniWaveMixerView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniWaveSequencerView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerDrumPatternFillIn": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerDrumPatternThinOut": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerDrumPatternOrnaments": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerDrumPatternShifter": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerTextNumbersNumbersInsertSpan": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerTextNumbersNumbersRepeatSpan": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerTextNumbersNumbersSwapSpans": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerTextNumbersNumbersMirrorInsert": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerTextNumbersNumbersSmoothInsert": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerTextNumbersNumbersCollapseGradient": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerTextNumbersNumbersValueSubstitute": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerTextNumbersNumbersCompressVocabulary": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialTransformerTextNumbersRemoveRepeats": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialMutateWaveApply": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniMaterialMutateWaveReset": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniBigOnOffButtonSurface": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniBigOnOffSwitcherButtonSurface": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniSINGLESliderWithMappersView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniSliderWithMappersView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniButtonAssignView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniFineRangeControlSurface": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniSliderConnectorView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniDialConnectorView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniPropertyActivationSurface": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniParametrixControlConnectorView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniParametrixActiveConnectorView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUGridKnobDisplay": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUGridButtonDisplay": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXMusicPianoPlayView": {
+      "imageRef": "WXMusicPianoPlayView",
+      "sharedImageRefs": []
+    },
+    "WXUMiniChordPianoView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    }
+  }
+}

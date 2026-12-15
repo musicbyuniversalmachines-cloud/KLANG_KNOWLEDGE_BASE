@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniTextFieldPatternTriggerView",
+  "name": "Text Surface",
+  "menu": "Surface",
+  "menuGroup": "Generators",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniTextFieldPatternTriggerView",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_GENERATOR_TYPES",
+  "sourceFamilies": [
+    "SURFACE_GENERATOR_TYPES"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUMiniTextFieldPatternTriggerView",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Text Surface",
+      "menu": "Surface",
+      "menuGroup": "Generators",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

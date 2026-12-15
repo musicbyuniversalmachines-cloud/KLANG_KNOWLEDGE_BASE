@@ -1,0 +1,28 @@
+{
+  "class": "WXUMini_Extension_Signal_Wrap",
+  "name": "Extension: Signal Wrap",
+  "menu": "Signals",
+  "menuGroup": "Signal Extensions",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMini_Extension_Signal_Wrap",
+  "superclass": "WXUMini_Extension_Signal_Base",
+  "sourceFamily": "SURFACE_EXTENSIONS",
+  "sourceFamilies": [
+    "SURFACE_EXTENSIONS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [
+    "WXUMini_Extension_Signal_Base"
+  ],
+  "registrations": [
+    {
+      "name": "Extension: Signal Wrap",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

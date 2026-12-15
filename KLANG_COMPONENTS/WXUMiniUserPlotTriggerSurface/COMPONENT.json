@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniUserPlotTriggerSurface",
+  "name": "Slow Wave Table",
+  "menu": "Surface",
+  "menuGroup": "Modifiable Generators",
+  "type": "SURFACE",
+  "library": "PLOTS",
+  "knowledgeRef": "WXUMiniUserPlotTriggerSurface",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_GENERATOR_TYPES",
+  "sourceFamilies": [
+    "SURFACE_GENERATOR_TYPES"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUMiniUserPlotTriggerSurface",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Slow Wave Table",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": "PLOTS"
+    }
+  ]
+}

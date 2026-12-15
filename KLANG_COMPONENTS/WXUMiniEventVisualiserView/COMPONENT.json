@@ -1,0 +1,27 @@
+{
+  "class": "WXUMiniEventVisualiserView",
+  "name": "Events Surface",
+  "menu": "Surface",
+  "menuGroup": "Modifiable Generators",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniEventVisualiserView",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": null,
+  "sourceFamilies": [
+    "SURFACE_CORE_GRAPHICS",
+    "SURFACE_EVENT_VISUALISATION"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Events Surface",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

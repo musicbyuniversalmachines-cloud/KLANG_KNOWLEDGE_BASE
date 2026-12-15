@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniVisualiserView",
+  "name": "Data Visualiser",
+  "menu": "Surface",
+  "menuGroup": "Generators",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniVisualiserView",
+  "superclass": "WXUMiniMetalVisualiserBasicView",
+  "sourceFamily": "SURFACE_VISUALISERS",
+  "sourceFamilies": [
+    "SURFACE_VISUALISERS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUMiniVisualiserView",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Data Visualiser",
+      "menu": "Surface",
+      "menuGroup": "Generators",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

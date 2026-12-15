@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniEventRadialVisualiserView",
+  "name": "Radial Surface",
+  "menu": "Surface",
+  "menuGroup": "Modifiable Generators",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniEventRadialVisualiserView",
+  "superclass": "WXUMiniEventVisualiserView",
+  "sourceFamily": "SURFACE_EVENT_VISUALISATION",
+  "sourceFamilies": [
+    "SURFACE_EVENT_VISUALISATION"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Radial Surface",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

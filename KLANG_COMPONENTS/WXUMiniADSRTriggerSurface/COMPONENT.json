@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniADSRTriggerSurface",
+  "name": "Multi-Stage EG Surface",
+  "menu": "Surface",
+  "menuGroup": "Modifiable Generators",
+  "type": "SURFACE",
+  "library": "ADSR",
+  "knowledgeRef": "WXUMiniADSRTriggerSurface",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_GENERATOR_TYPES",
+  "sourceFamilies": [
+    "SURFACE_GENERATOR_TYPES"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUMiniADSRTriggerSurface",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Multi-Stage EG Surface",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": "ADSR"
+    }
+  ]
+}

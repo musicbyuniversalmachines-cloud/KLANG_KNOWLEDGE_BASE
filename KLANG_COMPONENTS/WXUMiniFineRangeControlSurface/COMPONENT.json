@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniFineRangeControlSurface",
+  "name": "Fine Range Control",
+  "menu": "Controls",
+  "menuGroup": "Surface Extension Controls",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniFineRangeControlSurface",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+  "sourceFamilies": [
+    "SURFACE_CONTROLLER_ADDITIONS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Fine Range Control",
+      "menu": "Controls",
+      "menuGroup": "Surface Extension Controls",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

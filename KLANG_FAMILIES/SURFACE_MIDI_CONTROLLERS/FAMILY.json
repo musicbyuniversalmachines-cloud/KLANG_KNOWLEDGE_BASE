@@ -1,0 +1,8 @@
+{
+  "familyRef": "SURFACE_MIDI_CONTROLLERS",
+  "registeredComponents": [
+    "WXMusicPianoPlayView",
+    "WXUMiniChordPianoView"
+  ],
+  "status": "SOURCE_CLASSIFICATION_ONLY"
+}

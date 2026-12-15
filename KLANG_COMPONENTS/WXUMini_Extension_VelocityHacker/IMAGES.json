@@ -1,0 +1,8 @@
+{
+  "status": "REFERENCED",
+  "imageRef": null,
+  "sharedImageRefs": [
+    "WXUMini_Extension_HackBasic_GLITCHERS"
+  ],
+  "root": "../../KLANG_IMAGES/"
+}

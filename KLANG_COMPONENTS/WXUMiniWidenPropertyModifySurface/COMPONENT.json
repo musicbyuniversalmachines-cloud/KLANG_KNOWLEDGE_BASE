@@ -1,0 +1,28 @@
+{
+  "class": "WXUMiniWidenPropertyModifySurface",
+  "name": "Widen",
+  "menu": "Modifiers",
+  "menuGroup": "Morpher Parameter Modifiers",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniWidenPropertyModifySurface",
+  "superclass": "WXUMiniPropertyMutatorBasicSurface",
+  "sourceFamily": "SURFACE_SEMANTIC_TRANSFORMERS",
+  "sourceFamilies": [
+    "SURFACE_SEMANTIC_TRANSFORMERS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [
+    "WXUMiniPropertyMutatorBasicSurface"
+  ],
+  "registrations": [
+    {
+      "name": "Widen",
+      "menu": "Modifiers",
+      "menuGroup": "Morpher Parameter Modifiers",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniSliderTriggerSurface",
+  "name": "Box Slider Surface",
+  "menu": "Surface",
+  "menuGroup": "Modifiable Generators",
+  "type": "SURFACE",
+  "library": "NUMBERS",
+  "knowledgeRef": "WXUMiniSliderTriggerSurface",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_GENERATOR_TYPES",
+  "sourceFamilies": [
+    "SURFACE_GENERATOR_TYPES"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUMiniSliderTriggerSurface",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Box Slider Surface",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": "NUMBERS"
+    }
+  ]
+}

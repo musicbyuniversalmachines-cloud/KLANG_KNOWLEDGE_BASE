@@ -1,0 +1,22 @@
+{
+  "familyRef": "SURFACE_CONTROLLER_ADDITIONS",
+  "registeredComponents": [
+    "WXUMiniBigOnOffButtonSurface",
+    "WXUMiniBigOnOffSwitcherButtonSurface",
+    "WXUMiniButtonAssignView",
+    "WXUMiniDialConnectorView",
+    "WXUMiniFineRangeControlSurface",
+    "WXUMiniMaterialResourceView",
+    "WXUMiniMetalTextureSequencerView",
+    "WXUMiniParametrixActiveConnectorView",
+    "WXUMiniParametrixControlConnectorView",
+    "WXUMiniParametrixSnapShotsView",
+    "WXUMiniSINGLESliderWithMappersView",
+    "WXUMiniSliderConnectorView",
+    "WXUMiniSliderWithMappersView",
+    "WXUMiniSnapShotView",
+    "WXUMiniWaveMixerView",
+    "WXUMiniWaveSequencerView"
+  ],
+  "status": "SOURCE_CLASSIFICATION_ONLY"
+}

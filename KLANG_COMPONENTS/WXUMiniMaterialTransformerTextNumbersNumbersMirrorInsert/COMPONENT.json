@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniMaterialTransformerTextNumbersNumbersMirrorInsert",
+  "name": "Text Mirror Insert",
+  "menu": "Material Mods",
+  "menuGroup": "Text Numbers",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniMaterialTransformerTextNumbersNumbersMirrorInsert",
+  "superclass": "WXUMiniMaterialTransformer_Basic_Surface",
+  "sourceFamily": "SURFACE_MATERIAL_MODIFIERS",
+  "sourceFamilies": [
+    "SURFACE_MATERIAL_MODIFIERS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Text Mirror Insert",
+      "menu": "Material Mods",
+      "menuGroup": "Text Numbers",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

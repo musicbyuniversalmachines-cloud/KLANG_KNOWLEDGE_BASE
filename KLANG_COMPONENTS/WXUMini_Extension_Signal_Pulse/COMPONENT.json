@@ -1,0 +1,28 @@
+{
+  "class": "WXUMini_Extension_Signal_Pulse",
+  "name": "Extension: Signal Pulse Pops",
+  "menu": "Signals",
+  "menuGroup": "Signal Extensions",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMini_Extension_Signal_Pulse",
+  "superclass": "WXUMini_Extension_Signal_Base",
+  "sourceFamily": "SURFACE_EXTENSIONS",
+  "sourceFamilies": [
+    "SURFACE_EXTENSIONS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [
+    "WXUMini_Extension_Signal_Base"
+  ],
+  "registrations": [
+    {
+      "name": "Extension: Signal Pulse Pops",
+      "menu": "Signals",
+      "menuGroup": "Signal Extensions",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

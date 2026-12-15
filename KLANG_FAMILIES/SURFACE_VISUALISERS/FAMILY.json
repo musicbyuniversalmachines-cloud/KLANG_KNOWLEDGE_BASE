@@ -1,0 +1,8 @@
+{
+  "familyRef": "SURFACE_VISUALISERS",
+  "registeredComponents": [
+    "WXUMiniImageProcessingVisualiserView",
+    "WXUMiniVisualiserView"
+  ],
+  "status": "SOURCE_CLASSIFICATION_ONLY"
+}

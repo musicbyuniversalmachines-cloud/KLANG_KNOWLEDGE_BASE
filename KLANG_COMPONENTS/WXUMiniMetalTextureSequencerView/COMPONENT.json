@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniMetalTextureSequencerView",
+  "name": "Texture Sequencer",
+  "menu": "Surface",
+  "menuGroup": "Generators",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniMetalTextureSequencerView",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+  "sourceFamilies": [
+    "SURFACE_CONTROLLER_ADDITIONS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUMiniMetalTextureSequencerView",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Texture Sequencer",
+      "menu": "Surface",
+      "menuGroup": "Generators",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}

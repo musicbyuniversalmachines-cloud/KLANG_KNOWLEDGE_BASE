@@ -1,0 +1,26 @@
+{
+  "class": "WXUMiniBigOnOffButtonSurface",
+  "name": "On / Off",
+  "menu": "Controls",
+  "menuGroup": "CONTROLS",
+  "type": "SURFACE",
+  "library": null,
+  "knowledgeRef": "WXUMiniBigOnOffButtonSurface",
+  "superclass": "WXUTimeLineSurfaceControllerView",
+  "sourceFamily": "SURFACE_CONTROLLER_ADDITIONS",
+  "sourceFamilies": [
+    "SURFACE_CONTROLLER_ADDITIONS"
+  ],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "On / Off",
+      "menu": "Controls",
+      "menuGroup": "CONTROLS",
+      "type": "SURFACE",
+      "library": null
+    }
+  ]
+}
