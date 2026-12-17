@@ -60,3 +60,7 @@ nav.lesson-nav .back { grid-column:1; grid-row:1; justify-self:start; }
 .lesson-important { margin-top:24px; }
 .lesson-important ul { margin:0; padding-left:1.25em; }
 .lesson-important li { margin-bottom:6px; }
+
+/* Sequential lesson navigation */
+.lesson-next { background:transparent; cursor:pointer; margin-top:20px; }
+.lesson-step summary { scroll-margin-top:20px; }
