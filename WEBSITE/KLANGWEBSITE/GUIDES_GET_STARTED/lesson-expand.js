@@ -20,6 +20,21 @@
       frame.replaceWith(frame.cloneNode(true));
     });
   };
+  // Both NEXT controls share the same lesson transition and playback reset.
+  const advanceFrom = step => {
+    const next = steps[steps.indexOf(step) + 1];
+    const summary = next?.querySelector('summary');
+    if (!summary) return;
+    step.open = false;
+    next.open = true;
+    stopYouTubeVideos();
+    sync();
+    summary.focus({ preventScroll: true });
+    requestAnimationFrame(() => {
+      summary.scrollIntoView({ block: 'start', behavior: 'auto' });
+      scheduleNav();
+    });
+  };
   // Floating navigation for the expanded lesson currently in the viewport.
   const floatingNav = document.createElement('aside');
   floatingNav.className = 'lesson-floating-nav';
@@ -34,12 +49,12 @@
     target.scrollIntoView({ block: 'start', behavior: 'auto' });
     scheduleNav();
   };
-  const addNavButton = (label, target, title) => {
+  const addNavButton = (label, target, title, action) => {
     const control = document.createElement('button');
     control.type = 'button';
     control.textContent = label;
     if (title) control.title = title;
-    control.addEventListener('click', () => jumpTo(target));
+    control.addEventListener('click', action || (() => jumpTo(target)));
     floatingNav.appendChild(control);
   };
   const updateNav = () => {
@@ -64,6 +79,11 @@
       const title = video.querySelector('iframe')?.title;
       addNavButton('VIDEO ' + (index + 1), video, title);
     });
+    const next = steps[steps.indexOf(step) + 1];
+    if (next) {
+      const nextTitle = next.querySelector('summary')?.textContent.trim();
+      addNavButton('NEXT', null, 'Next: ' + nextTitle, () => advanceFrom(step));
+    }
   };
   function scheduleNav() {
     if (pendingFrame) return;
@@ -92,17 +112,7 @@
     nextButton.textContent = 'NEXT';
     nextButton.setAttribute('aria-label', 'Next: ' + summary.textContent.trim());
     nextButton.setAttribute('aria-controls', next.id);
-    nextButton.addEventListener('click', () => {
-      step.open = false;
-      next.open = true;
-      stopYouTubeVideos();
-      sync();
-      summary.focus({ preventScroll: true });
-      requestAnimationFrame(() => {
-        summary.scrollIntoView({ block: 'start', behavior: 'auto' });
-        scheduleNav();
-      });
-    });
+    nextButton.addEventListener('click', () => advanceFrom(step));
     content.appendChild(nextButton);
   });
   sync();
