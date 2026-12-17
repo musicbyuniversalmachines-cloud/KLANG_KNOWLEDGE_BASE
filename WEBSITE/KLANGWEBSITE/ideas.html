@@ -11,17 +11,27 @@
 .ideas-particle-image canvas { display:block; width:100%; height:auto; aspect-ratio:726 / 626; background:#080808; }
 .ideas-particle-image [role="status"] { color:#aaa; font:13px/1.5 monospace; margin:12px 0 0; }
 .ideas-particle-image [role="status"]:empty { display:none; }
-.ideas-progress-heading {
-  color:#f1eee3;
-  text-align:center;
-  font:800 clamp(40px,8.5vw,110px)/.98 Arial,Helvetica,sans-serif;
-  letter-spacing:-.055em;
-  margin:60px 0 80px;
-}
+
 /* Temporarily hide the IDEAS banner and reclaim its layout space. */
 #ideas .page-intro { grid-template-columns:1fr; }
 #ideas .page-intro-banner { display:none; }
 #ideas .page-intro .placeholder::before { width:100%; }
+
+/* IDEAS / independent editorial feed */
+.ideas-masthead {border-top:1px solid #555;border-bottom:1px solid #555;padding:12px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:12px/1.5 monospace;letter-spacing:.12em;color:#aaa}
+.ideas-feed {margin:clamp(40px,7vw,100px) 0;color:#eee}
+.ideas-entry {border-top:1px solid #555;padding:24px 0 clamp(60px,9vw,140px)}
+.ideas-meta {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#b6a28d;font:12px/1.5 monospace;letter-spacing:.12em;margin-bottom:30px}
+.ideas-entry h2 {font:800 clamp(38px,8.5vw,120px)/.91 Arial,Helvetica,sans-serif;letter-spacing:-.065em;margin:0 0 36px;overflow-wrap:break-word}
+.ideas-deck {font:400 clamp(22px,3vw,40px)/1.15 Arial,sans-serif;letter-spacing:-.035em;max-width:24ch;margin:0 0 32px}
+.ideas-columns {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,6vw,90px);align-items:start}
+.ideas-prose {max-width:62ch;font:400 clamp(16px,1.5vw,20px)/1.65 Arial,sans-serif;color:#ccc}
+.ideas-prose p {margin:0 0 1.2em}
+.ideas-pull {font:800 clamp(28px,4.8vw,68px)/1.02 Arial,sans-serif;letter-spacing:-.045em;margin:0;color:#eee;border-left:2px solid #b6a28d;padding-left:20px}
+.ideas-equation {font:800 clamp(30px,5.5vw,80px)/1 Arial,sans-serif;letter-spacing:-.055em;padding:24px 0;border-block:1px solid #555;margin:0 0 32px}
+.ideas-equation span {display:block;color:#aaa;font:12px/1.5 monospace;letter-spacing:.1em;margin-top:12px}
+@media(max-width:760px){.ideas-columns{grid-template-columns:1fr}.ideas-entry h2{letter-spacing:-.045em}}
+
 </style>
 </head>
 <body>
@@ -49,7 +59,7 @@
   <div class="page-intro">
     <div class="page-intro-copy">
       <h1 class="page-heading">IDEAS</h1>
-      <div class="placeholder">PAGE TEMPLATE / IDEAS</div>
+      <div class="ideas-masthead"><span>KLANG / IDEA ART MAGAZINE</span><span>THOUGHTS · THEORY · EXPERIMENTS</span></div>
     </div>
     <img class="page-intro-banner" src="IMAGES_BANNERS/bannerIdeas_CROPPED.png" alt="KLANG ideas banner">
   </div>
@@ -58,7 +68,42 @@
     <canvas id="ideas-particles" width="726" height="626" role="img" aria-label="A glowing amber lightbulb rendered as thousands of small circular coloured particles."></canvas>
     <div id="ideas-particle-status" role="status"></div>
   </figure>
-  <h2 class="ideas-progress-heading">page in progress</h2>
+  <div class="ideas-feed" aria-label="KLANG idea art magazine">
+    <article class="ideas-entry" id="augmenting-the-obsolete">
+      <div class="ideas-meta"><span>001 / TECHNOLOGICAL OBSOLESCENCE</span><time datetime="2026-12-17">17 DEC 2026</time></div>
+      <h2>AUGMENTING<br>THE OBSOLETE.</h2>
+      <p class="ideas-deck">Contemporary computation. Existing machines. Alternative futures.</p>
+      <div class="ideas-columns">
+        <div class="ideas-prose">
+          <p>Technological progress continually produces obsolescence. Machines become obsolete not necessarily because they have exhausted their creative possibilities, but because the technological culture surrounding them has moved on.</p>
+          <p>What happens when we approach these machines not as finished products, but as materials for further construction?</p>
+          <p>KLANG explores the augmentation of existing musical technologies through contemporary computational processes. Analogue synthesisers, early digital instruments and retro MIDI devices become elements within larger, interconnected systems.</p>
+          <p>This approach has conceptual parallels with cybernetic art, cyberfeminism and the exploration of prosthetic technologies during the late twentieth century. Technologies can be appropriated, extended and reconfigured beyond their originally intended functions.</p>
+          <p>Rather than simulating an existing instrument, KLANG seeks to extend the actual instrument — introducing new relationships, new forms of interaction and new musical behaviours.</p>
+        </div>
+        <p class="ideas-pull">Obsolescence as a starting point for experimentation.</p>
+      </div>
+    </article>
+    <article class="ideas-entry" id="body-equals-synth">
+      <div class="ideas-meta"><span>002 / PROSTHETIC SYNTHESIS</span><time datetime="2026-12-17">17 DEC 2026</time></div>
+      <h2>BODY = SYNTH.</h2>
+      <p class="ideas-deck">The instrument as an architecture for augmentation.</p>
+      <div class="ideas-columns">
+        <div>
+          <div class="ideas-equation">BODY = SYNTH<span>CONCEPTUAL SUBSTITUTION / STELARC → KLANG</span></div>
+          <p class="ideas-pull">Where does the instrument end?</p>
+        </div>
+        <div class="ideas-prose">
+          <p>The work of Stelarc provides an interesting conceptual parallel. His artistic practice questions the limitations of the biological body, exploring technological augmentation, prosthetic extensions and alternative bodily architectures.</p>
+          <p>What happens if we substitute the synthesiser for the body?</p>
+          <p>The synthesiser becomes an existing architecture with particular capabilities and limitations. Computational processes become prosthetic extensions to that architecture, introducing behaviours that were never anticipated by its original designers.</p>
+          <p>The physical instrument remains intact, but its functional boundaries are extended.</p>
+          <p>An FM synthesiser from 1986 can acquire new sensory inputs, respond to artificial environments, participate in networks of machines and become part of a distributed musical system.</p>
+          <p>The instrument is no longer defined solely by what exists inside its enclosure.</p>
+        </div>
+      </div>
+    </article>
+  </div>
 </section>
 </main>
 <footer>robot software. / KLANG</footer>
