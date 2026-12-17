@@ -36,3 +36,13 @@ nav.lesson-nav .back { grid-column:1; grid-row:1; justify-self:start; }
   nav.lesson-nav { grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); gap:8px; }
   nav.lesson-nav .brand { font-size:clamp(18px,5vw,26px); }
 }
+
+/* Requirements lesson */
+.lesson-content .lesson-subheading { color:var(--fg); font-size:clamp(21px,2.5vw,29px); font-weight:400; margin:32px 0 16px; }
+.requirements-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(20px,3vw,40px); border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:20px 0; margin:0 0 28px; }
+.requirements-grid h4,.lesson-note h3 { color:var(--fg); font-size:clamp(18px,1.8vw,22px); margin:0 0 12px; font-weight:500; }
+.requirements-grid ul { margin:0; padding-left:1.25em; }
+.requirements-grid li { margin:0 0 8px; }
+.requirements-grid li:last-child { margin-bottom:0; }
+.lesson-note { border-left:2px solid #777; padding:4px 0 4px 18px; }
+@media(max-width:650px) { .requirements-grid { grid-template-columns:1fr; } }
