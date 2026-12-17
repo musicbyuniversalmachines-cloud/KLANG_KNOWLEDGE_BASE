@@ -163,7 +163,31 @@
     <details class="lesson-step" id="step-7">
       <summary><h2>7. Perform it</h2><span class="lesson-chevron" aria-hidden="true"></span></summary>
       <div class="lesson-content">
-        <p>Lesson content to be added.</p>
+        <p>Connect a MIDI knob/fader/button controller and manipulate the system externally.</p>
+        <p>Finally, let's add some hands-on control while the patch is playing.</p>
+        <p>Add a <strong>MIDI Keyboard</strong> Surface. For this example, we'll use KLANG's virtual keyboard, so no additional MIDI hardware is required.</p>
+        <p>Connect its <strong>Transpose Out</strong> to the Pattern Sequencer. Playing notes on the keyboard will now transpose the running pattern.</p>
+        <figure class="lesson-figure">
+          <img src="https://files.readme.io/d44fca3379a6dce341d55327352c0942465a2bf64fd95ca54671fee42b8a64a0-Screenshot_2026-08-25_at_09.47.24.png" alt="MIDI Keyboard Surface connected to the Pattern Sequencer" loading="lazy">
+        </figure>
+        <p>Next, connect <strong>Velocity Out</strong> to the Synth MIDI Renderer to control the volume level of the notes.</p>
+        <div class="lesson-note" style="margin:20px 0">
+          <h3>Using the MIDI Keyboard</h3>
+          <p>In this example, the MIDI Keyboard is <strong>not used to trigger notes directly</strong>. Instead, we use its <strong>Pitch</strong> and <strong>Volume</strong> values as controls for the machine.</p>
+        </div>
+        <p>Press <strong>PLAY</strong> and use the keyboard to change the pitch and volume while the pattern continues to run.</p>
+        <p>The music machine can now be changed and performed while it plays.</p>
+        <div class="lesson-video">
+          <iframe src="https://www.youtube-nocookie.com/embed/Ofu6e8djQ8g" title="Performing the machine with a MIDI Keyboard" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          <a href="https://youtu.be/Ofu6e8djQ8g" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </div>
+        <h3 class="lesson-subheading">Making a variation</h3>
+        <p>Here the patch has been slightly rewired and a different voice selected on the <strong>MU128</strong>.</p>
+        <p>The keyboard's <strong>Volume</strong> output is now connected to the MU128's <strong>Brightness CC</strong>, allowing the brightness of the sound to be controlled while playing.</p>
+        <div class="lesson-video">
+          <iframe src="https://www.youtube-nocookie.com/embed/3M-T6dSJqUQ" title="Making a variation with Brightness CC" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          <a href="https://youtu.be/3M-T6dSJqUQ" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </div>
       </div>
     </details>
     <details class="lesson-step" id="step-8">
