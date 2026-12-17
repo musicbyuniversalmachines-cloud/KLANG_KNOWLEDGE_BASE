@@ -64,3 +64,16 @@ nav.lesson-nav .back { grid-column:1; grid-row:1; justify-self:start; }
 /* Sequential lesson navigation */
 .lesson-next { background:transparent; cursor:pointer; margin-top:20px; }
 .lesson-step summary { scroll-margin-top:20px; }
+
+/* Floating navigation for the active lesson */
+body.lesson-nav-enabled { container-type:normal; }
+.lesson-floating-nav { position:fixed; z-index:20; top:32px; right:clamp(18px,2.5vw,44px); display:flex; flex-direction:column; gap:8px; padding:10px; max-width:155px; background:#080808; border:1px solid #333; }
+.lesson-floating-nav[hidden] { display:none; }
+.lesson-floating-nav button { appearance:none; display:block; border:1px solid #666; color:var(--fg); background:transparent; cursor:pointer; padding:10px 12px; text-align:left; white-space:nowrap; font:400 12px/1.3 "Courier New",Courier,monospace; }
+.lesson-floating-nav button:hover,.lesson-floating-nav button:focus-visible { background:var(--fg); color:var(--bg); }
+.lesson-floating-nav button:focus-visible { outline:2px solid var(--fg); outline-offset:2px; }
+.lesson-video { scroll-margin-top:20px; }
+@media(max-width:1250px) {
+  .lesson-floating-nav { top:auto; right:12px; bottom:calc(12px + env(safe-area-inset-bottom,0px)); max-width:calc(100vw - 24px); flex-direction:row; flex-wrap:wrap; gap:5px; padding:6px; }
+  .lesson-floating-nav button { padding:8px; font-size:11px; }
+}
