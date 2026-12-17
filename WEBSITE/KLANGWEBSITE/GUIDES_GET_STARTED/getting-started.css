@@ -77,3 +77,14 @@ body.lesson-nav-enabled { container-type:normal; }
   .lesson-floating-nav { top:auto; right:12px; bottom:calc(12px + env(safe-area-inset-bottom,0px)); max-width:calc(100vw - 24px); flex-direction:row; flex-wrap:wrap; gap:5px; padding:6px; }
   .lesson-floating-nav button { padding:8px; font-size:11px; }
 }
+
+/* Videos-only filter: keep the same media and lesson titles, hide prose and images. */
+.lesson-tools { display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
+.lesson-video-filter { background:transparent; cursor:pointer; }
+.lesson-video-filter[aria-pressed="true"] { color:#080808; background:var(--fg); }
+.lesson-step[hidden], .lesson-video-title { display:none; }
+body.videos-only main > .gs-intro, body.videos-only main > .lesson-content { display:none; }
+.videos-only .lesson-content > :not(.lesson-video):not([data-video-path]),
+.videos-only .lesson-content [data-video-path] > :not(.lesson-video):not([data-video-path]) { display:none; }
+.videos-only .lesson-video-title { display:block; color:var(--fg); font-size:clamp(17px,2vw,24px); font-weight:400; margin:0 0 12px; }
+.videos-only .lesson-video { margin:20px 0 32px; }
