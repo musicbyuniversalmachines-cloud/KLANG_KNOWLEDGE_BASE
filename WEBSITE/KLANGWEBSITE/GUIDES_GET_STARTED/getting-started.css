@@ -88,3 +88,15 @@ body.videos-only main > .gs-intro, body.videos-only main > .lesson-content { dis
 .videos-only .lesson-content [data-video-path] > :not(.lesson-video):not([data-video-path]) { display:none; }
 .videos-only .lesson-video-title { display:block; color:var(--fg); font-size:clamp(17px,2vw,24px); font-weight:400; margin:0 0 12px; }
 .videos-only .lesson-video { margin:20px 0 32px; }
+
+/* WTF — When Text Fails preview */
+.wtf-trigger { background:transparent; cursor:pointer; }
+body.wtf-open { overflow:hidden; }
+.wtf-dialog { box-sizing:border-box; position:fixed; inset:0; width:100%; height:100%; max-width:none; max-height:none; margin:0; padding:0; border:0; overflow:hidden; background:#080808; color:#f1eee3; }
+.wtf-dialog::backdrop { background:#080808; }
+.wtf-dialog canvas { position:absolute; inset:0; display:block; width:100%; height:100%; }
+.wtf-message { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:5vw; gap:20px; background:rgba(0,0,0,.28); pointer-events:none; }
+.wtf-message p { font:800 clamp(18px,3.2vw,60px)/1.05 Arial,Helvetica,sans-serif; margin:0; text-shadow:0 3px 20px rgba(0,0,0,.9); letter-spacing:-.025em; }
+.wtf-message h2 { font:900 clamp(40px,9vw,180px)/.98 Arial,Helvetica,sans-serif; letter-spacing:-.055em; max-width:100%; margin:0; text-shadow:0 3px 22px rgba(0,0,0,.9); }
+.wtf-close { position:absolute; top:24px; right:24px; background:#080808; color:#f1eee3; cursor:pointer; z-index:1; }
+.wtf-credit { position:absolute; bottom:12px; left:16px; font:12px Arial,sans-serif; color:#ccc; }
