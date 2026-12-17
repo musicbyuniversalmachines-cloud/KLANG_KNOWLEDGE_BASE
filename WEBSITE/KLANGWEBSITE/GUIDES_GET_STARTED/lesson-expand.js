@@ -12,6 +12,13 @@
     sync();
   });
   steps.forEach(step => step.addEventListener('toggle', sync));
+  // Replace the YouTube iframe contexts to stop playback without the YouTube API.
+  // The original lazy-loading attributes and embed URLs are preserved.
+  const stopYouTubeVideos = () => {
+    document.querySelectorAll('iframe[src^="https://www.youtube-nocookie.com/embed/"], iframe[src^="https://www.youtube.com/embed/"]').forEach(frame => {
+      frame.replaceWith(frame.cloneNode(true));
+    });
+  };
   // Add navigation inside every lesson except the final one.
   steps.slice(0, -1).forEach((step, index) => {
     const content = step.querySelector('.lesson-content');
@@ -27,6 +34,7 @@
     nextButton.addEventListener('click', () => {
       step.open = false;
       next.open = true;
+      stopYouTubeVideos();
       sync();
       summary.focus({ preventScroll: true });
       requestAnimationFrame(() => {
