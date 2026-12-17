@@ -29,6 +29,18 @@
   .klang-slide-media { aspect-ratio:16/9; }
 }
 @media(prefers-reduced-motion:reduce) { .klang-carousel-track { transition:none; } }
+
+/* Monumental editorial sections — matched to the Resources installation note. */
+.klang-editorial { background:#000; color:#eee; margin-top:clamp(48px,6vw,96px); padding:clamp(22px,3vw,48px) clamp(16px,2.5vw,36px); text-align:left; }
+.klang-editorial-section { border-top:1px solid #444; margin-top:32px; padding-top:28px; padding-bottom:200px; }
+.klang-editorial-section h2 { color:#eee; font:800 clamp(40px,8.5vw,110px)/.98 Arial,Helvetica,sans-serif; letter-spacing:-.055em; margin:0 0 24px; overflow-wrap:break-word; }
+.klang-editorial-copy { max-width:calc((100% - 8px - 3 * clamp(20px,3.2vw,48px)) * 1.05 / 3.05); }
+.klang-editorial-copy p { color:#ccc; font:400 clamp(15px,1.5vw,19px)/1.6 Arial,Helvetica,sans-serif; margin:0 0 28px; }
+.klang-editorial-copy p:last-child { margin-bottom:0; }
+@media(max-width:900px) {
+  .klang-editorial-copy { max-width:100%; }
+  .klang-editorial-section { padding-bottom:100px; }
+}
 </style>
 </head>
 <body>
@@ -89,6 +101,26 @@
       <button type="button" aria-label="Slide 3 of 3" aria-current="false" aria-controls="klang-carousel-track"></button>
     </div>
   </section>
+  <div class="klang-editorial" lang="la">
+    <section class="klang-editorial-section">
+      <h2>Lorem ipsum</h2>
+      <div class="klang-editorial-copy">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+      </div>
+    </section>
+    <section class="klang-editorial-section">
+      <h2>Dolor sit amet</h2>
+      <div class="klang-editorial-copy">
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+      </div>
+    </section>
+    <section class="klang-editorial-section">
+      <h2>Consectetur</h2>
+      <div class="klang-editorial-copy">
+        <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt.</p>
+      </div>
+    </section>
+  </div>
 </section>
 </main>
 <footer>robot software. / KLANG</footer>
