@@ -46,3 +46,17 @@ nav.lesson-nav .back { grid-column:1; grid-row:1; justify-self:start; }
 .requirements-grid li:last-child { margin-bottom:0; }
 .lesson-note { border-left:2px solid #777; padding:4px 0 4px 18px; }
 @media(max-width:650px) { .requirements-grid { grid-template-columns:1fr; } }
+
+/* KLANG Folder lesson media, steps and downloads */
+.lesson-steps h4 { color:var(--fg); font-size:clamp(17px,1.6vw,21px); font-weight:600; margin:24px 0 8px; }
+.lesson-steps h4:first-child { margin-top:0; }
+.lesson-video,.lesson-figure { margin:28px 0; }
+.lesson-video iframe { display:block; width:100%; aspect-ratio:16/9; border:0; background:#000; }
+.lesson-video > a { display:inline-block; color:var(--muted); margin-top:8px; font-size:13px; }
+.lesson-figure img { display:block; max-width:100%; height:auto; }
+.lesson-figure figcaption { color:var(--muted); font-size:14px; margin-top:10px; }
+.lesson-download { margin:18px 0 !important; }
+.lesson-download .gs-button { max-width:100%; overflow-wrap:anywhere; }
+.lesson-important { margin-top:24px; }
+.lesson-important ul { margin:0; padding-left:1.25em; }
+.lesson-important li { margin-bottom:6px; }

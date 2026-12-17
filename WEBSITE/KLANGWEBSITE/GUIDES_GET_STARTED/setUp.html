@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>01 — Set things up — Robot Software / KLANG</title>
 <link rel="stylesheet" href="../CSS/website.css?v=9">
-<link rel="stylesheet" href="getting-started.css?v=3">
+<link rel="stylesheet" href="getting-started.css?v=4">
 </head>
 <body>
 <header>
@@ -61,7 +61,71 @@
     <details class="lesson-step" id="step-2">
       <summary><h2>Make a KLANG folder</h2><span class="lesson-chevron" aria-hidden="true"></span></summary>
       <div class="lesson-content">
-        <p>Lesson content to be added.</p>
+        <p>One of the first things we recommend you do is create a <strong>KLANG Folder</strong>.</p>
+        <p>The KLANG Folder is where KLANG stores and accesses your own resources, including saved machines, components, MIDI instrument definitions and other reusable materials.</p>
+        <p>Setting up this folder allows you to extend KLANG with additional resources, including downloadable <strong>Synth CC Components</strong>, <strong>Synth Drum Player Components</strong>, materials and shaders available from the KLANG website.</p>
+        <p>It also provides a central place to keep your own creations and resources as you begin building machines.</p>
+        <h3 class="lesson-subheading">Setting up your KLANG Folder</h3>
+        <div class="lesson-note lesson-steps">
+          <h4>1. Create your folder</h4>
+          <p>In Finder, create a new folder and name it <strong>KLANG FOLDER</strong>.</p>
+          <h4>2. Open KLANG Folder Setup</h4>
+          <p>In KLANG select <strong>File → Set Up KLANG Folder</strong> from the menu.</p>
+          <h4>3. Select your folder</h4>
+          <p>In the file selection panel, navigate to your new folder, select it and confirm.</p>
+          <p><strong>Your KLANG Folder is now ready.</strong></p>
+          <p>The LED on the left of Library will be green when it has been set up.</p>
+          <p>You can use it to store additional MIDI instrument definitions and other KLANG resources.</p>
+        </div>
+        <div class="lesson-video">
+          <iframe src="https://www.youtube-nocookie.com/embed/2eI-0BKJRVc" title="Setting up your KLANG Folder" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          <a href="https://youtu.be/2eI-0BKJRVc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </div>
+        <figure class="lesson-figure">
+          <img src="https://files.readme.io/a456b80ccb3acac953e77e4315b067331684a070e1cf1423f72e26cde7151b83-Screenshot_2026-10-10_at_08.12.33.png" alt="KLANG Library LED showing folder setup status" loading="lazy">
+          <figcaption>The LED on the left of Library will be green when it has been set up.</figcaption>
+        </figure>
+        <figure class="lesson-figure">
+          <img src="https://files.readme.io/6005c6638814d254042e1a223960a33fe991677b4d9d4f2997748d5648d105b8-Screenshot_2026-10-21_at_09.30.02.png" alt="A KLANG Folder in macOS Finder" loading="lazy">
+          <figcaption>A KLANG Folder in the Mac Finder</figcaption>
+        </figure>
+        <h3 class="lesson-subheading">Example: Adding More MIDI Synths to KLANG</h3>
+        <p>Once you have created and configured your KLANG FOLDER, you can add more synthesizers and drum machines using downloadable MIDI components.</p>
+        <p>These are <code>.json</code> files that describe an instrument's MIDI controls, allowing KLANG to work with its parameters.</p>
+        <div class="lesson-steps">
+          <h4>1. Download Synth CC Components</h4>
+          <p>Open the Google Drive folder below to browse the available synthesizer definitions.</p>
+          <p class="lesson-download"><a class="gs-button" href="https://drive.google.com/drive/folders/17l_Ld9QKQk9ehzU3v2dSNkJZG2mmAcMs?usp=share_link" target="_blank" rel="noopener noreferrer">DOWNLOAD SYNTH CC COMPONENTS — GOOGLE DRIVE <span aria-hidden="true">→</span></a></p>
+          <p>You can download an individual instrument or multiple instruments. If Google Drive downloads a ZIP archive, unzip it first.</p>
+          <h4>2. Add the Files to Your KLANG FOLDER</h4>
+          <p>In the Finder, open your KLANG FOLDER and locate:</p>
+          <p><strong>KLANG FOLDER → MIDI SYNTHS</strong></p>
+          <p>Drag the downloaded <code>.json</code> files into the <strong>MIDI SYNTHS</strong> folder, as shown below.</p>
+          <figure class="lesson-figure">
+            <img src="https://files.readme.io/144d75ccbb8f96254a74cefb55ccffc91b386336d6bab4d0bfdc061597da9f40-Screenshot_2026-10-10_at_15.57.40.png" alt="Adding downloaded JSON instrument definitions to the MIDI SYNTHS folder" loading="lazy">
+          </figure>
+          <p>You can add as many supported instrument definitions as you need. You do not need to own every synthesizer in the collection.</p>
+          <h4>3. Restart KLANG</h4>
+          <p>After copying the files, quit and restart KLANG.</p>
+          <p>KLANG will load the new instrument definitions when it launches. The additional synthesizers will then be available from the relevant MIDI Synth menus.</p>
+        </div>
+        <h3 class="lesson-subheading">Adding Drum Machine Components</h3>
+        <p>KLANG also has downloadable <strong>Synth Drum Player Components</strong>, which provide instrument-specific mappings for playing drum machines and creating drum patterns.</p>
+        <p class="lesson-download"><a class="gs-button" href="https://drive.google.com/drive/folders/1wThf-Se0vHjgug4kV7s_rnuUGGbqXn7s?usp=share_link" target="_blank" rel="noopener noreferrer">DOWNLOAD DRUM PLAYER COMPONENTS — GOOGLE DRIVE <span aria-hidden="true">→</span></a></p>
+        <p>These files go into a different folder:</p>
+        <p><strong>KLANG FOLDER → MIDI DRUM MACHINES</strong></p>
+        <p>Copy the downloaded <code>.json</code> files into this folder and restart KLANG.</p>
+        <div class="lesson-note lesson-important">
+          <h3>Important</h3>
+          <ul>
+            <li>Keep the files in <code>.json</code> format.</li>
+            <li>Unzip downloaded archives before adding the files.</li>
+            <li>Synth CC Components go into <strong>MIDI SYNTHS</strong>.</li>
+            <li>Drum Player Components go into <strong>MIDI DRUM MACHINES</strong>.</li>
+            <li>Restart KLANG after installing new components.</li>
+            <li>The components describe MIDI controls; you still need a working MIDI connection to the physical instrument.</li>
+          </ul>
+        </div>
       </div>
     </details>
     <details class="lesson-step" id="step-3">
