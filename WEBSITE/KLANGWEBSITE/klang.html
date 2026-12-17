@@ -5,6 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ABOUT KLANG — Robot Software / KLANG</title>
 <link rel="stylesheet" href="CSS/website.css?v=3">
+<style>
+.klang-carousel { margin-top:clamp(36px,5vw,80px); }
+.klang-carousel-viewport { overflow:hidden; }
+.klang-carousel-track { display:flex; align-items:stretch; transition:transform 600ms cubic-bezier(.25,.7,.2,1); }
+.klang-carousel-track.no-transition { transition:none; }
+.klang-slide { flex:0 0 100%; min-width:0; display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:clamp(24px,5vw,80px); align-items:center; min-height:clamp(340px,36vw,500px); padding:12px 0 28px; }
+.klang-slide-copy { min-width:0; }
+.klang-slide h2 { margin:0 0 28px; font-size:clamp(44px,6.4vw,96px); line-height:.96; letter-spacing:-.055em; font-weight:800; overflow-wrap:anywhere; }
+.klang-slide p { margin:0 0 16px; max-width:36ch; font-size:clamp(17px,1.6vw,23px); line-height:1.5; color:var(--muted); }
+.klang-slide-media { display:grid; place-items:center; width:100%; aspect-ratio:4/3; border:1px solid var(--line); background:#0e0e0e; color:var(--muted); font:12px monospace; }
+.klang-slide-media img,.klang-slide-media video { display:block; width:100%; height:100%; object-fit:contain; }
+.klang-slide:not(:has(.klang-slide-media)) { grid-template-columns:1fr; }
+.klang-carousel-controls { display:flex; gap:20px; align-items:center; border-top:1px solid var(--line); padding:18px 0; }
+.klang-carousel-controls button { flex:none; border:1px solid transparent; color:var(--fg); background:transparent; font:inherit; cursor:pointer; padding:8px; line-height:1; }
+.klang-carousel-controls button:hover,.klang-carousel-controls button:focus-visible { border-color:var(--fg); }
+.klang-carousel-controls button[data-page-direction] { font-size:26px; }
+.klang-carousel-controls input { flex:1; min-width:0; height:24px; margin:0; appearance:none; -webkit-appearance:none; background:transparent; cursor:pointer; }
+.klang-carousel-controls input::-webkit-slider-runnable-track { height:2px; background:#444; }
+.klang-carousel-controls input::-moz-range-track { height:2px; background:#444; }
+.klang-carousel-controls input::-webkit-slider-thumb { -webkit-appearance:none; width:clamp(30px,8vw,100px); height:6px; margin-top:-2px; border:0; border-radius:0; background:var(--fg); }
+.klang-carousel-controls input::-moz-range-thumb { width:clamp(30px,8vw,100px); height:6px; border:0; border-radius:0; background:var(--fg); }
+.klang-carousel-controls output { font:12px monospace; color:var(--muted); white-space:nowrap; }
+@media(max-width:800px) {
+  .klang-slide { grid-template-columns:1fr; align-content:start; gap:20px; min-height:0; }
+  .klang-slide h2 { margin-bottom:20px; }
+  .klang-slide-media { aspect-ratio:16/9; }
+  .klang-carousel-controls { gap:10px; }
+}
+@media(prefers-reduced-motion:reduce) { .klang-carousel-track { transition:none; } }
+</style>
 </head>
 <body>
 <header>
@@ -29,8 +59,124 @@
 <section class="page" id="klang">
   <h1 class="page-heading">ABOUT KLANG</h1>
   <hr style="border:0;border-top:1px solid var(--line);margin:0;">
+  <section class="klang-carousel" aria-label="About KLANG highlights" aria-roledescription="carousel">
+    <div class="klang-carousel-viewport">
+      <div class="klang-carousel-track" id="klang-carousel-track">
+        <article class="klang-slide" aria-roledescription="slide" aria-label="1 of 3">
+          <div class="klang-slide-copy">
+            <h2>BUILD<br>MACHINES.</h2>
+            <p>Build your own musical machines from a collection of interconnected components.</p>
+            <p>Bring hardware and software together as a single instrument.</p>
+          </div>
+          <div class="klang-slide-media" aria-hidden="true">IMAGE</div>
+        </article>
+        <article class="klang-slide" aria-roledescription="slide" aria-label="2 of 3">
+          <div class="klang-slide-copy">
+            <h2>EXTENDED<br>MIDI.</h2>
+            <p>Explore new ways to work with the machines you already own.</p>
+            <p>Use MIDI and control voltage as materials for experimentation and performance.</p>
+          </div>
+          <div class="klang-slide-media" aria-hidden="true">IMAGE</div>
+        </article>
+        <article class="klang-slide" aria-roledescription="slide" aria-label="3 of 3">
+          <div class="klang-slide-copy">
+            <h2>MUSICAL<br>BEHAVIOURS.</h2>
+            <p>Construct musical processes that evolve, interact and change over time.</p>
+            <p>Design the behaviour of a room full of machines.</p>
+          </div>
+          <div class="klang-slide-media" aria-hidden="true">IMAGE</div>
+        </article>
+      </div>
+    </div>
+    <div class="klang-carousel-controls">
+      <button type="button" data-page-direction="-1" aria-label="Previous slide">&#8592;</button>
+      <input type="range" id="klang-page-slider" min="0" max="2" step="1" value="0" aria-label="Carousel page" aria-controls="klang-carousel-track">
+      <output id="klang-page-count" for="klang-page-slider">01 / 03</output>
+      <button type="button" data-page-direction="1" aria-label="Next slide">&#8594;</button>
+      <button type="button" id="klang-autoplay" aria-label="Pause automatic slides">Ⅱ</button>
+    </div>
+  </section>
 </section>
 </main>
 <footer>robot software. / KLANG</footer>
+<script>
+(() => {
+  const carousel = document.querySelector('.klang-carousel');
+  const track = carousel.querySelector('.klang-carousel-track');
+  const viewport = carousel.querySelector('.klang-carousel-viewport');
+  const slides = Array.from(track.children);
+  const slider = document.getElementById('klang-page-slider');
+  const count = document.getElementById('klang-page-count');
+  const toggle = document.getElementById('klang-autoplay');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const duration = 4000;
+  let page = 0, timer, resetTimer, paused = reduced.matches, hovering = false, position = 1;
+  const total = slides.length;
+  slider.max = total - 1;
+
+  function clone(slide) {
+    const copy = slide.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    copy.inert = true;
+    return copy;
+  }
+  track.prepend(clone(slides[total - 1]));
+  track.append(clone(slides[0]));
+
+  function translate(pos, animate) {
+    track.classList.toggle('no-transition', !animate || reduced.matches);
+    track.style.transform = 'translateX(' + (-pos * 100) + '%)';
+    if (!animate) void track.offsetWidth;
+    position = pos;
+  }
+  function settle() {
+    clearTimeout(resetTimer);
+    if (position === 0 || position === total + 1) translate(page + 1, false);
+  }
+  function show(next, direction = 0) {
+    settle();
+    const previous = page;
+    page = (next + total) % total;
+    slides.forEach((slide, i) => {
+      slide.inert = i !== page;
+      slide.setAttribute('aria-hidden', String(i !== page));
+    });
+    slider.value = page;
+    slider.setAttribute('aria-valuetext', 'Slide ' + (page + 1) + ' of ' + total);
+    count.textContent = String(page + 1).padStart(2, '0') + ' / ' + String(total).padStart(2, '0');
+    let dest = page + 1;
+    if (previous === total - 1 && page === 0 && direction === 1) dest = total + 1;
+    if (previous === 0 && page === total - 1 && direction === -1) dest = 0;
+    translate(dest, true);
+    if (dest === 0 || dest === total + 1) resetTimer = setTimeout(settle, reduced.matches ? 0 : 650);
+    schedule();
+  }
+  function schedule() {
+    clearTimeout(timer);
+    if (!paused && !hovering && !document.hidden) timer = setTimeout(() => show(page + 1, 1), duration);
+  }
+  function updateToggle() {
+    toggle.textContent = paused ? '▶' : 'Ⅱ';
+    toggle.setAttribute('aria-label', paused ? 'Play automatic slides' : 'Pause automatic slides');
+    schedule();
+  }
+  track.addEventListener('transitionend', settle);
+  slider.addEventListener('input', () => show(Number(slider.value)));
+  carousel.querySelectorAll('[data-page-direction]').forEach(button => {
+    button.addEventListener('click', () => {
+      const direction = Number(button.dataset.pageDirection);
+      show(page + direction, direction);
+    });
+  });
+  toggle.addEventListener('click', () => { paused = !paused; updateToggle(); });
+  viewport.addEventListener('mouseenter', () => { hovering = true; schedule(); });
+  viewport.addEventListener('mouseleave', () => { hovering = false; schedule(); });
+  document.addEventListener('visibilitychange', schedule);
+  reduced.addEventListener('change', () => { if (reduced.matches) paused = true; updateToggle(); });
+  show(0);
+  translate(1, false);
+  updateToggle();
+})();
+</script>
 </body>
 </html>
