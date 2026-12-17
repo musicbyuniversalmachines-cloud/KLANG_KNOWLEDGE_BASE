@@ -36,7 +36,44 @@
     <details class="lesson-step" id="step-1">
       <summary><h2>1. Connect to your hardware</h2><span class="lesson-chevron" aria-hidden="true"></span></summary>
       <div class="lesson-content">
-        <p>Lesson content to be added.</p>
+        <h3 class="lesson-subheading">How KLANG connects to your hardware</h3>
+        <p>Before you build your first music machine, <strong>KLANG needs to know which hardware you want to use.</strong></p>
+        <p>KLANG separates your MIDI hardware into two concepts:</p>
+        <ul>
+          <li><strong>MIDI Interfaces and Ports</strong> — the MIDI connections currently available on your computer.</li>
+          <li><strong>KLANG Devices</strong> — the instruments, controllers and MIDI-to-CV modules that you define inside KLANG.</li>
+        </ul>
+        <p>A KLANG Device is assigned to one of the available MIDI ports. Once assigned, it becomes available throughout KLANG when building patches.</p>
+        <p>If you are using KLANG with a <strong>modular or semi-modular system</strong>, this is also where you configure the MIDI-to-CV hardware used to connect KLANG to your rack.</p>
+        <div class="lesson-note" style="margin:20px 0">
+          <h3>Why does KLANG do this?</h3>
+          <p>Separating devices from their physical MIDI ports means your patches refer to the <strong>KLANG Device</strong>, rather than a particular USB or MIDI connection.</p>
+          <p>If you later change USB ports, MIDI interfaces or other hardware connections, you can update the device assignment without rebuilding your patches.</p>
+        </div>
+        <h3 class="lesson-subheading">Connecting the MU128 — Video Steps</h3>
+        <p>As described in the introduction, this walkthrough uses a <strong>Yamaha MU128</strong> as a simple example of a polyphonic MIDI synthesizer.</p>
+        <p>This will establish the MIDI connection we will use throughout the rest of the walkthrough. Once that is working, we can begin building a simple music machine.</p>
+        <p>The two videos below show the complete process of <strong>connecting the MU128 to KLANG and configuring it as a KLANG Device</strong>.</p>
+        <div class="lesson-steps">
+          <h4>Connect the MIDI interface</h4>
+          <p>Open <strong>MIDI Interfaces and Ports</strong> to see the MIDI endpoints currently available to KLANG.</p>
+          <p>When the MIDI interface connected to the <strong>Yamaha MU128</strong> is plugged in, its endpoint becomes active, turns <strong>green</strong>, and moves to the top of the list.</p>
+          <p>This confirms that KLANG can see the MIDI connection before the MU128 is added as a KLANG Device.</p>
+          <div class="lesson-video">
+          <iframe src="https://www.youtube-nocookie.com/embed/SLlJXwJxiyY" title="Connect the MIDI interface" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          <a href="https://youtu.be/SLlJXwJxiyY" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </div>
+          <h4>We will add the MU128 as a KLANG Device</h4>
+          <p>Open <strong>Manage KLANG MIDI Devices</strong> and click <strong>+</strong> to create a new device.</p>
+          <p>Name the device <strong>MU128</strong> and set its type to <strong>Synth</strong>.</p>
+          <p>Drag the MIDI endpoint from the <strong>MIDI Interfaces and Ports</strong> list onto the new MU128 device row. This assigns the physical MIDI connection to the KLANG Device.</p>
+          <div class="lesson-video">
+          <iframe src="https://www.youtube-nocookie.com/embed/DEx9OKBFods" title="Add the MU128 as a KLANG Device" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          <a href="https://youtu.be/DEx9OKBFods" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </div>
+        </div>
+        <p><strong>The MU128 is now connected to KLANG and ready to use.</strong></p>
+        <p>Next, we'll build a simple KLANG patch and send some MIDI to the synth.</p>
       </div>
     </details>
     <details class="lesson-step" id="step-2">
