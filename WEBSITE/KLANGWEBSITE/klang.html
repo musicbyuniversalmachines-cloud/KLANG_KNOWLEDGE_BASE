@@ -17,21 +17,16 @@
 .klang-slide-media { display:grid; place-items:center; width:100%; aspect-ratio:4/3; border:1px solid var(--line); background:#0e0e0e; color:var(--muted); font:12px monospace; }
 .klang-slide-media img,.klang-slide-media video { display:block; width:100%; height:100%; object-fit:contain; }
 .klang-slide:not(:has(.klang-slide-media)) { grid-template-columns:1fr; }
-.klang-carousel-controls { display:flex; gap:20px; align-items:center; border-top:1px solid var(--line); padding:18px 0; }
-.klang-carousel-controls button { flex:none; border:1px solid transparent; color:var(--fg); background:transparent; font:inherit; cursor:pointer; padding:8px; line-height:1; }
-.klang-carousel-controls button:hover,.klang-carousel-controls button:focus-visible { border-color:var(--fg); }
-.klang-carousel-controls button[data-page-direction] { font-size:26px; }
-.klang-carousel-controls input { flex:1; min-width:0; height:24px; margin:0; appearance:none; -webkit-appearance:none; background:transparent; cursor:pointer; }
-.klang-carousel-controls input::-webkit-slider-runnable-track { height:2px; background:#444; }
-.klang-carousel-controls input::-moz-range-track { height:2px; background:#444; }
-.klang-carousel-controls input::-webkit-slider-thumb { -webkit-appearance:none; width:clamp(30px,8vw,100px); height:6px; margin-top:-2px; border:0; border-radius:0; background:var(--fg); }
-.klang-carousel-controls input::-moz-range-thumb { width:clamp(30px,8vw,100px); height:6px; border:0; border-radius:0; background:var(--fg); }
-.klang-carousel-controls output { font:12px monospace; color:var(--muted); white-space:nowrap; }
+.klang-carousel-controls { display:flex; justify-content:center; align-items:center; gap:4px; padding:18px 0; }
+.klang-carousel-controls button { display:grid; place-items:center; width:28px; height:28px; padding:0; border:0; background:transparent; color:var(--fg); cursor:pointer; }
+.klang-carousel-controls button::before { content:""; display:block; width:9px; height:9px; border-radius:50%; background:#555; transition:background 180ms ease; }
+.klang-carousel-controls button[aria-current="true"]::before { background:var(--fg); }
+.klang-carousel-controls button:hover::before { background:#bbb; }
+.klang-carousel-controls button:focus-visible { outline:1px solid var(--fg); outline-offset:1px; }
 @media(max-width:800px) {
   .klang-slide { grid-template-columns:1fr; align-content:start; gap:20px; min-height:0; }
   .klang-slide h2 { margin-bottom:20px; }
   .klang-slide-media { aspect-ratio:16/9; }
-  .klang-carousel-controls { gap:10px; }
 }
 @media(prefers-reduced-motion:reduce) { .klang-carousel-track { transition:none; } }
 </style>
@@ -88,12 +83,10 @@
         </article>
       </div>
     </div>
-    <div class="klang-carousel-controls">
-      <button type="button" data-page-direction="-1" aria-label="Previous slide">&#8592;</button>
-      <input type="range" id="klang-page-slider" min="0" max="2" step="1" value="0" aria-label="Carousel page" aria-controls="klang-carousel-track">
-      <output id="klang-page-count" for="klang-page-slider">01 / 03</output>
-      <button type="button" data-page-direction="1" aria-label="Next slide">&#8594;</button>
-      <button type="button" id="klang-autoplay" aria-label="Pause automatic slides">Ⅱ</button>
+    <div class="klang-carousel-controls" role="group" aria-label="Choose carousel page">
+      <button type="button" aria-label="Slide 1 of 3" aria-current="true" aria-controls="klang-carousel-track"></button>
+      <button type="button" aria-label="Slide 2 of 3" aria-current="false" aria-controls="klang-carousel-track"></button>
+      <button type="button" aria-label="Slide 3 of 3" aria-current="false" aria-controls="klang-carousel-track"></button>
     </div>
   </section>
 </section>
@@ -103,16 +96,12 @@
 (() => {
   const carousel = document.querySelector('.klang-carousel');
   const track = carousel.querySelector('.klang-carousel-track');
-  const viewport = carousel.querySelector('.klang-carousel-viewport');
   const slides = Array.from(track.children);
-  const slider = document.getElementById('klang-page-slider');
-  const count = document.getElementById('klang-page-count');
-  const toggle = document.getElementById('klang-autoplay');
+  const dots = Array.from(carousel.querySelectorAll('.klang-carousel-controls button'));
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
   const duration = 4000;
-  let page = 0, timer, resetTimer, paused = reduced.matches, hovering = false, position = 1;
+  let page = 0, timer, resetTimer, hovering = false, focused = false, position = 1;
   const total = slides.length;
-  slider.max = total - 1;
 
   function clone(slide) {
     const copy = slide.cloneNode(true);
@@ -141,9 +130,7 @@
       slide.inert = i !== page;
       slide.setAttribute('aria-hidden', String(i !== page));
     });
-    slider.value = page;
-    slider.setAttribute('aria-valuetext', 'Slide ' + (page + 1) + ' of ' + total);
-    count.textContent = String(page + 1).padStart(2, '0') + ' / ' + String(total).padStart(2, '0');
+    dots.forEach((dot, i) => dot.setAttribute('aria-current', String(i === page)));
     let dest = page + 1;
     if (previous === total - 1 && page === 0 && direction === 1) dest = total + 1;
     if (previous === 0 && page === total - 1 && direction === -1) dest = 0;
@@ -153,29 +140,18 @@
   }
   function schedule() {
     clearTimeout(timer);
-    if (!paused && !hovering && !document.hidden) timer = setTimeout(() => show(page + 1, 1), duration);
-  }
-  function updateToggle() {
-    toggle.textContent = paused ? '▶' : 'Ⅱ';
-    toggle.setAttribute('aria-label', paused ? 'Play automatic slides' : 'Pause automatic slides');
-    schedule();
+    if (!reduced.matches && !hovering && !focused && !document.hidden) timer = setTimeout(() => show(page + 1, 1), duration);
   }
   track.addEventListener('transitionend', settle);
-  slider.addEventListener('input', () => show(Number(slider.value)));
-  carousel.querySelectorAll('[data-page-direction]').forEach(button => {
-    button.addEventListener('click', () => {
-      const direction = Number(button.dataset.pageDirection);
-      show(page + direction, direction);
-    });
-  });
-  toggle.addEventListener('click', () => { paused = !paused; updateToggle(); });
-  viewport.addEventListener('mouseenter', () => { hovering = true; schedule(); });
-  viewport.addEventListener('mouseleave', () => { hovering = false; schedule(); });
+  dots.forEach((dot, i) => dot.addEventListener('click', () => show(i)));
+  carousel.addEventListener('mouseenter', () => { hovering = true; schedule(); });
+  carousel.addEventListener('mouseleave', () => { hovering = false; schedule(); });
+  carousel.addEventListener('focusin', event => { focused = event.target.matches(':focus-visible'); schedule(); });
+  carousel.addEventListener('focusout', () => { focused = false; schedule(); });
   document.addEventListener('visibilitychange', schedule);
-  reduced.addEventListener('change', () => { if (reduced.matches) paused = true; updateToggle(); });
+  reduced.addEventListener('change', schedule);
   show(0);
   translate(1, false);
-  updateToggle();
 })();
 </script>
 </body>
