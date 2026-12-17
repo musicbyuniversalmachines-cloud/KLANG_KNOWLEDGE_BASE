@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>02 — Make a machine — Robot Software / KLANG</title>
 <link rel="stylesheet" href="../CSS/website.css?v=9">
-<link rel="stylesheet" href="getting-started.css?v=2">
+<link rel="stylesheet" href="getting-started.css?v=4">
 </head>
 <body>
 <header>
@@ -16,7 +16,19 @@
 </header>
 <main>
   <h1 class="lesson-heading">02 — Make a machine</h1>
-  <p class="gs-intro">Build and develop the same machine as you work through these steps.</p>
+  <div class="lesson-content" style="max-width:960px">
+    <p>Rather than introducing every component, here we will build a small working system one step at a time: connect some hardware, add something to control, generate triggers with a Surface, and press <strong>PLAY</strong>.</p>
+    <p>Once the basic machine is running, you can begin to change it — add new behaviours, connect more components, and bring physical MIDI controls into the system.</p>
+    <h2 class="lesson-subheading">The synth used in this walkthrough</h2>
+    <p>This walkthrough uses a <strong>Yamaha MU128</strong> MIDI sound module as its example instrument.</p>
+    <div class="lesson-note" style="margin:20px 0">
+      <h3>Using the MU128 as an example</h3>
+      <p>The MU128 is an older General MIDI sound module, but there is nothing specific to the MU128 in this walkthrough. It is being used as a generic example of connecting and controlling a polyphonic MIDI synth with KLANG.</p>
+    </div>
+    <p>The first step will show how to <strong>connect the MU128 to KLANG via MIDI and configure it as a KLANG Device</strong>.</p>
+    <p>From there, the walkthrough will build a simple music machine around it — adding components, generating triggers, changing its behaviour and eventually bringing physical controls into the system.</p>
+    <p>Using a MIDI synthesizer keeps the initial setup simple. Connecting KLANG to modular and semi-modular systems using MIDI-to-CV is covered separately in <strong>Connecting to Your Racks</strong>.</p>
+  </div>
   <div class="lesson-tools">
     <button class="gs-button lesson-expand-all" type="button" aria-controls="lesson-outline" hidden>EXPAND ALL</button>
   </div>
