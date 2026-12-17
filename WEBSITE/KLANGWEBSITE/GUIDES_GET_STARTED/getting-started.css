@@ -1,0 +1,23 @@
+/* Shared visual treatment for the Getting Started pages. */
+#getting-started .page-heading { font-size:clamp(32px,7vw,100px); }
+.gs-intro { max-width:66ch; margin:0 0 clamp(42px,5vw,72px); color:#ccc; font-size:clamp(17px,1.6vw,21px); line-height:1.6; }
+.gs-section { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:start; gap:clamp(24px,5vw,76px); border-top:1px solid #777; padding:clamp(30px,4vw,60px) 0; }
+.gs-section:last-child { border-bottom:1px solid #777; }
+.gs-section h2 { margin:0; font:400 clamp(25px,3.3vw,48px)/1.2 "Courier New",Courier,monospace; letter-spacing:-.035em; }
+.gs-section p { margin:0 0 24px; max-width:56ch; color:#ccc; font-size:clamp(16px,1.5vw,19px); line-height:1.65; }
+.gs-button { display:inline-flex; align-items:center; justify-content:space-between; gap:24px; border:1px solid #aaa; padding:14px 20px; color:var(--fg); text-decoration:none; font:400 13px/1.4 "Courier New",Courier,monospace; letter-spacing:.08em; }
+.gs-button:hover,.gs-button:focus-visible { background:var(--fg); color:var(--bg); }
+.gs-button:focus-visible { outline:2px solid var(--fg); outline-offset:4px; }
+nav.lesson-nav { grid-template-columns:1fr auto 1fr; text-align:left; }
+nav.lesson-nav .brand { grid-column:2; grid-row:1; }
+nav.lesson-nav .back { grid-column:1; grid-row:1; justify-self:start; }
+.lesson-heading { margin:0 0 24px; font-size:clamp(32px,6vw,86px); font-weight:400; letter-spacing:-.045em; }
+.lesson-outline { max-width:960px; margin:36px 0; }
+.lesson-outline section { border-top:1px solid var(--line); padding:22px 0; }
+.lesson-outline section:last-child { border-bottom:1px solid var(--line); }
+.lesson-outline h2 { margin:0; font-size:clamp(19px,2.4vw,30px); font-weight:400; }
+@media(max-width:650px) {
+  .gs-section { grid-template-columns:1fr; gap:16px; }
+  nav.lesson-nav { grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); gap:8px; }
+  nav.lesson-nav .brand { font-size:clamp(18px,5vw,26px); }
+}
