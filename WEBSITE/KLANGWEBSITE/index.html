@@ -411,6 +411,18 @@ body { --home-font:Arial,Helvetica,sans-serif; }
   #random-cat-screensaver .random-cat-hypno-text { transition:none; }
 }
 
+
+/* Tabbed feature journeys — native buttons, scoped to each editorial section. */
+.robot-industrial.robot-journey .feature-intro { margin-bottom:20px; }
+.robot-journey .journey-tabs { display:flex; align-items:stretch; gap:clamp(8px,2vw,28px); border-bottom:1px solid var(--industrial-rule,#444); margin:0 0 24px; }
+.robot-journey .journey-tabs button { appearance:none; background:transparent; border:0; border-bottom:3px solid transparent; color:var(--industrial-muted,#888); cursor:pointer; font:700 clamp(12px,1.3vw,15px)/1.4 Arial,Helvetica,sans-serif; letter-spacing:.09em; padding:14px clamp(6px,1.2vw,16px) 12px; flex:0 1 auto; white-space:nowrap; }
+.robot-journey .journey-tabs button[aria-selected="true"] { color:var(--industrial-ink,#f1eee3); border-bottom-color:#df6b37; }
+.robot-journey .journey-tabs button:hover { color:var(--industrial-ink,#f1eee3); }
+.robot-journey .journey-tabs button:focus-visible,.robot-journey .journey-panel:focus-visible { outline:1px solid var(--industrial-accent,#f1eee3); outline-offset:3px; }
+.robot-journey .journey-panel[hidden] { display:none !important; }
+.robot-industrial.robot-journey .journey-intro { margin:0 0 24px; max-width:none; padding-bottom:16px; border-bottom:1px solid var(--industrial-rule,#444); }
+.robot-journey .journey-placeholder { display:grid; place-items:center; width:100%; aspect-ratio:16/10; border:1px solid var(--industrial-rule,#444); border-radius:14px; background:var(--industrial-image-background,#151515); color:var(--industrial-muted,#888); font:12px/1.4 monospace; letter-spacing:.1em; }
+@media(max-width:420px) { .robot-journey .journey-tabs { gap:2px; } .robot-journey .journey-tabs button { flex:1 1 auto; padding-inline:4px; letter-spacing:.04em; } }
 </style>
 <style>
 .gallery-video-controls { position:absolute; right:16px; bottom:16px; display:flex; gap:4px; z-index:2; }
@@ -497,15 +509,36 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 </article>
 </section>
 
-<section aria-label="OBSOLETE MACHINES" class="robot-industrial robot-feature-double robot-industrial-dark headline-monumental" style="padding-top:calc(clamp(28px,4vw,56px) + 100px);">
+<section aria-label="OBSOLETE MACHINES" class="robot-industrial robot-feature-double robot-industrial-dark headline-monumental robot-journey" style="padding-top:calc(clamp(28px,4vw,56px) + 100px);">
   <div class="industrial-inner">
     <header class="feature-grid feature-intro feature-intro-full">
       <div><p class="feature-kicker">KLANG / EXPERIMENTAL SYSTEMS</p><h2 class="feature-title">OBSOLETE<br>MACHINES.</h2></div>
-      <p class="feature-copy">What happens when a musical instrument is removed from its original context? Familiar machines become raw materials for unfamiliar systems. Yesterday's technology, tomorrow's peculiar music.</p>
     </header>
+    <div class="journey-tabs" role="tablist" aria-label="Obsolete machines workflow">
+      <button type="button" role="tab" id="obsolete-tab-connect" aria-controls="obsolete-panel-connect" aria-selected="true" tabindex="0">CONNECT</button>
+      <button type="button" role="tab" id="obsolete-tab-augment" aria-controls="obsolete-panel-augment" aria-selected="false" tabindex="-1">AUGMENT</button>
+      <button type="button" role="tab" id="obsolete-tab-perform" aria-controls="obsolete-panel-perform" aria-selected="false" tabindex="-1">PERFORM</button>
+    </div>
+    <div class="journey-panel" id="obsolete-panel-connect" role="tabpanel" aria-labelledby="obsolete-tab-connect" tabindex="0">
+      <p class="feature-copy journey-intro">What happens when a musical instrument is removed from its original context? Familiar machines become raw materials for unfamiliar systems. Yesterday's technology, tomorrow's peculiar music.</p>
     <div class="feature-grid">
       <figure><img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/WEBSITE/IMAGES/SCREEN_02.png" alt="KLANG wavetable editing interface"><figcaption><p class="feature-kicker">01 / MATERIALS IN MOTION</p><h3>Numbers become behaviours.</h3><p class="feature-copy">An arrangement of values becomes a musical material. Stretch it, interrupt it, deform it and send it somewhere unexpected.</p></figcaption></figure>
       <figure><img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/WEBSITE/IMAGES/Screen_01.png" alt="KLANG extended MIDI system"><figcaption><p class="feature-kicker">02 / REPURPOSING TECHNOLOGY</p><h3>The machine is not finished.</h3><p class="feature-copy">Connect old instruments to new computational processes. Discover behaviours that their original designers never anticipated.</p></figcaption></figure>
+    </div>
+    </div>
+    <div class="journey-panel" id="obsolete-panel-augment" role="tabpanel" aria-labelledby="obsolete-tab-augment" tabindex="0" hidden>
+      <p class="feature-copy journey-intro" lang="la">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      <div class="feature-grid">
+        <figure><div class="journey-placeholder" aria-hidden="true">IMAGE</div><figcaption lang="la"><h3>Duis aute irure.</h3><p class="feature-copy">Dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p></figcaption></figure>
+        <figure><div class="journey-placeholder" aria-hidden="true">IMAGE</div><figcaption lang="la"><h3>Magna aliqua.</h3><p class="feature-copy">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p></figcaption></figure>
+      </div>
+    </div>
+    <div class="journey-panel" id="obsolete-panel-perform" role="tabpanel" aria-labelledby="obsolete-tab-perform" tabindex="0" hidden>
+      <p class="feature-copy journey-intro" lang="la">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+      <div class="feature-grid">
+        <figure><div class="journey-placeholder" aria-hidden="true">IMAGE</div><figcaption lang="la"><h3>Nemo enim ipsam.</h3><p class="feature-copy">Voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores.</p></figcaption></figure>
+        <figure><div class="journey-placeholder" aria-hidden="true">IMAGE</div><figcaption lang="la"><h3>Sed ut perspiciatis.</h3><p class="feature-copy">Unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p></figcaption></figure>
+      </div>
     </div>
     <footer class="feature-footer"><span>ROBOT SOFTWARE / KLANG</span><span>01 — 02</span></footer>
   </div>
@@ -1081,6 +1114,39 @@ body { --home-font:Arial,Helvetica,sans-serif; }
     document.addEventListener('visibilitychange',sync);
     if(reduced.addEventListener)reduced.addEventListener('change',sync);
     refresh();
+  });
+})();
+</script>
+<script>
+(function(){
+  document.querySelectorAll('.robot-journey').forEach(section=>{
+    const tablist=section.querySelector('.journey-tabs');
+    if(!tablist)return;
+    const tabs=Array.from(tablist.querySelectorAll('[role="tab"]'));
+    const panels=tabs.map(tab=>document.getElementById(tab.getAttribute('aria-controls')));
+    if(panels.some(panel=>!panel||!section.contains(panel)))return;
+    function select(index,focus){
+      tabs.forEach((tab,i)=>{
+        const active=i===index;
+        tab.setAttribute('aria-selected',String(active));
+        tab.tabIndex=active?0:-1;
+        panels[i].hidden=!active;
+      });
+      if(focus)tabs[index].focus();
+    }
+    tabs.forEach((tab,i)=>{
+      tab.addEventListener('click',()=>select(i,false));
+      tab.addEventListener('keydown',event=>{
+        let next;
+        if(event.key==='ArrowRight')next=(i+1)%tabs.length;
+        else if(event.key==='ArrowLeft')next=(i+tabs.length-1)%tabs.length;
+        else if(event.key==='Home')next=0;
+        else if(event.key==='End')next=tabs.length-1;
+        else return;
+        event.preventDefault();
+        select(next,true);
+      });
+    });
   });
 })();
 </script>
