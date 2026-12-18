@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YAMAHA FB-01 — KLANG Case Study / Robot Software</title>
+<meta name="description" content="A KLANG case study: extending a Yamaha FB-01 FM synthesiser from 1986 using external sound control and musical processes.">
+<link rel="stylesheet" href="../CSS/website.css?v=9">
+<style>
+.case-study { background:#000; color:#eee; }
+.case-study .page-heading { margin-bottom:24px; }
+.case-intro { border-top:1px solid var(--line); padding:clamp(28px,4vw,64px) 0 0; }
+.case-kicker { font:400 13px/1.5 Arial,Helvetica,sans-serif; letter-spacing:.08em; color:var(--muted); margin:0 0 20px; }
+.case-title { font:800 clamp(44px,9vw,120px)/.93 Arial,Helvetica,sans-serif; letter-spacing:-.055em; margin:0 0 28px; overflow-wrap:break-word; }
+.case-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.08fr); gap:clamp(32px,6vw,88px); align-items:start; margin-top:clamp(36px,5vw,70px); }
+.case-copy { min-width:0; }
+.case-copy h3 { font:800 clamp(26px,3.3vw,46px)/1.02 Arial,Helvetica,sans-serif; letter-spacing:-.045em; margin:0 0 20px; }
+.case-copy p, .case-copy li, .case-outro p { font:400 clamp(15px,1.5vw,19px)/1.6 Arial,Helvetica,sans-serif; color:#ccc; }
+.case-copy p { margin:0 0 24px; }
+.case-copy section+section { border-top:1px solid #333; margin-top:36px; padding-top:32px; }
+.case-copy ol { margin:0; padding-left:1.4em; }
+.case-copy li { padding-left:.25em; margin-bottom:14px; }
+.case-image { margin:0; min-width:0; }
+.case-image a { display:block; }
+.case-image img { display:block; width:100%; height:auto; }
+.case-image figcaption { margin-top:12px; font:400 13px/1.5 Arial,Helvetica,sans-serif; color:var(--muted); }
+.case-outro { border-top:1px solid #444; margin-top:clamp(48px,7vw,100px); padding:clamp(28px,4vw,58px) 0; }
+.case-outro h2 { font:800 clamp(36px,7vw,94px)/.98 Arial,Helvetica,sans-serif; letter-spacing:-.055em; margin:0 0 24px; }
+.case-outro p { max-width:62ch; margin:0 0 22px; }
+@media(max-width:800px) { .case-grid { grid-template-columns:1fr; } .case-image { max-width:650px; } }
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Main navigation">
+<div class="menu">
+<a href="../index.html">HOME</a>
+<a href="../klang.html">KLANG</a>
+<a href="../images.html">IMAGES</a>
+<a href="../ideas.html">IDEAS</a>
+<a href="../getting-started.html">GETTING STARTED</a>
+<a href="../guides.html">GUIDES</a>
+</div>
+<a class="brand" href="../index.html">robot software.</a>
+<div class="menu right">
+<a href="../create.html">CREATE</a>
+<a href="../resources.html">RESOURCES</a>
+<a href="../support.html">SUPPORT</a>
+<a href="../about.html">ABOUT</a>
+</div>
+</nav>
+</header>
+<main>
+<article class="page case-study">
+  <h1 class="page-heading">CASE STUDY</h1>
+  <div class="case-intro">
+    <p class="case-kicker">KLANG / CLASSICS / 1986</p>
+    <h2 class="case-title">YAMAHA<br>FB-01.</h2>
+    <div class="case-grid">
+      <div class="case-copy">
+        <section>
+          <h3>THE MACHINE.</h3>
+          <p>The Yamaha FB-01 is a four-operator FM synthesiser released in 1986. It is capable of producing everything from soft electric piano sounds to bells, basses and complex metallic textures.</p>
+          <p>Much of its sound programming is accessed through MIDI System Exclusive messages. KLANG brings these controls into a dedicated visual component, without modifying the original hardware.</p>
+          <p><em>The FB-01 component is currently in development for KLANG 0.9.7.</em></p>
+        </section>
+        <section>
+          <h3>THE COMPONENT.</h3>
+          <p>Rather than working through a separate patch editor, you can see the FM algorithm, the four operator envelopes and the parameters that determine the sound in a single component.</p>
+          <p>These parameters can be adjusted manually or connected to other components in KLANG. Slow Waves, envelopes, sequencers and MIDI controllers can become part of the sound design process.</p>
+        </section>
+        <section>
+          <h3>A SIMPLE EXPERIMENT.</h3>
+          <ol>
+            <li>Start with a soft electric piano sound and play a short repeating sequence of notes.</li>
+            <li>Gradually change the level of a modulating operator and listen to the additional harmonics.</li>
+            <li>Connect independent Slow Waves to several operator levels, using different rates and ranges.</li>
+            <li>Connect a single control through several mappers to change multiple parameters together. Perform the changing sound as the underlying sequence continues.</li>
+          </ol>
+        </section>
+        <section>
+          <h3>AN EARLY TEST.</h3>
+          <p>In an initial experiment, the volume control on a large on-screen MIDI keyboard was connected through several mappers to other inputs in the system. This made it possible to control changes in the FM sound with a single gesture.</p>
+          <p>The resulting sounds ranged from distorted metallic bells to FM hums and string-like textures.</p>
+        </section>
+      </div>
+      <figure class="case-image">
+        <a href="../IMAGES_COMPONENTS/Screenshot%202026-12-18%20at%2023.08.00.png" aria-label="View the full-size FB-01 component screenshot"><img src="../IMAGES_COMPONENTS/Screenshot%202026-12-18%20at%2023.08.00.png" alt="Development screenshot of the KLANG Yamaha FB-01 FM block, with the algorithm diagram, operator envelopes and individual parameter sliders." decoding="async"></a>
+        <figcaption>Yamaha FB-01 FM Block in KLANG — development screenshot. Select the image for a closer look.</figcaption>
+      </figure>
+    </div>
+  </div>
+  <section class="case-outro">
+    <h2>AUGMENTING<br>THE OBSOLETE.</h2>
+    <p>A small FM synthesiser becomes part of a much larger musical system. The same instrument can move between bell-like sounds, metallic textures and sustained FM tones as the processes around it change its parameters.</p>
+    <p>The sound is still generated by the original Yamaha hardware. KLANG provides new ways to organise, connect and perform its capabilities.</p>
+    <div class="actions"><a href="../klang.html#fb01">BACK TO KLANG</a></div>
+  </section>
+</article>
+</main>
+<footer>robot software. / KLANG</footer>
+</body>
+</html>
