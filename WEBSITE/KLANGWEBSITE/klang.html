@@ -50,6 +50,7 @@
 .klang-more summary:hover { color:#000; background:#eee; border-color:#eee; }
 .klang-more summary:focus-visible { outline:2px solid #eee; outline-offset:5px; }
 .klang-more h3 { margin:36px 0 20px; font:800 clamp(28px,3vw,46px)/1 Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:-.045em; }
+.klang-more h4 { margin:36px 0 14px; font:700 clamp(19px,1.7vw,26px)/1.15 Arial,Helvetica,sans-serif; letter-spacing:-.025em; }
 </style>
 </head>
 <body>
@@ -85,12 +86,28 @@
       </div>
       <details class="klang-more" name="klang-sections">
         <summary><span class="more-label">SHOW MORE</span><span class="less-label">SHOW LESS</span></summary>
-        <div class="klang-editorial-copy" lang="la">
-          <h3>Lorem ipsum</h3>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-          <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-          <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt.</p>
-          <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est qui dolorem ipsum quia dolor sit amet.</p>
+        <div class="klang-editorial-copy">
+          <h3>WHAT THIS MEANS.</h3>
+          <p>You can extend the capabilities of your existing MIDI synthesisers, changing the way they sound and how they behave over time.</p>
+          <p>A sustained chord can gradually become brighter, more metallic and increasingly complex before returning to its original sound.</p>
+          <p>A repeating bass sequence can change its character with every note.</p>
+          <p>A drum machine can produce continuously evolving variations in pitch, decay and timbre whilst playing the same rhythmic pattern.</p>
+          <p>All without modifying the original hardware.</p>
+
+          <h3>HOW IT IS DONE.</h3>
+          <p>KLANG provides a collection of components that communicate with your synthesisers using MIDI Control Change (CC) and System Exclusive (SysEx) messages.</p>
+
+          <h4>MIDI SYNTH CC BLOCKS</h4>
+          <p>Connect a Slow Wave to the filter cutoff of a synthesiser and hear the sound gradually open and close. Add an envelope to resonance to emphasise particular notes. Introduce small variations in oscillator tuning to create movement and instability.</p>
+
+          <h4>YAMAHA FB-01 FM BLOCK</h4>
+          <p><em>Currently in development.</em></p>
+          <p>The Yamaha FB-01 is a four-operator FM synthesiser originally released in 1986.</p>
+          <p>Using its dedicated KLANG component, you can access the individual operators, envelopes, algorithms and feedback that determine the character of its sounds.</p>
+          <p>Start with a soft electric piano sound.</p>
+          <p>Gradually increase the level of a modulating operator and additional harmonics emerge. The sound becomes brighter, harder and potentially more metallic. Change its envelope and those harmonics might appear only at the beginning of each note, producing a more pronounced percussive attack.</p>
+          <p>Now connect independent Slow Waves to several operator levels.</p>
+          <p>Play the same sequence of notes repeatedly and listen to the sound continuously transform.</p>
         </div>
       </details>
     </section>
