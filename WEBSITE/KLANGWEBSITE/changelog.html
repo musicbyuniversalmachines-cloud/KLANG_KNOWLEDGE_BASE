@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHANGELOG — Robot Software / KLANG</title>
+<meta name="description" content="Recent KLANG releases, improvements and development plans.">
+<link rel="stylesheet" href="CSS/website.css?v=9">
+<style>
+.changelog { padding-bottom:clamp(48px,7vw,100px); }
+.change-intro { border-top:1px solid var(--line); padding:28px 0 clamp(28px,5vw,64px); }
+.change-intro p { color:var(--muted); font:400 clamp(16px,1.7vw,22px)/1.55 Arial,Helvetica,sans-serif; margin:0; max-width:54ch; }
+.release { border-top:1px solid #444; }
+.release:last-child { border-bottom:1px solid #444; }
+.release summary { display:grid; grid-template-columns: minmax(130px,.7fr) minmax(0,1fr) minmax(160px,1fr) 20px; align-items:center; gap:20px; padding:clamp(22px,3vw,40px) 0; cursor:pointer; list-style:none; }
+.release summary::-webkit-details-marker { display:none; }
+.release summary::after { content:""; width:11px; height:11px; border-right:1px solid currentColor; border-bottom:1px solid currentColor; transform:rotate(45deg); justify-self:end; margin-bottom:5px; }
+.release[open] summary::after { transform:rotate(225deg); margin-bottom:-6px; }
+.release summary:focus-visible { outline:1px solid var(--fg); outline-offset:4px; }
+.release summary:hover .release-version { color:#fff; }
+.release-date { color:var(--muted); font:12px/1.5 monospace; letter-spacing:.04em; text-transform:uppercase; }
+.release-version { color:#e4e1d8; font:800 clamp(32px,5vw,64px)/1 Arial,Helvetica,sans-serif; letter-spacing:-.05em; }
+.release-status { color:var(--muted); font:700 12px/1.45 Arial,Helvetica,sans-serif; letter-spacing:.07em; justify-self:start; }
+.release-status.is-dev { color:#d9a56c; }
+.release-status.is-released { color:#e4e1d8; }
+.release-content { padding:0 0 clamp(32px,5vw,72px); max-width:850px; }
+.release-content p, .release-content li { font:400 clamp(16px,1.5vw,19px)/1.6 Arial,Helvetica,sans-serif; color:#ccc; }
+.release-content p { margin:0 0 26px; }
+.release-content h2 { font:800 clamp(27px,4vw,54px)/1.05 Arial,Helvetica,sans-serif; margin:0 0 20px; letter-spacing:-.04em; }
+.release-content h3 { font:700 14px/1.4 Arial,Helvetica,sans-serif; letter-spacing:.07em; margin:30px 0 12px; }
+.release-content ul { padding-left:20px; margin:0; }
+.release-content li { padding-left:4px; margin:0 0 8px; }
+.release-content a:not(.actions a) { color:#eee; text-underline-offset:3px; }
+.release-content .actions { margin:30px 0 0; }
+@media(max-width:700px) {
+  .release summary { grid-template-columns:minmax(0,1fr) auto 18px; gap:10px 12px; }
+  .release-date { grid-column:1; grid-row:1; }
+  .release-version { grid-column:1; grid-row:2; }
+  .release-status { grid-column:2; grid-row:2; font-size:11px; }
+  .release summary::after { grid-column:3; grid-row:2; }
+}
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Main navigation">
+<div class="menu">
+<a href="index.html">HOME</a>
+<a href="klang.html">KLANG</a>
+<a href="images.html">IMAGES</a>
+<a href="ideas.html">IDEAS</a>
+<a href="getting-started.html">GETTING STARTED</a>
+<a href="guides.html">GUIDES</a>
+</div>
+<a class="brand" href="index.html">robot software.</a>
+<div class="menu right">
+<a href="create.html">CREATE</a>
+<a href="resources.html">RESOURCES</a>
+<a href="changelog.html" aria-current="page">CHANGELOG</a>
+<a href="support.html">SUPPORT</a>
+<a href="about.html">ABOUT</a>
+</div>
+</nav>
+
+</header>
+<main>
+<section class="page changelog" aria-labelledby="changelog-heading">
+  <h1 class="page-heading" id="changelog-heading">CHANGELOG.</h1>
+  <div class="change-intro"><p>Recent KLANG releases, new components, improvements and work in development.</p></div>
+
+  <details class="release" id="v097" open>
+    <summary><span class="release-date">December 2026</span><span class="release-version">0.9.7</span><span class="release-status is-dev">IN DEVELOPMENT</span></summary>
+    <div class="release-content">
+      <h2>CLASSICS AND REFINEMENTS.</h2>
+      <p>Introducing specialist components for classic MIDI synthesisers alongside further refinements to KLANG's graphical engine and interface.</p>
+      <h3>NEW — CLASSICS</h3>
+      <ul>
+        <li>Dedicated Yamaha FB-01 FM Block, currently in development, with a visual FM algorithm, operator envelopes and parameter controls.</li>
+        <li>Further CLASSIC synthesiser integrations planned.</li>
+      </ul>
+      <p style="margin:16px 0 0;"><a href="CASE_STUDIES/case-study-fb01.html">Yamaha FB-01 case study</a></p>
+      <h3>IMPROVEMENTS — PLANNED AND IN PROGRESS</h3>
+      <ul>
+        <li>Refinement of the Metal rendering engine.</li>
+        <li>Panel-style component layouts and more direct access to controls without opening the inspector.</li>
+        <li>Transparent Mode refinements and completion of Minimal Mode.</li>
+      </ul>
+      <h3>QA</h3>
+      <ul>
+        <li>Performance testing, general QA and bug fixes.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="release" id="v096">
+    <summary><span class="release-date">December 2026</span><span class="release-version">0.9.6</span><span class="release-status">AWAITING APP STORE REVIEW</span></summary>
+    <div class="release-content">
+      <h2>FAST FOLLOW.</h2>
+      <p>A small follow-up to 0.9.5, focused on fixes and refinements to the new Metal-based version of KLANG.</p>
+      <h3>FIXES</h3>
+      <ul><li>General fixes following the 0.9.5 release.</li></ul>
+    </div>
+  </details>
+
+  <details class="release" id="v095">
+    <summary><span class="release-date">December 2026</span><span class="release-version">0.9.5</span><span class="release-status is-released">RELEASED</span></summary>
+    <div class="release-content">
+      <h2>METALISED.</h2>
+      <p>A new Metal-powered graphical architecture, laying the foundations for more sophisticated musical and visual machines.</p>
+      <h3>RENDERING</h3>
+      <ul><li>Unified GPU-powered canvas for KLANG's musical components and graphical interfaces.</li><li>Geometry caching and rendering improvements.</li></ul>
+      <h3>VISUAL SYSTEMS</h3>
+      <ul><li>Updated visualisation infrastructure and image processing.</li></ul>
+      <h3>INTERACTION</h3>
+      <ul><li>Improvements to canvas navigation, component interaction, wiring and visual consistency.</li></ul>
+      <div class="actions"><a href="https://apps.apple.com/app/id6814828173">VIEW ON THE MAC APP STORE</a></div>
+    </div>
+  </details>
+</section>
+</main>
+<footer>robot software. / KLANG</footer>
+</body>
+</html>
