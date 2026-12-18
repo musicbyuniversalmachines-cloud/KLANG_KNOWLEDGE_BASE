@@ -41,6 +41,15 @@
   .klang-editorial-copy { max-width:100%; }
   .klang-editorial-section { padding-bottom:100px; }
 }
+.klang-more { margin-top:clamp(24px,3vw,40px); }
+.klang-more summary { display:flex; align-items:center; justify-content:space-between; width:150px; min-height:44px; box-sizing:border-box; padding:0 16px; border:1px solid currentColor; cursor:pointer; list-style:none; font:700 13px Arial,Helvetica,sans-serif; letter-spacing:.05em; }
+.klang-more summary::-webkit-details-marker { display:none; }
+.klang-more summary::after { content:"+"; font:400 20px Arial,sans-serif; }
+.klang-more[open] summary::after { content:"−"; }
+.klang-more[open] .more-label, .klang-more:not([open]) .less-label { display:none; }
+.klang-more summary:hover { color:#000; background:#eee; border-color:#eee; }
+.klang-more summary:focus-visible { outline:2px solid #eee; outline-offset:5px; }
+.klang-more h3 { margin:36px 0 20px; font:800 clamp(28px,3vw,46px)/1 Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:-.045em; }
 </style>
 </head>
 <body>
@@ -74,6 +83,16 @@
         <p>Contemporary computation. Existing machines. New behaviours.</p>
         <p>KLANG extends the creative possibilities of classic MIDI synthesisers and analogue modular systems. Rather than replacing your instruments, it introduces new ways to control, connect and compose with them.</p>
       </div>
+      <details class="klang-more" name="klang-sections">
+        <summary><span class="more-label">SHOW MORE</span><span class="less-label">SHOW LESS</span></summary>
+        <div class="klang-editorial-copy" lang="la">
+          <h3>Lorem ipsum</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+          <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt.</p>
+          <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est qui dolorem ipsum quia dolor sit amet.</p>
+        </div>
+      </details>
     </section>
   </div>
   <section class="klang-carousel" aria-label="About KLANG highlights" aria-roledescription="carousel">
@@ -118,18 +137,54 @@
       <div class="klang-editorial-copy">
         <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
       </div>
+      <details class="klang-more" name="klang-sections">
+        <summary><span class="more-label">SHOW MORE</span><span class="less-label">SHOW LESS</span></summary>
+        <div class="klang-editorial-copy" lang="la">
+          <h3>Magna aliqua</h3>
+          <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+          <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt.</p>
+          <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est qui dolorem ipsum quia dolor sit amet.</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        </div>
+      </details>
     </section>
     <section class="klang-editorial-section">
       <h2 lang="la">Consectetur</h2>
       <div class="klang-editorial-copy">
         <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt.</p>
       </div>
+      <details class="klang-more" name="klang-sections">
+        <summary><span class="more-label">SHOW MORE</span><span class="less-label">SHOW LESS</span></summary>
+        <div class="klang-editorial-copy" lang="la">
+          <h3>Vitae dicta</h3>
+          <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt.</p>
+          <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est qui dolorem ipsum quia dolor sit amet.</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        </div>
+      </details>
     </section>
   </div>
 </section>
 </main>
 <footer>robot software. / KLANG</footer>
 <script>
+// Keep the chosen control in view when an earlier section collapses.
+document.querySelectorAll('.klang-more summary').forEach(summary => {
+  summary.addEventListener('click', event => {
+    const previous = document.querySelector('.klang-more[open]');
+    if (!previous || previous === summary.parentElement) return;
+    const top = summary.getBoundingClientRect().top;
+    event.preventDefault();
+    previous.open = false;
+    summary.parentElement.open = true;
+    requestAnimationFrame(() => {
+      const shift = summary.getBoundingClientRect().top - top;
+      window.scrollBy({ top: shift, behavior: 'instant' });
+    });
+  });
+});
+
 (() => {
   const carousel = document.querySelector('.klang-carousel');
   const track = carousel.querySelector('.klang-carousel-track');
