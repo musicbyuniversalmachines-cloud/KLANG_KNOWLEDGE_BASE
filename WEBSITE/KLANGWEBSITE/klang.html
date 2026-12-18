@@ -60,6 +60,19 @@
 .klang-classic-image img { display:block; width:100%; height:auto; }
 .klang-classic-actions { margin-top:32px; margin-bottom:0; }
 @media(max-width:800px) { .klang-classic { grid-template-columns:1fr; } .klang-classic-image { max-width:600px; } }
+/* Same editorial tab treatment as the homepage journeys. */
+.klang-journey .journey-tabs { display:flex; align-items:stretch; gap:clamp(8px,2vw,28px); border-bottom:1px solid #444; margin:0 0 24px; }
+.klang-journey .journey-tabs button { appearance:none; background:transparent; border:0; border-bottom:3px solid transparent; color:#888; cursor:pointer; font:700 clamp(12px,1.3vw,15px)/1.4 Arial,Helvetica,sans-serif; letter-spacing:.09em; padding:14px clamp(6px,1.2vw,16px) 12px; flex:0 1 auto; white-space:nowrap; }
+.klang-journey .journey-tabs button[aria-selected="true"] { color:#eee; border-bottom-color:#df6b37; }
+.klang-journey .journey-tabs button:hover { color:#eee; }
+.klang-journey .journey-tabs button:focus-visible,.klang-journey .journey-panel:focus-visible { outline:1px solid #eee; outline-offset:3px; }
+.klang-journey .journey-panel[hidden] { display:none !important; }
+.klang-journey h3 { margin:36px 0 20px; font:800 clamp(28px,3vw,46px)/1 Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:-.045em; }
+.klang-journey h4 { margin:36px 0 14px; font:700 clamp(19px,1.7vw,26px)/1.15 Arial,Helvetica,sans-serif; letter-spacing:-.025em; }
+.klang-journey .journey-panel > .klang-editorial-copy:first-child > h3:first-child { margin-top:0; }
+.klang-journey .klang-classic { margin-top:0; }
+.klang-journey .klang-classic h4 { margin-top:0; }
+@media(max-width:420px) { .klang-journey .journey-tabs { gap:2px; } .klang-journey .journey-tabs button { flex:1 1 auto; padding-inline:4px; letter-spacing:.04em; } }
 </style>
 </head>
 <body>
@@ -90,28 +103,36 @@
   <div class="klang-editorial" style="margin-top:0;">
     <section class="klang-editorial-section" style="border-top:0;margin-top:0;padding-bottom:0;">
       <h2>AUGMENTING<br>THE OBSOLETE.</h2>
+      <div class="klang-journey" id="augmenting-journey">
+        <div class="journey-tabs" role="tablist" aria-label="Augmenting the obsolete">
+          <button type="button" role="tab" id="augmenting-tab-what" aria-controls="augmenting-panel-what" aria-selected="true" tabindex="0">WHAT</button>
+          <button type="button" role="tab" id="augmenting-tab-how" aria-controls="augmenting-panel-how" aria-selected="false" tabindex="-1">HOW</button>
+          <button type="button" role="tab" id="augmenting-tab-examples" aria-controls="augmenting-panel-examples" aria-selected="false" tabindex="-1">EXAMPLES</button>
+        </div>
+        <div class="journey-panel" id="augmenting-panel-what" role="tabpanel" aria-labelledby="augmenting-tab-what" tabindex="0">
       <div class="klang-editorial-copy">
         <p>Contemporary computation. Existing machines. New behaviours.</p>
         <p>KLANG extends the creative possibilities of classic MIDI synthesisers and analogue modular systems. Rather than replacing your instruments, it introduces new ways to control, connect and compose with them.</p>
       </div>
-      <details class="klang-more" name="klang-sections">
-        <summary><span class="more-label">SHOW MORE</span><span class="less-label">SHOW LESS</span></summary>
-        <div class="klang-editorial-copy klang-copy-wide">
+          <div class="klang-editorial-copy klang-copy-wide">
           <h3>WHAT THIS MEANS.</h3>
           <p>You can extend the capabilities of your existing MIDI synthesisers, changing the way they sound and how they behave over time.</p>
           <p>A sustained chord can gradually become brighter, more metallic and increasingly complex before returning to its original sound.</p>
           <p>A repeating bass sequence can change its character with every note.</p>
           <p>A drum machine can produce continuously evolving variations in pitch, decay and timbre whilst playing the same rhythmic pattern.</p>
           <p>All without modifying the original hardware.</p>
-
+          </div>
+        </div>
+        <div class="journey-panel" id="augmenting-panel-how" role="tabpanel" aria-labelledby="augmenting-tab-how" tabindex="0" hidden>
+          <div class="klang-editorial-copy klang-copy-wide">
           <h3>HOW IT IS DONE.</h3>
           <p>KLANG provides a collection of components that communicate with your synthesisers using MIDI Control Change (CC) and System Exclusive (SysEx) messages.</p>
 
           <h4>MIDI SYNTH CC BLOCKS</h4>
           <p>Connect a Slow Wave to the filter cutoff of a synthesiser and hear the sound gradually open and close. Add an envelope to resonance to emphasise particular notes. Introduce small variations in oscillator tuning to create movement and instability.</p>
-
+          </div>
         </div>
-
+        <div class="journey-panel" id="augmenting-panel-examples" role="tabpanel" aria-labelledby="augmenting-tab-examples" tabindex="0" hidden>
         <section class="klang-classic" id="fb01" aria-labelledby="fb01-title">
           <div class="klang-editorial-copy">
           <h4 id="fb01-title">YAMAHA FB-01 FM BLOCK</h4>
@@ -130,7 +151,8 @@
             <img src="IMAGES_COMPONENTS/Screenshot%202026-12-18%20at%2023.08.00.png" alt="Yamaha FB-01 FM block in KLANG, showing eight parts, the FM algorithm, four operator envelopes and synthesis parameter controls." loading="lazy" decoding="async">
           </figure>
         </section>
-      </details>
+        </div>
+      </div>
     </section>
   </div>
   <section class="klang-carousel" aria-label="About KLANG highlights" aria-roledescription="carousel">
@@ -207,14 +229,41 @@
 </main>
 <footer>robot software. / KLANG</footer>
 <script>
-// Open the relevant editorial section when returning from the FB-01 case study.
-if (location.hash === '#fb01') {
-  const section = document.getElementById('fb01');
-  if (section) {
-    section.closest('details').open = true;
-    requestAnimationFrame(() => section.scrollIntoView({block:'start'}));
+// The FB-01 case-study backlink opens the correct journey panel.
+(() => {
+  const journey = document.getElementById('augmenting-journey');
+  const tabs = Array.from(journey.querySelectorAll('[role="tab"]'));
+  const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+  function select(index, focus = false) {
+    tabs.forEach((tab, i) => {
+      const active = i === index;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+      panels[i].hidden = !active;
+    });
+    if (focus) tabs[index].focus();
   }
-}
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => select(i));
+    tab.addEventListener('keydown', event => {
+      let next;
+      if (event.key === 'ArrowRight') next = (i + 1) % tabs.length;
+      else if (event.key === 'ArrowLeft') next = (i + tabs.length - 1) % tabs.length;
+      else if (event.key === 'Home') next = 0;
+      else if (event.key === 'End') next = tabs.length - 1;
+      else return;
+      event.preventDefault();
+      select(next, true);
+    });
+  });
+  function followHash() {
+    if (location.hash !== '#fb01') return;
+    select(tabs.findIndex(tab => tab.id === 'augmenting-tab-examples'));
+    requestAnimationFrame(() => document.getElementById('fb01').scrollIntoView({block:'start'}));
+  }
+  window.addEventListener('hashchange', followHash);
+  followHash();
+})();
 // Keep the chosen control in view when an earlier section collapses.
 document.querySelectorAll('.klang-more summary').forEach(summary => {
   summary.addEventListener('click', event => {
