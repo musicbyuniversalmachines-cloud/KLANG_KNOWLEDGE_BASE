@@ -422,6 +422,7 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 .robot-journey .journey-panel[hidden] { display:none !important; }
 .robot-industrial.robot-journey .journey-intro { margin:0 0 24px; max-width:none; padding-bottom:16px; border-bottom:1px solid var(--industrial-rule,#444); }
 .robot-journey .journey-placeholder { display:grid; place-items:center; width:100%; aspect-ratio:16/10; border:1px solid var(--industrial-rule,#444); border-radius:14px; background:var(--industrial-image-background,#151515); color:var(--industrial-muted,#888); font:12px/1.4 monospace; letter-spacing:.1em; }
+.robot-video-single.robot-journey .journey-placeholder { max-width:900px; aspect-ratio:16/9; border-radius:12px; }
 @media(max-width:420px) { .robot-journey .journey-tabs { gap:2px; } .robot-journey .journey-tabs button { flex:1 1 auto; padding-inline:4px; letter-spacing:.04em; } }
 </style>
 <style>
@@ -613,13 +614,19 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 
 
 
-<section aria-label="BUILD WEIRD MACHINES" class="robot-industrial robot-industrial-dark headline-monumental robot-video-single">
+<section aria-label="BUILD WEIRD MACHINES" class="robot-industrial robot-industrial-dark headline-monumental robot-video-single robot-journey">
   <div class="industrial-inner" data-layout="LAYOUT_COPY_YOUTUBE_SINGLE">
-    <header>
+    <header class="feature-intro">
       <p class="feature-kicker">KLANG / EXPERIMENTAL SYSTEMS</p>
       <h2 class="feature-title">BUILD<br>WEIRD<br>MACHINES.</h2>
-      <p class="feature-copy">then play loud and annoy your neighbours</p>
     </header>
+    <div class="journey-tabs" role="tablist" aria-label="Build weird machines workflow">
+      <button type="button" role="tab" id="weird-tab-build" aria-controls="weird-panel-build" aria-selected="true" tabindex="0">BUILD</button>
+      <button type="button" role="tab" id="weird-tab-connect" aria-controls="weird-panel-connect" aria-selected="false" tabindex="-1">CONNECT</button>
+      <button type="button" role="tab" id="weird-tab-mutate" aria-controls="weird-panel-mutate" aria-selected="false" tabindex="-1">MUTATE</button>
+    </div>
+    <div class="journey-panel" id="weird-panel-build" role="tabpanel" aria-labelledby="weird-tab-build" tabindex="0">
+      <p class="feature-copy journey-intro">then play loud and annoy your neighbours</p>
     <div class="feature-video" data-primitive="NATIVE_MP4">
 <div class="gallery-native-player" style="position:relative;width:100%;height:100%;background:#000;">
       <video data-gallery-native muted playsinline preload="auto" style="display:block;width:100%;height:100%;aspect-ratio:16/9;background:#000;" aria-label="KLANG video">
@@ -631,6 +638,15 @@ body { --home-font:Arial,Helvetica,sans-serif; }
         <button type="button" data-sound aria-label="Turn sound on"></button>
       </div>
       </div>
+    </div>
+    </div>
+    <div class="journey-panel" id="weird-panel-connect" role="tabpanel" aria-labelledby="weird-tab-connect" tabindex="0" hidden>
+      <p class="feature-copy journey-intro" lang="la">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      <div class="journey-placeholder" aria-hidden="true">VIDEO / IMAGE</div>
+    </div>
+    <div class="journey-panel" id="weird-panel-mutate" role="tabpanel" aria-labelledby="weird-tab-mutate" tabindex="0" hidden>
+      <p class="feature-copy journey-intro" lang="la">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+      <div class="journey-placeholder" aria-hidden="true">VIDEO / IMAGE</div>
     </div>
     <footer class="feature-footer"><span>ROBOT SOFTWARE / KLANG</span><span>05</span></footer>
   </div>
@@ -1092,7 +1108,7 @@ body { --home-font:Arial,Helvetica,sans-serif; }
     }
     function start(){video.play().catch(refresh);}
     function sync(){
-      if(visible&&!document.hidden&&!manualPause&&(!reduced.matches||manualPlay)){
+      if(visible&&!container.closest("[hidden]")&&!document.hidden&&!manualPause&&(!reduced.matches||manualPlay)){
         if(video.paused&&!video.ended)start();
       }else video.pause();
     }
@@ -1131,6 +1147,7 @@ body { --home-font:Arial,Helvetica,sans-serif; }
         tab.setAttribute('aria-selected',String(active));
         tab.tabIndex=active?0:-1;
         panels[i].hidden=!active;
+        if(!active)panels[i].querySelectorAll('video').forEach(video=>video.pause());
       });
       if(focus)tabs[index].focus();
     }
