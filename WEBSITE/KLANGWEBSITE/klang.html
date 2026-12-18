@@ -52,6 +52,14 @@
 .klang-more summary:focus-visible { outline:2px solid #eee; outline-offset:5px; }
 .klang-more h3 { margin:36px 0 20px; font:800 clamp(28px,3vw,46px)/1 Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:-.045em; }
 .klang-more h4 { margin:36px 0 14px; font:700 clamp(19px,1.7vw,26px)/1.15 Arial,Helvetica,sans-serif; letter-spacing:-.025em; }
+/* CLASSIC component example — keep the original interface at its natural proportions. */
+.klang-classic { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:clamp(28px,5vw,72px); align-items:start; margin-top:36px; scroll-margin-top:24px; }
+.klang-classic .klang-editorial-copy { max-width:none; min-width:0; }
+.klang-classic h4 { margin-top:0; }
+.klang-classic-image { margin:0; min-width:0; }
+.klang-classic-image img { display:block; width:100%; height:auto; }
+.klang-classic-actions { margin-top:32px; margin-bottom:0; }
+@media(max-width:800px) { .klang-classic { grid-template-columns:1fr; } .klang-classic-image { max-width:600px; } }
 </style>
 </head>
 <body>
@@ -101,7 +109,11 @@
           <h4>MIDI SYNTH CC BLOCKS</h4>
           <p>Connect a Slow Wave to the filter cutoff of a synthesiser and hear the sound gradually open and close. Add an envelope to resonance to emphasise particular notes. Introduce small variations in oscillator tuning to create movement and instability.</p>
 
-          <h4>YAMAHA FB-01 FM BLOCK</h4>
+        </div>
+
+        <section class="klang-classic" id="fb01" aria-labelledby="fb01-title">
+          <div class="klang-editorial-copy">
+          <h4 id="fb01-title">YAMAHA FB-01 FM BLOCK</h4>
           <p><em>Currently in development.</em></p>
           <p>The Yamaha FB-01 is a four-operator FM synthesiser originally released in 1986.</p>
           <p>Using its dedicated KLANG component, you can access the individual operators, envelopes, algorithms and feedback that determine the character of its sounds.</p>
@@ -109,7 +121,14 @@
           <p>Gradually increase the level of a modulating operator and additional harmonics emerge. The sound becomes brighter, harder and potentially more metallic. Change its envelope and those harmonics might appear only at the beginning of each note, producing a more pronounced percussive attack.</p>
           <p>Now connect independent Slow Waves to several operator levels.</p>
           <p>Play the same sequence of notes repeatedly and listen to the sound continuously transform.</p>
-        </div>
+            <div class="actions klang-classic-actions">
+              <a href="case-study-fb01.html">CASE STUDY</a>
+            </div>
+          </div>
+          <figure class="klang-classic-image">
+            <img src="IMAGES_COMPONENTS/Screenshot%202026-12-18%20at%2023.08.00.png" alt="Yamaha FB-01 FM block in KLANG, showing eight parts, the FM algorithm, four operator envelopes and synthesis parameter controls." loading="lazy" decoding="async">
+          </figure>
+        </section>
       </details>
     </section>
   </div>
@@ -187,6 +206,14 @@
 </main>
 <footer>robot software. / KLANG</footer>
 <script>
+// Open the relevant editorial section when returning from the FB-01 case study.
+if (location.hash === '#fb01') {
+  const section = document.getElementById('fb01');
+  if (section) {
+    section.closest('details').open = true;
+    requestAnimationFrame(() => section.scrollIntoView({block:'start'}));
+  }
+}
 // Keep the chosen control in view when an earlier section collapses.
 document.querySelectorAll('.klang-more summary').forEach(summary => {
   summary.addEventListener('click', event => {
