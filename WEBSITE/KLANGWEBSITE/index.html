@@ -433,19 +433,18 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 .gallery-video-controls svg { width:24px; height:24px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
 </style>
 <style>
-/* HOME identity actions — cream primary and outlined secondary. */
-.home-hero-caption.identity .hero-store-row { display:flex; flex-wrap:wrap; justify-content:flex-start; gap:clamp(10px,1.5vw,26px); margin:clamp(20px,3vw,52px) 0 0; padding:0; }
-.home-hero-caption.identity .hero-store-link { display:inline-flex; align-items:center; justify-content:space-between; gap:clamp(16px,2.6vw,44px); min-width:0; background:#f1eee3; border:1px solid #f1eee3; color:#080808; padding:clamp(12px,1.3vw,23px) clamp(16px,2vw,35px); box-sizing:border-box; font:700 clamp(13px,1.2vw,22px)/1.2 Arial,Helvetica,sans-serif; letter-spacing:.025em; text-decoration:none; white-space:nowrap; pointer-events:none; }
-.home-hero-caption.identity .hero-store-link.secondary { background:rgba(0,0,0,.38); color:#f1eee3; }
-.home-hero-caption.identity .hero-store-link span { font-size:1.3em; line-height:1; font-weight:400; }
-.home-hero-caption.identity .hero-store-link:hover { background:#080808; color:#f1eee3; }
-.home-hero-caption.identity .hero-store-link.secondary:hover { background:#f1eee3; color:#080808; }
+/* HOME identity action — single two-line Mac App Store button. */
+.home-hero-caption.identity .hero-store-row { display:flex; justify-content:flex-start; margin:clamp(20px,3vw,52px) 0 0; padding:0; }
+.home-hero-caption.identity .hero-store-link { display:inline-flex; flex-direction:column; align-items:center; justify-content:center; gap:7px; min-width:min(100%,clamp(250px,23vw,440px)); min-height:clamp(74px,7vw,134px); background:rgba(16,16,16,.88); border:2px solid #444; border-radius:6px; color:#f1eee3; padding:clamp(13px,1.5vw,26px) clamp(22px,3.1vw,52px); box-sizing:border-box; text-decoration:none; white-space:nowrap; pointer-events:none; transition:background .18s ease,border-color .18s ease; }
+.home-hero-text .home-hero-caption.identity .hero-store-price { font-family:Menlo,"Courier New",monospace !important; font-size:clamp(18px,1.65vw,30px); font-weight:500; line-height:1.15; letter-spacing:.09em; color:#f1eee3; }
+.home-hero-text .home-hero-caption.identity .hero-store-subtitle { font-family:var(--home-font) !important; font-size:clamp(13px,1.1vw,21px); font-weight:700; line-height:1.15; letter-spacing:0; color:#e87532; }
+.home-hero-caption.identity .hero-store-link:hover { background:rgba(34,34,34,.95); border-color:#888; }
 .home-hero-caption.identity .hero-store-link:focus-visible { outline:2px solid #f1eee3; outline-offset:4px; }
 .home-hero-caption.identity.is-visible .hero-store-link { pointer-events:auto; }
 .home-hero-caption.identity:not(.is-visible) .hero-store-row { visibility:hidden; }
 @media(max-height:500px) and (min-width:801px) {
   .home-hero-caption.identity .hero-store-row { margin-top:14px; }
-  .home-hero-caption.identity .hero-store-link { padding:10px 16px; }
+  .home-hero-caption.identity .hero-store-link { min-height:0; padding:10px 24px; }
 }
 </style>
 </head>
@@ -481,8 +480,10 @@ body { --home-font:Arial,Helvetica,sans-serif; }
       <p class="hero-description">A visual environment for building and performing hybrid music systems.</p>
       <p class="hero-tagline">Analogue and Retro Synth Augmentation.</p>
       <div class="hero-store-row">
-        <a class="hero-store-link" href="https://apps.apple.com/app/id6814828173" aria-label="Get KLANG on the Mac App Store">APP STORE <span aria-hidden="true">↗</span></a>
-        <a class="hero-store-link secondary" href="klang.html">EXPLORE KLANG <span aria-hidden="true">↗</span></a>
+        <a class="hero-store-link" href="https://apps.apple.com/app/id6814828173" aria-label="Get KLANG for £69.99 on the Mac App Store">
+          <span class="hero-store-price">GET IT — £69.99</span>
+          <span class="hero-store-subtitle">App Store</span>
+        </a>
       </div>
     </div>
     <div class="home-hero-caption purpose" data-slide="1" aria-hidden="true">Analogue and<br>Retro Synth<br>Augmentation</div>
