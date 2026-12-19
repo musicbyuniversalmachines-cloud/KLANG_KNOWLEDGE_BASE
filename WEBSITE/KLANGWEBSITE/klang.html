@@ -1561,7 +1561,7 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     const initial=Array.from(root.querySelectorAll(".retro-node"));
     const credits=Array.from(root.querySelectorAll("[data-node-credit]"));
     const button=root.querySelector(".retro-nodes-pause");
-    if(!svg||!holder||!creditHolder||initial.length!==4||credits.length!==4||!button)return;
+    if(!svg||!holder||!stage||!creditHolder||initial.length!==4||credits.length!==4||!button)return;
     const media=window.matchMedia("(prefers-reduced-motion: reduce)");
     const panel=root.closest("[role=tabpanel]");
     let visible=!("IntersectionObserver" in window),paused=false,frameId=null,last=null;
@@ -1581,6 +1581,26 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
       p.setAttribute("class",cls);p.setAttribute("pathLength","100");svg.append(p);return p;
     }
     function moving(){return visible&&!document.hidden&&!(panel&&panel.hidden)&&!paused&&!media.matches;}
+    // A second, independent clock controls the entire network composite.
+    // It never resets when a node is added, removed, settled or rewired.
+    // Keep attribution and the pause button outside the fading stage.
+    let exposure={from:1,to:1,elapsed:0,fade:0,hold:range(1600,4600)};
+    function expose(dt){
+      exposure.elapsed+=dt;
+      if(exposure.elapsed>=exposure.fade+exposure.hold){
+        const targets=[0,.06,.18,.36,.62,.88,1].filter(v=>Math.abs(v-exposure.to)>.05);
+        const target=pick(targets);
+        const band=pick([[420,900],[1100,2200],[2700,4400]]);
+        exposure={from:exposure.to,to:target,elapsed:0,fade:range(...band),hold:range(1100,5700)};
+      }
+      const u=exposure.fade?clamp(exposure.elapsed/exposure.fade,0,1):1;
+      const opacity=mix(exposure.from,exposure.to,u*u*(3-2*u)).toFixed(3);
+      if(stage.style.opacity!==opacity)stage.style.opacity=opacity;
+    }
+    function restoreExposure(){
+      exposure={from:1,to:1,elapsed:0,fade:0,hold:range(1600,4600)};
+      stage.style.opacity="1";
+    }
     function setGraph(wanted,immediate=false){
       for(const e of edges.values()){e.fromO=e.toO;e.toO=0;e.fromB=e.toB;}
       for(const [a,b] of wanted){
@@ -1759,6 +1779,7 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
       if(!moving()){last=null;return;}
       const dt=last===null?0:Math.min(t-last,50);last=t;
       elapsed+=dt;signalTime+=dt*signalRate;
+      expose(dt);
       if(phase==="settled"&&elapsed>=settleTime)chooseMove();
       if(phase==="swish"&&elapsed>=duration)finishMove();
       draw();
@@ -1766,7 +1787,7 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     }
     function sync(){
       button.hidden=media.matches;button.textContent=paused?"RESUME":"PAUSE";button.setAttribute("aria-pressed",String(paused));
-      if(media.matches&&phase==="swish"){finishMove();draw();}
+      if(media.matches){restoreExposure();if(phase==="swish"){finishMove();draw();}}
       if(moving()){
         if(frameId===null){last=null;frameId=window.requestAnimationFrame(tick);prepare();}
       }else{if(frameId!==null)window.cancelAnimationFrame(frameId);frameId=null;last=null;}
