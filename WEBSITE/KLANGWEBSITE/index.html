@@ -168,11 +168,6 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 .robot-industrial.robot-video-single .feature-copy {color:var(--industrial-copy,#aaa);font-size:clamp(16px,3vw,25px);line-height:1.55;margin:24px 0 32px;}
 .robot-industrial.robot-video-single .feature-video {width:100%;max-width:900px;margin:0;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:var(--industrial-image-background,#151515);}
 .robot-industrial.robot-video-single .feature-footer {border-top:1px solid var(--industrial-rule,#444);margin-top:30px;padding-top:14px;display:flex;justify-content:space-between;gap:12px;font-size:12px;color:var(--industrial-muted,#888);}
-.rs-machines{background:#000;color:#f1eee3;font:16px/1.6 "Courier New",Courier,monospace;padding:28px clamp(12px,4vw,52px);box-sizing:border-box;overflow-wrap:anywhere;text-align:left}
-.rs-machines *{box-sizing:border-box}.rs-machines .inner{max-width:1100px;margin:auto;border:1px solid #77756d;padding:clamp(14px,3vw,30px)}
-.rs-machines h2{font: bold clamp(22px,3vw,32px)/1.3 "Courier New",monospace;margin:12px 0;text-transform:uppercase;color:inherit}
-.rs-machines p{margin:12px 0;color:inherit}.rs-machines .meta{font-size:13px;color:#f1eee3}.rs-machines .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}
-.rs-machines article{border:1px solid #77756d;padding:14px;min-width:0}.rs-machines h3{font-size:17px;text-transform:uppercase;margin:8px 0;color:inherit}.rs-machines a{color:inherit;text-decoration:underline;text-underline-offset:3px}.rs-machines a:hover,.rs-machines a:focus-visible{background:#f1eee3;color:#000}.rs-machines figure{margin:24px 0}.rs-machines img{display:block;width:100%;height:auto;border:1px solid #77756d}.rs-machines figcaption{font-size:13px;margin-top:8px}.rs-machines .rule{border-top:3px double #77756d;margin:18px 0}.rs-machines .cursor{display:inline-block;width:.65em;height:1em;background:#f1eee3;vertical-align:-.12em}@media(max-width:760px){.rs-machines .grid{grid-template-columns:1fr}}
 .robot-news-collage{background:#000;color:#f1eee3;padding:0 0 32px;text-shadow:none}
 .robot-news-collage .robot-news-actions{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:18px 4.5% 0}
 .robot-news-collage .robot-news-actions a{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid #d8d2c6;color:#f1eee3;background:#080808;padding:18px 22px;font:400 clamp(13px,1.6vw,20px)/1.4 "Courier New",monospace;letter-spacing:.12em;text-decoration:none;box-sizing:border-box}
@@ -311,8 +306,8 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 .home-editorial { padding-left:var(--home-gutter); padding-right:var(--home-gutter); }
 .home-editorial p { max-width:none; margin:0; }
 #home > section { width:100%; box-sizing:border-box; }
-#home > .rs-machines, #home > .robot-live-feed, #home > section[aria-label="News"] { padding-left:0 !important; padding-right:0 !important; }
-#home > .rs-machines .inner, #home > .robot-live-feed .live-feed-inner { max-width:none; width:100%; margin:0; padding-left:0; padding-right:0; border-left:0; border-right:0; border-radius:0; }
+#home > .robot-live-feed, #home > section[aria-label="News"] { padding-left:0 !important; padding-right:0 !important; }
+#home > .robot-live-feed .live-feed-inner { max-width:none; width:100%; margin:0; padding-left:0; padding-right:0; border-left:0; border-right:0; border-radius:0; }
 #home > section[aria-label="News"] > div { max-width:none !important; margin:0 !important; }
 #home > .robot-live-feed { --feed-foreground:var(--home-cream); }
 #home > .robot-industrial.robot-industrial-dark { --industrial-ink:var(--home-cream); --industrial-copy:var(--home-cream); }
@@ -903,12 +898,7 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 })();
 </script>
 
-<!-- RESTORED SECTION_MACHINES_AS_MATERIAL -->
-<section class="rs-machines" aria-labelledby="rs-machines-title"><div class="inner">
-<div class="meta">&gt; KLANG / RESEARCH &amp; DEVELOPMENT</div><h2 id="rs-machines-title">&gt; Machines as material</h2><div class="rule"></div>
-<p>KLANG is a visual environment for constructing and performing hybrid musical systems using MIDI, control voltage and computational processes.</p><div class="grid"><article><div class="meta">[01]</div><h3>Extended MIDI techniques</h3><p>Explore how existing MIDI instruments can participate in evolving musical systems.</p><a href="https://github.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/blob/main/SEMANTIC_MIDI.md" target="_blank" rel="noopener noreferrer">&gt; READ DOCUMENT</a></article><article><div class="meta">[02]</div><h3>Machine as material</h3><p>Consider the behaviours of musical machines as compositional material.</p><a href="https://github.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/blob/main/MACHINE_AS_MATERIAL.md" target="_blank" rel="noopener noreferrer">&gt; READ DOCUMENT</a></article><article><div class="meta">[03]</div><h3>Musical event visualisation</h3><p>Explore graphical representations of musical activity and behaviour over time.</p><a href="https://github.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/blob/main/MUSICAL_EVENT_VISUALISATION.md" target="_blank" rel="noopener noreferrer">&gt; READ DOCUMENT</a></article></div>
-<figure><img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/IMAGES/PUBLICITY/KLANG_0_9_5_SUBMISSION_TEXT_TRIGGERS_20261211.png" alt="KLANG dark canvas with Text Trigger components announcing the 0.9.5 App Store submission" loading="lazy"><figcaption>From the visual archive — KLANG 0.9.5 submission announcement, 11 December 2026. Submission is not release confirmation.</figcaption></figure>
-<div class="rule"></div><div class="meta">01 — GitHub-driven website content | 12 December 2026</div><p aria-hidden="true">&gt; <span class="cursor"></span></p></div></section>
+
 
 
 </section>
