@@ -19,7 +19,8 @@
   const https=url=>{try{return new URL(url).protocol==="https:";}catch(_){return false;}};
   const valid=d=>d&&typeof d.NAME==="string"&&Number.isInteger(d.YEAR)&&
     typeof d.IMAGE_TITLE==="string"&&typeof d.AUTHOR==="string"&&typeof d.LICENSE==="string"&&
-    https(d.IMAGE_URL)&&https(d.SOURCE_URL)&&https(d.LICENSE_URL);
+    https(d.IMAGE_URL)&&https(d.SOURCE_URL)&&https(d.LICENSE_URL)&&
+    d.MIDI_IN===true&&d.MIDI_FACTORY===true&&d.MIDI_VERIFIED===true&&https(d.MIDI_SOURCE_URL);
   function init(root) {
     const svg=root.querySelector("[data-retro-wires]");
     const holder=root.querySelector(".retro-nodes-cards");

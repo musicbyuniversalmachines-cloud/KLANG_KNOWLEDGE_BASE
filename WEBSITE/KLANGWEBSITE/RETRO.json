@@ -9,7 +9,12 @@
     "LICENSE": "CC BY-SA 3.0",
     "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/3.0/",
     "LICENSE_CHECKED": "2026-12-19",
-    "SOURCE_CHANGES": "Source image previously cropped and retouched by Clusternote."
+    "SOURCE_CHANGES": "Source image previously cropped and retouched by Clusternote.",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://www.opl3.com/wp-content/uploads/2018/11/FB01E.pdf#page=5",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
     "NAME": "Yamaha DX7",
@@ -20,7 +25,12 @@
     "AUTHOR": "Leo-setä",
     "LICENSE": "CC BY 2.0",
     "LICENSE_URL": "https://creativecommons.org/licenses/by/2.0/",
-    "LICENSE_CHECKED": "2026-12-19"
+    "LICENSE_CHECKED": "2026-12-19",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://synthfool.com/docs/Yamaha/DX_Series/Yamaha%20DX7%20Operating%20Manual.pdf#page=22",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
     "NAME": "Roland D-50",
@@ -31,7 +41,12 @@
     "AUTHOR": "iixorbiusii",
     "LICENSE": "Public domain",
     "LICENSE_URL": "https://commons.wikimedia.org/wiki/File:Roland_D-50_Front.JPG#Licensing",
-    "LICENSE_CHECKED": "2026-12-19"
+    "LICENSE_CHECKED": "2026-12-19",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://cdn.roland.com/assets/media/pdf/D-50_OM.pdf#page=51",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
     "NAME": "Korg M1",
@@ -42,7 +57,12 @@
     "AUTHOR": "Warren B.",
     "LICENSE": "CC BY-SA 2.0",
     "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "LICENSE_CHECKED": "2026-12-19"
+    "LICENSE_CHECKED": "2026-12-19",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://cdn.korg.com/us/support/download/files/e223761dc7dee38a7c3c76983ddf2ea1.pdf#page=6",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
     "NAME": "Roland Juno-106",
@@ -53,19 +73,29 @@
     "AUTHOR": "Iainf",
     "LICENSE": "Public domain",
     "LICENSE_URL": "https://commons.wikimedia.org/wiki/File:Roland-Juno-106.jpg#Licensing",
-    "LICENSE_CHECKED": "2026-12-19"
+    "LICENSE_CHECKED": "2026-12-19",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://cdn.roland.com/assets/media/pdf/JUNO-106_OM.pdf#page=26",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
-    "NAME": "Roland Jupiter-8",
-    "YEAR": 1981,
-    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Roland_Jupiter-8_%281981%29.jpg",
-    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland_Jupiter-8_(1981).jpg",
-    "IMAGE_TITLE": "Roland Jupiter-8 (1981).jpg",
-    "AUTHOR": "Ed Uthman; derivative by Clusternote",
-    "LICENSE": "CC BY-SA 2.0",
-    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "NAME": "Roland Jupiter-6",
+    "YEAR": 1983,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Roland_Jupiter-6.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland_Jupiter-6.jpg",
+    "IMAGE_TITLE": "Roland Jupiter-6.jpg",
+    "AUTHOR": "Svuntutheysari; background removed by ZoeB",
+    "LICENSE": "CC BY-SA 3.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/3.0/",
     "LICENSE_CHECKED": "2026-12-19",
-    "SOURCE_CHANGES": "Source image is a derivative by Clusternote."
+    "SOURCE_CHANGES": "Source image background removed by ZoeB.",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://synthfool.com/docs/Roland/Roland_Jupiter6/Roland_Jupiter_6_Owners_Manual.pdf#page=37",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
     "NAME": "Roland JX-3P",
@@ -76,7 +106,12 @@
     "AUTHOR": "Reinhard H",
     "LICENSE": "CC BY-SA 4.0",
     "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "LICENSE_CHECKED": "2026-12-19"
+    "LICENSE_CHECKED": "2026-12-19",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://static.roland.com/assets/media/pdf/JX-3P_OM.pdf#page=29",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
     "NAME": "Roland JX-8P",
@@ -87,40 +122,61 @@
     "AUTHOR": "François Warnet",
     "LICENSE": "Public domain",
     "LICENSE_URL": "https://commons.wikimedia.org/wiki/File:Roland_JX-8P_Small.jpg#Licensing",
-    "LICENSE_CHECKED": "2026-12-19"
+    "LICENSE_CHECKED": "2026-12-19",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://support.roland.com/hc/en-us/articles/201939869-JX-8P-Technical-Specifications",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
-    "NAME": "Sequential Circuits Prophet-5",
-    "YEAR": 1978,
-    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Sequential_Circuits_Prophet_5.jpg",
-    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Sequential_Circuits_Prophet_5.jpg",
-    "IMAGE_TITLE": "Sequential Circuits Prophet 5.jpg",
-    "AUTHOR": "CPRdave",
+    "NAME": "Kawai K4r",
+    "YEAR": 1989,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/7/77/Kawai_K4r.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Kawai_K4r.jpg",
+    "IMAGE_TITLE": "Kawai K4r.jpg",
+    "AUTHOR": "Darren Landrum; derivative by Clusternote",
+    "LICENSE": "CC BY-SA 2.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "LICENSE_CHECKED": "2026-12-19",
+    "SOURCE_CHANGES": "Source image clipped from Just About There.jpg by Clusternote.",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://www2.kawai.co.jp/download_demo/product/ep/manual/K4_198908.pdf#page=8",
+    "MIDI_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Korg X3",
+    "YEAR": 1993,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/d/db/Korg_x3.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Korg_x3.jpg",
+    "IMAGE_TITLE": "Korg x3.jpg",
+    "AUTHOR": "Felix2036",
     "LICENSE": "Public domain",
-    "LICENSE_URL": "https://commons.wikimedia.org/wiki/File:Sequential_Circuits_Prophet_5.jpg#Licensing",
-    "LICENSE_CHECKED": "2026-12-19"
+    "LICENSE_URL": "https://commons.wikimedia.org/wiki/File:Korg_x3.jpg#Licensing",
+    "LICENSE_CHECKED": "2026-12-19",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://cdn.korg.com/us/support/download/files/2b196e90b4f40c9e66d6ceb56c3f0858.pdf#page=14",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
-    "NAME": "Korg Polysix",
-    "YEAR": 1981,
-    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Korg_Poly-Six.jpg/960px-Korg_Poly-Six.jpg",
-    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Korg_Poly-Six.jpg",
-    "IMAGE_TITLE": "Korg Poly-Six.jpg",
-    "AUTHOR": "Ken Eckert",
-    "LICENSE": "CC BY-SA 4.0",
-    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "LICENSE_CHECKED": "2026-12-19"
-  },
-  {
-    "NAME": "Korg MS-20",
-    "YEAR": 1978,
-    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Korg_MS-20.jpg/960px-Korg_MS-20.jpg",
-    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Korg_MS-20.jpg",
-    "IMAGE_TITLE": "Korg MS-20.jpg",
-    "AUTHOR": "Zinnmann",
-    "LICENSE": "CC BY-SA 3.0",
-    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "LICENSE_CHECKED": "2026-12-19"
+    "NAME": "Yamaha SY35",
+    "YEAR": 1992,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Yamaha_SY35_Synthesizer_%282011-09-19_03.00.06_by_Jeff%29.jpg/960px-Yamaha_SY35_Synthesizer_%282011-09-19_03.00.06_by_Jeff%29.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Yamaha_SY35_Synthesizer_(2011-09-19_03.00.06_by_Jeff).jpg",
+    "IMAGE_TITLE": "Yamaha SY35 Synthesizer (2011-09-19 03.00.06 by Jeff).jpg",
+    "AUTHOR": "Jeff (Jeffrey Tastes)",
+    "LICENSE": "CC BY-SA 2.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "LICENSE_CHECKED": "2026-12-19",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://chrisarndt.de/files/yamaha/sy35/SY35%20-%20Authorized%20Product%20Manual%20-%20Complete.pdf#page=17",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
     "NAME": "Korg Wavestation",
@@ -131,7 +187,12 @@
     "AUTHOR": "Matt Perry",
     "LICENSE": "CC BY-SA 3.0",
     "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "LICENSE_CHECKED": "2026-12-19"
+    "LICENSE_CHECKED": "2026-12-19",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://www.korguser.net/iwavestation/original_manual/WAVESTATION_E.pdf#page=81",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
     "NAME": "Yamaha SY77",
@@ -142,7 +203,12 @@
     "AUTHOR": "akorbeti",
     "LICENSE": "CC BY 2.0",
     "LICENSE_URL": "https://creativecommons.org/licenses/by/2.0/",
-    "LICENSE_CHECKED": "2026-12-19"
+    "LICENSE_CHECKED": "2026-12-19",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://jp.yamaha.com/products/music_production/synthesizers/sy77/specs.html",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
     "NAME": "Ensoniq ESQ-1",
@@ -153,7 +219,12 @@
     "AUTHOR": "Jenkstom",
     "LICENSE": "CC0 1.0",
     "LICENSE_URL": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "LICENSE_CHECKED": "2026-12-19"
+    "LICENSE_CHECKED": "2026-12-19",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://civade.com/AudioPro/Ensoniq/esq-1_musicians_manual.pdf#page=14",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
     "NAME": "Casio CZ-101",
@@ -164,7 +235,12 @@
     "AUTHOR": "Neilvance",
     "LICENSE": "CC BY-SA 4.0",
     "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "LICENSE_CHECKED": "2026-12-19"
+    "LICENSE_CHECKED": "2026-12-19",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://device.report/m/8c9ae2d01f15318938c24037b032df275357bb7f26c8d5e55c1ee77b1dcf1b80.pdf#page=7",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
     "NAME": "Oberheim Matrix-1000",
@@ -176,7 +252,12 @@
     "LICENSE": "CC BY-SA 2.0",
     "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/2.0/",
     "LICENSE_CHECKED": "2026-12-19",
-    "SOURCE_CHANGES": "Source image cropped by Clusternote."
+    "SOURCE_CHANGES": "Source image cropped by Clusternote.",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://medias.audiofanzine.com/files/oberheim-matrix-1000-om-2nd-edition-uk-ocr-472950.pdf#page=12",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
     "NAME": "Roland JV-1080",
@@ -187,18 +268,29 @@
     "AUTHOR": "Matt Perry",
     "LICENSE": "CC BY-SA 3.0",
     "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "LICENSE_CHECKED": "2026-12-19"
+    "LICENSE_CHECKED": "2026-12-19",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://www.sweetwater.com/sweetcare/articles/setting-up-midi-keyboard-controller-jv1080/",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
-    "NAME": "Roland SH-101",
-    "YEAR": 1982,
-    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/9/92/Roland_SH-101.jpg",
-    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland_SH-101.jpg",
-    "IMAGE_TITLE": "Roland SH-101.jpg",
-    "AUTHOR": "eternal jamzzzz",
+    "NAME": "Kawai K5000S",
+    "YEAR": 1996,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Kawai_K5000S.jpg/960px-Kawai_K5000S.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Kawai_K5000S.jpg",
+    "IMAGE_TITLE": "Kawai K5000S.jpg",
+    "AUTHOR": "Julien LOZELLI; derivative by Clusternote",
     "LICENSE": "CC BY 2.0",
     "LICENSE_URL": "https://creativecommons.org/licenses/by/2.0/",
-    "LICENSE_CHECKED": "2026-12-19"
+    "LICENSE_CHECKED": "2026-12-19",
+    "SOURCE_CHANGES": "Source image clipped and extrapolated by Clusternote.",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://www2.kawai.co.jp/download_demo/product/ep/manual/K5000S_199610.pdf#page=13",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
     "NAME": "Korg DW-8000",
@@ -209,7 +301,12 @@
     "AUTHOR": "Joshua Schnable",
     "LICENSE": "CC BY 2.0",
     "LICENSE_URL": "https://creativecommons.org/licenses/by/2.0/",
-    "LICENSE_CHECKED": "2026-12-19"
+    "LICENSE_CHECKED": "2026-12-19",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://www.deepsonic.ch/deep/docs_manuals/korg_dw-8000_manual.pdf#page=51",
+    "MIDI_CHECKED": "2026-12-19"
   },
   {
     "NAME": "Roland JD-990",
@@ -220,6 +317,11 @@
     "AUTHOR": "Verdel",
     "LICENSE": "CC BY 3.0",
     "LICENSE_URL": "https://creativecommons.org/licenses/by/3.0/",
-    "LICENSE_CHECKED": "2026-12-19"
+    "LICENSE_CHECKED": "2026-12-19",
+    "MIDI_IN": true,
+    "MIDI_FACTORY": true,
+    "MIDI_VERIFIED": true,
+    "MIDI_SOURCE_URL": "https://cdn.roland.com/assets/media/pdf/JD-990_OM.pdf#page=8",
+    "MIDI_CHECKED": "2026-12-19"
   }
 ]
