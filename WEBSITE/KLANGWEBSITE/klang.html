@@ -412,7 +412,35 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://www.opl3.com/wp-content/uploads/2018/11/FB01E.pdf#page=5",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "PERFORMANCE",
+    "CC_EXAMPLES": {
+      "1": "Modulation",
+      "2": "Breath control",
+      "4": "Foot control",
+      "5": "Portamento time",
+      "7": "Volume",
+      "10": "Pan (left/centre/right)",
+      "64": "Sustain"
+    },
+    "CC_NOTES": "Controller functions depend on instrument configuration.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": true,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "Individual configuration and voice parameters; voice bank transfers.",
+    "MULTITIMBRAL": true,
+    "MULTITIMBRAL_PARTS": 8,
+    "MULTITIMBRAL_NOTES": "Eight independently channel-assignable instruments share eight voices.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://www.opl3.com/wp-content/uploads/2018/11/FB01E.pdf#page=50",
+      "https://llamamusic.com/fb01/Secrets_Of_The_Yamaha_FB-01_EM-Jan-1989.pdf#page=2",
+      "https://www.synfo.nl/servicemanuals/Yamaha/YAMAHA_FB-01_SERVICE_MANUAL.pdf#page=4"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": false
   },
   {
     "NAME": "Yamaha DX7",
@@ -428,7 +456,31 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://synthfool.com/docs/Yamaha/DX_Series/Yamaha%20DX7%20Operating%20Manual.pdf#page=22",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "PERFORMANCE",
+    "CC_EXAMPLES": {
+      "1": "Modulation",
+      "7": "Volume",
+      "64": "Sustain"
+    },
+    "CC_NOTES": "Original DX7, not DX7II. Modulation routing is programmable.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": true,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "Individual voice/function parameter changes and voice bulk dumps.",
+    "MULTITIMBRAL": false,
+    "MULTITIMBRAL_PARTS": 1,
+    "MULTITIMBRAL_NOTES": "Original DX7 plays one voice program at a time.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://synthmania.com/wp-content/uploads/2020/06/DX7-Owners-manual.pdf#page=31",
+      "https://subsystem.co/supplemental/definitions/midi/instruments/yamaha/dx7",
+      "https://yamahablackboxes.com/articles/how-to-program-yamaha-dx7/"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": false
   },
   {
     "NAME": "Roland D-50",
@@ -444,7 +496,33 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://cdn.roland.com/assets/media/pdf/D-50_OM.pdf#page=51",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "PERFORMANCE",
+    "CC_EXAMPLES": {
+      "1": "Modulation",
+      "5": "Portamento time",
+      "7": "Volume",
+      "64": "Hold"
+    },
+    "CC_NOTES": "Performance controllers; detailed synthesis editing uses SysEx.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": true,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "Roland address-based data transfer permits individual parameter edits and bulk transfers.",
+    "MULTITIMBRAL": false,
+    "MULTITIMBRAL_PARTS": 1,
+    "MULTITIMBRAL_NOTES": "One full patch; separate mode permits upper/lower tones on separate MIDI channels, but not independent full patches.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://cdn.roland.com/assets/media/pdf/D-50_OM.pdf#page=73",
+      "https://synfo.nl/servicemanuals/Roland/D-50_SERVICE_NOTES.pdf#page=22",
+      "https://cdn.roland.com/assets/media/pdf/D-50_OM.pdf#page=53",
+      "https://support.roland.com/hc/en-us/articles/201966399-D-50-Technical-Specifications"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": false
   },
   {
     "NAME": "Korg M1",
@@ -460,7 +538,32 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://cdn.korg.com/us/support/download/files/e223761dc7dee38a7c3c76983ddf2ea1.pdf#page=6",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "PERFORMANCE",
+    "CC_EXAMPLES": {
+      "1": "Pitch modulation",
+      "2": "VDF modulation",
+      "7": "Volume",
+      "64": "Damper"
+    },
+    "CC_NOTES": "Performance modulation; program parameter editing via SysEx.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": true,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "Program parameter changes and data dumps; enable exclusive reception.",
+    "MULTITIMBRAL": true,
+    "MULTITIMBRAL_PARTS": 8,
+    "MULTITIMBRAL_NOTES": "Up to eight timbres in Combination/Sequencer modes.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://cdn.korg.com/us/support/download/files/e9e67c8c8e643bbfdd7300867f2f1a58.pdf#page=51",
+      "https://www.manualslib.com/manual/4128156/Korg-M1.html?page=117",
+      "https://www.manualslib.com/manual/4128156/Korg-M1.html?page=74"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": false
   },
   {
     "NAME": "Roland Juno-106",
@@ -476,7 +579,30 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://cdn.roland.com/assets/media/pdf/JUNO-106_OM.pdf#page=26",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "PERFORMANCE_SWITCHES",
+    "CC_EXAMPLES": {
+      "1": "Modulation on/off",
+      "64": "Hold"
+    },
+    "CC_NOTES": "Limited switch-like CC reception, subject to MIDI mode.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": true,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "Mode III supports individual panel parameter messages and single-patch data; do not assume automated whole-bank dumps.",
+    "MULTITIMBRAL": false,
+    "MULTITIMBRAL_PARTS": 1,
+    "MULTITIMBRAL_NOTES": "Single patch.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://cdn.roland.com/assets/media/pdf/JUNO-106_OM.pdf#page=34",
+      "https://cdn.roland.com/assets/media/pdf/JUNO-106_OM.pdf#page=35",
+      "https://docs.cherryaudio.com/cherry-audio/instruments/dco-106/roland-juno-106-control"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": false
   },
   {
     "NAME": "Roland Jupiter-6",
@@ -493,7 +619,26 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://synthfool.com/docs/Roland/Roland_Jupiter6/Roland_Jupiter_6_Owners_Manual.pdf#page=37",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": false,
+    "CC_PROFILE": "CHANNEL_MODE_ONLY",
+    "CC_EXAMPLES": {},
+    "CC_NOTES": "Factory MIDI accepts channel-mode messages (125–127) but no ordinary performance CCs. Aftermarket Europa upgrade excluded.",
+    "SYSEX_SUPPORT": false,
+    "SYSEX_PARAMETER_EDIT": false,
+    "SYSEX_DUMP": false,
+    "SYSEX_NOTES": "No factory SysEx implementation for patch or parameter editing.",
+    "MULTITIMBRAL": false,
+    "MULTITIMBRAL_PARTS": 1,
+    "MULTITIMBRAL_NOTES": "One native MIDI part; keyboard split is not independently addressable multitimbrality.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://www.florian-anwander.de/roland_jp6/Roland_Jupiter-6_Service.pdf#page=34",
+      "https://www.univertron.com/SAS/manuals/Roland/Jupiter-6/RolandJupiter6-OwnersManual.pdf#page=37"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": false
   },
   {
     "NAME": "Roland JX-3P",
@@ -509,7 +654,28 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://static.roland.com/assets/media/pdf/JX-3P_OM.pdf#page=29",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "PERFORMANCE_SWITCHES",
+    "CC_EXAMPLES": {
+      "64": "Hold"
+    },
+    "CC_NOTES": "Very limited factory CC reception; aftermarket upgrades excluded.",
+    "SYSEX_SUPPORT": false,
+    "SYSEX_PARAMETER_EDIT": false,
+    "SYSEX_DUMP": false,
+    "SYSEX_NOTES": "No factory SysEx parameter editing or patch dump; PG-200 interface is not MIDI.",
+    "MULTITIMBRAL": false,
+    "MULTITIMBRAL_PARTS": 1,
+    "MULTITIMBRAL_NOTES": "Single patch.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://seriescircuits.com/wp-content/uploads/2023/12/Roland-JX-3P-PG-200-Service-Manual.pdf#page=20",
+      "https://www.bonedo.de/artikel/vintage-synth-roland-jx-3p/"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": false
   },
   {
     "NAME": "Roland JX-8P",
@@ -525,7 +691,32 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://support.roland.com/hc/en-us/articles/201939869-JX-8P-Technical-Specifications",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "PERFORMANCE",
+    "CC_EXAMPLES": {
+      "1": "Modulation",
+      "5": "Portamento time",
+      "7": "Volume",
+      "64": "Hold",
+      "65": "Portamento switch"
+    },
+    "CC_NOTES": "Standard performance controls; synthesis edits via SysEx.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": true,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "Individual parameter (IPR) and all-parameter (APR) messages.",
+    "MULTITIMBRAL": false,
+    "MULTITIMBRAL_PARTS": 1,
+    "MULTITIMBRAL_NOTES": "Single patch.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://cdn.roland.com/assets/media/pdf/JX-8P_OM.pdf#page=31",
+      "https://cdn.roland.com/assets/media/pdf/JX-8P_OM.pdf#page=28"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": false
   },
   {
     "NAME": "Kawai K4r",
@@ -542,7 +733,32 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://www2.kawai.co.jp/download_demo/product/ep/manual/K4_198908.pdf#page=8",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "PERFORMANCE",
+    "CC_EXAMPLES": {
+      "1": "Modulation",
+      "7": "Volume",
+      "64": "Sustain"
+    },
+    "CC_NOTES": "Performance controls; detailed editing uses SysEx.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": true,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "Single, drum and effect parameter editing and dumps; individual Multi editing not assumed.",
+    "MULTITIMBRAL": true,
+    "MULTITIMBRAL_PARTS": 9,
+    "MULTITIMBRAL_NOTES": "Eight multi sections plus independent drum part.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://www2.kawai.co.jp/download_demo/product/ep/manual/K4_198908.pdf#page=130",
+      "https://www2.kawai.co.jp/download_demo/product/ep/manual/K4_198908.pdf#page=124",
+      "https://www2.kawai.co.jp/download_demo/product/ep/manual/K4_198908.pdf#page=23",
+      "https://github.com/eclab/gizmo/blob/master/docs/Gizmo.tex"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": false
   },
   {
     "NAME": "Korg X3",
@@ -558,7 +774,30 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://cdn.korg.com/us/support/download/files/2b196e90b4f40c9e66d6ceb56c3f0858.pdf#page=14",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "PERFORMANCE",
+    "CC_EXAMPLES": {
+      "6": "Data entry MSB",
+      "38": "Data entry LSB"
+    },
+    "CC_NOTES": "MIDI implementation includes data entry; do not infer an unrestricted synthesis-parameter CC map.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": true,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "Parameter change and data dump messages.",
+    "MULTITIMBRAL": true,
+    "MULTITIMBRAL_PARTS": 16,
+    "MULTITIMBRAL_NOTES": "Up to 16 parts in Sequencer mode; eight timbres in Combination mode.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://genoglobe.com/dokuwiki/_media/korg_x3_operating_manual.pdf#page=194",
+      "https://genoglobe.com/dokuwiki/_media/korg_x3_operating_manual.pdf#page=196",
+      "https://www.worldradiohistory.com/UK/Music-Technology/Music-Technology-1993-09-S-OCR.pdf#page=54"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": false
   },
   {
     "NAME": "Yamaha SY35",
@@ -574,7 +813,32 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://chrisarndt.de/files/yamaha/sy35/SY35%20-%20Authorized%20Product%20Manual%20-%20Complete.pdf#page=17",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "VECTOR_CONTROL",
+    "CC_EXAMPLES": {
+      "1": "Modulation",
+      "16": "Vector X",
+      "17": "Vector Y",
+      "64": "Sustain"
+    },
+    "CC_NOTES": "Vector axes can be controlled directly; full synthesis parameter map is separate. Dedicated vector controls are not a general voice-parameter editing protocol.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": false,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "Documented bulk voice/edit-buffer and multi data transfer; independent synthesis parameter SysEx not documented in cited implementation.",
+    "MULTITIMBRAL": true,
+    "MULTITIMBRAL_PARTS": 8,
+    "MULTITIMBRAL_NOTES": "Eight multi parts.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://chrisarndt.de/files/yamaha/sy35/SY35%20-%20Authorized%20Product%20Manual%20-%20Complete.pdf#page=130",
+      "https://yamaha.manymanuals.com/synthesizers/sy35/user-manual-6075/79",
+      "https://www.muzines.co.uk/articles/the-vector-factor/9497"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": false
   },
   {
     "NAME": "Korg Wavestation",
@@ -590,7 +854,30 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://www.korguser.net/iwavestation/original_manual/WAVESTATION_E.pdf#page=81",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "VECTOR_CONTROL",
+    "CC_EXAMPLES": {
+      "16": "Vector X",
+      "17": "Vector Y"
+    },
+    "CC_NOTES": "Vector manipulation via MIDI; deeper sound editing uses SysEx. Dedicated vector controls are not a general voice-parameter editing protocol.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": true,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "Parameter change plus patch, performance, wave sequence and multiset data transfers.",
+    "MULTITIMBRAL": true,
+    "MULTITIMBRAL_PARTS": 16,
+    "MULTITIMBRAL_NOTES": "16 MIDI channels in Multi mode; internal Performance parts are a different concept.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://www.korguser.net/iwavestation/original_manual/WAVESTATION_E.pdf#page=119",
+      "https://www.soundonsound.com/techniques/korg-wavestation-tips-techniques",
+      "https://soundprogramming.net/synthesizers/korg/korg-wavestation/"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": false
   },
   {
     "NAME": "Yamaha SY77",
@@ -606,7 +893,32 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://jp.yamaha.com/products/music_production/synthesizers/sy77/specs.html",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "ASSIGNABLE_MODULATION",
+    "CC_EXAMPLES": {
+      "1": "Modulation",
+      "7": "Volume",
+      "64": "Sustain"
+    },
+    "CC_NOTES": "Assignable controller routing to modulation destinations.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": true,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "Individual multi, AFM/AWM voice, operator, filter and effect parameters; bulk transfer.",
+    "MULTITIMBRAL": true,
+    "MULTITIMBRAL_PARTS": 16,
+    "MULTITIMBRAL_NOTES": "16 parts in Multi mode.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://chrisarndt.de/files/yamaha/sy77/SY77%20-%20Operating%20Manual%20-%20Complete.pdf#page=123",
+      "https://www.manualslib.com/manual/4267379/Yamaha-Sy77.html?page=25",
+      "https://www.manualslib.com/manual/798737/Yamaha-Sy77.html?page=234",
+      "https://chrisarndt.de/files/yamaha/sy77/SY77%20-%20Operating%20Manual%20-%20Complete.pdf#page=168"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": false
   },
   {
     "NAME": "Ensoniq ESQ-1",
@@ -622,7 +934,31 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://civade.com/AudioPro/Ensoniq/esq-1_musicians_manual.pdf#page=14",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "NRPN_PARAMETER_EDIT",
+    "CC_EXAMPLES": {
+      "7": "Volume",
+      "98": "NRPN LSB",
+      "99": "NRPN MSB"
+    },
+    "CC_NOTES": "Individual sound parameter editing uses NRPN selection and data entry on the basic channel.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": false,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "Patch and sequence bulk transfers; individual parameter editing uses NRPN instead.",
+    "MULTITIMBRAL": true,
+    "MULTITIMBRAL_PARTS": 9,
+    "MULTITIMBRAL_NOTES": "Eight sequencer tracks plus basic-channel synth; eight shared voices.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://buchty.net/ensoniq/transoniq_hacker/PDF/031.pdf#page=9",
+      "https://thesnowfields.com/manuals/Ensoniq_ESQ-1_Manual.pdf#page=200",
+      "https://www.muzines.benhall.co.uk/articles/getting-the-most-from-multi-mode/1059"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": true
   },
   {
     "NAME": "Casio CZ-101",
@@ -638,7 +974,32 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://device.report/m/8c9ae2d01f15318938c24037b032df275357bb7f26c8d5e55c1ee77b1dcf1b80.pdf#page=7",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "PERFORMANCE_SWITCHES",
+    "CC_EXAMPLES": {
+      "1": "Vibrato switch",
+      "5": "Portamento time",
+      "6": "Master tune",
+      "65": "Portamento switch"
+    },
+    "CC_NOTES": "Unusual early MIDI CC implementation; do not assume modern CC meanings.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": false,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "Tone-data transfer and limited system commands. Direct individual voice-parameter addressing not documented in cited implementation.",
+    "MULTITIMBRAL": true,
+    "MULTITIMBRAL_PARTS": 4,
+    "MULTITIMBRAL_NOTES": "Up to four monophonic timbres in MONO mode; mode-dependent polyphony.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://synth-diy.org/yg-archives2/raw/CZsynth/files/16_CZ-Docs/10_CZ101-MIDI_Implementation.html",
+      "https://www.muzines.co.uk/articles/total-recall-cosmology/12171",
+      "https://www.muzines.benhall.co.uk/articles/everything-you-ever-wanted-to-know-about-system-exclusive/5680?theme=2"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": false
   },
   {
     "NAME": "Oberheim Matrix-1000",
@@ -655,7 +1016,34 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://medias.audiofanzine.com/files/oberheim-matrix-1000-om-2nd-edition-uk-ocr-472950.pdf#page=12",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "NRPN_PARAMETER_EDIT_FIRMWARE_DEPENDENT",
+    "CC_EXAMPLES": {
+      "1": "Vibrato",
+      "2": "Breath control",
+      "4": "Foot control",
+      "7": "Volume",
+      "64": "Sustain"
+    },
+    "CC_NOTES": "NRPN parameter editing is documented but firmware-dependent; verify installed firmware before implementation.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": true,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "Individual patch parameter edits and dumps; modulation-matrix commands and throughput vary with firmware.",
+    "MULTITIMBRAL": false,
+    "MULTITIMBRAL_PARTS": 1,
+    "MULTITIMBRAL_NOTES": "Six voices share one patch; multi-channel mono mode does not create distinct timbres.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://medias.audiofanzine.com/files/oberheim-matrix-1000-om-2nd-edition-uk-ocr-472950.pdf#page=57",
+      "https://medias.audiofanzine.com/files/oberheim-matrix-1000-om-2nd-edition-uk-ocr-472950.pdf#page=44",
+      "https://www.untergeek.de/wp-content/uploads/2025/02/M1000-Parameters-V1.2.pdf#page=1",
+      "https://www.muzines.co.uk/articles/oberheim-matrix-1000/350"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": null
   },
   {
     "NAME": "Roland JV-1080",
@@ -671,7 +1059,32 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://www.sweetwater.com/sweetcare/articles/setting-up-midi-keyboard-controller-jv1080/",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "ASSIGNABLE_MODULATION",
+    "CC_EXAMPLES": {
+      "0": "Bank select MSB",
+      "16": "Assignable system controller",
+      "32": "Bank select LSB"
+    },
+    "CC_NOTES": "Assignable tone/effects modulation; detailed patch editing via Roland SysEx.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": true,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "Address-based DT1 parameter writes and RQ1 data requests.",
+    "MULTITIMBRAL": true,
+    "MULTITIMBRAL_PARTS": 16,
+    "MULTITIMBRAL_NOTES": "16 parts in Performance mode, including rhythm part.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://notebook.zoeblade.com/Downloads/Documentation/Roland/JV-1080_owners_manual.pdf#page=80",
+      "https://notebook.zoeblade.com/Downloads/Documentation/Roland/JV-1080_owners_manual.pdf#page=150",
+      "https://static.roland.com/assets/media/pdf/Jv1080sq.pdf#page=10",
+      "https://support.roland.com/hc/en-us/articles/201923829-JV-1080-Sequencing"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": false
   },
   {
     "NAME": "Kawai K5000S",
@@ -688,7 +1101,37 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://www2.kawai.co.jp/download_demo/product/ep/manual/K5000S_199610.pdf#page=13",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "SOUND_CONTROLLERS_AND_NRPN",
+    "CC_EXAMPLES": {
+      "1": "Modulation",
+      "7": "Volume",
+      "10": "Pan",
+      "11": "Expression",
+      "16": "General-purpose controller",
+      "70": "Sound controller",
+      "98": "NRPN LSB",
+      "99": "NRPN MSB"
+    },
+    "CC_NOTES": "Sound controllers (70–79) and NRPN are listed; precise NRPN target map remains to be verified.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": true,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "K5000S-specific parameter changes and data dumps; reception and transmission capabilities differ.",
+    "MULTITIMBRAL": true,
+    "MULTITIMBRAL_PARTS": 4,
+    "MULTITIMBRAL_NOTES": "Four parts on K5000S; not the 32-part K5000W.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://www2.kawai.co.jp/download_demo/product/ep/manual/K5000MIDI_199811.pdf#page=39",
+      "https://www2.kawai.co.jp/download_demo/product/ep/manual/K5000MIDI_199811.pdf",
+      "https://medias.audiofanzine.com/files/kawai-k5000s-manual-2-476465.pdf#page=114",
+      "https://www2.kawai.co.jp/download_demo/product/ep/catalog/199811_K5000series.pdf#page=2"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": null
   },
   {
     "NAME": "Korg DW-8000",
@@ -704,7 +1147,32 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://www.deepsonic.ch/deep/docs_manuals/korg_dw-8000_manual.pdf#page=51",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "PERFORMANCE",
+    "CC_EXAMPLES": {
+      "1": "OSC modulation",
+      "2": "VCF modulation",
+      "7": "Volume",
+      "64": "Damper",
+      "65": "Portamento switch"
+    },
+    "CC_NOTES": "Performance modulation; individual synthesis editing uses SysEx.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": true,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "Individual parameter changes and data dumps.",
+    "MULTITIMBRAL": false,
+    "MULTITIMBRAL_PARTS": 1,
+    "MULTITIMBRAL_NOTES": "Single patch.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://www.manualslib.com/manual/4081888/Korg-Dw-8000.html?page=53",
+      "https://www.deepsonic.ch/deep/docs_manuals/korg_dw-8000_manual.pdf#page=70"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": false
   },
   {
     "NAME": "Roland JD-990",
@@ -720,7 +1188,30 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     "MIDI_FACTORY": true,
     "MIDI_VERIFIED": true,
     "MIDI_SOURCE_URL": "https://cdn.roland.com/assets/media/pdf/JD-990_OM.pdf#page=8",
-    "MIDI_CHECKED": "2026-12-19"
+    "MIDI_CHECKED": "2026-12-19",
+    "CC_SUPPORT": true,
+    "CC_PROFILE": "ASSIGNABLE_MODULATION",
+    "CC_EXAMPLES": {
+      "0": "Bank select MSB"
+    },
+    "CC_NOTES": "Performance and assignable control of tone modulation; detailed parameter editing via SysEx.",
+    "SYSEX_SUPPORT": true,
+    "SYSEX_PARAMETER_EDIT": true,
+    "SYSEX_DUMP": true,
+    "SYSEX_NOTES": "Address-based parameter edits and data dumps; supports certain JD-800 data formats.",
+    "MULTITIMBRAL": true,
+    "MULTITIMBRAL_PARTS": 8,
+    "MULTITIMBRAL_NOTES": "Seven synth parts plus one rhythm part; special effects available on part 1.",
+    "MIDI_CAPABILITY_SOURCE_URLS": [
+      "https://static.roland.com/assets/media/pdf/JD-990_OM.pdf#page=50",
+      "https://static.roland.com/assets/media/pdf/JD-990_OM.pdf#page=52",
+      "https://static.roland.com/assets/media/pdf/JD-990_OM.pdf#page=54",
+      "https://cdn.roland.com/assets/media/pdf/JD-990_OM.pdf#page=15"
+    ],
+    "MIDI_CAPABILITIES_CHECKED": "2026-12-19",
+    "MIDI_CAPABILITIES_BASIS": "DOCUMENTATION",
+    "SEMANTIC_MIDI_SPEC_URL": null,
+    "CC_PARAMETER_EDIT": false
   }
 ]
 </script>
