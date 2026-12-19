@@ -11,11 +11,11 @@
 .robot-editorial-test .editorial-grid { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr) minmax(0,1fr) 8px; gap:clamp(20px,3.2vw,48px); align-items:start; border-top:1px solid #888; padding-top:clamp(24px,3vw,42px); }
 .robot-editorial-test .editorial-heading,.robot-editorial-test .editorial-copy { min-width:0; }
 .robot-editorial-test .editorial-kicker { font:500 14px/1.3 Arial,Helvetica,sans-serif; letter-spacing:.48em; margin:0 0 22px; }
-.robot-editorial-test .editorial-title { color:#eee; font:400 clamp(27px,3.4vw,48px)/1.14 "Courier New",Courier,monospace; letter-spacing:.12em; margin:0 0 24px; }
+.robot-editorial-test .editorial-title { color:#eee; font-family:inherit; font-weight:400; font-size:clamp(27px,3.4vw,48px); line-height:1.14; letter-spacing:.12em; margin:0 0 24px; }
 .robot-editorial-test .editorial-title span { display:block; }
-.robot-editorial-test .editorial-subtitle { color:#aaa; font:400 14px/1.6 "Courier New",Courier,monospace; margin:0; }
+.robot-editorial-test .editorial-subtitle { color:#aaa; font-family:inherit; font-weight:400; font-size:14px; line-height:1.6; margin:0; }
 .robot-editorial-test .editorial-rule { height:1px; background:#777; margin:18px 0 24px; }
-.robot-editorial-test .editorial-action { display:inline-flex; align-items:center; justify-content:space-between; gap:18px; border:1px solid #aaa; padding:14px 20px; max-width:100%; color:#eee; background:transparent; text-decoration:none; font:400 13px/1.4 "Courier New",Courier,monospace; letter-spacing:.12em; }
+.robot-editorial-test .editorial-action { display:inline-flex; align-items:center; justify-content:space-between; gap:18px; border:1px solid #aaa; padding:14px 20px; max-width:100%; color:#eee; background:transparent; text-decoration:none; font-family:inherit; font-weight:400; font-size:13px; line-height:1.4; letter-spacing:.12em; }
 .robot-editorial-test .editorial-action:hover { background:#eee; color:#000; }
 .robot-editorial-test .editorial-action:focus-visible { outline:2px solid #eee; outline-offset:4px; }
 .robot-editorial-test .editorial-copy h3 { color:#eee; font:600 clamp(16px,1.5vw,20px)/1.35 Arial,Helvetica,sans-serif; margin:0 0 8px; }
@@ -41,7 +41,7 @@
 /* Adaptation for longer headings and links. */
 .robot-editorial-test .editorial-title { font-size:clamp(24px,2.8vw,40px); overflow-wrap:break-word; letter-spacing:.08em; text-transform:uppercase; }
 .robot-editorial-test .editorial-kicker { letter-spacing:.28em; font-size:13px; line-height:1.6; }
-.robot-editorial-test .reference-action { display:inline-flex; align-items:center; justify-content:space-between; gap:12px; border:1px solid #aaa; padding:14px 18px; max-width:100%; color:#eee; background:transparent; text-decoration:none; font:400 13px/1.4 "Courier New",Courier,monospace; letter-spacing:.10em; text-transform:uppercase; overflow-wrap:anywhere; }
+.robot-editorial-test .reference-action { display:inline-flex; align-items:center; justify-content:space-between; gap:12px; border:1px solid #aaa; padding:14px 18px; max-width:100%; color:#eee; background:transparent; text-decoration:none; font-family:inherit; font-weight:400; font-size:13px; line-height:1.4; letter-spacing:.10em; text-transform:uppercase; overflow-wrap:anywhere; }
 .robot-editorial-test .reference-action:hover { background:#eee; color:#000; }
 .robot-editorial-test .reference-action:focus-visible { outline:2px solid #eee; outline-offset:4px; }
 .robot-editorial-test .editorial-copy a:not(.reference-action) { color:#eee; text-decoration:underline; text-underline-offset:3px; overflow-wrap:anywhere; }
@@ -49,12 +49,13 @@
 .robot-editorial-test .editorial-copy li { margin:0 0 8px; }
 .robot-editorial-test .editorial-heading h3 { color:#eee; font:600 clamp(18px,1.8vw,24px)/1.35 Arial,Helvetica,sans-serif; margin:0 0 14px; }
 .robot-editorial-test .editorial-heading p { color:#ccc; font:400 clamp(15px,1.5vw,19px)/1.6 Arial,Helvetica,sans-serif; margin:0 0 16px; }
-.robot-editorial-test .editorial-heading .editorial-subtitle { font:400 14px/1.6 "Courier New",Courier,monospace; color:#aaa; }
+.robot-editorial-test .editorial-heading .editorial-subtitle { font-family:inherit; font-weight:400; font-size:14px; line-height:1.6; color:#aaa; }
 
 .robot-editorial-test.reference-create .editorial-form { grid-column:2/4; min-width:0; }
 .robot-editorial-test.reference-create label { display:block; color:#eee; margin:0 0 10px; font:600 16px/1.4 Arial,Helvetica,sans-serif; }
 .robot-editorial-test.reference-create input,.robot-editorial-test.reference-create textarea { display:block; width:100%; min-width:0; padding:15px; background:#111; color:#eee; border:1px solid #777; border-radius:0; font:400 16px/1.6 Arial,Helvetica,sans-serif; margin:0 0 16px; }
 .robot-editorial-test.reference-create textarea { min-height:240px; resize:vertical; }
+.robot-editorial-test.reference-create input[type="url"] { font-family:"Courier New",Courier,monospace; }
 .robot-editorial-test.reference-create input::placeholder,.robot-editorial-test.reference-create textarea::placeholder { color:#aaa; opacity:1; }
 .robot-editorial-test.reference-create input:focus,.robot-editorial-test.reference-create textarea:focus { outline:2px solid #eee; outline-offset:2px; }
 .robot-editorial-test.reference-create .button-row { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
@@ -63,7 +64,7 @@
 .robot-editorial-test.reference-create .status.error,.robot-editorial-test.reference-create #klang-module-status { color:#ff9999; }
 .robot-editorial-test.reference-create .instructions { margin-top:26px; padding-top:24px; border-top:1px solid #555; }
 .robot-editorial-test.reference-create p.helper { font-size:14px; color:#aaa; }
-.robot-editorial-test.reference-create .work-in-progress { display:block; color:#aaa; font:400 12px/1.5 "Courier New",Courier,monospace; letter-spacing:.08em; }
+.robot-editorial-test.reference-create .work-in-progress { display:block; color:#aaa; font-family:inherit; font-weight:400; font-size:12px; line-height:1.5; letter-spacing:.08em; }
 @media(max-width:900px) { .robot-editorial-test.reference-create .editorial-form { grid-column:1/3; } }
 @media(max-width:560px) { .robot-editorial-test.reference-create .editorial-form { grid-column:1; } .robot-editorial-test.reference-create .button-row .reference-action { width:100%; } }
 
