@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HOME — Robot Software / KLANG</title>
-<link rel="stylesheet" href="CSS/website.css?v=9">
+<link rel="stylesheet" href="CSS/website.css?v=10">
 <style>
 /* Shared website style. Local CSS custom properties override defaults. */
 .robot-dos {
@@ -409,16 +409,9 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 
 /* Tabbed feature journeys — native buttons, scoped to each editorial section. */
 .robot-industrial.robot-journey .feature-intro { margin-bottom:20px; }
-.robot-journey .journey-tabs { display:flex; align-items:stretch; gap:clamp(8px,2vw,28px); border-bottom:1px solid var(--industrial-rule,#444); margin:0 0 24px; }
-.robot-journey .journey-tabs button { appearance:none; background:transparent; border:0; border-bottom:3px solid transparent; color:var(--industrial-muted,#888); cursor:pointer; font:700 clamp(12px,1.3vw,15px)/1.4 Arial,Helvetica,sans-serif; letter-spacing:.09em; padding:14px clamp(6px,1.2vw,16px) 12px; flex:0 1 auto; white-space:nowrap; }
-.robot-journey .journey-tabs button[aria-selected="true"] { color:var(--industrial-ink,#f1eee3); border-bottom-color:#df6b37; }
-.robot-journey .journey-tabs button:hover { color:var(--industrial-ink,#f1eee3); }
-.robot-journey .journey-tabs button:focus-visible,.robot-journey .journey-panel:focus-visible { outline:1px solid var(--industrial-accent,#f1eee3); outline-offset:3px; }
-.robot-journey .journey-panel[hidden] { display:none !important; }
 .robot-industrial.robot-journey .journey-intro { margin:0 0 24px; max-width:none; padding-bottom:16px; border-bottom:1px solid var(--industrial-rule,#444); }
 .robot-journey .journey-placeholder { display:grid; place-items:center; width:100%; aspect-ratio:16/10; border:1px solid var(--industrial-rule,#444); border-radius:14px; background:var(--industrial-image-background,#151515); color:var(--industrial-muted,#888); font:12px/1.4 monospace; letter-spacing:.1em; }
 .robot-video-single.robot-journey .journey-placeholder { max-width:900px; aspect-ratio:16/9; border-radius:12px; }
-@media(max-width:420px) { .robot-journey .journey-tabs { gap:2px; } .robot-journey .journey-tabs button { flex:1 1 auto; padding-inline:4px; letter-spacing:.04em; } }
 </style>
 <style>
 .gallery-video-controls { position:absolute; right:16px; bottom:16px; display:flex; gap:4px; z-index:2; }

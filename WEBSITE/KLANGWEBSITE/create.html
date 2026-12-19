@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CREATE — Robot Software / KLANG</title>
-<link rel="stylesheet" href="CSS/website.css?v=9">
+<link rel="stylesheet" href="CSS/website.css?v=10">
 <style>
 /* STYLE_EDITORIAL_TEST — open editorial layout, adapted from the Guides page. */
 .robot-editorial-test { background:#000; color:#eee; padding:clamp(22px,3vw,48px) clamp(16px,2.5vw,36px); text-align:left; }
@@ -67,6 +67,9 @@
 @media(max-width:900px) { .robot-editorial-test.reference-create .editorial-form { grid-column:1/3; } }
 @media(max-width:560px) { .robot-editorial-test.reference-create .editorial-form { grid-column:1; } .robot-editorial-test.reference-create .button-row .reference-action { width:100%; } }
 
+/* CREATE tool tabs — keep the existing editorial layouts and forms. */
+.create-journey { background:#000; color:#eee; }
+.create-journey .editorial-grid { border-top:0; padding-top:0; }
 </style>
 </head>
 <body>
@@ -118,6 +121,13 @@
 
 </section>
 
+<div class="create-journey" id="create-journey">
+  <div class="journey-tabs" role="tablist" aria-label="Create for KLANG tools">
+    <button type="button" id="create-tab-data" role="tab" aria-controls="create-panel-data" aria-selected="true" tabindex="0">DATA PACK</button>
+    <button type="button" id="create-tab-module" role="tab" aria-controls="create-panel-module" aria-selected="false" tabindex="-1">MODULE</button>
+    <button type="button" id="create-tab-help" role="tab" aria-controls="create-panel-help" aria-selected="false" tabindex="-1">IF CHATGPT DOESN'T OPEN</button>
+  </div>
+  <div class="journey-panel" id="create-panel-data" role="tabpanel" aria-labelledby="create-tab-data" tabindex="0">
 <!-- SECTION_CREATE_DATA_PACK | LAYOUT_COPY_FORM | STYLE_EDITORIAL_TEST -->
 
 
@@ -419,7 +429,9 @@ DATA pack in KLANG.
   })();
   </script>
 </section>
+  </div>
 
+  <div class="journey-panel" id="create-panel-module" role="tabpanel" aria-labelledby="create-tab-module" tabindex="0" hidden>
 <!-- SECTION_CREATE_MODULE | LAYOUT_COPY_FORM | STYLE_EDITORIAL_TEST -->
 
 
@@ -556,7 +568,9 @@ the actual KLANG MODULE schema.
   })();
   </script>
 </section>
+  </div>
 
+  <div class="journey-panel" id="create-panel-help" role="tabpanel" aria-labelledby="create-tab-help" tabindex="0" hidden>
 <!-- SECTION_CHATGPT_HELP | LAYOUT_COPY | STYLE_EDITORIAL_TEST -->
 
 
@@ -571,7 +585,7 @@ the actual KLANG MODULE schema.
     <div class="editorial-copy"><h3>Use the copy option</h3><p>
       Some browsers may block the automatic
       launch of ChatGPT from this page.
-      If the CREATE button doesn't work,
+      If the DATA PACK CREATE button doesn't work,
       you can still generate your material
       using the copy option.
     </p><p>
@@ -582,8 +596,8 @@ the actual KLANG MODULE schema.
     </p></div>
     <div class="editorial-copy"><h3>Copy and paste the prompt</h3><ol>
       <li>
-        Enter your description in the
-        creation form above.
+        Open the DATA PACK tab and enter
+        your description in the creation form.
       </li>
 
       <li>
@@ -616,8 +630,39 @@ the actual KLANG MODULE schema.
   </div>
 
 </section>
+  </div>
+</div>
 </section>
 </main>
 <footer>robot software. / KLANG</footer>
+<script>
+(() => {
+  const journey = document.getElementById('create-journey');
+  const tabs = Array.from(journey.querySelectorAll('[role="tab"]'));
+  const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+  function select(index, focus = false) {
+    tabs.forEach((tab,i) => {
+      const active = i === index;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+      panels[i].hidden = !active;
+    });
+    if (focus) tabs[index].focus();
+  }
+  tabs.forEach((tab,i) => {
+    tab.addEventListener('click', () => select(i));
+    tab.addEventListener('keydown', event => {
+      let next;
+      if (event.key === 'ArrowRight') next = (i+1)%tabs.length;
+      else if (event.key === 'ArrowLeft') next = (i+tabs.length-1)%tabs.length;
+      else if (event.key === 'Home') next = 0;
+      else if (event.key === 'End') next = tabs.length-1;
+      else return;
+      event.preventDefault();
+      select(next,true);
+    });
+  });
+})();
+</script>
 </body>
 </html>

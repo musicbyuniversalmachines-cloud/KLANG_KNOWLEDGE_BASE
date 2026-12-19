@@ -55,3 +55,26 @@ footer { border-top:1px solid var(--line); padding:24px 36px; color:var(--muted)
 .gallery-prev { left:0; }
 .gallery-next { right:0; }
 .gallery-arrow:hover,.gallery-arrow:focus-visible { background:rgba(0,0,0,.8); }
+
+/* Tabbed editorial journeys — shared control style for HOME, KLANG, IDEAS and CREATE.
+   Page-level content layouts remain independent. Custom properties allow variations. */
+.journey-tabs { display:flex; align-items:stretch; gap:clamp(8px,2vw,28px); border-bottom:1px solid var(--journey-rule,#444); margin:0 0 24px; }
+.journey-tabs button { appearance:none; background:transparent; border:0; border-bottom:3px solid transparent; color:var(--journey-muted,#888); cursor:pointer; font:700 clamp(12px,1.3vw,15px)/1.4 Arial,Helvetica,sans-serif; letter-spacing:.09em; padding:14px clamp(6px,1.2vw,16px) 12px; flex:0 1 auto; white-space:nowrap; }
+.journey-tabs button[aria-selected="true"] { color:var(--journey-ink,#eee); border-bottom-color:var(--journey-accent,#df6b37); }
+.journey-tabs button:hover { color:var(--journey-ink,#eee); }
+.journey-tabs button:focus-visible,.journey-panel:focus-visible { outline:1px solid var(--journey-focus,#eee); outline-offset:3px; }
+.journey-panel[hidden] { display:none !important; }
+
+/* Variations: retain HOME's industrial colours, IDEAS' letter tabs and CREATE's form alignment. */
+.robot-journey { --journey-rule:var(--industrial-rule,#444); --journey-muted:var(--industrial-muted,#888); --journey-ink:var(--industrial-ink,#f1eee3); --journey-focus:var(--industrial-accent,#f1eee3); }
+.ideas-material .journey-tabs button { min-width:56px; }
+.create-journey .journey-tabs { margin:0 clamp(16px,2.5vw,36px); }
+.create-journey .journey-tabs button { min-width:0; white-space:normal; text-align:left; }
+@media(max-width:420px) {
+  :is(.robot-journey,.klang-journey) .journey-tabs { gap:2px; }
+  :is(.robot-journey,.klang-journey) .journey-tabs button { flex:1 1 auto; padding-inline:4px; letter-spacing:.04em; }
+}
+@media(max-width:560px) {
+  .create-journey .journey-tabs { gap:4px; }
+  .create-journey .journey-tabs button { padding-inline:4px; letter-spacing:.04em; }
+}
