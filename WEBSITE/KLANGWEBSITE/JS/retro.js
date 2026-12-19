@@ -1,6 +1,8 @@
 /* RETRO: randomised archive of credited photographs. No photo processing. */
 (() => {
   "use strict";
+  if (window.KLANG_RETRO_LOADED) return;
+  window.KLANG_RETRO_LOADED = true;
   const HOLD_MIN = 8000;
   const HOLD_RANGE = 4000;
   const FADE_OUT = 440;
@@ -126,11 +128,13 @@
       photo = image;
       name.textContent = entry.NAME + " / " + entry.YEAR;
       author.textContent = entry.AUTHOR;
-      title.textContent = entry.IMAGE_TITLE;
+      title.textContent = "SOURCE";
+      title.title = entry.IMAGE_TITLE;
+      title.setAttribute("aria-label", "Photo source: " + entry.IMAGE_TITLE);
       title.href = entry.SOURCE_URL;
       licence.textContent = entry.LICENSE;
       licence.href = entry.LICENSE_URL;
-      changes.textContent = entry.SOURCE_CHANGES ? " · " + entry.SOURCE_CHANGES : "";
+      changes.textContent = entry.SOURCE_CHANGES || "";
       changes.hidden = !entry.SOURCE_CHANGES;
       current = entry.NAME;
     }
@@ -141,11 +145,26 @@
       let failed = false;
       try {
         if (catalogue === null) {
-          const response = await fetch(root.dataset.retroSrc, {credentials:"same-origin"});
-          if (!response.ok) throw new Error("RETRO catalogue unavailable");
-          const json = await response.json();
-          catalogue = Array.isArray(json) ? json.filter(valid) : [];
-          if (catalogue.length === 0) throw new Error("RETRO catalogue is empty");
+          // The JSON file is authoritative. The embedded snapshot keeps the
+          // installation running during partial host uploads or network errors.
+          try {
+            const controller = new AbortController();
+            const timeout = window.setTimeout(() => controller.abort(), 4000);
+            let json;
+            try {
+              const response = await fetch(root.dataset.retroSrc, {credentials:"same-origin", cache:"no-cache", signal:controller.signal});
+              if (!response.ok) throw new Error("RETRO catalogue unavailable");
+              json = await response.json();
+            } finally { window.clearTimeout(timeout); }
+            catalogue = Array.isArray(json) ? json.filter(valid) : [];
+            if (catalogue.length === 0) throw new Error("RETRO catalogue is empty");
+          } catch (error) {
+            const embedded = document.getElementById("retro-embedded-catalogue");
+            const json = embedded ? JSON.parse(embedded.textContent) : [];
+            catalogue = Array.isArray(json) ? json.filter(valid) : [];
+            if (catalogue.length === 0) throw error;
+            console.warn("RETRO: using embedded catalogue snapshot");
+          }
         }
         const attempted = new Set();
         // On a failed external image, try another without showing a broken frame.

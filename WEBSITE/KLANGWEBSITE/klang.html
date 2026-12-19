@@ -5,7 +5,110 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ABOUT KLANG — Robot Software / KLANG</title>
 <link rel="stylesheet" href="CSS/website.css?v=10">
-<link rel="stylesheet" href="CSS/retro.css?v=1">
+<!-- Inline build of CSS/retro.css; keep in sync when editing the component. -->
+<style>
+/* RETRO — a quiet, square moving archive, independent of the journey tabs. */
+.klang-retro-layout {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,clamp(260px,29vw,400px));
+  gap:clamp(30px,5vw,80px);
+  align-items:start;
+}
+.klang-retro-copy { min-width:0; }
+.klang-retro-copy > .klang-editorial-copy { max-width:45ch; }
+.klang-retro-copy > .klang-copy-wide { max-width:none; }
+.klang-retro {
+  min-width:0;
+  width:100%;
+  max-width:400px;
+  justify-self:end;
+  margin:0;
+  color:#eee;
+  background:#000;
+  font-family:Arial,Helvetica,sans-serif;
+}
+.klang-retro-heading {
+  margin:0 0 10px;
+  font:700 13px/1.3 Arial,Helvetica,sans-serif;
+  letter-spacing:.35em;
+}
+.klang-retro-stage {
+  position:relative;
+  width:100%;
+  aspect-ratio:1 / 1;
+  overflow:hidden;
+  isolation:isolate;
+  background:#000;
+}
+.klang-retro-photo {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  opacity:1;
+  transition:opacity 650ms ease;
+}
+.klang-retro.is-switching .klang-retro-photo { opacity:0; transition-duration:420ms; }
+/* Animate the overlay, not the underlying copyrighted image. No strobing. */
+.klang-retro-stage::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  opacity:0;
+  background:linear-gradient(180deg,transparent 34%,rgba(145,207,218,.09) 34.5%,rgba(145,207,218,.09) 35%,transparent 36%,transparent 51%,rgba(255,121,72,.13) 51.5%,transparent 52.5%,transparent 72%,rgba(134,98,220,.09) 73%,transparent 74%), repeating-linear-gradient(180deg,transparent 0 4px,rgba(190,210,214,.035) 4px 5px);
+  transform:translateY(-7%);
+}
+.klang-retro.is-switching .klang-retro-stage::after { animation:retro-sweep 420ms ease-in-out both; }
+@keyframes retro-sweep {
+  0% { opacity:0; transform:translate(-2%,-7%); }
+  43% { opacity:.65; transform:translate(2%,0); }
+  100% { opacity:0; transform:translate(0,7%); }
+}
+.klang-retro-caption {
+  border-top:1px solid #444;
+  padding-top:10px;
+}
+.klang-retro-name {
+  margin:0 0 6px;
+  font:700 clamp(16px,1.5vw,22px)/1.2 Arial,Helvetica,sans-serif;
+  letter-spacing:-.02em;
+  text-transform:uppercase;
+}
+.klang-retro-credit {
+  margin:0;
+  color:#aaa;
+  font:400 11px/1.5 Arial,Helvetica,sans-serif;
+  overflow-wrap:anywhere;
+}
+.klang-retro-author { display:block; }
+.klang-retro-changes { display:block; color:#888; margin-top:3px; }
+.klang-retro-credit a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
+.klang-retro-credit a:hover { color:#fff; }
+.klang-retro-credit a:focus-visible,.klang-retro-pause:focus-visible { outline:1px solid #eee; outline-offset:4px; }
+.klang-retro-pause {
+  display:inline-block;
+  margin-top:12px;
+  border:0;
+  padding:4px 0;
+  background:transparent;
+  color:#aaa;
+  cursor:pointer;
+  font:400 11px/1.3 "Courier New",monospace;
+  letter-spacing:.08em;
+}
+.klang-retro-pause:hover { color:#eee; }
+.klang-retro-pause[hidden],.klang-retro-changes[hidden] { display:none; }
+@media(max-width:900px) {
+  .klang-retro-layout { grid-template-columns:1fr; gap:36px; }
+  .klang-retro-copy > .klang-editorial-copy { max-width:100%; }
+  .klang-retro { width:100%; max-width:400px; justify-self:start; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .klang-retro-photo { transition:none; }
+  .klang-retro.is-switching .klang-retro-stage::after { animation:none; }
+}
+</style>
 <style>
 .klang-carousel { margin-top:clamp(36px,5vw,80px); }
 .klang-carousel-viewport { overflow:hidden; }
@@ -125,7 +228,7 @@
               </div>
               <figcaption class="klang-retro-caption">
                 <p class="klang-retro-name">Yamaha FB-01 / 1986</p>
-                <p class="klang-retro-credit"><span class="klang-retro-author">Jordan Colburn; retouch by Clusternote</span> · <a class="klang-retro-licence" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> · <a class="klang-retro-source" href="https://commons.wikimedia.org/wiki/File:Yamaha_FB-01_(low_resolution).jpg" target="_blank" rel="noopener noreferrer">Yamaha FB-01 (low resolution).jpg</a><span class="klang-retro-changes"> · Source image previously cropped and retouched by Clusternote.</span></p>
+                <p class="klang-retro-credit"><span class="klang-retro-author">Jordan Colburn; retouch by Clusternote</span><a class="klang-retro-licence" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> · <a class="klang-retro-source" href="https://commons.wikimedia.org/wiki/File:Yamaha_FB-01_(low_resolution).jpg" target="_blank" rel="noopener noreferrer" title="Yamaha FB-01 (low resolution).jpg" aria-label="Photo source: Yamaha FB-01 (low resolution).jpg">SOURCE</a><span class="klang-retro-changes">Source image previously cropped and retouched by Clusternote.</span></p>
                 <button class="klang-retro-pause" type="button" aria-pressed="false" aria-label="Pause RETRO image rotation" hidden>PAUSE</button>
               </figcaption>
             </figure>
@@ -315,6 +418,471 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
 })();
 </script>
 <script src="JS/journey-tabs.js?v=1"></script>
-<script src="JS/retro.js?v=1" defer></script>
+<!-- Generated offline fallback; RETRO.json remains the authoritative catalogue. -->
+<script id="retro-embedded-catalogue" type="application/json">
+[
+  {
+    "NAME": "Yamaha FB-01",
+    "YEAR": 1986,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/2/28/Yamaha_FB-01_%28low_resolution%29.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Yamaha_FB-01_(low_resolution).jpg",
+    "IMAGE_TITLE": "Yamaha FB-01 (low resolution).jpg",
+    "AUTHOR": "Jordan Colburn; retouch by Clusternote",
+    "LICENSE": "CC BY-SA 3.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "LICENSE_CHECKED": "2026-12-19",
+    "SOURCE_CHANGES": "Source image previously cropped and retouched by Clusternote."
+  },
+  {
+    "NAME": "Yamaha DX7",
+    "YEAR": 1983,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Yamaha_DX7.jpg/960px-Yamaha_DX7.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Yamaha_DX7.jpg",
+    "IMAGE_TITLE": "Yamaha DX7.jpg",
+    "AUTHOR": "Leo-setä",
+    "LICENSE": "CC BY 2.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by/2.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Roland D-50",
+    "YEAR": 1987,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Roland_D-50_Front.JPG/960px-Roland_D-50_Front.JPG",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland_D-50_Front.JPG",
+    "IMAGE_TITLE": "Roland D-50 Front.JPG",
+    "AUTHOR": "iixorbiusii",
+    "LICENSE": "Public domain",
+    "LICENSE_URL": "https://commons.wikimedia.org/wiki/File:Roland_D-50_Front.JPG#Licensing",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Korg M1",
+    "YEAR": 1988,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Korg_M1.jpg/960px-Korg_M1.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Korg_M1.jpg",
+    "IMAGE_TITLE": "Korg M1.jpg",
+    "AUTHOR": "Warren B.",
+    "LICENSE": "CC BY-SA 2.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Roland Juno-106",
+    "YEAR": 1984,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/7/78/Roland-Juno-106.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland-Juno-106.jpg",
+    "IMAGE_TITLE": "Roland-Juno-106.jpg",
+    "AUTHOR": "Iainf",
+    "LICENSE": "Public domain",
+    "LICENSE_URL": "https://commons.wikimedia.org/wiki/File:Roland-Juno-106.jpg#Licensing",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Roland Jupiter-8",
+    "YEAR": 1981,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Roland_Jupiter-8_%281981%29.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland_Jupiter-8_(1981).jpg",
+    "IMAGE_TITLE": "Roland Jupiter-8 (1981).jpg",
+    "AUTHOR": "Ed Uthman; derivative by Clusternote",
+    "LICENSE": "CC BY-SA 2.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "LICENSE_CHECKED": "2026-12-19",
+    "SOURCE_CHANGES": "Source image is a derivative by Clusternote."
+  },
+  {
+    "NAME": "Roland JX-3P",
+    "YEAR": 1983,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Roland-JX3P.jpg/960px-Roland-JX3P.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland-JX3P.jpg",
+    "IMAGE_TITLE": "Roland-JX3P.jpg",
+    "AUTHOR": "Reinhard H",
+    "LICENSE": "CC BY-SA 4.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Roland JX-8P",
+    "YEAR": 1985,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Roland_JX-8P_Small.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland_JX-8P_Small.jpg",
+    "IMAGE_TITLE": "Roland JX-8P Small.jpg",
+    "AUTHOR": "François Warnet",
+    "LICENSE": "Public domain",
+    "LICENSE_URL": "https://commons.wikimedia.org/wiki/File:Roland_JX-8P_Small.jpg#Licensing",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Sequential Circuits Prophet-5",
+    "YEAR": 1978,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Sequential_Circuits_Prophet_5.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Sequential_Circuits_Prophet_5.jpg",
+    "IMAGE_TITLE": "Sequential Circuits Prophet 5.jpg",
+    "AUTHOR": "CPRdave",
+    "LICENSE": "Public domain",
+    "LICENSE_URL": "https://commons.wikimedia.org/wiki/File:Sequential_Circuits_Prophet_5.jpg#Licensing",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Korg Polysix",
+    "YEAR": 1981,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Korg_Poly-Six.jpg/960px-Korg_Poly-Six.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Korg_Poly-Six.jpg",
+    "IMAGE_TITLE": "Korg Poly-Six.jpg",
+    "AUTHOR": "Ken Eckert",
+    "LICENSE": "CC BY-SA 4.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Korg MS-20",
+    "YEAR": 1978,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Korg_MS-20.jpg/960px-Korg_MS-20.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Korg_MS-20.jpg",
+    "IMAGE_TITLE": "Korg MS-20.jpg",
+    "AUTHOR": "Zinnmann",
+    "LICENSE": "CC BY-SA 3.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Korg Wavestation",
+    "YEAR": 1990,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Korg_Wavestation_front.png/960px-Korg_Wavestation_front.png",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Korg_Wavestation_front.png",
+    "IMAGE_TITLE": "Korg Wavestation front.png",
+    "AUTHOR": "Matt Perry",
+    "LICENSE": "CC BY-SA 3.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Yamaha SY77",
+    "YEAR": 1989,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Yamaha_SY77.jpg/960px-Yamaha_SY77.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Yamaha_SY77.jpg",
+    "IMAGE_TITLE": "Yamaha SY77.jpg",
+    "AUTHOR": "akorbeti",
+    "LICENSE": "CC BY 2.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by/2.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Ensoniq ESQ-1",
+    "YEAR": 1986,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Ensoniq_ESQ-1.jpg/960px-Ensoniq_ESQ-1.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Ensoniq_ESQ-1.jpg",
+    "IMAGE_TITLE": "Ensoniq ESQ-1.jpg",
+    "AUTHOR": "Jenkstom",
+    "LICENSE": "CC0 1.0",
+    "LICENSE_URL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Casio CZ-101",
+    "YEAR": 1984,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Casio_CZ-101.jpg/960px-Casio_CZ-101.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Casio_CZ-101.jpg",
+    "IMAGE_TITLE": "Casio CZ-101.jpg",
+    "AUTHOR": "Neilvance",
+    "LICENSE": "CC BY-SA 4.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Oberheim Matrix-1000",
+    "YEAR": 1988,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Oberheim_Matrix-1000_%28black%29.jpg/960px-Oberheim_Matrix-1000_%28black%29.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Oberheim_Matrix-1000_(black).jpg",
+    "IMAGE_TITLE": "Oberheim Matrix-1000 (black).jpg",
+    "AUTHOR": "GeschnittenBrot; crop by Clusternote",
+    "LICENSE": "CC BY-SA 2.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "LICENSE_CHECKED": "2026-12-19",
+    "SOURCE_CHANGES": "Source image cropped by Clusternote."
+  },
+  {
+    "NAME": "Roland JV-1080",
+    "YEAR": 1994,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/1/12/Roland_JV-1080_front.png",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland_JV-1080_front.png",
+    "IMAGE_TITLE": "Roland JV-1080 front.png",
+    "AUTHOR": "Matt Perry",
+    "LICENSE": "CC BY-SA 3.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Roland SH-101",
+    "YEAR": 1982,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/9/92/Roland_SH-101.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland_SH-101.jpg",
+    "IMAGE_TITLE": "Roland SH-101.jpg",
+    "AUTHOR": "eternal jamzzzz",
+    "LICENSE": "CC BY 2.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by/2.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Korg DW-8000",
+    "YEAR": 1985,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Korg_DW-8000.jpg/960px-Korg_DW-8000.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Korg_DW-8000.jpg",
+    "IMAGE_TITLE": "Korg DW-8000.jpg",
+    "AUTHOR": "Joshua Schnable",
+    "LICENSE": "CC BY 2.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by/2.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Roland JD-990",
+    "YEAR": 1993,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/5/54/Roland_JD-990_rack.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland_JD-990_rack.jpg",
+    "IMAGE_TITLE": "Roland JD-990 rack.jpg",
+    "AUTHOR": "Verdel",
+    "LICENSE": "CC BY 3.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by/3.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  }
+]
+</script>
+<!-- Inline build of JS/retro.js; keep in sync when editing the component. -->
+<script>
+/* RETRO: randomised archive of credited photographs. No photo processing. */
+(() => {
+  "use strict";
+  if (window.KLANG_RETRO_LOADED) return;
+  window.KLANG_RETRO_LOADED = true;
+  const HOLD_MIN = 8000;
+  const HOLD_RANGE = 4000;
+  const FADE_OUT = 440;
+  const LOAD_TIMEOUT = 8000;
+  const sleep = ms => new Promise(resolve => window.setTimeout(resolve, ms));
+
+  function shuffled(list) {
+    const copy = list.slice();
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  }
+
+  function isHttps(value) {
+    try { return new URL(value).protocol === "https:"; }
+    catch (_) { return false; }
+  }
+
+  function valid(entry) {
+    return entry && typeof entry.NAME === "string" && Number.isInteger(entry.YEAR) &&
+      typeof entry.AUTHOR === "string" && typeof entry.IMAGE_TITLE === "string" &&
+      typeof entry.LICENSE === "string" && isHttps(entry.IMAGE_URL) &&
+      isHttps(entry.SOURCE_URL) && isHttps(entry.LICENSE_URL);
+  }
+
+  // Load before fading; leave the current image and its credit visible on error.
+  function preload(entry) {
+    return new Promise((resolve, reject) => {
+      const image = new Image();
+      const timer = window.setTimeout(() => finish(false), LOAD_TIMEOUT);
+      function finish(ok) {
+        window.clearTimeout(timer);
+        image.onload = null;
+        image.onerror = null;
+        if (ok && image.naturalWidth > 0) resolve(image);
+        else reject(new Error("RETRO image unavailable"));
+      }
+      image.referrerPolicy = "no-referrer";
+      image.decoding = "async";
+      image.alt = entry.NAME + " synthesiser";
+      image.className = "klang-retro-photo";
+      image.onload = () => finish(true);
+      image.onerror = () => finish(false);
+      image.src = entry.IMAGE_URL;
+    });
+  }
+
+  function init(root) {
+    let photo = root.querySelector(".klang-retro-photo");
+    const name = root.querySelector(".klang-retro-name");
+    const author = root.querySelector(".klang-retro-author");
+    const title = root.querySelector(".klang-retro-source");
+    const licence = root.querySelector(".klang-retro-licence");
+    const changes = root.querySelector(".klang-retro-changes");
+    const pauseControl = root.querySelector(".klang-retro-pause");
+    if (!photo || !name || !author || !title || !licence || !changes || !pauseControl) return;
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const panel = root.closest("[role=tabpanel]");
+    let inView = false;
+    let paused = false;
+    let busy = false;
+    let first = true;
+    let timer = null;
+    let catalogue = null;
+    let bag = [];
+    let current = root.dataset.initialName || "";
+
+    function visible() {
+      return inView && !document.hidden && !(panel && panel.hidden);
+    }
+
+    function canRotate() {
+      return visible() && !paused && !motion.matches;
+    }
+
+    function clearTimer() {
+      if (timer !== null) window.clearTimeout(timer);
+      timer = null;
+    }
+
+    function updateControl() {
+      pauseControl.hidden = motion.matches;
+      pauseControl.textContent = paused ? "RESUME" : "PAUSE";
+      pauseControl.setAttribute("aria-pressed", String(paused));
+      pauseControl.setAttribute("aria-label", paused ? "Resume RETRO image rotation" : "Pause RETRO image rotation");
+    }
+
+    function schedule(delay = HOLD_MIN + Math.random() * HOLD_RANGE) {
+      clearTimer();
+      if (canRotate() && !busy) {
+        timer = window.setTimeout(() => {
+          timer = null;
+          void advance();
+        }, delay);
+      }
+    }
+
+    function sync() {
+      updateControl();
+      if (!visible() || paused) { clearTimer(); return; }
+      if (busy) return;
+      if (first) { void advance(); return; }
+      if (!canRotate()) { clearTimer(); return; }
+      if (timer === null) schedule();
+    }
+
+    function nextEntry(entries) {
+      if (bag.length === 0) {
+        bag = shuffled(entries);
+        // Avoid repeating the last machine across a reshuffle.
+        if (bag.length > 1 && bag[0].NAME === current) {
+          [bag[0], bag[1]] = [bag[1], bag[0]];
+        }
+      }
+      return bag.shift();
+    }
+
+    function show(entry, image) {
+      // Swap the photo and all attribution together.
+      photo.replaceWith(image);
+      photo = image;
+      name.textContent = entry.NAME + " / " + entry.YEAR;
+      author.textContent = entry.AUTHOR;
+      title.textContent = "SOURCE";
+      title.title = entry.IMAGE_TITLE;
+      title.setAttribute("aria-label", "Photo source: " + entry.IMAGE_TITLE);
+      title.href = entry.SOURCE_URL;
+      licence.textContent = entry.LICENSE;
+      licence.href = entry.LICENSE_URL;
+      changes.textContent = entry.SOURCE_CHANGES || "";
+      changes.hidden = !entry.SOURCE_CHANGES;
+      current = entry.NAME;
+    }
+
+    async function advance() {
+      if (busy || !visible() || (!first && !canRotate())) return;
+      busy = true;
+      let failed = false;
+      try {
+        if (catalogue === null) {
+          // The JSON file is authoritative. The embedded snapshot keeps the
+          // installation running during partial host uploads or network errors.
+          try {
+            const controller = new AbortController();
+            const timeout = window.setTimeout(() => controller.abort(), 4000);
+            let json;
+            try {
+              const response = await fetch(root.dataset.retroSrc, {credentials:"same-origin", cache:"no-cache", signal:controller.signal});
+              if (!response.ok) throw new Error("RETRO catalogue unavailable");
+              json = await response.json();
+            } finally { window.clearTimeout(timeout); }
+            catalogue = Array.isArray(json) ? json.filter(valid) : [];
+            if (catalogue.length === 0) throw new Error("RETRO catalogue is empty");
+          } catch (error) {
+            const embedded = document.getElementById("retro-embedded-catalogue");
+            const json = embedded ? JSON.parse(embedded.textContent) : [];
+            catalogue = Array.isArray(json) ? json.filter(valid) : [];
+            if (catalogue.length === 0) throw error;
+            console.warn("RETRO: using embedded catalogue snapshot");
+          }
+        }
+        const attempted = new Set();
+        // On a failed external image, try another without showing a broken frame.
+        for (let i = 0; i < catalogue.length * 2 && attempted.size < catalogue.length; i++) {
+          if (!visible() || paused || (!first && motion.matches)) break;
+          const entry = nextEntry(catalogue);
+          if (attempted.has(entry.NAME)) continue;
+          attempted.add(entry.NAME);
+          if (entry.NAME === current && catalogue.length > 1) continue;
+          let loaded;
+          try { loaded = await preload(entry); }
+          catch (_) { continue; }
+          if (!visible() || paused || (!first && motion.matches)) break;
+          if (!motion.matches) {
+            root.classList.add("is-switching");
+            await sleep(FADE_OUT);
+            if (!visible() || paused || (!first && motion.matches)) break;
+          }
+          show(entry, loaded);
+          // Commit the zero-opacity style before starting the fade back in.
+          if (!motion.matches) void loaded.offsetWidth;
+          first = false;
+          return;
+        }
+        failed = true;
+      } catch (error) {
+        console.warn("RETRO:", error);
+        if (catalogue && catalogue.length === 0) catalogue = null;
+        failed = true;
+      } finally {
+        root.classList.remove("is-switching");
+        busy = false;
+        if (failed && first && motion.matches) first = false;
+        schedule(failed ? 20000 : undefined);
+      }
+    }
+
+    pauseControl.addEventListener("click", () => {
+      paused = !paused;
+      clearTimer();
+      sync();
+    });
+    document.addEventListener("visibilitychange", sync);
+    if (motion.addEventListener) motion.addEventListener("change", sync);
+    else if (motion.addListener) motion.addListener(sync);
+    if (panel && "MutationObserver" in window) {
+      new MutationObserver(sync).observe(panel, {attributes:true, attributeFilter:["hidden"]});
+    }
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(entries => {
+        inView = entries.some(entry => entry.isIntersecting);
+        sync();
+      }, {threshold:0});
+      observer.observe(root);
+    } else {
+      inView = true;
+      sync();
+    }
+    updateControl();
+  }
+
+  function boot() {
+    document.querySelectorAll("[data-retro]").forEach(init);
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot, {once:true});
+  else boot();
+})();
+</script>
 </body>
 </html>
