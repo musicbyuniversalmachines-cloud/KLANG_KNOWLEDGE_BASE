@@ -36,9 +36,10 @@
     let visible=!("IntersectionObserver" in window),paused=false,frameId=null,last=null;
     const initialAngle=-Math.PI*.79;
     let phase="settled",elapsed=0,duration=2000,signalTime=0;
+    let settleTime=range(1000,4200),signalRate=range(.014,.06);
     let catalogue=[],candidates=[],pending=null,loading=false,nextID=1;
-    const width=n=>({2:29,3:28,4:26,5:22}[n]||22);
-    const makeState=(node,credit)=>({id:String(nextID++),node,credit,name:node.dataset.name,fromA:0,toA:0,fromR:1,toR:1,fromO:1,toO:1,fromW:26,toW:26,halfH:125});
+    const width=n=>({2:24,3:22,4:19,5:17}[n]||17);
+    const makeState=(node,credit)=>({id:String(nextID++),node,credit,name:node.dataset.name,fromA:0,toA:0,fromR:1,toR:1,fromO:1,toO:1,fromW:19,toW:19,halfH:125});
     let nodes=initial.map((node,i)=>makeState(node,credits[i]));
     let nextNodes=nodes.slice();
     nodes.forEach((n,i)=>{n.fromA=n.toA=initialAngle+i*tau/nodes.length;});
@@ -182,8 +183,9 @@
       return sizes.map((size,i)=>({...size,x:positions[i][0],y:positions[i][1]}));
     }
     function chooseMove(){
-      phase="swish";elapsed=0;duration=range(1250,2350);
-      const rotation=(Math.random()<.5?-1:1)*range(Math.PI*.55,Math.PI*1.05);
+      phase="swish";elapsed=0;const band=pick([[650,1050],[1150,1950],[2600,4300]]);
+      duration=range(...band);signalRate=range(.035,.12);
+      const rotation=(Math.random()<.5?-1:1)*range(Math.PI*.35,Math.PI*1.60);
       nextNodes=nodes.slice();
       const count=nodes.length;
       // Usually change the population, sometimes simply rewire the current patch.
@@ -210,7 +212,7 @@
       prepare();
     }
     function finishMove(){
-      phase="settled";elapsed=0;
+      phase="settled";elapsed=0;settleTime=range(850,4600);signalRate=range(.012,.065);
       for(const n of nodes){
         if(!nextNodes.includes(n)){n.node.remove();n.credit.remove();}
         else {n.fromA=n.toA;n.fromR=n.toR;n.fromO=n.toO;n.fromW=n.toW;}
@@ -225,8 +227,8 @@
       frameId=null;
       if(!moving()){last=null;return;}
       const dt=last===null?0:Math.min(t-last,50);last=t;
-      elapsed+=dt;signalTime+=dt/(phase==="swish"?20:35);
-      if(phase==="settled"&&elapsed>=2000)chooseMove();
+      elapsed+=dt;signalTime+=dt*signalRate;
+      if(phase==="settled"&&elapsed>=settleTime)chooseMove();
       if(phase==="swish"&&elapsed>=duration)finishMove();
       draw();
       frameId=window.requestAnimationFrame(tick);

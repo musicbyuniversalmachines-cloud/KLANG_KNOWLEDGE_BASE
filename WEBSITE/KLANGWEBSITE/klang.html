@@ -308,10 +308,10 @@
 /* Layer 3: an ambient, visual-only stream of synthetic SysEx-framed hex.
    Separate tracks are composited by CSS, not updated on every JS frame. */
 .klang-retro-data-layer {
-  --retro-hex-opacity:.25;
+  --retro-hex-opacity:.17;
   opacity:var(--retro-hex-opacity);
-  color:#b2b8b9;
-  font:400 11px/1.8 "SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  color:#a22a2a;
+  font:700 clamp(19px,3.1vw,44px)/1.12 "SFMono-Regular",Consolas,"Liberation Mono",monospace;
   font-variant-numeric:tabular-nums;
   letter-spacing:.11em;
   mask-image:linear-gradient(90deg,transparent 0%,#0008 13%,#000 43%,#000 92%,transparent 100%);
@@ -326,7 +326,7 @@
   left:0;
   right:0;
   top:var(--lane-position);
-  height:1.8em;
+  height:1.2em;
   white-space:nowrap;
   mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);
 }
@@ -352,18 +352,86 @@
 .retro-hex-lane--vertical .retro-hex-track { flex-direction:column; animation-name:retro-hex-y; }
 .retro-hex-group { flex:none; }
 .retro-hex-lane--horizontal .retro-hex-group { padding-right:3em; white-space:pre; }
-.retro-hex-lane--vertical .retro-hex-group { padding-bottom:1.8em; }
+.retro-hex-lane--vertical .retro-hex-group { padding-bottom:1.12em; }
 .retro-hex-row { display:block; }
-.retro-hex-lane--accent { color:#d39b72; }
+.retro-hex-lane--accent { color:#be3333; }
 .klang-retro:not(.is-paused) .retro-hex-track { animation-play-state:running; }
 @keyframes retro-hex-x { from { transform:translateX(0); } to { transform:translateX(-50%); } }
 @keyframes retro-hex-y { from { transform:translateY(0); } to { transform:translateY(-50%); } }
 @media(max-width:900px) {
-  .klang-retro-data-layer { --retro-hex-opacity:.17; font-size:10px; }
+  .klang-retro-data-layer { --retro-hex-opacity:.13; font-size:clamp(18px,4vw,30px); }
   .retro-hex-lane:nth-child(even) { display:none; }
 }
 @media(prefers-reduced-motion:reduce) {
   .retro-hex-track { animation:none !important; }
+}
+
+/* MAXIMALIST COLLAGE — independent processes share the entire panel. */
+.klang-retro-layout { grid-template-rows:minmax(0,auto) auto; row-gap:0; }
+.klang-retro-layout > .klang-retro-copy {
+  grid-column:1;
+  grid-row:1;
+  padding-bottom:20px;
+  text-shadow:0 1px 4px #000,0 0 11px #000,0 0 22px #000;
+}
+.klang-retro-layout > .klang-retro-nodes {
+  grid-column:1/-1;
+  grid-row:1/3;
+  align-self:stretch;
+  display:grid;
+  grid-template-rows:subgrid;
+  min-height:0;
+  pointer-events:none;
+}
+.klang-retro-layout .retro-nodes-stage {
+  grid-row:1;
+  height:100%;
+  min-height:clamp(440px,48vw,760px);
+  aspect-ratio:auto;
+  overflow:hidden;
+}
+.klang-retro-layout .retro-nodes-core { width:21%; }
+.klang-retro-layout .retro-node { width:19%; }
+.klang-retro-layout .retro-nodes-footer {
+  grid-row:2;
+  pointer-events:auto;
+  padding:8px 0;
+  background:rgba(0,0,0,.84);
+}
+.klang-retro-layout > .klang-retro-stage { transition:opacity var(--retro-opacity-time,1100ms) ease-in-out; }
+.klang-retro-layout.is-switching > .klang-retro-stage { opacity:max(.78,var(--retro-background-opacity)); transition-duration:450ms; }
+.klang-retro.is-switching[data-glitch="smear"] .klang-retro-stage::before { animation-name:retro-smear; }
+.klang-retro.is-switching[data-glitch="roll"] .klang-retro-stage::before { animation-name:retro-roll; }
+@keyframes retro-smear {
+  0% { opacity:0; clip-path:inset(15% 0 72%); transform:translateX(-4%); }
+  40% { opacity:.82; clip-path:inset(33% 0 30%); transform:translateX(17%) scaleX(1.22); }
+  100% { opacity:0; clip-path:inset(80% 0 0); transform:translateX(-9%); }
+}
+@keyframes retro-roll {
+  0% { opacity:0; clip-path:inset(0 0 69%); transform:translateY(-14%); }
+  46% { opacity:.74; clip-path:inset(22% 0 21%); transform:translateY(14%) skewX(-13deg); }
+  100% { opacity:0; clip-path:inset(74% 0 0); transform:translateY(27%); }
+}
+.klang-retro-data-layer { transition:opacity 380ms ease-in-out; }
+.klang-retro.is-hex-hidden .klang-retro-data-layer { opacity:0; }
+.klang-retro.is-hex-hidden .retro-hex-track { animation-play-state:paused; }
+@media(max-width:900px) {
+  .klang-retro-layout > .klang-retro-copy {
+    padding:0 10px 20px 0;
+    max-width:min(100%,56ch);
+    text-shadow:0 1px 4px #000,0 0 10px #000,0 0 18px #000;
+  }
+  .klang-retro-layout .retro-nodes-stage { min-height:440px; }
+}
+@supports not (grid-template-rows:subgrid) {
+  .klang-retro-layout > .klang-retro-copy { padding-bottom:58px; }
+  .klang-retro-layout > .klang-retro-nodes { display:flex; flex-direction:column; }
+  .klang-retro-layout .retro-nodes-stage { flex:1; height:auto; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .klang-retro-layout > .klang-retro-stage,.klang-retro-data-layer { transition:none; }
+  .klang-retro.is-switching[data-glitch="smear"] .klang-retro-stage::before,.klang-retro.is-switching[data-glitch="roll"] .klang-retro-stage::before { animation:none; opacity:0; }
+  .klang-retro-data-layer { opacity:0; }
 }
 </style>
 </head>
@@ -1499,9 +1567,10 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     let visible=!("IntersectionObserver" in window),paused=false,frameId=null,last=null;
     const initialAngle=-Math.PI*.79;
     let phase="settled",elapsed=0,duration=2000,signalTime=0;
+    let settleTime=range(1000,4200),signalRate=range(.014,.06);
     let catalogue=[],candidates=[],pending=null,loading=false,nextID=1;
-    const width=n=>({2:29,3:28,4:26,5:22}[n]||22);
-    const makeState=(node,credit)=>({id:String(nextID++),node,credit,name:node.dataset.name,fromA:0,toA:0,fromR:1,toR:1,fromO:1,toO:1,fromW:26,toW:26,halfH:125});
+    const width=n=>({2:24,3:22,4:19,5:17}[n]||17);
+    const makeState=(node,credit)=>({id:String(nextID++),node,credit,name:node.dataset.name,fromA:0,toA:0,fromR:1,toR:1,fromO:1,toO:1,fromW:19,toW:19,halfH:125});
     let nodes=initial.map((node,i)=>makeState(node,credits[i]));
     let nextNodes=nodes.slice();
     nodes.forEach((n,i)=>{n.fromA=n.toA=initialAngle+i*tau/nodes.length;});
@@ -1645,8 +1714,9 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
       return sizes.map((size,i)=>({...size,x:positions[i][0],y:positions[i][1]}));
     }
     function chooseMove(){
-      phase="swish";elapsed=0;duration=range(1250,2350);
-      const rotation=(Math.random()<.5?-1:1)*range(Math.PI*.55,Math.PI*1.05);
+      phase="swish";elapsed=0;const band=pick([[650,1050],[1150,1950],[2600,4300]]);
+      duration=range(...band);signalRate=range(.035,.12);
+      const rotation=(Math.random()<.5?-1:1)*range(Math.PI*.35,Math.PI*1.60);
       nextNodes=nodes.slice();
       const count=nodes.length;
       // Usually change the population, sometimes simply rewire the current patch.
@@ -1673,7 +1743,7 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
       prepare();
     }
     function finishMove(){
-      phase="settled";elapsed=0;
+      phase="settled";elapsed=0;settleTime=range(850,4600);signalRate=range(.012,.065);
       for(const n of nodes){
         if(!nextNodes.includes(n)){n.node.remove();n.credit.remove();}
         else {n.fromA=n.toA;n.fromR=n.toR;n.fromO=n.toO;n.fromW=n.toW;}
@@ -1688,8 +1758,8 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
       frameId=null;
       if(!moving()){last=null;return;}
       const dt=last===null?0:Math.min(t-last,50);last=t;
-      elapsed+=dt;signalTime+=dt/(phase==="swish"?20:35);
-      if(phase==="settled"&&elapsed>=2000)chooseMove();
+      elapsed+=dt;signalTime+=dt*signalRate;
+      if(phase==="settled"&&elapsed>=settleTime)chooseMove();
       if(phase==="swish"&&elapsed>=duration)finishMove();
       draw();
       frameId=window.requestAnimationFrame(tick);
@@ -1721,10 +1791,10 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
   window.KLANG_RETRO_LOADED = true;
   const range = (min,max) => min + Math.random() * (max-min);
   const choose = items => items[Math.floor(Math.random() * items.length)];
-  const GLITCHES = ["tracking", "split", "tape", "dropout"];
+  const GLITCHES = ["tracking", "split", "tape", "dropout", "smear", "roll"];
   // Different shots have different temporal character, including occasional long holds.
   function shotTime() {
-    const band = choose([[6000,9000],[10000,15000],[17000,24000]]);
+    const band = choose([[3200,5400],[6500,11500],[16000,32000]]);
     return Math.round(range(band[0],band[1]));
   }
   const LOAD_TIMEOUT = 8000;
@@ -1773,7 +1843,7 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     });
   }
 
-  function init(root) {
+  function init(root, syncData = () => {}) {
     let photo = root.querySelector(".klang-retro-photo");
     const name = root.querySelector(".klang-retro-name");
     const author = root.querySelector(".klang-retro-author");
@@ -1829,6 +1899,7 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
       updateControl();
       if (canRotate()) root.classList.remove("is-paused");
       else root.classList.add("is-paused");
+      syncData(canRotate());
       if (!visible() || paused || motion.matches) { clearTimer(); return; }
       if (busy) return;
       if (first) { void advance(); return; }
@@ -1852,11 +1923,11 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     function camera(image) {
       dwell = shotTime();
       const state = () => {
-        const scale = range(1.035,1.38);
+        const scale = range(1.035,1.72);
         const limit = (scale-1)*34;
         return {x:range(8,92),y:range(12,88),tx:range(-limit,limit),ty:range(-limit,limit),scale};
       };
-      const a=state(), c=state(), speed=choose([.16,.38,.69]);
+      const a=state(), c=state(), speed=choose([.06,.17,.38,.69,.91]);
       const b={};
       for (const key of ["x","y","tx","ty","scale"]) b[key]=a[key]+(c[key]-a[key])*speed;
       for (const [label,point] of [["a",a],["b",b],["c",c]]) {
@@ -1871,10 +1942,11 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
       const modes=GLITCHES.filter(mode=>mode!==lastGlitch);
       lastGlitch=choose(modes);
       root.dataset.glitch=lastGlitch;
-      const duration=Math.round(range(480,1150));
+      const band=choose([[560,850],[1000,1450],[1800,2450]]);
+      const duration=Math.round(range(...band));
       root.style.setProperty("--retro-glitch-time",duration+"ms");
       root.style.setProperty("--retro-out",Math.round(duration*.76)+"ms");
-      root.style.setProperty("--retro-in",Math.round(range(420,1500))+"ms");
+      root.style.setProperty("--retro-in",Math.round(range(480,2300))+"ms");
       return duration;
     }
 
@@ -1885,8 +1957,12 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
 
     function show(entry, image) {
       // Swap the photo and all attribution together.
-      if (!motion.matches) camera(image);
-      else dwell=shotTime();
+      if (!motion.matches) {
+        camera(image);
+        const opacity=Math.random()<.30 ? 1 : choose([.18,.28,.42,.58,.76]);
+        root.style.setProperty("--retro-background-opacity",String(opacity));
+        root.style.setProperty("--retro-opacity-time",Math.round(range(650,2200))+"ms");
+      } else dwell=shotTime();
       photo.replaceWith(image);
       photo = image;
       setGlitchPhoto(image);
@@ -1998,8 +2074,9 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
   // Synthetic messages use F0 / 7D / 7-bit data / F7 framing.
   function initDataLayer(root) {
     const layer = root.querySelector(".klang-retro-data-layer");
-    if (!layer || layer.dataset.ready) return;
+    if (!layer || layer.dataset.ready) return () => {};
     layer.dataset.ready = "true";
+    const tracks=[];
     const hex = n => n.toString(16).toUpperCase().padStart(2,"0");
     const byte = () => hex(Math.floor(Math.random()*128));
     const packet = () => ["F0","7D",...Array.from({length:8+Math.floor(Math.random()*7)},byte),"F7"].join(" ");
@@ -2026,9 +2103,9 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
       const group=document.createElement("div");
       group.className="retro-hex-group";
       if (config.axis==="horizontal") {
-        group.textContent=Array.from({length:16},packet).join("     ");
+        group.textContent=Array.from({length:10},packet).join("     ");
       } else {
-        for(let p=0;p<32;p++){
+        for(let p=0;p<26;p++){
           const bytes=packet().split(" ");
           for(let i=0;i<bytes.length;i+=5){
             const row=document.createElement("span");
@@ -2042,11 +2119,40 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
       track.append(group,group.cloneNode(true));
       lane.append(track);
       layer.append(lane);
+      tracks.push(track);
     }
+    let active=false, shown=true, timer=null;
+    function jitterSpeeds() {
+      for (const track of tracks) {
+        const speed=choose([.38,.62,.9,1.25,1.8,2.4]);
+        for (const animation of (track.getAnimations?.() || [])) {
+          if (animation.updatePlaybackRate) animation.updatePlaybackRate(speed);
+          else animation.playbackRate=speed;
+        }
+      }
+    }
+    function schedule() {
+      if (!active) return;
+      const delay=shown ? range(2200,3800) : range(1400,2700);
+      timer=window.setTimeout(()=>{
+        timer=null;
+        if (!active) return;
+        shown=!shown;
+        root.classList.toggle("is-hex-hidden",!shown);
+        if (shown) jitterSpeeds();
+        schedule();
+      },Math.round(delay));
+    }
+    return running=>{
+      if (running===active) return;
+      active=running;
+      if (timer!==null) { window.clearTimeout(timer); timer=null; }
+      if (active) { if (shown) jitterSpeeds(); schedule(); }
+    };
   }
 
   function boot() {
-    document.querySelectorAll("[data-retro-layers]").forEach(root => { initDataLayer(root); init(root); });
+    document.querySelectorAll("[data-retro-layers]").forEach(root => { init(root, initDataLayer(root)); });
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot, {once:true});

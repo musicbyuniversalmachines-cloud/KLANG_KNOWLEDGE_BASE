@@ -5,10 +5,10 @@
   window.KLANG_RETRO_LOADED = true;
   const range = (min,max) => min + Math.random() * (max-min);
   const choose = items => items[Math.floor(Math.random() * items.length)];
-  const GLITCHES = ["tracking", "split", "tape", "dropout"];
+  const GLITCHES = ["tracking", "split", "tape", "dropout", "smear", "roll"];
   // Different shots have different temporal character, including occasional long holds.
   function shotTime() {
-    const band = choose([[6000,9000],[10000,15000],[17000,24000]]);
+    const band = choose([[3200,5400],[6500,11500],[16000,32000]]);
     return Math.round(range(band[0],band[1]));
   }
   const LOAD_TIMEOUT = 8000;
@@ -57,7 +57,7 @@
     });
   }
 
-  function init(root) {
+  function init(root, syncData = () => {}) {
     let photo = root.querySelector(".klang-retro-photo");
     const name = root.querySelector(".klang-retro-name");
     const author = root.querySelector(".klang-retro-author");
@@ -113,6 +113,7 @@
       updateControl();
       if (canRotate()) root.classList.remove("is-paused");
       else root.classList.add("is-paused");
+      syncData(canRotate());
       if (!visible() || paused || motion.matches) { clearTimer(); return; }
       if (busy) return;
       if (first) { void advance(); return; }
@@ -136,11 +137,11 @@
     function camera(image) {
       dwell = shotTime();
       const state = () => {
-        const scale = range(1.035,1.38);
+        const scale = range(1.035,1.72);
         const limit = (scale-1)*34;
         return {x:range(8,92),y:range(12,88),tx:range(-limit,limit),ty:range(-limit,limit),scale};
       };
-      const a=state(), c=state(), speed=choose([.16,.38,.69]);
+      const a=state(), c=state(), speed=choose([.06,.17,.38,.69,.91]);
       const b={};
       for (const key of ["x","y","tx","ty","scale"]) b[key]=a[key]+(c[key]-a[key])*speed;
       for (const [label,point] of [["a",a],["b",b],["c",c]]) {
@@ -155,10 +156,11 @@
       const modes=GLITCHES.filter(mode=>mode!==lastGlitch);
       lastGlitch=choose(modes);
       root.dataset.glitch=lastGlitch;
-      const duration=Math.round(range(480,1150));
+      const band=choose([[560,850],[1000,1450],[1800,2450]]);
+      const duration=Math.round(range(...band));
       root.style.setProperty("--retro-glitch-time",duration+"ms");
       root.style.setProperty("--retro-out",Math.round(duration*.76)+"ms");
-      root.style.setProperty("--retro-in",Math.round(range(420,1500))+"ms");
+      root.style.setProperty("--retro-in",Math.round(range(480,2300))+"ms");
       return duration;
     }
 
@@ -169,8 +171,12 @@
 
     function show(entry, image) {
       // Swap the photo and all attribution together.
-      if (!motion.matches) camera(image);
-      else dwell=shotTime();
+      if (!motion.matches) {
+        camera(image);
+        const opacity=Math.random()<.30 ? 1 : choose([.18,.28,.42,.58,.76]);
+        root.style.setProperty("--retro-background-opacity",String(opacity));
+        root.style.setProperty("--retro-opacity-time",Math.round(range(650,2200))+"ms");
+      } else dwell=shotTime();
       photo.replaceWith(image);
       photo = image;
       setGlitchPhoto(image);
@@ -282,8 +288,9 @@
   // Synthetic messages use F0 / 7D / 7-bit data / F7 framing.
   function initDataLayer(root) {
     const layer = root.querySelector(".klang-retro-data-layer");
-    if (!layer || layer.dataset.ready) return;
+    if (!layer || layer.dataset.ready) return () => {};
     layer.dataset.ready = "true";
+    const tracks=[];
     const hex = n => n.toString(16).toUpperCase().padStart(2,"0");
     const byte = () => hex(Math.floor(Math.random()*128));
     const packet = () => ["F0","7D",...Array.from({length:8+Math.floor(Math.random()*7)},byte),"F7"].join(" ");
@@ -310,9 +317,9 @@
       const group=document.createElement("div");
       group.className="retro-hex-group";
       if (config.axis==="horizontal") {
-        group.textContent=Array.from({length:16},packet).join("     ");
+        group.textContent=Array.from({length:10},packet).join("     ");
       } else {
-        for(let p=0;p<32;p++){
+        for(let p=0;p<26;p++){
           const bytes=packet().split(" ");
           for(let i=0;i<bytes.length;i+=5){
             const row=document.createElement("span");
@@ -326,11 +333,40 @@
       track.append(group,group.cloneNode(true));
       lane.append(track);
       layer.append(lane);
+      tracks.push(track);
     }
+    let active=false, shown=true, timer=null;
+    function jitterSpeeds() {
+      for (const track of tracks) {
+        const speed=choose([.38,.62,.9,1.25,1.8,2.4]);
+        for (const animation of (track.getAnimations?.() || [])) {
+          if (animation.updatePlaybackRate) animation.updatePlaybackRate(speed);
+          else animation.playbackRate=speed;
+        }
+      }
+    }
+    function schedule() {
+      if (!active) return;
+      const delay=shown ? range(2200,3800) : range(1400,2700);
+      timer=window.setTimeout(()=>{
+        timer=null;
+        if (!active) return;
+        shown=!shown;
+        root.classList.toggle("is-hex-hidden",!shown);
+        if (shown) jitterSpeeds();
+        schedule();
+      },Math.round(delay));
+    }
+    return running=>{
+      if (running===active) return;
+      active=running;
+      if (timer!==null) { window.clearTimeout(timer); timer=null; }
+      if (active) { if (shown) jitterSpeeds(); schedule(); }
+    };
   }
 
   function boot() {
-    document.querySelectorAll("[data-retro-layers]").forEach(root => { initDataLayer(root); init(root); });
+    document.querySelectorAll("[data-retro-layers]").forEach(root => { init(root, initDataLayer(root)); });
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot, {once:true});
