@@ -7,9 +7,28 @@
 <link rel="stylesheet" href="CSS/website.css?v=9">
 <link rel="stylesheet" href="GUIDES_GET_STARTED/getting-started.css?v=1">
 <style>
-#getting-started .gs-intro { margin-bottom:18px; }
-.gs-version-note { max-width:76ch; margin:0 0 clamp(42px,5vw,72px); border-left:2px solid #777; padding:2px 0 2px 16px; color:var(--muted); font-size:clamp(14px,1.2vw,16px); line-height:1.6; }
-.gs-version-note strong { color:var(--fg); }
+/* GETTING STARTED landing page — compact documentation and help alongside the introduction. */
+#getting-started .gs-landing-intro { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:start; gap:clamp(24px,5vw,76px); padding-bottom:clamp(30px,4vw,60px); }
+#getting-started .gs-intro { margin:0; max-width:45ch; }
+#getting-started .gs-help-links { display:grid; gap:18px; }
+#getting-started .gs-help-row { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.12fr); align-items:center; gap:16px; }
+#getting-started .gs-help-row p { margin:0; color:#ccc; font-size:clamp(14px,1.3vw,17px); line-height:1.5; }
+#getting-started .gs-help-row .gs-button { display:flex; min-width:0; gap:12px; }
+#getting-started .gs-section:last-of-type { border-bottom:1px solid #777; }
+#getting-started .gs-version-note { max-width:85ch; margin:22px 0 0; color:var(--muted); font-size:clamp(13px,1.1vw,15px); line-height:1.6; }
+#getting-started .gs-version-note strong { color:var(--fg); }
+@media(max-width:1000px) and (min-width:651px) {
+  #getting-started .gs-help-row { grid-template-columns:1fr; gap:8px; }
+  #getting-started .gs-help-row .gs-button { justify-self:start; }
+}
+@media(max-width:650px) {
+  #getting-started .gs-landing-intro { grid-template-columns:1fr; gap:22px; }
+  #getting-started .gs-help-row .gs-button { padding-inline:12px; }
+}
+@media(max-width:380px) {
+  #getting-started .gs-help-row { grid-template-columns:1fr; gap:8px; }
+  #getting-started .gs-help-row .gs-button { justify-self:start; }
+}
 </style>
 </head>
 <body>
@@ -21,7 +40,6 @@
 <a href="images.html">IMAGES</a>
 <a href="ideas.html">IDEAS</a>
 <a href="getting-started.html" aria-current="page">GETTING STARTED</a>
-<a href="guides.html">GUIDES</a>
 </div>
 <a class="brand" href="index.html">robot software.</a>
 <div class="menu right">
@@ -36,22 +54,34 @@
 <main>
 <section class="page" id="getting-started">
   <h1 class="page-heading">GETTING STARTED</h1>
-  <p class="gs-intro">Get KLANG ready to use, then build and explore a simple music machine step by step.</p>
-  <p class="gs-version-note">These guides and screenshots are based on <strong>KLANG 0.9.0</strong>. KLANG is still evolving, so the interface may look different in more recent versions. The interface design and accompanying guides are expected to settle with <strong>KLANG 1.0.0</strong>.</p>
+  <div class="gs-landing-intro">
+    <p class="gs-intro">Get KLANG ready to use, then build and explore a simple music machine step by step.</p>
+    <div class="gs-help-links" aria-label="Documentation and help">
+      <div class="gs-help-row">
+        <p>Documentation, components and processes.</p>
+        <a class="gs-button" href="https://klang.readme.io/docs/getting-started" target="_blank" rel="noopener noreferrer">OPEN USER GUIDES <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="gs-help-row">
+        <p>Explore KLANG and ask questions in ChatGPT.</p>
+        <a class="gs-button" href="https://chatgpt.com/plugins/plugins_6ac7757a46c081918acadec4f1abf10d" target="_blank" rel="noopener noreferrer">OPEN KLANG AI HELP <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
   <section class="gs-section">
     <h2>01 — Set things up</h2>
     <div>
-      <p>Get familiar with the requirements, create your KLANG folder, and learn how to save and load your work.</p>
+      <p>Check the requirements, create your KLANG folder, and learn to save and load your work.</p>
       <a class="gs-button" href="GUIDES_GET_STARTED/setUp.html">SET THINGS UP <span aria-hidden="true">→</span></a>
     </div>
   </section>
   <section class="gs-section">
     <h2>02 — Make a machine</h2>
     <div>
-      <p>Connect your hardware and build a simple machine. Learn to trigger, play, change and manipulate it, then connect and expand it.</p>
+      <p>Connect your hardware. Build, play, change, manipulate and expand your first music machine.</p>
       <a class="gs-button" href="GUIDES_GET_STARTED/makeMachine.html">MAKE A MACHINE <span aria-hidden="true">→</span></a>
     </div>
   </section>
+  <p class="gs-version-note">Guides and screenshots are based on <strong>KLANG 0.9.0</strong>. The interface and documentation are expected to settle with <strong>KLANG 1.0.0</strong>. KLANG AI Help may require installation in ChatGPT. Check AI-generated guidance against the official User Guides.</p>
 </section>
 </main>
 <footer>robot software. / KLANG</footer>
