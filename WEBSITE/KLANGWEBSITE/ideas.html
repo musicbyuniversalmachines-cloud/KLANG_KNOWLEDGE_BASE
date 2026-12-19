@@ -32,14 +32,20 @@
 .ideas-equation span {display:block;color:#aaa;font:12px/1.5 monospace;letter-spacing:.1em;margin-top:12px}
 @media(max-width:760px){.ideas-columns{grid-template-columns:1fr}.ideas-entry h2{letter-spacing:-.045em}}
 
-/* Older research content, moved intact from HOME. */
-.rs-machines{background:#000;color:#f1eee3;font:16px/1.6 "Courier New",Courier,monospace;padding:28px clamp(12px,4vw,52px);box-sizing:border-box;overflow-wrap:anywhere;text-align:left}
-.rs-machines *{box-sizing:border-box}.rs-machines .inner{max-width:1100px;margin:auto;border:1px solid #77756d;padding:clamp(14px,3vw,30px)}
-.rs-machines h2{font: bold clamp(22px,3vw,32px)/1.3 "Courier New",monospace;margin:12px 0;text-transform:uppercase;color:inherit}
-.rs-machines p{margin:12px 0;color:inherit}.rs-machines .meta{font-size:13px;color:#f1eee3}.rs-machines .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}
-.rs-machines article{border:1px solid #77756d;padding:14px;min-width:0}.rs-machines h3{font-size:17px;text-transform:uppercase;margin:8px 0;color:inherit}.rs-machines a{color:inherit;text-decoration:underline;text-underline-offset:3px}.rs-machines a:hover,.rs-machines a:focus-visible{background:#f1eee3;color:#000}.rs-machines figure{margin:24px 0}.rs-machines img{display:block;width:100%;height:auto;border:1px solid #77756d}.rs-machines figcaption{font-size:13px;margin-top:8px}.rs-machines .rule{border-top:3px double #77756d;margin:18px 0}.rs-machines .cursor{display:inline-block;width:.65em;height:1em;background:#f1eee3;vertical-align:-.12em}@media(max-width:760px){.rs-machines .grid{grid-template-columns:1fr}}
-#ideas .rs-machines { padding-left:0; padding-right:0; }
-#ideas .rs-machines .inner { max-width:none; width:100%; margin:0; padding-left:0; padding-right:0; border-left:0; border-right:0; border-radius:0; }
+/* IDEAS archive: three topics, shared editorial tab treatment. */
+.ideas-material .journey-tabs { display:flex; align-items:stretch; gap:clamp(8px,2vw,28px); border-bottom:1px solid #444; margin:0 0 24px; }
+.ideas-material .journey-tabs button { appearance:none; background:transparent; border:0; border-bottom:3px solid transparent; color:#888; cursor:pointer; font:700 clamp(12px,1.3vw,15px)/1.4 Arial,Helvetica,sans-serif; letter-spacing:.09em; min-width:56px; padding:14px clamp(6px,1.2vw,16px) 12px; white-space:nowrap; }
+.ideas-material .journey-tabs button[aria-selected="true"] { color:#eee; border-bottom-color:#df6b37; }
+.ideas-material .journey-tabs button:hover { color:#eee; }
+.ideas-material .journey-tabs button:focus-visible,.ideas-material .journey-panel:focus-visible { outline:1px solid #eee; outline-offset:3px; }
+.ideas-material .journey-panel[hidden] { display:none !important; }
+.ideas-material .ideas-material-intro { margin:0 0 32px; max-width:72ch; }
+.ideas-material .ideas-columns { grid-template-columns:minmax(0,1fr) minmax(0,1.3fr); }
+.ideas-material h3 { color:#eee; font:800 clamp(28px,4vw,54px)/1.05 Arial,Helvetica,sans-serif; letter-spacing:-.045em; margin:0 0 20px; overflow-wrap:break-word; }
+.ideas-material figure { margin:0; min-width:0; }
+.ideas-material figure img { display:block; width:100%; height:auto; }
+.ideas-material figcaption { margin:12px 0 0; color:#aaa; font:12px/1.5 monospace; }
+@media(max-width:760px) { .ideas-material .ideas-columns { grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
@@ -113,11 +119,46 @@
       </div>
     </article>
     <!-- ARCHIVE / MACHINES AS MATERIAL — 12 DECEMBER 2026 -->
-<section class="rs-machines" aria-labelledby="rs-machines-title"><div class="inner">
-<div class="meta">&gt; KLANG / RESEARCH &amp; DEVELOPMENT</div><h2 id="rs-machines-title">&gt; Machines as material</h2><div class="rule"></div>
-<p>KLANG is a visual environment for constructing and performing hybrid musical systems using MIDI, control voltage and computational processes.</p><div class="grid"><article><div class="meta">[01]</div><h3>Extended MIDI techniques</h3><p>Explore how existing MIDI instruments can participate in evolving musical systems.</p><a href="https://github.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/blob/main/SEMANTIC_MIDI.md" target="_blank" rel="noopener noreferrer">&gt; READ DOCUMENT</a></article><article><div class="meta">[02]</div><h3>Machine as material</h3><p>Consider the behaviours of musical machines as compositional material.</p><a href="https://github.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/blob/main/MACHINE_AS_MATERIAL.md" target="_blank" rel="noopener noreferrer">&gt; READ DOCUMENT</a></article><article><div class="meta">[03]</div><h3>Musical event visualisation</h3><p>Explore graphical representations of musical activity and behaviour over time.</p><a href="https://github.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/blob/main/MUSICAL_EVENT_VISUALISATION.md" target="_blank" rel="noopener noreferrer">&gt; READ DOCUMENT</a></article></div>
-<figure><img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/IMAGES/PUBLICITY/KLANG_0_9_5_SUBMISSION_TEXT_TRIGGERS_20261211.png" alt="KLANG dark canvas with Text Trigger components announcing the 0.9.5 App Store submission" loading="lazy"><figcaption>From the visual archive — KLANG 0.9.5 submission announcement, 11 December 2026. Submission is not release confirmation.</figcaption></figure>
-<div class="rule"></div><div class="meta">01 — GitHub-driven website content | 12 December 2026</div><p aria-hidden="true">&gt; <span class="cursor"></span></p></div></section>
+    <article class="ideas-entry ideas-material" id="machines-as-material" aria-labelledby="rs-machines-title">
+      <div class="ideas-meta"><span>003 / RESEARCH &amp; DEVELOPMENT</span><time datetime="2026-12-12">12 DEC 2026</time></div>
+      <h2 id="rs-machines-title">MACHINES<br>AS MATERIAL.</h2>
+      <div class="journey-tabs" role="tablist" aria-label="Machines as material topics">
+        <button type="button" role="tab" id="material-tab-a" aria-controls="material-panel-a" aria-selected="true" tabindex="0" aria-label="A — Extended MIDI techniques">A</button>
+        <button type="button" role="tab" id="material-tab-b" aria-controls="material-panel-b" aria-selected="false" tabindex="-1" aria-label="B — Machine as material">B</button>
+        <button type="button" role="tab" id="material-tab-c" aria-controls="material-panel-c" aria-selected="false" tabindex="-1" aria-label="C — Musical event visualisation">C</button>
+      </div>
+      <p class="ideas-prose ideas-material-intro">KLANG is a visual environment for constructing and performing hybrid musical systems using MIDI, control voltage and computational processes.</p>
+      <div class="journey-panel" id="material-panel-a" role="tabpanel" aria-labelledby="material-tab-a" tabindex="0">
+        <div class="ideas-columns">
+          <div class="ideas-prose">
+            <h3>Extended MIDI techniques</h3>
+            <p>Explore how existing MIDI instruments can participate in evolving musical systems.</p>
+            <div class="actions"><a href="https://github.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/blob/main/SEMANTIC_MIDI.md" target="_blank" rel="noopener noreferrer">READ DOCUMENT</a></div>
+          </div>
+          <figure><img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/IMAGES/PUBLICITY/KLANG_0_9_5_SUBMISSION_TEXT_TRIGGERS_20261211.png" alt="KLANG dark canvas with Text Trigger components announcing the 0.9.5 App Store submission" loading="lazy"><figcaption>From the visual archive — KLANG 0.9.5 submission announcement, 11 December 2026. Submission is not release confirmation.</figcaption></figure>
+        </div>
+      </div>
+      <div class="journey-panel" id="material-panel-b" role="tabpanel" aria-labelledby="material-tab-b" tabindex="0" hidden>
+        <div class="ideas-columns">
+          <div class="ideas-prose">
+            <h3>Machine as material</h3>
+            <p>Consider the behaviours of musical machines as compositional material.</p>
+            <div class="actions"><a href="https://github.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/blob/main/MACHINE_AS_MATERIAL.md" target="_blank" rel="noopener noreferrer">READ DOCUMENT</a></div>
+          </div>
+          <figure><img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/IMAGES/PUBLICITY/KLANG_0_9_5_SUBMISSION_TEXT_TRIGGERS_20261211.png" alt="KLANG dark canvas with Text Trigger components announcing the 0.9.5 App Store submission" loading="lazy"><figcaption>From the visual archive — KLANG 0.9.5 submission announcement, 11 December 2026. Submission is not release confirmation.</figcaption></figure>
+        </div>
+      </div>
+      <div class="journey-panel" id="material-panel-c" role="tabpanel" aria-labelledby="material-tab-c" tabindex="0" hidden>
+        <div class="ideas-columns">
+          <div class="ideas-prose">
+            <h3>Musical event visualisation</h3>
+            <p>Explore graphical representations of musical activity and behaviour over time.</p>
+            <div class="actions"><a href="https://github.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/blob/main/MUSICAL_EVENT_VISUALISATION.md" target="_blank" rel="noopener noreferrer">READ DOCUMENT</a></div>
+          </div>
+          <figure><img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/IMAGES/PUBLICITY/KLANG_0_9_5_SUBMISSION_TEXT_TRIGGERS_20261211.png" alt="KLANG dark canvas with Text Trigger components announcing the 0.9.5 App Store submission" loading="lazy"><figcaption>From the visual archive — KLANG 0.9.5 submission announcement, 11 December 2026. Submission is not release confirmation.</figcaption></figure>
+        </div>
+      </div>
+    </article>
   </div>
 </section>
 </main>
@@ -405,6 +446,35 @@
   initialise().catch(error => {
     status.textContent = "Unable to display the lightbulb particle image.";
     console.error("KLANG IDEAS particle image:", error);
+  });
+})();
+</script>
+<script>
+(() => {
+  const entry = document.getElementById('machines-as-material');
+  const tabs = Array.from(entry.querySelectorAll('[role="tab"]'));
+  const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+  function select(index, focus = false) {
+    tabs.forEach((tab,i) => {
+      const active = i === index;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+      panels[i].hidden = !active;
+    });
+    if (focus) tabs[index].focus();
+  }
+  tabs.forEach((tab,i) => {
+    tab.addEventListener('click', () => select(i));
+    tab.addEventListener('keydown', event => {
+      let next;
+      if (event.key === 'ArrowRight') next = (i+1)%tabs.length;
+      else if (event.key === 'ArrowLeft') next = (i+tabs.length-1)%tabs.length;
+      else if (event.key === 'Home') next = 0;
+      else if (event.key === 'End') next = tabs.length-1;
+      else return;
+      event.preventDefault();
+      select(next,true);
+    });
   });
 })();
 </script>
