@@ -61,7 +61,20 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 .home-hero-text { color:#f1eee3; font-family:Arial,Helvetica,sans-serif; }
 .home-hero-caption { position:absolute; left:4vw; right:4vw; bottom:7%; margin:0; opacity:0; transition:opacity 800ms ease; font-weight:700; letter-spacing:-.05em; line-height:.96; }
 .home-hero-caption.is-visible { opacity:1; }
-.home-hero-caption.identity { font-size:min(23vw,39svh); white-space:nowrap; }
+.home-hero-caption.identity { top:50%; bottom:auto; right:auto; width:min(55vw,1100px); transform:translateY(-42%); font-weight:400; letter-spacing:normal; line-height:normal; }
+.home-hero-caption.identity .hero-wordmark { font-size:min(15.5vw,26svh); font-weight:700; line-height:.86; letter-spacing:-.05em; white-space:nowrap; margin:0 0 clamp(14px,2.3vw,40px); }
+.home-hero-caption.identity .hero-description { font-size:clamp(21px,2.3vw,44px); font-weight:400; line-height:1.2; letter-spacing:-.025em; color:#f1eee3; margin:0 0 clamp(12px,1.6vw,28px); max-width:35ch; text-shadow:0 1px 14px #000; }
+.home-hero-caption.identity .hero-tagline { font-size:clamp(16px,1.65vw,32px); line-height:1.3; font-weight:400; letter-spacing:-.015em; color:#bdb9b0; margin:0; text-shadow:0 1px 14px #000; }
+@media(max-width:800px) {
+  .home-hero-caption.identity { top:auto; bottom:10%; transform:none; width:92vw; }
+  .home-hero-caption.identity .hero-wordmark { font-size:min(24vw,23svh); }
+  .home-hero-caption.identity .hero-description { max-width:28ch; }
+}
+@media(max-height:500px) and (min-width:801px) {
+  .home-hero-caption.identity .hero-wordmark { font-size:min(13vw,21svh); margin-bottom:12px; }
+  .home-hero-caption.identity .hero-description { font-size:clamp(18px,2vw,26px); margin-bottom:8px; }
+  .home-hero-caption.identity .hero-tagline { font-size:16px; }
+}
 .home-hero-caption.purpose { font-size:min(9.5vw,18svh); font-weight:600; line-height:1.02; letter-spacing:-.045em; }
 @media(prefers-reduced-motion:reduce) { .home-hero-caption { transition:none; } }
 .home-hero-caption.manifesto { top:50%; bottom:auto; transform:translateY(-50%); text-align:center; font-size:clamp(18px,3.2vw,54px); line-height:1.2; letter-spacing:-.025em; }
@@ -420,16 +433,20 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 .gallery-video-controls svg { width:24px; height:24px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
 </style>
 <style>
-.home-hero-caption.identity .hero-store-row { display:flex; justify-content:flex-start; margin:0 0 clamp(20px,2.5vw,44px) .5vw; padding:0; }
-.home-hero-caption.identity .hero-store-link { display:inline-flex; align-items:center; justify-content:space-between; gap:30px; background:#f1eee3; color:#080808; padding:14px 22px; min-width:170px; box-sizing:border-box; font:600 18px/1.2 Arial,Helvetica,sans-serif; letter-spacing:-.025em; text-decoration:none; }
-.home-hero-caption.identity .hero-store-link:hover,.home-hero-caption.identity .hero-store-link:focus-visible { background:#080808; color:#f1eee3; outline:1px solid #f1eee3; }
-
-@media(max-width:800px){.home-hero-caption.identity .hero-store-link{font-size:14px;min-width:130px;padding:10px 14px;gap:16px;}}
-</style>
-<style>
-.home-hero-caption.identity .hero-store-link { pointer-events:none; }
+/* HOME identity actions — cream primary and outlined secondary. */
+.home-hero-caption.identity .hero-store-row { display:flex; flex-wrap:wrap; justify-content:flex-start; gap:clamp(10px,1.5vw,26px); margin:clamp(20px,3vw,52px) 0 0; padding:0; }
+.home-hero-caption.identity .hero-store-link { display:inline-flex; align-items:center; justify-content:space-between; gap:clamp(16px,2.6vw,44px); min-width:0; background:#f1eee3; border:1px solid #f1eee3; color:#080808; padding:clamp(12px,1.3vw,23px) clamp(16px,2vw,35px); box-sizing:border-box; font:700 clamp(13px,1.2vw,22px)/1.2 Arial,Helvetica,sans-serif; letter-spacing:.025em; text-decoration:none; white-space:nowrap; pointer-events:none; }
+.home-hero-caption.identity .hero-store-link.secondary { background:rgba(0,0,0,.38); color:#f1eee3; }
+.home-hero-caption.identity .hero-store-link span { font-size:1.3em; line-height:1; font-weight:400; }
+.home-hero-caption.identity .hero-store-link:hover { background:#080808; color:#f1eee3; }
+.home-hero-caption.identity .hero-store-link.secondary:hover { background:#f1eee3; color:#080808; }
+.home-hero-caption.identity .hero-store-link:focus-visible { outline:2px solid #f1eee3; outline-offset:4px; }
 .home-hero-caption.identity.is-visible .hero-store-link { pointer-events:auto; }
 .home-hero-caption.identity:not(.is-visible) .hero-store-row { visibility:hidden; }
+@media(max-height:500px) and (min-width:801px) {
+  .home-hero-caption.identity .hero-store-row { margin-top:14px; }
+  .home-hero-caption.identity .hero-store-link { padding:10px 16px; }
+}
 </style>
 </head>
 <body>
@@ -459,7 +476,15 @@ body { --home-font:Arial,Helvetica,sans-serif; }
   <img class="home-hero-layer" alt="" aria-hidden="true">
   <div class="home-hero-video" id="home-hero-video" aria-hidden="true"><div id="home-youtube-player"></div></div>
   <div class="home-hero-text" id="home-hero-text">
-    <div class="home-hero-caption identity is-visible" data-slide="0"><div class="hero-store-row"><a class="hero-store-link" href="https://apps.apple.com/app/id6814828173" aria-label="Get KLANG on the Mac App Store">App Store <span aria-hidden="true">↗</span></a></div><div>KLANG</div></div>
+    <div class="home-hero-caption identity is-visible" data-slide="0">
+      <div class="hero-wordmark">KLANG</div>
+      <p class="hero-description">A visual environment for building and performing hybrid music systems.</p>
+      <p class="hero-tagline">Connect them. Mutate them. Perform them.</p>
+      <div class="hero-store-row">
+        <a class="hero-store-link" href="https://apps.apple.com/app/id6814828173" aria-label="Get KLANG on the Mac App Store">APP STORE <span aria-hidden="true">↗</span></a>
+        <a class="hero-store-link secondary" href="klang.html">EXPLORE KLANG <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
     <div class="home-hero-caption purpose" data-slide="1" aria-hidden="true">Analogue and<br>Retro Synth<br>Augmentation</div>
     <div class="home-hero-caption manifesto" data-slide="2" aria-hidden="true"><div>BUILD A SIMPLE MUSIC MACHINE.</div><div class="manifesto-reveal">THEN HACK IT.</div></div>
     <div class="home-hero-caption slogan" data-slide="3" aria-hidden="true"><div class="slogan-kicker">robot software.</div><div class="slogan-main">MUSIC BY UNIVERSAL MACHINES FOR UNIVERSAL MACHINES</div></div>
@@ -1035,7 +1060,7 @@ body { --home-font:Arial,Helvetica,sans-serif; }
     document.head.appendChild(api);
   }
   function next(){
-    if(reduced.matches || document.hidden){setTimeout(next,HOLD_MS);return;}
+    if(reduced.matches || document.hidden || document.activeElement?.closest('.home-hero-caption.identity')){setTimeout(next,HOLD_MS);return;}
     if(index===0 && !videoAttempted){videoAttempted=true;if(startVideo())return;}
     const target=(index+1)%images.length;
     if(!loaded[target].complete || !loaded[target].naturalWidth){setTimeout(next,HOLD_MS);return;}
