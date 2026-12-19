@@ -1,0 +1,168 @@
+.klang-retro-stage {
+  position:relative;
+  width:100%;
+  aspect-ratio:1 / 1;
+  overflow:hidden;
+  border-radius:14px;
+  isolation:isolate;
+  background:#000;
+}
+.klang-retro-photo {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  opacity:1;
+  transition:opacity var(--retro-in,850ms) ease;
+  transform-origin:center;
+}
+/* Camera move: object-position travels along the original aspect ratio,
+   while the transform explores the square crop. All motion is display-only. */
+.klang-retro-photo.is-moving {
+  animation:retro-camera var(--retro-shot,12000ms) both;
+}
+.klang-retro.is-paused .klang-retro-photo { animation-play-state:paused; }
+@keyframes retro-camera {
+  0% {
+    object-position:var(--retro-pos-a,50% 50%);
+    transform:var(--retro-transform-a,scale(1));
+    animation-timing-function:cubic-bezier(.42,0,.58,1);
+  }
+  38% {
+    object-position:var(--retro-pos-b,50% 50%);
+    transform:var(--retro-transform-b,scale(1.1));
+    animation-timing-function:cubic-bezier(.22,.65,.35,1);
+  }
+  100% {
+    object-position:var(--retro-pos-c,50% 50%);
+    transform:var(--retro-transform-c,scale(1.25));
+  }
+}
+.klang-retro.is-switching .klang-retro-photo { opacity:0; transition-duration:var(--retro-out,650ms); }
+/* Glitch the display, never the stored image. One-way transitions: no strobing. */
+.klang-retro-stage::before,.klang-retro-stage::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  opacity:0;
+  will-change:transform,opacity,clip-path;
+}
+.klang-retro-stage::before {
+  background-image:var(--retro-glitch-photo,none);
+  background-repeat:no-repeat;
+  background-size:cover;
+  background-position:center;
+  clip-path:inset(100% 0 0 0);
+}
+.klang-retro-stage::after {
+  background:linear-gradient(180deg,transparent 25%,rgba(116,193,212,.15) 26%,transparent 29%,transparent 54%,rgba(218,114,79,.19) 55%,transparent 57%,transparent 77%,rgba(133,104,181,.13) 78%,transparent 80%), repeating-linear-gradient(180deg,transparent 0 4px,rgba(182,197,218,.06) 4px 5px);
+}
+.klang-retro.is-switching .klang-retro-stage::before {
+  animation:retro-tracking var(--retro-glitch-time,760ms) ease-out both;
+}
+.klang-retro.is-switching .klang-retro-stage::after {
+  animation:retro-sweep var(--retro-glitch-time,760ms) ease-out both;
+}
+.klang-retro.is-switching[data-glitch="split"] .klang-retro-stage::before {
+  animation-name:retro-split;
+  background-blend-mode:screen;
+}
+.klang-retro.is-switching[data-glitch="split"] .klang-retro-stage::after {
+  background:linear-gradient(90deg,transparent 16%,rgba(85,180,198,.18) 16% 20%,transparent 20% 64%,rgba(188,85,108,.17) 64% 70%,transparent 70%), repeating-linear-gradient(180deg,transparent 0 9px,rgba(150,180,200,.07) 9px 11px);
+  animation-name:retro-colour-shift;
+}
+.klang-retro.is-switching[data-glitch="tape"] .klang-retro-stage::before { animation-name:retro-tape; }
+.klang-retro.is-switching[data-glitch="tape"] .klang-retro-stage::after {
+  background:repeating-linear-gradient(180deg,transparent 0 11px,rgba(157,168,175,.15) 11px 13px,transparent 13px 23px),linear-gradient(180deg,transparent,rgba(97,139,158,.12) 50%,transparent);
+  animation-name:retro-tape-noise;
+}
+.klang-retro.is-switching[data-glitch="dropout"] .klang-retro-stage::before { animation-name:retro-dropout; }
+.klang-retro.is-switching[data-glitch="dropout"] .klang-retro-stage::after {
+  background:linear-gradient(180deg,transparent 10%,rgba(0,0,0,.65) 10% 32%,transparent 32% 54%,rgba(41,82,104,.24) 54% 56%,transparent 56%);
+  animation-name:retro-tape-noise;
+}
+@keyframes retro-tracking {
+  0% { opacity:0; clip-path:inset(74% 0 16% 0); transform:translateX(-4%); }
+  25% { opacity:.48; clip-path:inset(44% 0 40% 0); transform:translateX(8%); }
+  68% { opacity:.28; clip-path:inset(14% 0 72% 0); transform:translateX(-7%); }
+  100% { opacity:0; clip-path:inset(0 0 100% 0); transform:translateX(0); }
+}
+@keyframes retro-sweep {
+  0% { opacity:0; transform:translateY(9%); }
+  34% { opacity:.55; transform:translate(-2%,-3%); }
+  100% { opacity:0; transform:translateY(-12%); }
+}
+@keyframes retro-split {
+  0% { opacity:0; clip-path:inset(18% 0 62% 0); transform:translateX(0); }
+  33% { opacity:.45; clip-path:inset(24% 0 40% 0); transform:translateX(-10%); }
+  72% { opacity:.22; clip-path:inset(64% 0 13% 0); transform:translateX(12%); }
+  100% { opacity:0; clip-path:inset(100% 0 0 0); transform:translateX(0); }
+}
+@keyframes retro-colour-shift {
+  0% { opacity:0; transform:translateX(-8%); }
+  38% { opacity:.65; transform:translateX(5%); }
+  100% { opacity:0; transform:translateX(14%); }
+}
+@keyframes retro-tape {
+  0% { opacity:0; clip-path:inset(0 0 82% 0); transform:translate(3%,-5%) skewX(-10deg); }
+  35% { opacity:.45; clip-path:inset(32% 0 48% 0); transform:translate(-8%,7%) skewX(10deg); }
+  70% { opacity:.22; clip-path:inset(70% 0 10% 0); transform:translate(5%,12%) skewX(-5deg); }
+  100% { opacity:0; clip-path:inset(100% 0 0 0); transform:translate(0,15%); }
+}
+@keyframes retro-tape-noise {
+  0% { opacity:0; transform:translateY(-10%); }
+  40% { opacity:.55; transform:translateY(4%); }
+  100% { opacity:0; transform:translateY(18%); }
+}
+@keyframes retro-dropout {
+  0% { opacity:0; clip-path:inset(6% 8% 28% 4%); transform:translateX(0); }
+  38% { opacity:.36; clip-path:inset(22% 6% 21% 18%); transform:translateX(7%); }
+  75% { opacity:.16; clip-path:inset(30% 25% 45% 12%); transform:translateX(-4%); }
+  100% { opacity:0; clip-path:inset(50% 50% 50% 50%); transform:translateX(0); }
+}
+/* RETRO / LAYERS — stack independent visual processes under editorial copy. */
+.klang-retro-layout {
+  --retro-background-opacity:.34;
+  position:relative;
+  isolation:isolate;
+}
+.klang-retro-layout > .klang-retro-stage {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  aspect-ratio:auto;
+  border-radius:0;
+  z-index:0;
+  opacity:var(--retro-background-opacity);
+  pointer-events:none;
+}
+.klang-retro-layout::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:1;
+  pointer-events:none;
+  background:linear-gradient(90deg,rgba(0,0,0,.58) 0%,rgba(0,0,0,.36) 34%,transparent 65%),linear-gradient(0deg,rgba(0,0,0,.6),transparent 18%);
+}
+.klang-retro-layout > .klang-retro-nodes { position:relative; z-index:2; }
+.klang-retro-layout .retro-nodes-stage { background:transparent; }
+.klang-retro-data-layer { position:absolute; inset:0; z-index:3; pointer-events:none; overflow:hidden; }
+.klang-retro-layout > .klang-retro-copy { position:relative; z-index:4; text-shadow:0 1px 5px #000,0 0 14px #000; }
+.klang-retro-layout .retro-nodes-footer { position:relative; z-index:1; text-shadow:0 1px 4px #000; }
+.klang-retro-background-credit { padding:6px 8px; margin:4px 0 10px; background:rgba(0,0,0,.84); }
+.klang-retro-background-credit .klang-retro-name { color:#eee; font-weight:700; }
+.klang-retro-background-credit .klang-retro-author { display:block; }
+.klang-retro-background-credit .klang-retro-changes { display:block; }
+.klang-retro-background-credit .klang-retro-changes[hidden] { display:none; }
+.klang-retro.is-paused .klang-retro-stage::before,.klang-retro.is-paused .klang-retro-stage::after { animation-play-state:paused; }
+@media(max-width:900px) {
+  .klang-retro-layout { --retro-background-opacity:.26; }
+  .klang-retro-layout::before { background:linear-gradient(180deg,rgba(0,0,0,.46) 0%,rgba(0,0,0,.35) 45%,transparent 78%); }
+}
+@media(prefers-reduced-motion:reduce) {
+  .klang-retro-photo,.klang-retro-photo.is-moving { transition:none; animation:none; transform:none; object-position:center; }
+  .klang-retro.is-switching .klang-retro-stage::before,.klang-retro.is-switching .klang-retro-stage::after { animation:none; opacity:0; }
+}
