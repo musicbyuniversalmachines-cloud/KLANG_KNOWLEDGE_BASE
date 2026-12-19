@@ -1,11 +1,16 @@
-/* RETRO: randomised archive of credited photographs. No photo processing. */
+/* RETRO: animated views of credited photographs. Source files remain unchanged. */
 (() => {
   "use strict";
   if (window.KLANG_RETRO_LOADED) return;
   window.KLANG_RETRO_LOADED = true;
-  const HOLD_MIN = 8000;
-  const HOLD_RANGE = 4000;
-  const FADE_OUT = 440;
+  const range = (min,max) => min + Math.random() * (max-min);
+  const choose = items => items[Math.floor(Math.random() * items.length)];
+  const GLITCHES = ["tracking", "split", "tape", "dropout"];
+  // Different shots have different temporal character, including occasional long holds.
+  function shotTime() {
+    const band = choose([[6000,9000],[10000,15000],[17000,24000]]);
+    return Math.round(range(band[0],band[1]));
+  }
   const LOAD_TIMEOUT = 8000;
   const sleep = ms => new Promise(resolve => window.setTimeout(resolve, ms));
 
@@ -71,6 +76,8 @@
     let catalogue = null;
     let bag = [];
     let current = root.dataset.initialName || "";
+    let dwell = shotTime();
+    let lastGlitch = "";
 
     function visible() {
       return inView && !document.hidden && !(panel && panel.hidden);
@@ -92,7 +99,7 @@
       pauseControl.setAttribute("aria-label", paused ? "Resume RETRO image rotation" : "Pause RETRO image rotation");
     }
 
-    function schedule(delay = HOLD_MIN + Math.random() * HOLD_RANGE) {
+    function schedule(delay = dwell) {
       clearTimer();
       if (canRotate() && !busy) {
         timer = window.setTimeout(() => {
@@ -104,6 +111,8 @@
 
     function sync() {
       updateControl();
+      if (canRotate()) root.classList.remove("is-paused");
+      else root.classList.add("is-paused");
       if (!visible() || paused) { clearTimer(); return; }
       if (busy) return;
       if (first) { void advance(); return; }
@@ -122,10 +131,49 @@
       return bag.shift();
     }
 
+    // Random endpoints are safe inside the crop: translation cannot uncover an edge.
+    // A random midpoint changes speed during the same camera move.
+    function camera(image) {
+      dwell = shotTime();
+      const state = () => {
+        const scale = range(1.035,1.38);
+        const limit = (scale-1)*34;
+        return {x:range(8,92),y:range(12,88),tx:range(-limit,limit),ty:range(-limit,limit),scale};
+      };
+      const a=state(), c=state(), speed=choose([.16,.38,.69]);
+      const b={};
+      for (const key of ["x","y","tx","ty","scale"]) b[key]=a[key]+(c[key]-a[key])*speed;
+      for (const [label,point] of [["a",a],["b",b],["c",c]]) {
+        image.style.setProperty("--retro-pos-"+label,point.x.toFixed(2)+"% "+point.y.toFixed(2)+"%");
+        image.style.setProperty("--retro-transform-"+label,"translate("+point.tx.toFixed(2)+"%, "+point.ty.toFixed(2)+"%) scale("+point.scale.toFixed(3)+")");
+      }
+      image.style.setProperty("--retro-shot",Math.round(dwell+range(400,1400))+"ms");
+      image.classList.add("is-moving");
+    }
+
+    function transition() {
+      const modes=GLITCHES.filter(mode=>mode!==lastGlitch);
+      lastGlitch=choose(modes);
+      root.dataset.glitch=lastGlitch;
+      const duration=Math.round(range(480,1150));
+      root.style.setProperty("--retro-glitch-time",duration+"ms");
+      root.style.setProperty("--retro-out",Math.round(duration*.76)+"ms");
+      root.style.setProperty("--retro-in",Math.round(range(420,1500))+"ms");
+      return duration;
+    }
+
+    function setGlitchPhoto(image) {
+      // Use the same credited URL as the currently displayed photograph.
+      root.style.setProperty("--retro-glitch-photo","url("+JSON.stringify(image.src)+")");
+    }
+
     function show(entry, image) {
       // Swap the photo and all attribution together.
+      if (!motion.matches) camera(image);
+      else dwell=shotTime();
       photo.replaceWith(image);
       photo = image;
+      setGlitchPhoto(image);
       name.textContent = entry.NAME + " / " + entry.YEAR;
       author.textContent = entry.AUTHOR;
       title.textContent = "SOURCE";
@@ -179,8 +227,9 @@
           catch (_) { continue; }
           if (!visible() || paused || (!first && motion.matches)) break;
           if (!motion.matches) {
+            const duration=transition();
             root.classList.add("is-switching");
-            await sleep(FADE_OUT);
+            await sleep(duration);
             if (!visible() || paused || (!first && motion.matches)) break;
           }
           show(entry, loaded);
@@ -223,7 +272,9 @@
       inView = true;
       sync();
     }
-    updateControl();
+    setGlitchPhoto(photo);
+    if (!motion.matches) camera(photo);
+    sync();
   }
 
   function boot() {
