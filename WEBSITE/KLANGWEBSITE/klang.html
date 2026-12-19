@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ABOUT KLANG — Robot Software / KLANG</title>
 <link rel="stylesheet" href="CSS/website.css?v=10">
+<link rel="stylesheet" href="CSS/retro.css?v=1">
 <style>
 .klang-carousel { margin-top:clamp(36px,5vw,80px); }
 .klang-carousel-viewport { overflow:hidden; }
@@ -102,7 +103,9 @@
           <button type="button" role="tab" id="augmenting-tab-examples" aria-controls="augmenting-panel-examples" aria-selected="false" tabindex="-1">EXAMPLES</button>
         </div>
         <div class="journey-panel" id="augmenting-panel-what" role="tabpanel" aria-labelledby="augmenting-tab-what" tabindex="0">
-      <div class="klang-editorial-copy">
+          <div class="klang-retro-layout">
+            <div class="klang-retro-copy">
+              <div class="klang-editorial-copy">
         <p>Contemporary computation. Existing machines. New behaviours.</p>
         <p>KLANG extends the creative possibilities of classic MIDI synthesisers and analogue modular systems. Rather than replacing your instruments, it introduces new ways to control, connect and compose with them.</p>
       </div>
@@ -113,6 +116,19 @@
           <p>A repeating bass sequence can change its character with every note.</p>
           <p>A drum machine can produce continuously evolving variations in pitch, decay and timbre whilst playing the same rhythmic pattern.</p>
           <p>All without modifying the original hardware.</p>
+          </div>
+            </div>
+            <figure class="klang-retro" data-retro data-retro-src="RETRO.json" data-initial-name="Yamaha FB-01" aria-label="RETRO — vintage synthesiser photographs">
+              <div class="klang-retro-heading">RETRO.</div>
+              <div class="klang-retro-stage">
+                <img class="klang-retro-photo" src="https://upload.wikimedia.org/wikipedia/commons/2/28/Yamaha_FB-01_%28low_resolution%29.jpg" alt="Yamaha FB-01 synthesiser" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+              </div>
+              <figcaption class="klang-retro-caption">
+                <p class="klang-retro-name">Yamaha FB-01 / 1986</p>
+                <p class="klang-retro-credit"><span class="klang-retro-author">Jordan Colburn; retouch by Clusternote</span> · <a class="klang-retro-licence" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> · <a class="klang-retro-source" href="https://commons.wikimedia.org/wiki/File:Yamaha_FB-01_(low_resolution).jpg" target="_blank" rel="noopener noreferrer">Yamaha FB-01 (low resolution).jpg</a><span class="klang-retro-changes"> · Source image previously cropped and retouched by Clusternote.</span></p>
+                <button class="klang-retro-pause" type="button" aria-pressed="false" aria-label="Pause RETRO image rotation" hidden>PAUSE</button>
+              </figcaption>
+            </figure>
           </div>
         </div>
         <div class="journey-panel" id="augmenting-panel-how" role="tabpanel" aria-labelledby="augmenting-tab-how" tabindex="0" hidden>
@@ -299,5 +315,6 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
 })();
 </script>
 <script src="JS/journey-tabs.js?v=1"></script>
+<script src="JS/retro.js?v=1" defer></script>
 </body>
 </html>
