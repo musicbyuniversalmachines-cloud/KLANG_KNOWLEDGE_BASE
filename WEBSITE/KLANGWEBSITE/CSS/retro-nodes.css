@@ -10,8 +10,6 @@
 .klang-retro-nodes {
   margin:0;
   min-width:0;
-  padding-left:clamp(12px,1.8vw,28px);
-  border-left:1px solid #333;
   font-family:Arial,Helvetica,sans-serif;
   color:#eee;
 }
@@ -46,7 +44,7 @@
 .retro-node:nth-child(4) { left:30%; top:74%; }
 .retro-node img { display:block; width:100%; aspect-ratio:1.72; object-fit:contain; background:#141414; border-radius:3px; }
 .retro-node figcaption { padding:5px 2px 3px; color:#ccc; font:400 clamp(10px,1.55cqi,14px)/1.25 Arial,Helvetica,sans-serif; overflow-wrap:anywhere; }
-.retro-nodes-footer { border-top:1px solid #333; padding-top:8px; display:flex; align-items:flex-start; gap:16px; justify-content:space-between; color:#aaa; font:400 11px/1.5 Arial,Helvetica,sans-serif; }
+.retro-nodes-footer { padding-top:8px; display:flex; align-items:flex-start; gap:16px; justify-content:space-between; color:#aaa; font:400 11px/1.5 Arial,Helvetica,sans-serif; }
 .retro-nodes-credits { flex:1; min-width:0; }
 .retro-nodes-credits summary,.retro-nodes-pause { color:#aaa; letter-spacing:.08em; cursor:pointer; }
 .retro-nodes-credits summary { width:max-content; max-width:100%; padding:4px 0; }
@@ -58,7 +56,6 @@
 .retro-nodes-pause[hidden] { display:none; }
 @media(max-width:900px) {
   .klang-retro-layout { grid-template-columns:1fr; gap:24px; }
-  .klang-retro-nodes { border-left:0; padding-left:0; }
 }
 @media(max-width:500px) {
   .retro-nodes-stage { aspect-ratio:1/1.04; }
