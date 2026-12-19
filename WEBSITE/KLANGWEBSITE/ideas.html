@@ -113,7 +113,7 @@
       </div>
     </article>
     <!-- ARCHIVE / MACHINES AS MATERIAL — 12 DECEMBER 2026 -->
-    <article class="ideas-entry ideas-material" id="machines-as-material" aria-labelledby="rs-machines-title">
+    <article class="ideas-entry ideas-material" data-journey id="machines-as-material" aria-labelledby="rs-machines-title">
       <div class="ideas-meta"><span>003 / RESEARCH &amp; DEVELOPMENT</span><time datetime="2026-12-12">12 DEC 2026</time></div>
       <h2 id="rs-machines-title">MACHINES<br>AS MATERIAL.</h2>
       <div class="journey-tabs" role="tablist" aria-label="Machines as material topics">
@@ -443,34 +443,7 @@
   });
 })();
 </script>
-<script>
-(() => {
-  const entry = document.getElementById('machines-as-material');
-  const tabs = Array.from(entry.querySelectorAll('[role="tab"]'));
-  const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
-  function select(index, focus = false) {
-    tabs.forEach((tab,i) => {
-      const active = i === index;
-      tab.setAttribute('aria-selected', String(active));
-      tab.tabIndex = active ? 0 : -1;
-      panels[i].hidden = !active;
-    });
-    if (focus) tabs[index].focus();
-  }
-  tabs.forEach((tab,i) => {
-    tab.addEventListener('click', () => select(i));
-    tab.addEventListener('keydown', event => {
-      let next;
-      if (event.key === 'ArrowRight') next = (i+1)%tabs.length;
-      else if (event.key === 'ArrowLeft') next = (i+tabs.length-1)%tabs.length;
-      else if (event.key === 'Home') next = 0;
-      else if (event.key === 'End') next = tabs.length-1;
-      else return;
-      event.preventDefault();
-      select(next,true);
-    });
-  });
-})();
-</script>
+
+<script src="JS/journey-tabs.js?v=1"></script>
 </body>
 </html>

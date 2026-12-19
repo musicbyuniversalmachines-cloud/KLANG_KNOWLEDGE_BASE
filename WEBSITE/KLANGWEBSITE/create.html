@@ -121,7 +121,7 @@
 
 </section>
 
-<div class="create-journey" id="create-journey">
+<div class="create-journey" data-journey id="create-journey">
   <div class="journey-tabs" role="tablist" aria-label="Create for KLANG tools">
     <button type="button" id="create-tab-data" role="tab" aria-controls="create-panel-data" aria-selected="true" tabindex="0">DATA PACK</button>
     <button type="button" id="create-tab-module" role="tab" aria-controls="create-panel-module" aria-selected="false" tabindex="-1">MODULE</button>
@@ -635,34 +635,7 @@ the actual KLANG MODULE schema.
 </section>
 </main>
 <footer>robot software. / KLANG</footer>
-<script>
-(() => {
-  const journey = document.getElementById('create-journey');
-  const tabs = Array.from(journey.querySelectorAll('[role="tab"]'));
-  const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
-  function select(index, focus = false) {
-    tabs.forEach((tab,i) => {
-      const active = i === index;
-      tab.setAttribute('aria-selected', String(active));
-      tab.tabIndex = active ? 0 : -1;
-      panels[i].hidden = !active;
-    });
-    if (focus) tabs[index].focus();
-  }
-  tabs.forEach((tab,i) => {
-    tab.addEventListener('click', () => select(i));
-    tab.addEventListener('keydown', event => {
-      let next;
-      if (event.key === 'ArrowRight') next = (i+1)%tabs.length;
-      else if (event.key === 'ArrowLeft') next = (i+tabs.length-1)%tabs.length;
-      else if (event.key === 'Home') next = 0;
-      else if (event.key === 'End') next = tabs.length-1;
-      else return;
-      event.preventDefault();
-      select(next,true);
-    });
-  });
-})();
-</script>
+
+<script src="JS/journey-tabs.js?v=1"></script>
 </body>
 </html>

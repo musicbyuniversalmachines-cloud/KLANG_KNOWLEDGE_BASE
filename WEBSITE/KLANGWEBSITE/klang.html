@@ -96,7 +96,7 @@
   <div class="klang-editorial" style="margin-top:0;">
     <section class="klang-editorial-section" style="border-top:0;margin-top:0;padding-bottom:0;">
       <h2>AUGMENTING<br>THE OBSOLETE.</h2>
-      <div class="klang-journey" id="augmenting-journey">
+      <div class="klang-journey" data-journey id="augmenting-journey">
         <div class="journey-tabs" role="tablist" aria-label="Augmenting the obsolete">
           <button type="button" role="tab" id="augmenting-tab-what" aria-controls="augmenting-panel-what" aria-selected="true" tabindex="0">WHAT</button>
           <button type="button" role="tab" id="augmenting-tab-how" aria-controls="augmenting-panel-how" aria-selected="false" tabindex="-1">HOW</button>
@@ -222,41 +222,6 @@
 </main>
 <footer>robot software. / KLANG</footer>
 <script>
-// The FB-01 case-study backlink opens the correct journey panel.
-(() => {
-  const journey = document.getElementById('augmenting-journey');
-  const tabs = Array.from(journey.querySelectorAll('[role="tab"]'));
-  const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
-  function select(index, focus = false) {
-    tabs.forEach((tab, i) => {
-      const active = i === index;
-      tab.setAttribute('aria-selected', String(active));
-      tab.tabIndex = active ? 0 : -1;
-      panels[i].hidden = !active;
-    });
-    if (focus) tabs[index].focus();
-  }
-  tabs.forEach((tab, i) => {
-    tab.addEventListener('click', () => select(i));
-    tab.addEventListener('keydown', event => {
-      let next;
-      if (event.key === 'ArrowRight') next = (i + 1) % tabs.length;
-      else if (event.key === 'ArrowLeft') next = (i + tabs.length - 1) % tabs.length;
-      else if (event.key === 'Home') next = 0;
-      else if (event.key === 'End') next = tabs.length - 1;
-      else return;
-      event.preventDefault();
-      select(next, true);
-    });
-  });
-  function followHash() {
-    if (location.hash !== '#fb01') return;
-    select(tabs.findIndex(tab => tab.id === 'augmenting-tab-examples'));
-    requestAnimationFrame(() => document.getElementById('fb01').scrollIntoView({block:'start'}));
-  }
-  window.addEventListener('hashchange', followHash);
-  followHash();
-})();
 // Keep the chosen control in view when an earlier section collapses.
 document.querySelectorAll('.klang-more summary').forEach(summary => {
   summary.addEventListener('click', event => {
@@ -334,5 +299,6 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
   translate(1, false);
 })();
 </script>
+<script src="JS/journey-tabs.js?v=1"></script>
 </body>
 </html>
