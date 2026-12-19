@@ -1,0 +1,67 @@
+/* RETRO / NODES — a moving patch of credited vintage hardware. */
+.klang-retro-layout {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,2fr);
+  gap:clamp(24px,3.2vw,48px);
+  align-items:start;
+}
+.klang-retro-copy { min-width:0; }
+.klang-retro-copy > .klang-editorial-copy { max-width:none; }
+.klang-retro-nodes {
+  margin:0;
+  min-width:0;
+  padding-left:clamp(12px,1.8vw,28px);
+  border-left:1px solid #333;
+  font-family:Arial,Helvetica,sans-serif;
+  color:#eee;
+}
+.retro-nodes-stage {
+  position:relative;
+  width:100%;
+  aspect-ratio:1.36;
+  isolation:isolate;
+  overflow:hidden;
+  background:#000;
+  container-type:inline-size;
+}
+.retro-nodes-stage svg { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+.retro-nodes-wire { fill:none; stroke:#999; stroke-width:1.15; vector-effect:non-scaling-stroke; opacity:.63; }
+.retro-nodes-loop { stroke:#646464; stroke-width:.9; opacity:.55; }
+.retro-nodes-signal { fill:none; stroke:#e98950; stroke-width:1.4; stroke-linecap:round; stroke-dasharray:2 98; vector-effect:non-scaling-stroke; opacity:.8; }
+.retro-nodes-core {
+  position:absolute; z-index:3; left:50%; top:50%; transform:translate(-50%,-50%);
+  width:25%; min-width:72px; padding:clamp(9px,2cqi,22px) 4px;
+  border:1px solid #aaa; background:#080808; color:#eee; text-align:center;
+  box-shadow:0 0 0 5px #000; font:800 clamp(20px,5.1cqi,48px)/1.1 Arial,Helvetica,sans-serif; letter-spacing:-.055em;
+}
+.retro-nodes-core::after { content:""; position:absolute; right:-3px; top:calc(50% - 2.5px); width:5px; height:5px; border-radius:50%; background:#e98950; }
+.retro-node {
+  position:absolute; z-index:2; width:26%; transform:translate(-50%,-50%);
+  margin:0; padding:3px; border:1px solid #777; border-radius:7px;
+  background:#090909; box-shadow:0 0 0 3px #000;
+}
+.retro-node:nth-child(1) { left:26%; top:30%; }
+.retro-node:nth-child(2) { left:70%; top:26%; }
+.retro-node:nth-child(3) { left:74%; top:70%; }
+.retro-node:nth-child(4) { left:30%; top:74%; }
+.retro-node img { display:block; width:100%; aspect-ratio:1.72; object-fit:contain; background:#141414; border-radius:3px; }
+.retro-node figcaption { padding:5px 2px 3px; color:#ccc; font:400 clamp(10px,1.55cqi,14px)/1.25 Arial,Helvetica,sans-serif; overflow-wrap:anywhere; }
+.retro-nodes-footer { border-top:1px solid #333; padding-top:8px; display:flex; align-items:flex-start; gap:16px; justify-content:space-between; color:#aaa; font:400 11px/1.5 Arial,Helvetica,sans-serif; }
+.retro-nodes-credits { flex:1; min-width:0; }
+.retro-nodes-credits summary,.retro-nodes-pause { color:#aaa; letter-spacing:.08em; cursor:pointer; }
+.retro-nodes-credits summary { width:max-content; max-width:100%; padding:4px 0; }
+.retro-nodes-credits p { margin:7px 0; overflow-wrap:anywhere; }
+.retro-nodes-credits a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
+.retro-nodes-pause { border:0; padding:4px 0; background:transparent; font:inherit; white-space:nowrap; }
+.retro-nodes-pause:hover,.retro-nodes-credits a:hover { color:#eee; }
+.retro-nodes-pause:focus-visible,.retro-nodes-credits a:focus-visible,.retro-nodes-credits summary:focus-visible { outline:1px solid #eee; outline-offset:3px; }
+.retro-nodes-pause[hidden] { display:none; }
+@media(max-width:900px) {
+  .klang-retro-layout { grid-template-columns:1fr; gap:24px; }
+  .klang-retro-nodes { border-left:0; padding-left:0; }
+}
+@media(max-width:500px) {
+  .retro-nodes-stage { aspect-ratio:1/1.04; }
+  .retro-node { width:28%; padding:2px; }
+  .retro-node figcaption { font-size:10px; }
+}

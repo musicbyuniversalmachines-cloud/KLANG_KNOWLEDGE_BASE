@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ABOUT KLANG — Robot Software / KLANG</title>
+<link rel="stylesheet" href="CSS/website.css?v=10">
+<!-- Inline build of CSS/retro.css; keep in sync when editing the component. -->
+<style>
+/* RETRO — a quiet, square moving archive, independent of the journey tabs. */
+.klang-retro-layout {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,clamp(260px,29vw,400px));
+  gap:clamp(30px,5vw,80px);
+  align-items:start;
+}
+.klang-retro-copy { min-width:0; }
+.klang-retro-copy > .klang-editorial-copy { max-width:45ch; }
+.klang-retro-copy > .klang-copy-wide { max-width:none; }
+.klang-retro {
+  min-width:0;
+  width:100%;
+  max-width:400px;
+  justify-self:end;
+  margin:0;
+  color:#eee;
+  background:#000;
+  font-family:Arial,Helvetica,sans-serif;
+}
+.klang-retro-heading {
+  margin:0 0 10px;
+  font:700 13px/1.3 Arial,Helvetica,sans-serif;
+  letter-spacing:.35em;
+}
+.klang-retro-stage {
+  position:relative;
+  width:100%;
+  aspect-ratio:1 / 1;
+  overflow:hidden;
+  border-radius:14px;
+  isolation:isolate;
+  background:#000;
+}
+.klang-retro-photo {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  opacity:1;
+  transition:opacity var(--retro-in,850ms) ease;
+  transform-origin:center;
+}
+/* Camera move: object-position travels along the original aspect ratio,
+   while the transform explores the square crop. All motion is display-only. */
+.klang-retro-photo.is-moving {
+  animation:retro-camera var(--retro-shot,12000ms) both;
+}
+.klang-retro.is-paused .klang-retro-photo { animation-play-state:paused; }
+@keyframes retro-camera {
+  0% {
+    object-position:var(--retro-pos-a,50% 50%);
+    transform:var(--retro-transform-a,scale(1));
+    animation-timing-function:cubic-bezier(.42,0,.58,1);
+  }
+  38% {
+    object-position:var(--retro-pos-b,50% 50%);
+    transform:var(--retro-transform-b,scale(1.1));
+    animation-timing-function:cubic-bezier(.22,.65,.35,1);
+  }
+  100% {
+    object-position:var(--retro-pos-c,50% 50%);
+    transform:var(--retro-transform-c,scale(1.25));
+  }
+}
+.klang-retro.is-switching .klang-retro-photo { opacity:0; transition-duration:var(--retro-out,650ms); }
+/* Glitch the display, never the stored image. One-way transitions: no strobing. */
+.klang-retro-stage::before,.klang-retro-stage::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  opacity:0;
+  will-change:transform,opacity,clip-path;
+}
+.klang-retro-stage::before {
+  background-image:var(--retro-glitch-photo,none);
+  background-repeat:no-repeat;
+  background-size:cover;
+  background-position:center;
+  clip-path:inset(100% 0 0 0);
+}
+.klang-retro-stage::after {
+  background:linear-gradient(180deg,transparent 25%,rgba(116,193,212,.15) 26%,transparent 29%,transparent 54%,rgba(218,114,79,.19) 55%,transparent 57%,transparent 77%,rgba(133,104,181,.13) 78%,transparent 80%), repeating-linear-gradient(180deg,transparent 0 4px,rgba(182,197,218,.06) 4px 5px);
+}
+.klang-retro.is-switching .klang-retro-stage::before {
+  animation:retro-tracking var(--retro-glitch-time,760ms) ease-out both;
+}
+.klang-retro.is-switching .klang-retro-stage::after {
+  animation:retro-sweep var(--retro-glitch-time,760ms) ease-out both;
+}
+.klang-retro.is-switching[data-glitch="split"] .klang-retro-stage::before {
+  animation-name:retro-split;
+  background-blend-mode:screen;
+}
+.klang-retro.is-switching[data-glitch="split"] .klang-retro-stage::after {
+  background:linear-gradient(90deg,transparent 16%,rgba(85,180,198,.18) 16% 20%,transparent 20% 64%,rgba(188,85,108,.17) 64% 70%,transparent 70%), repeating-linear-gradient(180deg,transparent 0 9px,rgba(150,180,200,.07) 9px 11px);
+  animation-name:retro-colour-shift;
+}
+.klang-retro.is-switching[data-glitch="tape"] .klang-retro-stage::before { animation-name:retro-tape; }
+.klang-retro.is-switching[data-glitch="tape"] .klang-retro-stage::after {
+  background:repeating-linear-gradient(180deg,transparent 0 11px,rgba(157,168,175,.15) 11px 13px,transparent 13px 23px),linear-gradient(180deg,transparent,rgba(97,139,158,.12) 50%,transparent);
+  animation-name:retro-tape-noise;
+}
+.klang-retro.is-switching[data-glitch="dropout"] .klang-retro-stage::before { animation-name:retro-dropout; }
+.klang-retro.is-switching[data-glitch="dropout"] .klang-retro-stage::after {
+  background:linear-gradient(180deg,transparent 10%,rgba(0,0,0,.65) 10% 32%,transparent 32% 54%,rgba(41,82,104,.24) 54% 56%,transparent 56%);
+  animation-name:retro-tape-noise;
+}
+@keyframes retro-tracking {
+  0% { opacity:0; clip-path:inset(74% 0 16% 0); transform:translateX(-4%); }
+  25% { opacity:.48; clip-path:inset(44% 0 40% 0); transform:translateX(8%); }
+  68% { opacity:.28; clip-path:inset(14% 0 72% 0); transform:translateX(-7%); }
+  100% { opacity:0; clip-path:inset(0 0 100% 0); transform:translateX(0); }
+}
+@keyframes retro-sweep {
+  0% { opacity:0; transform:translateY(9%); }
+  34% { opacity:.55; transform:translate(-2%,-3%); }
+  100% { opacity:0; transform:translateY(-12%); }
+}
+@keyframes retro-split {
+  0% { opacity:0; clip-path:inset(18% 0 62% 0); transform:translateX(0); }
+  33% { opacity:.45; clip-path:inset(24% 0 40% 0); transform:translateX(-10%); }
+  72% { opacity:.22; clip-path:inset(64% 0 13% 0); transform:translateX(12%); }
+  100% { opacity:0; clip-path:inset(100% 0 0 0); transform:translateX(0); }
+}
+@keyframes retro-colour-shift {
+  0% { opacity:0; transform:translateX(-8%); }
+  38% { opacity:.65; transform:translateX(5%); }
+  100% { opacity:0; transform:translateX(14%); }
+}
+@keyframes retro-tape {
+  0% { opacity:0; clip-path:inset(0 0 82% 0); transform:translate(3%,-5%) skewX(-10deg); }
+  35% { opacity:.45; clip-path:inset(32% 0 48% 0); transform:translate(-8%,7%) skewX(10deg); }
+  70% { opacity:.22; clip-path:inset(70% 0 10% 0); transform:translate(5%,12%) skewX(-5deg); }
+  100% { opacity:0; clip-path:inset(100% 0 0 0); transform:translate(0,15%); }
+}
+@keyframes retro-tape-noise {
+  0% { opacity:0; transform:translateY(-10%); }
+  40% { opacity:.55; transform:translateY(4%); }
+  100% { opacity:0; transform:translateY(18%); }
+}
+@keyframes retro-dropout {
+  0% { opacity:0; clip-path:inset(6% 8% 28% 4%); transform:translateX(0); }
+  38% { opacity:.36; clip-path:inset(22% 6% 21% 18%); transform:translateX(7%); }
+  75% { opacity:.16; clip-path:inset(30% 25% 45% 12%); transform:translateX(-4%); }
+  100% { opacity:0; clip-path:inset(50% 50% 50% 50%); transform:translateX(0); }
+}
+.klang-retro-caption {
+  border-top:1px solid #444;
+  padding-top:10px;
+}
+.klang-retro-name {
+  margin:0 0 6px;
+  font:700 clamp(16px,1.5vw,22px)/1.2 Arial,Helvetica,sans-serif;
+  letter-spacing:-.02em;
+  text-transform:uppercase;
+}
+.klang-retro-credit {
+  margin:0;
+  color:#aaa;
+  font:400 11px/1.5 Arial,Helvetica,sans-serif;
+  overflow-wrap:anywhere;
+}
+.klang-retro-author { display:block; }
+.klang-retro-changes { display:block; color:#888; margin-top:3px; }
+.klang-retro-credit a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
+.klang-retro-credit a:hover { color:#fff; }
+.klang-retro-credit a:focus-visible,.klang-retro-pause:focus-visible { outline:1px solid #eee; outline-offset:4px; }
+.klang-retro-pause {
+  display:inline-block;
+  margin-top:12px;
+  border:0;
+  padding:4px 0;
+  background:transparent;
+  color:#aaa;
+  cursor:pointer;
+  font:400 11px/1.3 "Courier New",monospace;
+  letter-spacing:.08em;
+}
+.klang-retro-pause:hover { color:#eee; }
+.klang-retro-pause[hidden],.klang-retro-changes[hidden] { display:none; }
+@media(max-width:900px) {
+  .klang-retro-layout { grid-template-columns:1fr; gap:36px; }
+  .klang-retro-copy > .klang-editorial-copy { max-width:100%; }
+  .klang-retro { width:100%; max-width:400px; justify-self:start; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .klang-retro-photo,.klang-retro-photo.is-moving { transition:none; animation:none; transform:none; object-position:center; }
+  .klang-retro.is-switching .klang-retro-stage::before,.klang-retro.is-switching .klang-retro-stage::after { animation:none; opacity:0; }
+}
+</style>
+<style>
+.klang-carousel { margin-top:clamp(36px,5vw,80px); }
+.klang-carousel-viewport { overflow:hidden; }
+.klang-carousel-track { display:flex; align-items:stretch; transition:transform 600ms cubic-bezier(.25,.7,.2,1); }
+.klang-carousel-track.no-transition { transition:none; }
+.klang-slide { flex:0 0 100%; min-width:0; display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:clamp(24px,5vw,80px); align-items:center; min-height:clamp(340px,36vw,500px); padding:12px 0 28px; }
+.klang-slide-copy { min-width:0; }
+.klang-slide h2 { margin:0 0 28px; font-size:clamp(44px,6.4vw,96px); line-height:.96; letter-spacing:-.055em; font-weight:800; overflow-wrap:anywhere; }
+.klang-slide p { margin:0 0 16px; max-width:36ch; font-size:clamp(17px,1.6vw,23px); line-height:1.5; color:var(--muted); }
+.klang-slide-media { display:grid; place-items:center; width:100%; aspect-ratio:4/3; border:1px solid var(--line); background:#0e0e0e; color:var(--muted); font:12px monospace; }
+.klang-slide-media img,.klang-slide-media video { display:block; width:100%; height:100%; object-fit:contain; }
+.klang-slide:not(:has(.klang-slide-media)) { grid-template-columns:1fr; }
+.klang-carousel-controls { display:flex; justify-content:center; align-items:center; gap:4px; padding:18px 0; }
+.klang-carousel-controls button { display:grid; place-items:center; width:28px; height:28px; padding:0; border:0; background:transparent; color:var(--fg); cursor:pointer; }
+.klang-carousel-controls button::before { content:""; display:block; width:9px; height:9px; border-radius:50%; background:#555; transition:background 180ms ease; }
+.klang-carousel-controls button[aria-current="true"]::before { background:var(--fg); }
+.klang-carousel-controls button:hover::before { background:#bbb; }
+.klang-carousel-controls button:focus-visible { outline:1px solid var(--fg); outline-offset:1px; }
+@media(max-width:800px) {
+  .klang-slide { grid-template-columns:1fr; align-content:start; gap:20px; min-height:0; }
+  .klang-slide h2 { margin-bottom:20px; }
+  .klang-slide-media { aspect-ratio:16/9; }
+}
+@media(prefers-reduced-motion:reduce) { .klang-carousel-track { transition:none; } }
+
+/* Monumental editorial sections — matched to the Resources installation note. */
+.klang-editorial { background:#000; color:#eee; margin-top:clamp(48px,6vw,96px); padding:clamp(22px,3vw,48px) 0; text-align:left; }
+.klang-editorial-section { border-top:1px solid #444; margin-top:32px; padding-top:28px; padding-bottom:200px; }
+.klang-editorial-section h2 { color:#eee; font:800 clamp(40px,8.5vw,110px)/.98 Arial,Helvetica,sans-serif; letter-spacing:-.055em; margin:0 0 24px; overflow-wrap:break-word; }
+.klang-editorial-copy { max-width:calc((100% - 8px - 3 * clamp(20px,3.2vw,48px)) * 1.05 / 3.05 * var(--copy-width-factor,1)); }
+.klang-copy-wide { --copy-width-factor:2; }
+.klang-editorial-copy p { color:#ccc; font:400 clamp(15px,1.5vw,19px)/1.6 Arial,Helvetica,sans-serif; margin:0 0 28px; }
+.klang-editorial-copy p:last-child { margin-bottom:0; }
+@media(max-width:900px) {
+  .klang-editorial-copy { max-width:100%; }
+  .klang-editorial-section { padding-bottom:100px; }
+}
+.klang-more { margin-top:clamp(24px,3vw,40px); }
+.klang-more summary { display:flex; align-items:center; justify-content:space-between; width:150px; min-height:44px; box-sizing:border-box; padding:0 16px; border:1px solid currentColor; cursor:pointer; list-style:none; font:700 13px Arial,Helvetica,sans-serif; letter-spacing:.05em; }
+.klang-more summary::-webkit-details-marker { display:none; }
+.klang-more summary::after { content:"+"; font:400 20px Arial,sans-serif; }
+.klang-more[open] summary::after { content:"−"; }
+.klang-more[open] .more-label, .klang-more:not([open]) .less-label { display:none; }
+.klang-more summary:hover { color:#000; background:#eee; border-color:#eee; }
+.klang-more summary:focus-visible { outline:2px solid #eee; outline-offset:5px; }
+.klang-more h3 { margin:36px 0 20px; font:800 clamp(28px,3vw,46px)/1 Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:-.045em; }
+.klang-more h4 { margin:36px 0 14px; font:700 clamp(19px,1.7vw,26px)/1.15 Arial,Helvetica,sans-serif; letter-spacing:-.025em; }
+/* CLASSIC component example — keep the original interface at its natural proportions. */
+.klang-classic { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:clamp(28px,5vw,72px); align-items:start; margin-top:36px; scroll-margin-top:24px; }
+.klang-classic .klang-editorial-copy { max-width:none; min-width:0; }
+.klang-classic h4 { margin-top:0; }
+.klang-classic-image { margin:0; min-width:0; }
+.klang-classic-image img { display:block; width:100%; height:auto; }
+.klang-classic-actions { margin-top:32px; margin-bottom:0; }
+@media(max-width:800px) { .klang-classic { grid-template-columns:1fr; } .klang-classic-image { max-width:600px; } }
+/* Same editorial tab treatment as the homepage journeys. */
+.klang-journey h3 { margin:36px 0 20px; font:800 clamp(28px,3vw,46px)/1 Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:-.045em; }
+.klang-journey h4 { margin:36px 0 14px; font:700 clamp(19px,1.7vw,26px)/1.15 Arial,Helvetica,sans-serif; letter-spacing:-.025em; }
+.klang-journey .journey-panel > .klang-editorial-copy:first-child > h3:first-child { margin-top:0; }
+.klang-journey .klang-classic { margin-top:0; }
+.klang-journey .klang-classic h4 { margin-top:0; }
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Main navigation">
+<div class="menu">
+<a href="index.html">HOME</a>
+<a href="klang.html" aria-current="page">KLANG</a>
+<a href="images.html">IMAGES</a>
+<a href="ideas.html">IDEAS</a>
+<a href="getting-started.html">GETTING STARTED</a>
+</div>
+<a class="brand" href="index.html">robot software.</a>
+<div class="menu right">
+<a href="create.html">CREATE</a>
+<a href="resources.html">RESOURCES</a>
+<a href="changelog.html">CHANGELOG</a>
+<a href="support.html">SUPPORT</a>
+<a href="about.html">ABOUT</a>
+</div>
+</nav>
+</header>
+<main>
+<section class="page" id="klang">
+  <h1 class="page-heading">ABOUT KLANG</h1>
+  <hr style="border:0;border-top:1px solid var(--line);margin:0;">
+  <div class="klang-editorial" style="margin-top:0;">
+    <section class="klang-editorial-section" style="border-top:0;margin-top:0;padding-bottom:0;">
+      <h2>AUGMENTING<br>THE OBSOLETE.</h2>
+      <div class="klang-journey" data-journey id="augmenting-journey">
+        <div class="journey-tabs" role="tablist" aria-label="Augmenting the obsolete">
+          <button type="button" role="tab" id="augmenting-tab-what" aria-controls="augmenting-panel-what" aria-selected="true" tabindex="0">WHAT</button>
+          <button type="button" role="tab" id="augmenting-tab-how" aria-controls="augmenting-panel-how" aria-selected="false" tabindex="-1">HOW</button>
+          <button type="button" role="tab" id="augmenting-tab-examples" aria-controls="augmenting-panel-examples" aria-selected="false" tabindex="-1">EXAMPLES</button>
+        </div>
+        <div class="journey-panel" id="augmenting-panel-what" role="tabpanel" aria-labelledby="augmenting-tab-what" tabindex="0">
+          <div class="klang-retro-layout">
+            <div class="klang-retro-copy">
+              <div class="klang-editorial-copy">
+        <p>Contemporary computation. Existing machines. New behaviours.</p>
+        <p>KLANG extends the creative possibilities of classic MIDI synthesisers and analogue modular systems. Rather than replacing your instruments, it introduces new ways to control, connect and compose with them.</p>
+      </div>
+          <div class="klang-editorial-copy klang-copy-wide">
+          <h3>WHAT THIS MEANS.</h3>
+          <p>You can extend the capabilities of your existing MIDI synthesisers, changing the way they sound and how they behave over time.</p>
+          <p>A sustained chord can gradually become brighter, more metallic and increasingly complex before returning to its original sound.</p>
+          <p>A repeating bass sequence can change its character with every note.</p>
+          <p>A drum machine can produce continuously evolving variations in pitch, decay and timbre whilst playing the same rhythmic pattern.</p>
+          <p>All without modifying the original hardware.</p>
+          </div>
+            </div>
+            <figure class="klang-retro" data-retro data-retro-src="RETRO.json" data-initial-name="Yamaha FB-01" aria-label="RETRO — vintage synthesiser photographs">
+              <div class="klang-retro-heading">RETRO.</div>
+              <div class="klang-retro-stage">
+                <img class="klang-retro-photo" src="https://upload.wikimedia.org/wikipedia/commons/2/28/Yamaha_FB-01_%28low_resolution%29.jpg" alt="Yamaha FB-01 synthesiser" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+              </div>
+              <figcaption class="klang-retro-caption">
+                <p class="klang-retro-name">Yamaha FB-01 / 1986</p>
+                <p class="klang-retro-credit"><span class="klang-retro-author">Jordan Colburn; retouch by Clusternote</span><a class="klang-retro-licence" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> · <a class="klang-retro-source" href="https://commons.wikimedia.org/wiki/File:Yamaha_FB-01_(low_resolution).jpg" target="_blank" rel="noopener noreferrer" title="Yamaha FB-01 (low resolution).jpg" aria-label="Photo source: Yamaha FB-01 (low resolution).jpg">SOURCE</a> · <span title="Image displayed with animated square cropping, panning and transitions; original unchanged.">animated crop</span><span class="klang-retro-changes">Source image previously cropped and retouched by Clusternote.</span></p>
+                <button class="klang-retro-pause" type="button" aria-pressed="false" aria-label="Pause RETRO image rotation" hidden>PAUSE</button>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="journey-panel" id="augmenting-panel-how" role="tabpanel" aria-labelledby="augmenting-tab-how" tabindex="0" hidden>
+          <div class="klang-editorial-copy klang-copy-wide">
+          <h3>HOW IT IS DONE.</h3>
+          <p>KLANG provides a collection of components that communicate with your synthesisers using MIDI Control Change (CC) and System Exclusive (SysEx) messages.</p>
+
+          <h4>MIDI SYNTH CC BLOCKS</h4>
+          <p>Connect a Slow Wave to the filter cutoff of a synthesiser and hear the sound gradually open and close. Add an envelope to resonance to emphasise particular notes. Introduce small variations in oscillator tuning to create movement and instability.</p>
+          </div>
+        </div>
+        <div class="journey-panel" id="augmenting-panel-examples" role="tabpanel" aria-labelledby="augmenting-tab-examples" tabindex="0" hidden>
+        <section class="klang-classic" id="fb01" aria-labelledby="fb01-title">
+          <div class="klang-editorial-copy">
+          <h4 id="fb01-title">YAMAHA FB-01 FM BLOCK</h4>
+          <p><em>Currently in development.</em></p>
+          <p>The Yamaha FB-01 is a four-operator FM synthesiser originally released in 1986.</p>
+          <p>Using its dedicated KLANG component, you can access the individual operators, envelopes, algorithms and feedback that determine the character of its sounds.</p>
+          <p>Start with a soft electric piano sound.</p>
+          <p>Gradually increase the level of a modulating operator and additional harmonics emerge. The sound becomes brighter, harder and potentially more metallic. Change its envelope and those harmonics might appear only at the beginning of each note, producing a more pronounced percussive attack.</p>
+          <p>Now connect independent Slow Waves to several operator levels.</p>
+          <p>Play the same sequence of notes repeatedly and listen to the sound continuously transform.</p>
+            <div class="actions klang-classic-actions">
+              <a href="CASE_STUDIES/case-study-fb01.html">CASE STUDY</a>
+            </div>
+          </div>
+          <figure class="klang-classic-image">
+            <img src="IMAGES_COMPONENTS/Screenshot%202026-12-18%20at%2023.08.00.png" alt="Yamaha FB-01 FM block in KLANG, showing eight parts, the FM algorithm, four operator envelopes and synthesis parameter controls." loading="lazy" decoding="async">
+          </figure>
+        </section>
+        </div>
+      </div>
+    </section>
+  </div>
+  <section class="klang-carousel" aria-label="About KLANG highlights" aria-roledescription="carousel">
+    <div class="klang-carousel-viewport">
+      <div class="klang-carousel-track" id="klang-carousel-track">
+        <article class="klang-slide" aria-roledescription="slide" aria-label="1 of 3">
+          <div class="klang-slide-copy">
+            <h2>BUILD<br>MACHINES.</h2>
+            <p>Build your own musical machines from a collection of interconnected components.</p>
+            <p>Bring hardware and software together as a single instrument.</p>
+          </div>
+          <div class="klang-slide-media" aria-hidden="true">IMAGE</div>
+        </article>
+        <article class="klang-slide" aria-roledescription="slide" aria-label="2 of 3">
+          <div class="klang-slide-copy">
+            <h2>EXTENDED<br>MIDI.</h2>
+            <p>Explore new ways to work with the machines you already own.</p>
+            <p>Use MIDI and control voltage as materials for experimentation and performance.</p>
+          </div>
+          <div class="klang-slide-media" aria-hidden="true">IMAGE</div>
+        </article>
+        <article class="klang-slide" aria-roledescription="slide" aria-label="3 of 3">
+          <div class="klang-slide-copy">
+            <h2>MUSICAL<br>BEHAVIOURS.</h2>
+            <p>Construct musical processes that evolve, interact and change over time.</p>
+            <p>Design the behaviour of a room full of machines.</p>
+          </div>
+          <div class="klang-slide-media" aria-hidden="true">IMAGE</div>
+        </article>
+      </div>
+    </div>
+    <div class="klang-carousel-controls" role="group" aria-label="Choose carousel page">
+      <button type="button" aria-label="Slide 1 of 3" aria-current="true" aria-controls="klang-carousel-track"></button>
+      <button type="button" aria-label="Slide 2 of 3" aria-current="false" aria-controls="klang-carousel-track"></button>
+      <button type="button" aria-label="Slide 3 of 3" aria-current="false" aria-controls="klang-carousel-track"></button>
+    </div>
+  </section>
+  <div class="klang-editorial">
+    
+    <section class="klang-editorial-section">
+      <h2 lang="la">Dolor sit amet</h2>
+      <div class="klang-editorial-copy">
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+      </div>
+      <details class="klang-more" name="klang-sections">
+        <summary><span class="more-label">SHOW MORE</span><span class="less-label">SHOW LESS</span></summary>
+        <div class="klang-editorial-copy" lang="la">
+          <h3>Magna aliqua</h3>
+          <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+          <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt.</p>
+          <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est qui dolorem ipsum quia dolor sit amet.</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        </div>
+      </details>
+    </section>
+    <section class="klang-editorial-section">
+      <h2 lang="la">Consectetur</h2>
+      <div class="klang-editorial-copy">
+        <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt.</p>
+      </div>
+      <details class="klang-more" name="klang-sections">
+        <summary><span class="more-label">SHOW MORE</span><span class="less-label">SHOW LESS</span></summary>
+        <div class="klang-editorial-copy" lang="la">
+          <h3>Vitae dicta</h3>
+          <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt.</p>
+          <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est qui dolorem ipsum quia dolor sit amet.</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        </div>
+      </details>
+    </section>
+  </div>
+</section>
+</main>
+<footer>robot software. / KLANG</footer>
+<script>
+// Keep the chosen control in view when an earlier section collapses.
+document.querySelectorAll('.klang-more summary').forEach(summary => {
+  summary.addEventListener('click', event => {
+    const previous = document.querySelector('.klang-more[open]');
+    if (!previous || previous === summary.parentElement) return;
+    const top = summary.getBoundingClientRect().top;
+    event.preventDefault();
+    previous.open = false;
+    summary.parentElement.open = true;
+    requestAnimationFrame(() => {
+      const shift = summary.getBoundingClientRect().top - top;
+      window.scrollBy({ top: shift, behavior: 'instant' });
+    });
+  });
+});
+
+(() => {
+  const carousel = document.querySelector('.klang-carousel');
+  const track = carousel.querySelector('.klang-carousel-track');
+  const slides = Array.from(track.children);
+  const dots = Array.from(carousel.querySelectorAll('.klang-carousel-controls button'));
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const duration = 4000;
+  let page = 0, timer, resetTimer, hovering = false, focused = false, position = 1;
+  const total = slides.length;
+
+  function clone(slide) {
+    const copy = slide.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    copy.inert = true;
+    return copy;
+  }
+  track.prepend(clone(slides[total - 1]));
+  track.append(clone(slides[0]));
+
+  function translate(pos, animate) {
+    track.classList.toggle('no-transition', !animate || reduced.matches);
+    track.style.transform = 'translateX(' + (-pos * 100) + '%)';
+    if (!animate) void track.offsetWidth;
+    position = pos;
+  }
+  function settle() {
+    clearTimeout(resetTimer);
+    if (position === 0 || position === total + 1) translate(page + 1, false);
+  }
+  function show(next, direction = 0) {
+    settle();
+    const previous = page;
+    page = (next + total) % total;
+    slides.forEach((slide, i) => {
+      slide.inert = i !== page;
+      slide.setAttribute('aria-hidden', String(i !== page));
+    });
+    dots.forEach((dot, i) => dot.setAttribute('aria-current', String(i === page)));
+    let dest = page + 1;
+    if (previous === total - 1 && page === 0 && direction === 1) dest = total + 1;
+    if (previous === 0 && page === total - 1 && direction === -1) dest = 0;
+    translate(dest, true);
+    if (dest === 0 || dest === total + 1) resetTimer = setTimeout(settle, reduced.matches ? 0 : 650);
+    schedule();
+  }
+  function schedule() {
+    clearTimeout(timer);
+    if (!reduced.matches && !hovering && !focused && !document.hidden) timer = setTimeout(() => show(page + 1, 1), duration);
+  }
+  track.addEventListener('transitionend', settle);
+  dots.forEach((dot, i) => dot.addEventListener('click', () => show(i)));
+  carousel.addEventListener('mouseenter', () => { hovering = true; schedule(); });
+  carousel.addEventListener('mouseleave', () => { hovering = false; schedule(); });
+  carousel.addEventListener('focusin', event => { focused = event.target.matches(':focus-visible'); schedule(); });
+  carousel.addEventListener('focusout', () => { focused = false; schedule(); });
+  document.addEventListener('visibilitychange', schedule);
+  reduced.addEventListener('change', schedule);
+  show(0);
+  translate(1, false);
+})();
+</script>
+<script src="JS/journey-tabs.js?v=1"></script>
+<!-- Generated offline fallback; RETRO.json remains the authoritative catalogue. -->
+<script id="retro-embedded-catalogue" type="application/json">
+[
+  {
+    "NAME": "Yamaha FB-01",
+    "YEAR": 1986,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/2/28/Yamaha_FB-01_%28low_resolution%29.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Yamaha_FB-01_(low_resolution).jpg",
+    "IMAGE_TITLE": "Yamaha FB-01 (low resolution).jpg",
+    "AUTHOR": "Jordan Colburn; retouch by Clusternote",
+    "LICENSE": "CC BY-SA 3.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "LICENSE_CHECKED": "2026-12-19",
+    "SOURCE_CHANGES": "Source image previously cropped and retouched by Clusternote."
+  },
+  {
+    "NAME": "Yamaha DX7",
+    "YEAR": 1983,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Yamaha_DX7.jpg/960px-Yamaha_DX7.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Yamaha_DX7.jpg",
+    "IMAGE_TITLE": "Yamaha DX7.jpg",
+    "AUTHOR": "Leo-setä",
+    "LICENSE": "CC BY 2.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by/2.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Roland D-50",
+    "YEAR": 1987,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Roland_D-50_Front.JPG/960px-Roland_D-50_Front.JPG",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland_D-50_Front.JPG",
+    "IMAGE_TITLE": "Roland D-50 Front.JPG",
+    "AUTHOR": "iixorbiusii",
+    "LICENSE": "Public domain",
+    "LICENSE_URL": "https://commons.wikimedia.org/wiki/File:Roland_D-50_Front.JPG#Licensing",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Korg M1",
+    "YEAR": 1988,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Korg_M1.jpg/960px-Korg_M1.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Korg_M1.jpg",
+    "IMAGE_TITLE": "Korg M1.jpg",
+    "AUTHOR": "Warren B.",
+    "LICENSE": "CC BY-SA 2.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Roland Juno-106",
+    "YEAR": 1984,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/7/78/Roland-Juno-106.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland-Juno-106.jpg",
+    "IMAGE_TITLE": "Roland-Juno-106.jpg",
+    "AUTHOR": "Iainf",
+    "LICENSE": "Public domain",
+    "LICENSE_URL": "https://commons.wikimedia.org/wiki/File:Roland-Juno-106.jpg#Licensing",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Roland Jupiter-8",
+    "YEAR": 1981,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Roland_Jupiter-8_%281981%29.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland_Jupiter-8_(1981).jpg",
+    "IMAGE_TITLE": "Roland Jupiter-8 (1981).jpg",
+    "AUTHOR": "Ed Uthman; derivative by Clusternote",
+    "LICENSE": "CC BY-SA 2.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "LICENSE_CHECKED": "2026-12-19",
+    "SOURCE_CHANGES": "Source image is a derivative by Clusternote."
+  },
+  {
+    "NAME": "Roland JX-3P",
+    "YEAR": 1983,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Roland-JX3P.jpg/960px-Roland-JX3P.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland-JX3P.jpg",
+    "IMAGE_TITLE": "Roland-JX3P.jpg",
+    "AUTHOR": "Reinhard H",
+    "LICENSE": "CC BY-SA 4.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Roland JX-8P",
+    "YEAR": 1985,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Roland_JX-8P_Small.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland_JX-8P_Small.jpg",
+    "IMAGE_TITLE": "Roland JX-8P Small.jpg",
+    "AUTHOR": "François Warnet",
+    "LICENSE": "Public domain",
+    "LICENSE_URL": "https://commons.wikimedia.org/wiki/File:Roland_JX-8P_Small.jpg#Licensing",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Sequential Circuits Prophet-5",
+    "YEAR": 1978,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Sequential_Circuits_Prophet_5.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Sequential_Circuits_Prophet_5.jpg",
+    "IMAGE_TITLE": "Sequential Circuits Prophet 5.jpg",
+    "AUTHOR": "CPRdave",
+    "LICENSE": "Public domain",
+    "LICENSE_URL": "https://commons.wikimedia.org/wiki/File:Sequential_Circuits_Prophet_5.jpg#Licensing",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Korg Polysix",
+    "YEAR": 1981,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Korg_Poly-Six.jpg/960px-Korg_Poly-Six.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Korg_Poly-Six.jpg",
+    "IMAGE_TITLE": "Korg Poly-Six.jpg",
+    "AUTHOR": "Ken Eckert",
+    "LICENSE": "CC BY-SA 4.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Korg MS-20",
+    "YEAR": 1978,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Korg_MS-20.jpg/960px-Korg_MS-20.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Korg_MS-20.jpg",
+    "IMAGE_TITLE": "Korg MS-20.jpg",
+    "AUTHOR": "Zinnmann",
+    "LICENSE": "CC BY-SA 3.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Korg Wavestation",
+    "YEAR": 1990,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Korg_Wavestation_front.png/960px-Korg_Wavestation_front.png",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Korg_Wavestation_front.png",
+    "IMAGE_TITLE": "Korg Wavestation front.png",
+    "AUTHOR": "Matt Perry",
+    "LICENSE": "CC BY-SA 3.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Yamaha SY77",
+    "YEAR": 1989,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Yamaha_SY77.jpg/960px-Yamaha_SY77.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Yamaha_SY77.jpg",
+    "IMAGE_TITLE": "Yamaha SY77.jpg",
+    "AUTHOR": "akorbeti",
+    "LICENSE": "CC BY 2.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by/2.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Ensoniq ESQ-1",
+    "YEAR": 1986,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Ensoniq_ESQ-1.jpg/960px-Ensoniq_ESQ-1.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Ensoniq_ESQ-1.jpg",
+    "IMAGE_TITLE": "Ensoniq ESQ-1.jpg",
+    "AUTHOR": "Jenkstom",
+    "LICENSE": "CC0 1.0",
+    "LICENSE_URL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Casio CZ-101",
+    "YEAR": 1984,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Casio_CZ-101.jpg/960px-Casio_CZ-101.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Casio_CZ-101.jpg",
+    "IMAGE_TITLE": "Casio CZ-101.jpg",
+    "AUTHOR": "Neilvance",
+    "LICENSE": "CC BY-SA 4.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Oberheim Matrix-1000",
+    "YEAR": 1988,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Oberheim_Matrix-1000_%28black%29.jpg/960px-Oberheim_Matrix-1000_%28black%29.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Oberheim_Matrix-1000_(black).jpg",
+    "IMAGE_TITLE": "Oberheim Matrix-1000 (black).jpg",
+    "AUTHOR": "GeschnittenBrot; crop by Clusternote",
+    "LICENSE": "CC BY-SA 2.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "LICENSE_CHECKED": "2026-12-19",
+    "SOURCE_CHANGES": "Source image cropped by Clusternote."
+  },
+  {
+    "NAME": "Roland JV-1080",
+    "YEAR": 1994,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/1/12/Roland_JV-1080_front.png",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland_JV-1080_front.png",
+    "IMAGE_TITLE": "Roland JV-1080 front.png",
+    "AUTHOR": "Matt Perry",
+    "LICENSE": "CC BY-SA 3.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Roland SH-101",
+    "YEAR": 1982,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/9/92/Roland_SH-101.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland_SH-101.jpg",
+    "IMAGE_TITLE": "Roland SH-101.jpg",
+    "AUTHOR": "eternal jamzzzz",
+    "LICENSE": "CC BY 2.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by/2.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Korg DW-8000",
+    "YEAR": 1985,
+    "IMAGE_URL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Korg_DW-8000.jpg/960px-Korg_DW-8000.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Korg_DW-8000.jpg",
+    "IMAGE_TITLE": "Korg DW-8000.jpg",
+    "AUTHOR": "Joshua Schnable",
+    "LICENSE": "CC BY 2.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by/2.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  },
+  {
+    "NAME": "Roland JD-990",
+    "YEAR": 1993,
+    "IMAGE_URL": "https://upload.wikimedia.org/wikipedia/commons/5/54/Roland_JD-990_rack.jpg",
+    "SOURCE_URL": "https://commons.wikimedia.org/wiki/File:Roland_JD-990_rack.jpg",
+    "IMAGE_TITLE": "Roland JD-990 rack.jpg",
+    "AUTHOR": "Verdel",
+    "LICENSE": "CC BY 3.0",
+    "LICENSE_URL": "https://creativecommons.org/licenses/by/3.0/",
+    "LICENSE_CHECKED": "2026-12-19"
+  }
+]
+</script>
+<!-- Inline build of JS/retro.js; keep in sync when editing the component. -->
+<script>
+/* RETRO: animated views of credited photographs. Source files remain unchanged. */
+(() => {
+  "use strict";
+  if (window.KLANG_RETRO_LOADED) return;
+  window.KLANG_RETRO_LOADED = true;
+  const range = (min,max) => min + Math.random() * (max-min);
+  const choose = items => items[Math.floor(Math.random() * items.length)];
+  const GLITCHES = ["tracking", "split", "tape", "dropout"];
+  // Different shots have different temporal character, including occasional long holds.
+  function shotTime() {
+    const band = choose([[6000,9000],[10000,15000],[17000,24000]]);
+    return Math.round(range(band[0],band[1]));
+  }
+  const LOAD_TIMEOUT = 8000;
+  const sleep = ms => new Promise(resolve => window.setTimeout(resolve, ms));
+
+  function shuffled(list) {
+    const copy = list.slice();
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  }
+
+  function isHttps(value) {
+    try { return new URL(value).protocol === "https:"; }
+    catch (_) { return false; }
+  }
+
+  function valid(entry) {
+    return entry && typeof entry.NAME === "string" && Number.isInteger(entry.YEAR) &&
+      typeof entry.AUTHOR === "string" && typeof entry.IMAGE_TITLE === "string" &&
+      typeof entry.LICENSE === "string" && isHttps(entry.IMAGE_URL) &&
+      isHttps(entry.SOURCE_URL) && isHttps(entry.LICENSE_URL);
+  }
+
+  // Load before fading; leave the current image and its credit visible on error.
+  function preload(entry) {
+    return new Promise((resolve, reject) => {
+      const image = new Image();
+      const timer = window.setTimeout(() => finish(false), LOAD_TIMEOUT);
+      function finish(ok) {
+        window.clearTimeout(timer);
+        image.onload = null;
+        image.onerror = null;
+        if (ok && image.naturalWidth > 0) resolve(image);
+        else reject(new Error("RETRO image unavailable"));
+      }
+      image.referrerPolicy = "no-referrer";
+      image.decoding = "async";
+      image.alt = entry.NAME + " synthesiser";
+      image.className = "klang-retro-photo";
+      image.onload = () => finish(true);
+      image.onerror = () => finish(false);
+      image.src = entry.IMAGE_URL;
+    });
+  }
+
+  function init(root) {
+    let photo = root.querySelector(".klang-retro-photo");
+    const name = root.querySelector(".klang-retro-name");
+    const author = root.querySelector(".klang-retro-author");
+    const title = root.querySelector(".klang-retro-source");
+    const licence = root.querySelector(".klang-retro-licence");
+    const changes = root.querySelector(".klang-retro-changes");
+    const pauseControl = root.querySelector(".klang-retro-pause");
+    if (!photo || !name || !author || !title || !licence || !changes || !pauseControl) return;
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const panel = root.closest("[role=tabpanel]");
+    let inView = false;
+    let paused = false;
+    let busy = false;
+    let first = true;
+    let timer = null;
+    let catalogue = null;
+    let bag = [];
+    let current = root.dataset.initialName || "";
+    let dwell = shotTime();
+    let lastGlitch = "";
+
+    function visible() {
+      return inView && !document.hidden && !(panel && panel.hidden);
+    }
+
+    function canRotate() {
+      return visible() && !paused && !motion.matches;
+    }
+
+    function clearTimer() {
+      if (timer !== null) window.clearTimeout(timer);
+      timer = null;
+    }
+
+    function updateControl() {
+      pauseControl.hidden = motion.matches;
+      pauseControl.textContent = paused ? "RESUME" : "PAUSE";
+      pauseControl.setAttribute("aria-pressed", String(paused));
+      pauseControl.setAttribute("aria-label", paused ? "Resume RETRO image rotation" : "Pause RETRO image rotation");
+    }
+
+    function schedule(delay = dwell) {
+      clearTimer();
+      if (canRotate() && !busy) {
+        timer = window.setTimeout(() => {
+          timer = null;
+          void advance();
+        }, delay);
+      }
+    }
+
+    function sync() {
+      updateControl();
+      if (canRotate()) root.classList.remove("is-paused");
+      else root.classList.add("is-paused");
+      if (!visible() || paused) { clearTimer(); return; }
+      if (busy) return;
+      if (first) { void advance(); return; }
+      if (!canRotate()) { clearTimer(); return; }
+      if (timer === null) schedule();
+    }
+
+    function nextEntry(entries) {
+      if (bag.length === 0) {
+        bag = shuffled(entries);
+        // Avoid repeating the last machine across a reshuffle.
+        if (bag.length > 1 && bag[0].NAME === current) {
+          [bag[0], bag[1]] = [bag[1], bag[0]];
+        }
+      }
+      return bag.shift();
+    }
+
+    // Random endpoints are safe inside the crop: translation cannot uncover an edge.
+    // A random midpoint changes speed during the same camera move.
+    function camera(image) {
+      dwell = shotTime();
+      const state = () => {
+        const scale = range(1.035,1.38);
+        const limit = (scale-1)*34;
+        return {x:range(8,92),y:range(12,88),tx:range(-limit,limit),ty:range(-limit,limit),scale};
+      };
+      const a=state(), c=state(), speed=choose([.16,.38,.69]);
+      const b={};
+      for (const key of ["x","y","tx","ty","scale"]) b[key]=a[key]+(c[key]-a[key])*speed;
+      for (const [label,point] of [["a",a],["b",b],["c",c]]) {
+        image.style.setProperty("--retro-pos-"+label,point.x.toFixed(2)+"% "+point.y.toFixed(2)+"%");
+        image.style.setProperty("--retro-transform-"+label,"translate("+point.tx.toFixed(2)+"%, "+point.ty.toFixed(2)+"%) scale("+point.scale.toFixed(3)+")");
+      }
+      image.style.setProperty("--retro-shot",Math.round(dwell+range(400,1400))+"ms");
+      image.classList.add("is-moving");
+    }
+
+    function transition() {
+      const modes=GLITCHES.filter(mode=>mode!==lastGlitch);
+      lastGlitch=choose(modes);
+      root.dataset.glitch=lastGlitch;
+      const duration=Math.round(range(480,1150));
+      root.style.setProperty("--retro-glitch-time",duration+"ms");
+      root.style.setProperty("--retro-out",Math.round(duration*.76)+"ms");
+      root.style.setProperty("--retro-in",Math.round(range(420,1500))+"ms");
+      return duration;
+    }
+
+    function setGlitchPhoto(image) {
+      // Use the same credited URL as the currently displayed photograph.
+      root.style.setProperty("--retro-glitch-photo","url("+JSON.stringify(image.src)+")");
+    }
+
+    function show(entry, image) {
+      // Swap the photo and all attribution together.
+      if (!motion.matches) camera(image);
+      else dwell=shotTime();
+      photo.replaceWith(image);
+      photo = image;
+      setGlitchPhoto(image);
+      name.textContent = entry.NAME + " / " + entry.YEAR;
+      author.textContent = entry.AUTHOR;
+      title.textContent = "SOURCE";
+      title.title = entry.IMAGE_TITLE;
+      title.setAttribute("aria-label", "Photo source: " + entry.IMAGE_TITLE);
+      title.href = entry.SOURCE_URL;
+      licence.textContent = entry.LICENSE;
+      licence.href = entry.LICENSE_URL;
+      changes.textContent = entry.SOURCE_CHANGES || "";
+      changes.hidden = !entry.SOURCE_CHANGES;
+      current = entry.NAME;
+    }
+
+    async function advance() {
+      if (busy || !visible() || (!first && !canRotate())) return;
+      busy = true;
+      let failed = false;
+      try {
+        if (catalogue === null) {
+          // The JSON file is authoritative. The embedded snapshot keeps the
+          // installation running during partial host uploads or network errors.
+          try {
+            const controller = new AbortController();
+            const timeout = window.setTimeout(() => controller.abort(), 4000);
+            let json;
+            try {
+              const response = await fetch(root.dataset.retroSrc, {credentials:"same-origin", cache:"no-cache", signal:controller.signal});
+              if (!response.ok) throw new Error("RETRO catalogue unavailable");
+              json = await response.json();
+            } finally { window.clearTimeout(timeout); }
+            catalogue = Array.isArray(json) ? json.filter(valid) : [];
+            if (catalogue.length === 0) throw new Error("RETRO catalogue is empty");
+          } catch (error) {
+            const embedded = document.getElementById("retro-embedded-catalogue");
+            const json = embedded ? JSON.parse(embedded.textContent) : [];
+            catalogue = Array.isArray(json) ? json.filter(valid) : [];
+            if (catalogue.length === 0) throw error;
+            console.warn("RETRO: using embedded catalogue snapshot");
+          }
+        }
+        const attempted = new Set();
+        // On a failed external image, try another without showing a broken frame.
+        for (let i = 0; i < catalogue.length * 2 && attempted.size < catalogue.length; i++) {
+          if (!visible() || paused || (!first && motion.matches)) break;
+          const entry = nextEntry(catalogue);
+          if (attempted.has(entry.NAME)) continue;
+          attempted.add(entry.NAME);
+          if (entry.NAME === current && catalogue.length > 1) continue;
+          let loaded;
+          try { loaded = await preload(entry); }
+          catch (_) { continue; }
+          if (!visible() || paused || (!first && motion.matches)) break;
+          if (!motion.matches) {
+            const duration=transition();
+            root.classList.add("is-switching");
+            await sleep(duration);
+            if (!visible() || paused || (!first && motion.matches)) break;
+          }
+          show(entry, loaded);
+          // Commit the zero-opacity style before starting the fade back in.
+          if (!motion.matches) void loaded.offsetWidth;
+          first = false;
+          return;
+        }
+        failed = true;
+      } catch (error) {
+        console.warn("RETRO:", error);
+        if (catalogue && catalogue.length === 0) catalogue = null;
+        failed = true;
+      } finally {
+        root.classList.remove("is-switching");
+        busy = false;
+        if (failed && first && motion.matches) first = false;
+        schedule(failed ? 20000 : undefined);
+      }
+    }
+
+    pauseControl.addEventListener("click", () => {
+      paused = !paused;
+      clearTimer();
+      sync();
+    });
+    document.addEventListener("visibilitychange", sync);
+    if (motion.addEventListener) motion.addEventListener("change", sync);
+    else if (motion.addListener) motion.addListener(sync);
+    if (panel && "MutationObserver" in window) {
+      new MutationObserver(sync).observe(panel, {attributes:true, attributeFilter:["hidden"]});
+    }
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(entries => {
+        inView = entries.some(entry => entry.isIntersecting);
+        sync();
+      }, {threshold:0});
+      observer.observe(root);
+    } else {
+      inView = true;
+      sync();
+    }
+    setGlitchPhoto(photo);
+    if (!motion.matches) camera(photo);
+    sync();
+  }
+
+  function boot() {
+    document.querySelectorAll("[data-retro]").forEach(init);
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot, {once:true});
+  else boot();
+})();
+</script>
+</body>
+</html>

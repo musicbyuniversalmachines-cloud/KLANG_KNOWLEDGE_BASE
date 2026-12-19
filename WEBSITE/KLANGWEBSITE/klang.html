@@ -5,199 +5,74 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ABOUT KLANG — Robot Software / KLANG</title>
 <link rel="stylesheet" href="CSS/website.css?v=10">
-<!-- Inline build of CSS/retro.css; keep in sync when editing the component. -->
+<!-- Inline build of CSS/retro-nodes.css; keep in sync when editing the component. -->
 <style>
-/* RETRO — a quiet, square moving archive, independent of the journey tabs. */
+/* RETRO / NODES — a moving patch of credited vintage hardware. */
 .klang-retro-layout {
   display:grid;
-  grid-template-columns:minmax(0,1fr) minmax(0,clamp(260px,29vw,400px));
-  gap:clamp(30px,5vw,80px);
+  grid-template-columns:minmax(0,1fr) minmax(0,2fr);
+  gap:clamp(24px,3.2vw,48px);
   align-items:start;
 }
 .klang-retro-copy { min-width:0; }
-.klang-retro-copy > .klang-editorial-copy { max-width:45ch; }
-.klang-retro-copy > .klang-copy-wide { max-width:none; }
-.klang-retro {
-  min-width:0;
-  width:100%;
-  max-width:400px;
-  justify-self:end;
+.klang-retro-copy > .klang-editorial-copy { max-width:none; }
+.klang-retro-nodes {
   margin:0;
-  color:#eee;
-  background:#000;
+  min-width:0;
+  padding-left:clamp(12px,1.8vw,28px);
+  border-left:1px solid #333;
   font-family:Arial,Helvetica,sans-serif;
+  color:#eee;
 }
-.klang-retro-heading {
-  margin:0 0 10px;
-  font:700 13px/1.3 Arial,Helvetica,sans-serif;
-  letter-spacing:.35em;
-}
-.klang-retro-stage {
+.retro-nodes-stage {
   position:relative;
   width:100%;
-  aspect-ratio:1 / 1;
-  overflow:hidden;
-  border-radius:14px;
+  aspect-ratio:1.36;
   isolation:isolate;
+  overflow:hidden;
   background:#000;
+  container-type:inline-size;
 }
-.klang-retro-photo {
-  display:block;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  object-position:center;
-  opacity:1;
-  transition:opacity var(--retro-in,850ms) ease;
-  transform-origin:center;
+.retro-nodes-stage svg { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+.retro-nodes-wire { fill:none; stroke:#999; stroke-width:1.15; vector-effect:non-scaling-stroke; opacity:.63; }
+.retro-nodes-loop { stroke:#646464; stroke-width:.9; opacity:.55; }
+.retro-nodes-signal { fill:none; stroke:#e98950; stroke-width:1.4; stroke-linecap:round; stroke-dasharray:2 98; vector-effect:non-scaling-stroke; opacity:.8; }
+.retro-nodes-core {
+  position:absolute; z-index:3; left:50%; top:50%; transform:translate(-50%,-50%);
+  width:25%; min-width:72px; padding:clamp(9px,2cqi,22px) 4px;
+  border:1px solid #aaa; background:#080808; color:#eee; text-align:center;
+  box-shadow:0 0 0 5px #000; font:800 clamp(20px,5.1cqi,48px)/1.1 Arial,Helvetica,sans-serif; letter-spacing:-.055em;
 }
-/* Camera move: object-position travels along the original aspect ratio,
-   while the transform explores the square crop. All motion is display-only. */
-.klang-retro-photo.is-moving {
-  animation:retro-camera var(--retro-shot,12000ms) both;
+.retro-nodes-core::after { content:""; position:absolute; right:-3px; top:calc(50% - 2.5px); width:5px; height:5px; border-radius:50%; background:#e98950; }
+.retro-node {
+  position:absolute; z-index:2; width:26%; transform:translate(-50%,-50%);
+  margin:0; padding:3px; border:1px solid #777; border-radius:7px;
+  background:#090909; box-shadow:0 0 0 3px #000;
 }
-.klang-retro.is-paused .klang-retro-photo { animation-play-state:paused; }
-@keyframes retro-camera {
-  0% {
-    object-position:var(--retro-pos-a,50% 50%);
-    transform:var(--retro-transform-a,scale(1));
-    animation-timing-function:cubic-bezier(.42,0,.58,1);
-  }
-  38% {
-    object-position:var(--retro-pos-b,50% 50%);
-    transform:var(--retro-transform-b,scale(1.1));
-    animation-timing-function:cubic-bezier(.22,.65,.35,1);
-  }
-  100% {
-    object-position:var(--retro-pos-c,50% 50%);
-    transform:var(--retro-transform-c,scale(1.25));
-  }
-}
-.klang-retro.is-switching .klang-retro-photo { opacity:0; transition-duration:var(--retro-out,650ms); }
-/* Glitch the display, never the stored image. One-way transitions: no strobing. */
-.klang-retro-stage::before,.klang-retro-stage::after {
-  content:"";
-  position:absolute;
-  inset:0;
-  pointer-events:none;
-  opacity:0;
-  will-change:transform,opacity,clip-path;
-}
-.klang-retro-stage::before {
-  background-image:var(--retro-glitch-photo,none);
-  background-repeat:no-repeat;
-  background-size:cover;
-  background-position:center;
-  clip-path:inset(100% 0 0 0);
-}
-.klang-retro-stage::after {
-  background:linear-gradient(180deg,transparent 25%,rgba(116,193,212,.15) 26%,transparent 29%,transparent 54%,rgba(218,114,79,.19) 55%,transparent 57%,transparent 77%,rgba(133,104,181,.13) 78%,transparent 80%), repeating-linear-gradient(180deg,transparent 0 4px,rgba(182,197,218,.06) 4px 5px);
-}
-.klang-retro.is-switching .klang-retro-stage::before {
-  animation:retro-tracking var(--retro-glitch-time,760ms) ease-out both;
-}
-.klang-retro.is-switching .klang-retro-stage::after {
-  animation:retro-sweep var(--retro-glitch-time,760ms) ease-out both;
-}
-.klang-retro.is-switching[data-glitch="split"] .klang-retro-stage::before {
-  animation-name:retro-split;
-  background-blend-mode:screen;
-}
-.klang-retro.is-switching[data-glitch="split"] .klang-retro-stage::after {
-  background:linear-gradient(90deg,transparent 16%,rgba(85,180,198,.18) 16% 20%,transparent 20% 64%,rgba(188,85,108,.17) 64% 70%,transparent 70%), repeating-linear-gradient(180deg,transparent 0 9px,rgba(150,180,200,.07) 9px 11px);
-  animation-name:retro-colour-shift;
-}
-.klang-retro.is-switching[data-glitch="tape"] .klang-retro-stage::before { animation-name:retro-tape; }
-.klang-retro.is-switching[data-glitch="tape"] .klang-retro-stage::after {
-  background:repeating-linear-gradient(180deg,transparent 0 11px,rgba(157,168,175,.15) 11px 13px,transparent 13px 23px),linear-gradient(180deg,transparent,rgba(97,139,158,.12) 50%,transparent);
-  animation-name:retro-tape-noise;
-}
-.klang-retro.is-switching[data-glitch="dropout"] .klang-retro-stage::before { animation-name:retro-dropout; }
-.klang-retro.is-switching[data-glitch="dropout"] .klang-retro-stage::after {
-  background:linear-gradient(180deg,transparent 10%,rgba(0,0,0,.65) 10% 32%,transparent 32% 54%,rgba(41,82,104,.24) 54% 56%,transparent 56%);
-  animation-name:retro-tape-noise;
-}
-@keyframes retro-tracking {
-  0% { opacity:0; clip-path:inset(74% 0 16% 0); transform:translateX(-4%); }
-  25% { opacity:.48; clip-path:inset(44% 0 40% 0); transform:translateX(8%); }
-  68% { opacity:.28; clip-path:inset(14% 0 72% 0); transform:translateX(-7%); }
-  100% { opacity:0; clip-path:inset(0 0 100% 0); transform:translateX(0); }
-}
-@keyframes retro-sweep {
-  0% { opacity:0; transform:translateY(9%); }
-  34% { opacity:.55; transform:translate(-2%,-3%); }
-  100% { opacity:0; transform:translateY(-12%); }
-}
-@keyframes retro-split {
-  0% { opacity:0; clip-path:inset(18% 0 62% 0); transform:translateX(0); }
-  33% { opacity:.45; clip-path:inset(24% 0 40% 0); transform:translateX(-10%); }
-  72% { opacity:.22; clip-path:inset(64% 0 13% 0); transform:translateX(12%); }
-  100% { opacity:0; clip-path:inset(100% 0 0 0); transform:translateX(0); }
-}
-@keyframes retro-colour-shift {
-  0% { opacity:0; transform:translateX(-8%); }
-  38% { opacity:.65; transform:translateX(5%); }
-  100% { opacity:0; transform:translateX(14%); }
-}
-@keyframes retro-tape {
-  0% { opacity:0; clip-path:inset(0 0 82% 0); transform:translate(3%,-5%) skewX(-10deg); }
-  35% { opacity:.45; clip-path:inset(32% 0 48% 0); transform:translate(-8%,7%) skewX(10deg); }
-  70% { opacity:.22; clip-path:inset(70% 0 10% 0); transform:translate(5%,12%) skewX(-5deg); }
-  100% { opacity:0; clip-path:inset(100% 0 0 0); transform:translate(0,15%); }
-}
-@keyframes retro-tape-noise {
-  0% { opacity:0; transform:translateY(-10%); }
-  40% { opacity:.55; transform:translateY(4%); }
-  100% { opacity:0; transform:translateY(18%); }
-}
-@keyframes retro-dropout {
-  0% { opacity:0; clip-path:inset(6% 8% 28% 4%); transform:translateX(0); }
-  38% { opacity:.36; clip-path:inset(22% 6% 21% 18%); transform:translateX(7%); }
-  75% { opacity:.16; clip-path:inset(30% 25% 45% 12%); transform:translateX(-4%); }
-  100% { opacity:0; clip-path:inset(50% 50% 50% 50%); transform:translateX(0); }
-}
-.klang-retro-caption {
-  border-top:1px solid #444;
-  padding-top:10px;
-}
-.klang-retro-name {
-  margin:0 0 6px;
-  font:700 clamp(16px,1.5vw,22px)/1.2 Arial,Helvetica,sans-serif;
-  letter-spacing:-.02em;
-  text-transform:uppercase;
-}
-.klang-retro-credit {
-  margin:0;
-  color:#aaa;
-  font:400 11px/1.5 Arial,Helvetica,sans-serif;
-  overflow-wrap:anywhere;
-}
-.klang-retro-author { display:block; }
-.klang-retro-changes { display:block; color:#888; margin-top:3px; }
-.klang-retro-credit a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
-.klang-retro-credit a:hover { color:#fff; }
-.klang-retro-credit a:focus-visible,.klang-retro-pause:focus-visible { outline:1px solid #eee; outline-offset:4px; }
-.klang-retro-pause {
-  display:inline-block;
-  margin-top:12px;
-  border:0;
-  padding:4px 0;
-  background:transparent;
-  color:#aaa;
-  cursor:pointer;
-  font:400 11px/1.3 "Courier New",monospace;
-  letter-spacing:.08em;
-}
-.klang-retro-pause:hover { color:#eee; }
-.klang-retro-pause[hidden],.klang-retro-changes[hidden] { display:none; }
+.retro-node:nth-child(1) { left:26%; top:30%; }
+.retro-node:nth-child(2) { left:70%; top:26%; }
+.retro-node:nth-child(3) { left:74%; top:70%; }
+.retro-node:nth-child(4) { left:30%; top:74%; }
+.retro-node img { display:block; width:100%; aspect-ratio:1.72; object-fit:contain; background:#141414; border-radius:3px; }
+.retro-node figcaption { padding:5px 2px 3px; color:#ccc; font:400 clamp(10px,1.55cqi,14px)/1.25 Arial,Helvetica,sans-serif; overflow-wrap:anywhere; }
+.retro-nodes-footer { border-top:1px solid #333; padding-top:8px; display:flex; align-items:flex-start; gap:16px; justify-content:space-between; color:#aaa; font:400 11px/1.5 Arial,Helvetica,sans-serif; }
+.retro-nodes-credits { flex:1; min-width:0; }
+.retro-nodes-credits summary,.retro-nodes-pause { color:#aaa; letter-spacing:.08em; cursor:pointer; }
+.retro-nodes-credits summary { width:max-content; max-width:100%; padding:4px 0; }
+.retro-nodes-credits p { margin:7px 0; overflow-wrap:anywhere; }
+.retro-nodes-credits a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
+.retro-nodes-pause { border:0; padding:4px 0; background:transparent; font:inherit; white-space:nowrap; }
+.retro-nodes-pause:hover,.retro-nodes-credits a:hover { color:#eee; }
+.retro-nodes-pause:focus-visible,.retro-nodes-credits a:focus-visible,.retro-nodes-credits summary:focus-visible { outline:1px solid #eee; outline-offset:3px; }
+.retro-nodes-pause[hidden] { display:none; }
 @media(max-width:900px) {
-  .klang-retro-layout { grid-template-columns:1fr; gap:36px; }
-  .klang-retro-copy > .klang-editorial-copy { max-width:100%; }
-  .klang-retro { width:100%; max-width:400px; justify-self:start; }
+  .klang-retro-layout { grid-template-columns:1fr; gap:24px; }
+  .klang-retro-nodes { border-left:0; padding-left:0; }
 }
-@media(prefers-reduced-motion:reduce) {
-  .klang-retro-photo,.klang-retro-photo.is-moving { transition:none; animation:none; transform:none; object-position:center; }
-  .klang-retro.is-switching .klang-retro-stage::before,.klang-retro.is-switching .klang-retro-stage::after { animation:none; opacity:0; }
+@media(max-width:500px) {
+  .retro-nodes-stage { aspect-ratio:1/1.04; }
+  .retro-node { width:28%; padding:2px; }
+  .retro-node figcaption { font-size:10px; }
 }
 </style>
 <style>
@@ -312,15 +187,28 @@
           <p>All without modifying the original hardware.</p>
           </div>
             </div>
-            <figure class="klang-retro" data-retro data-retro-src="RETRO.json" data-initial-name="Yamaha FB-01" aria-label="RETRO — vintage synthesiser photographs">
-              <div class="klang-retro-heading">RETRO.</div>
-              <div class="klang-retro-stage">
-                <img class="klang-retro-photo" src="https://upload.wikimedia.org/wikipedia/commons/2/28/Yamaha_FB-01_%28low_resolution%29.jpg" alt="Yamaha FB-01 synthesiser" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <figure class="klang-retro-nodes" data-retro-nodes data-retro-src="RETRO.json" aria-label="RETRO — animated synthesiser network">
+              <div class="retro-nodes-stage">
+                <svg viewBox="0 0 1000 1000" preserveAspectRatio="none" data-retro-wires aria-hidden="true">
+                  <path class="retro-nodes-wire retro-nodes-loop" d="M260 300 Q500 180 700 260 Q820 500 740 700 Q500 820 300 740 Q180 500 260 300"/>
+                  <path class="retro-nodes-wire" d="M260 300 Q360 380 500 500 M700 260 Q630 360 500 500 M740 700 Q640 620 500 500 M300 740 Q380 630 500 500"/>
+                </svg>
+                <div class="retro-nodes-core">KLANG</div>
+                <div class="retro-nodes-cards">
+                  <figure class="retro-node" data-name="Yamaha FB-01"><img src="https://upload.wikimedia.org/wikipedia/commons/2/28/Yamaha_FB-01_%28low_resolution%29.jpg" alt="Yamaha FB-01 synthesiser" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Yamaha FB-01 / 1986</figcaption></figure>
+                  <figure class="retro-node" data-name="Roland Jupiter-8"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/Roland_Jupiter-8_%281981%29.jpg" alt="Roland Jupiter-8 synthesiser" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Roland Jupiter-8 / 1981</figcaption></figure>
+                  <figure class="retro-node" data-name="Korg MS-20"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Korg_MS-20.jpg/960px-Korg_MS-20.jpg" alt="Korg MS-20 synthesiser" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Korg MS-20 / 1978</figcaption></figure>
+                  <figure class="retro-node" data-name="Roland JV-1080"><img src="https://upload.wikimedia.org/wikipedia/commons/1/12/Roland_JV-1080_front.png" alt="Roland JV-1080 synthesiser" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Roland JV-1080 / 1994</figcaption></figure>
+                </div>
               </div>
-              <figcaption class="klang-retro-caption">
-                <p class="klang-retro-name">Yamaha FB-01 / 1986</p>
-                <p class="klang-retro-credit"><span class="klang-retro-author">Jordan Colburn; retouch by Clusternote</span><a class="klang-retro-licence" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> · <a class="klang-retro-source" href="https://commons.wikimedia.org/wiki/File:Yamaha_FB-01_(low_resolution).jpg" target="_blank" rel="noopener noreferrer" title="Yamaha FB-01 (low resolution).jpg" aria-label="Photo source: Yamaha FB-01 (low resolution).jpg">SOURCE</a> · <span title="Image displayed with animated square cropping, panning and transitions; original unchanged.">animated crop</span><span class="klang-retro-changes">Source image previously cropped and retouched by Clusternote.</span></p>
-                <button class="klang-retro-pause" type="button" aria-pressed="false" aria-label="Pause RETRO image rotation" hidden>PAUSE</button>
+              <figcaption class="retro-nodes-footer">
+                <details class="retro-nodes-credits"><summary>IMAGE CREDITS</summary>
+                  <p data-node-credit><a href="https://commons.wikimedia.org/wiki/File:Yamaha_FB-01_(low_resolution).jpg" target="_blank" rel="noopener noreferrer">Yamaha FB-01 (low resolution).jpg</a> — Jordan Colburn; retouch by Clusternote · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> · Source image previously cropped and retouched by Clusternote.</p>
+                  <p data-node-credit><a href="https://commons.wikimedia.org/wiki/File:Roland_Jupiter-8_(1981).jpg" target="_blank" rel="noopener noreferrer">Roland Jupiter-8 (1981).jpg</a> — Ed Uthman; derivative by Clusternote · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 2.0</a> · Source image is a derivative by Clusternote.</p>
+                  <p data-node-credit><a href="https://commons.wikimedia.org/wiki/File:Korg_MS-20.jpg" target="_blank" rel="noopener noreferrer">Korg MS-20.jpg</a> — Zinnmann · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></p>
+                  <p data-node-credit><a href="https://commons.wikimedia.org/wiki/File:Roland_JV-1080_front.png" target="_blank" rel="noopener noreferrer">Roland JV-1080 front.png</a> — Matt Perry · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></p>
+                </details>
+                <button class="retro-nodes-pause" type="button" aria-pressed="false" aria-label="Pause or resume RETRO node animation" hidden>PAUSE</button>
               </figcaption>
             </figure>
           </div>
@@ -737,293 +625,164 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
   }
 ]
 </script>
-<!-- Inline build of JS/retro.js; keep in sync when editing the component. -->
+<!-- Inline build of JS/retro-nodes.js; keep in sync when editing the component. -->
 <script>
-/* RETRO: animated views of credited photographs. Source files remain unchanged. */
+/* RETRO / NODES — independent of the slideshow and the journey tabs. */
 (() => {
   "use strict";
-  if (window.KLANG_RETRO_LOADED) return;
-  window.KLANG_RETRO_LOADED = true;
-  const range = (min,max) => min + Math.random() * (max-min);
-  const choose = items => items[Math.floor(Math.random() * items.length)];
-  const GLITCHES = ["tracking", "split", "tape", "dropout"];
-  // Different shots have different temporal character, including occasional long holds.
-  function shotTime() {
-    const band = choose([[6000,9000],[10000,15000],[17000,24000]]);
-    return Math.round(range(band[0],band[1]));
-  }
-  const LOAD_TIMEOUT = 8000;
-  const sleep = ms => new Promise(resolve => window.setTimeout(resolve, ms));
-
-  function shuffled(list) {
-    const copy = list.slice();
-    for (let i = copy.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [copy[i], copy[j]] = [copy[j], copy[i]];
-    }
-    return copy;
-  }
-
-  function isHttps(value) {
-    try { return new URL(value).protocol === "https:"; }
-    catch (_) { return false; }
-  }
-
-  function valid(entry) {
-    return entry && typeof entry.NAME === "string" && Number.isInteger(entry.YEAR) &&
-      typeof entry.AUTHOR === "string" && typeof entry.IMAGE_TITLE === "string" &&
-      typeof entry.LICENSE === "string" && isHttps(entry.IMAGE_URL) &&
-      isHttps(entry.SOURCE_URL) && isHttps(entry.LICENSE_URL);
-  }
-
-  // Load before fading; leave the current image and its credit visible on error.
-  function preload(entry) {
-    return new Promise((resolve, reject) => {
-      const image = new Image();
-      const timer = window.setTimeout(() => finish(false), LOAD_TIMEOUT);
-      function finish(ok) {
-        window.clearTimeout(timer);
-        image.onload = null;
-        image.onerror = null;
-        if (ok && image.naturalWidth > 0) resolve(image);
-        else reject(new Error("RETRO image unavailable"));
-      }
-      image.referrerPolicy = "no-referrer";
-      image.decoding = "async";
-      image.alt = entry.NAME + " synthesiser";
-      image.className = "klang-retro-photo";
-      image.onload = () => finish(true);
-      image.onerror = () => finish(false);
-      image.src = entry.IMAGE_URL;
-    });
-  }
-
+  if (window.KLANG_RETRO_NODES_LOADED) return;
+  window.KLANG_RETRO_NODES_LOADED = true;
+  const range = (a,b) => a + Math.random() * (b-a);
+  const clamp = (x,a,b) => Math.max(a,Math.min(b,x));
+  const tau = Math.PI * 2;
+  const ns = "http://www.w3.org/2000/svg";
+  const https = url => { try { return new URL(url).protocol === "https:"; } catch (_) { return false; } };
+  const valid = d => d && typeof d.NAME === "string" && Number.isInteger(d.YEAR) &&
+    typeof d.IMAGE_TITLE === "string" && typeof d.AUTHOR === "string" && typeof d.LICENSE === "string" &&
+    https(d.IMAGE_URL) && https(d.SOURCE_URL) && https(d.LICENSE_URL);
   function init(root) {
-    let photo = root.querySelector(".klang-retro-photo");
-    const name = root.querySelector(".klang-retro-name");
-    const author = root.querySelector(".klang-retro-author");
-    const title = root.querySelector(".klang-retro-source");
-    const licence = root.querySelector(".klang-retro-licence");
-    const changes = root.querySelector(".klang-retro-changes");
-    const pauseControl = root.querySelector(".klang-retro-pause");
-    if (!photo || !name || !author || !title || !licence || !changes || !pauseControl) return;
-    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const svg = root.querySelector("[data-retro-wires]");
+    const nodes = Array.from(root.querySelectorAll(".retro-node"));
+    const credits = Array.from(root.querySelectorAll("[data-node-credit]"));
+    const button = root.querySelector(".retro-nodes-pause");
+    if (!svg || nodes.length !== 4 || credits.length !== 4 || !button) return;
+    const media = window.matchMedia("(prefers-reduced-motion: reduce)");
     const panel = root.closest("[role=tabpanel]");
-    let inView = false;
-    let paused = false;
-    let busy = false;
-    let first = true;
-    let timer = null;
-    let catalogue = null;
-    let bag = [];
-    let current = root.dataset.initialName || "";
-    let dwell = shotTime();
-    let lastGlitch = "";
-
-    function visible() {
-      return inView && !document.hidden && !(panel && panel.hidden);
+    let visible = !("IntersectionObserver" in window), paused = false, frameId = null, last = null;
+    let angle = -Math.PI * .79, startAngle = angle, target = angle, phase = "settled", elapsed = 0, duration = 2000, signalTime = 0;
+    let cycles = 0, catalogue = [], pending = null, loading = false;
+    let candidates = [];
+    const names = nodes.map(node => node.dataset.name);
+    function path(cls) {
+      const p = document.createElementNS(ns,"path");
+      p.setAttribute("class",cls);
+      p.setAttribute("pathLength","100");
+      svg.append(p);
+      return p;
     }
-
-    function canRotate() {
-      return visible() && !paused && !motion.matches;
+    svg.replaceChildren();
+    const loops = nodes.map(() => path("retro-nodes-wire retro-nodes-loop"));
+    const spokes = nodes.map(() => path("retro-nodes-wire"));
+    const signals = nodes.map(() => path("retro-nodes-signal"));
+    function moving() { return visible && !document.hidden && !(panel && panel.hidden) && !paused && !media.matches; }
+    function draw() {
+      const u = phase === "swish" ? clamp(elapsed/duration,0,1) : 0;
+      const swing = phase === "swish" ? Math.sin(Math.PI*u) : 0;
+      const points = nodes.map((node,i) => {
+        const a = angle+i*tau/4;
+        const rad = 1+.035*Math.sin(i*1.8+u*tau)*swing;
+        const x = 500+Math.cos(a)*317*rad, y = 500+Math.sin(a)*310*rad;
+        node.style.left = x/10+"%";
+        node.style.top = y/10+"%";
+        node.style.transform = "translate(-50%,-50%) rotate("+(swing*Math.sin(i*1.7+u*3)*7)+"deg)";
+        return {x,y,a};
+      });
+      points.forEach((p,i) => {
+        const n = points[(i+1)%points.length], b = n.a, a = p.a;
+        const bulge = 165+90*swing;
+        loops[i].setAttribute("d",`M ${p.x} ${p.y} C ${p.x-Math.cos(a)*bulge-Math.sin(a)*210} ${p.y-Math.sin(a)*bulge+Math.cos(a)*210}, ${n.x-Math.cos(b)*bulge+Math.sin(b)*210} ${n.y-Math.sin(b)*bulge-Math.cos(b)*210}, ${n.x} ${n.y}`);
+        const bend = (105+200*swing)*(i%2?1:-1);
+        const d = `M 500 500 C ${500-Math.sin(a)*bend} ${500+Math.cos(a)*bend}, ${p.x-Math.cos(a)*100+Math.sin(a)*bend} ${p.y-Math.sin(a)*100-Math.cos(a)*bend}, ${p.x} ${p.y}`;
+        spokes[i].setAttribute("d",d);
+        signals[i].setAttribute("d",d);
+        signals[i].style.strokeDashoffset = -((signalTime+i*19)%100);
+      });
     }
-
-    function clearTimer() {
-      if (timer !== null) window.clearTimeout(timer);
-      timer = null;
+    function chooseMove() {
+      startAngle = angle;
+      target = angle + (Math.random()<.5?-1:1)*(Math.PI/2*(Math.random()<.65?1:2)+range(-.18,.18));
+      duration = range(1150,2200);
+      elapsed = 0;
+      phase = "swish";
     }
-
-    function updateControl() {
-      pauseControl.hidden = motion.matches;
-      pauseControl.textContent = paused ? "RESUME" : "PAUSE";
-      pauseControl.setAttribute("aria-pressed", String(paused));
-      pauseControl.setAttribute("aria-label", paused ? "Resume RETRO image rotation" : "Pause RETRO image rotation");
+    function loadCatalogue() {
+      const fallback = document.getElementById("retro-embedded-catalogue");
+      try { catalogue = JSON.parse(fallback.textContent).filter(valid); } catch (_) {}
+      fetch(root.dataset.retroSrc || "RETRO.json").then(r => {
+        if (!r.ok) throw new Error("RETRO catalogue unavailable");
+        return r.json();
+      }).then(data => { if (Array.isArray(data) && data.filter(valid).length >= 4) { catalogue = data.filter(valid); candidates = []; } }).catch(()=>{});
     }
-
-    function schedule(delay = dwell) {
-      clearTimer();
-      if (canRotate() && !busy) {
-        timer = window.setTimeout(() => {
-          timer = null;
-          void advance();
-        }, delay);
+    function refill() {
+      candidates = catalogue.filter(d=>!names.includes(d.NAME));
+      for (let i=candidates.length-1;i>0;i--) {
+        const j = Math.floor(Math.random()*(i+1));
+        [candidates[i],candidates[j]] = [candidates[j],candidates[i]];
       }
     }
-
+    // Preload a different machine between cycles. Do not alter the current node
+    // or its attribution until the replacement photo is ready and the patch settles.
+    function prepare() {
+      if (loading || pending || !catalogue.length) return;
+      if (!candidates.length) refill();
+      const d = candidates.pop();
+      if (!d || names.includes(d.NAME)) return;
+      loading = true;
+      const image = new Image();
+      image.alt = d.NAME+" synthesiser"; image.referrerPolicy = "no-referrer"; image.decoding = "async";
+      let timeout = window.setTimeout(()=>finish(false),8000);
+      function finish(ok) {
+        window.clearTimeout(timeout); image.onload = image.onerror = null; loading = false;
+        if (ok && image.naturalWidth) pending = {d,image};
+      }
+      image.onload = ()=>finish(true); image.onerror = ()=>finish(false); image.src = d.IMAGE_URL;
+    }
+    function applyPending() {
+      if (!pending) return;
+      const {d,image} = pending;
+      pending = null;
+      if (names.includes(d.NAME)) return;
+      const i = Math.floor(Math.random()*nodes.length), n = nodes[i], c = credits[i];
+      n.querySelector("img").replaceWith(image);
+      n.querySelector("figcaption").textContent = d.NAME+" / "+d.YEAR;
+      n.dataset.name = d.NAME; names[i] = d.NAME;
+      const source = document.createElement("a");
+      source.href=d.SOURCE_URL; source.target="_blank"; source.rel="noopener noreferrer"; source.textContent=d.IMAGE_TITLE;
+      const license = document.createElement("a");
+      license.href=d.LICENSE_URL; license.target="_blank"; license.rel="noopener noreferrer"; license.textContent=d.LICENSE;
+      c.replaceChildren(source,document.createTextNode(" — "+d.AUTHOR+" · "),license);
+      if (d.SOURCE_CHANGES) c.append(document.createTextNode(" · "+d.SOURCE_CHANGES));
+    }
+    function tick(t) {
+      frameId = null;
+      if (!moving()) { last=null; return; }
+      const dt = last===null?0:Math.min(t-last,50); last=t;
+      elapsed += dt;
+      signalTime += dt/(phase==="swish"?20:35);
+      if (phase==="settled" && elapsed>=2000) chooseMove();
+      if (phase==="swish") {
+        const u=clamp(elapsed/duration,0,1);
+        angle=startAngle+(target-startAngle)*u*u*(3-2*u);
+        if (u>=1) {
+          angle=target; phase="settled"; elapsed=0; cycles++;
+          if (cycles%3===0) { applyPending(); prepare(); }
+        }
+      }
+      draw();
+      frameId=window.requestAnimationFrame(tick);
+    }
     function sync() {
-      updateControl();
-      if (canRotate()) root.classList.remove("is-paused");
-      else root.classList.add("is-paused");
-      if (!visible() || paused) { clearTimer(); return; }
-      if (busy) return;
-      if (first) { void advance(); return; }
-      if (!canRotate()) { clearTimer(); return; }
-      if (timer === null) schedule();
-    }
-
-    function nextEntry(entries) {
-      if (bag.length === 0) {
-        bag = shuffled(entries);
-        // Avoid repeating the last machine across a reshuffle.
-        if (bag.length > 1 && bag[0].NAME === current) {
-          [bag[0], bag[1]] = [bag[1], bag[0]];
-        }
-      }
-      return bag.shift();
-    }
-
-    // Random endpoints are safe inside the crop: translation cannot uncover an edge.
-    // A random midpoint changes speed during the same camera move.
-    function camera(image) {
-      dwell = shotTime();
-      const state = () => {
-        const scale = range(1.035,1.38);
-        const limit = (scale-1)*34;
-        return {x:range(8,92),y:range(12,88),tx:range(-limit,limit),ty:range(-limit,limit),scale};
-      };
-      const a=state(), c=state(), speed=choose([.16,.38,.69]);
-      const b={};
-      for (const key of ["x","y","tx","ty","scale"]) b[key]=a[key]+(c[key]-a[key])*speed;
-      for (const [label,point] of [["a",a],["b",b],["c",c]]) {
-        image.style.setProperty("--retro-pos-"+label,point.x.toFixed(2)+"% "+point.y.toFixed(2)+"%");
-        image.style.setProperty("--retro-transform-"+label,"translate("+point.tx.toFixed(2)+"%, "+point.ty.toFixed(2)+"%) scale("+point.scale.toFixed(3)+")");
-      }
-      image.style.setProperty("--retro-shot",Math.round(dwell+range(400,1400))+"ms");
-      image.classList.add("is-moving");
-    }
-
-    function transition() {
-      const modes=GLITCHES.filter(mode=>mode!==lastGlitch);
-      lastGlitch=choose(modes);
-      root.dataset.glitch=lastGlitch;
-      const duration=Math.round(range(480,1150));
-      root.style.setProperty("--retro-glitch-time",duration+"ms");
-      root.style.setProperty("--retro-out",Math.round(duration*.76)+"ms");
-      root.style.setProperty("--retro-in",Math.round(range(420,1500))+"ms");
-      return duration;
-    }
-
-    function setGlitchPhoto(image) {
-      // Use the same credited URL as the currently displayed photograph.
-      root.style.setProperty("--retro-glitch-photo","url("+JSON.stringify(image.src)+")");
-    }
-
-    function show(entry, image) {
-      // Swap the photo and all attribution together.
-      if (!motion.matches) camera(image);
-      else dwell=shotTime();
-      photo.replaceWith(image);
-      photo = image;
-      setGlitchPhoto(image);
-      name.textContent = entry.NAME + " / " + entry.YEAR;
-      author.textContent = entry.AUTHOR;
-      title.textContent = "SOURCE";
-      title.title = entry.IMAGE_TITLE;
-      title.setAttribute("aria-label", "Photo source: " + entry.IMAGE_TITLE);
-      title.href = entry.SOURCE_URL;
-      licence.textContent = entry.LICENSE;
-      licence.href = entry.LICENSE_URL;
-      changes.textContent = entry.SOURCE_CHANGES || "";
-      changes.hidden = !entry.SOURCE_CHANGES;
-      current = entry.NAME;
-    }
-
-    async function advance() {
-      if (busy || !visible() || (!first && !canRotate())) return;
-      busy = true;
-      let failed = false;
-      try {
-        if (catalogue === null) {
-          // The JSON file is authoritative. The embedded snapshot keeps the
-          // installation running during partial host uploads or network errors.
-          try {
-            const controller = new AbortController();
-            const timeout = window.setTimeout(() => controller.abort(), 4000);
-            let json;
-            try {
-              const response = await fetch(root.dataset.retroSrc, {credentials:"same-origin", cache:"no-cache", signal:controller.signal});
-              if (!response.ok) throw new Error("RETRO catalogue unavailable");
-              json = await response.json();
-            } finally { window.clearTimeout(timeout); }
-            catalogue = Array.isArray(json) ? json.filter(valid) : [];
-            if (catalogue.length === 0) throw new Error("RETRO catalogue is empty");
-          } catch (error) {
-            const embedded = document.getElementById("retro-embedded-catalogue");
-            const json = embedded ? JSON.parse(embedded.textContent) : [];
-            catalogue = Array.isArray(json) ? json.filter(valid) : [];
-            if (catalogue.length === 0) throw error;
-            console.warn("RETRO: using embedded catalogue snapshot");
-          }
-        }
-        const attempted = new Set();
-        // On a failed external image, try another without showing a broken frame.
-        for (let i = 0; i < catalogue.length * 2 && attempted.size < catalogue.length; i++) {
-          if (!visible() || paused || (!first && motion.matches)) break;
-          const entry = nextEntry(catalogue);
-          if (attempted.has(entry.NAME)) continue;
-          attempted.add(entry.NAME);
-          if (entry.NAME === current && catalogue.length > 1) continue;
-          let loaded;
-          try { loaded = await preload(entry); }
-          catch (_) { continue; }
-          if (!visible() || paused || (!first && motion.matches)) break;
-          if (!motion.matches) {
-            const duration=transition();
-            root.classList.add("is-switching");
-            await sleep(duration);
-            if (!visible() || paused || (!first && motion.matches)) break;
-          }
-          show(entry, loaded);
-          // Commit the zero-opacity style before starting the fade back in.
-          if (!motion.matches) void loaded.offsetWidth;
-          first = false;
-          return;
-        }
-        failed = true;
-      } catch (error) {
-        console.warn("RETRO:", error);
-        if (catalogue && catalogue.length === 0) catalogue = null;
-        failed = true;
-      } finally {
-        root.classList.remove("is-switching");
-        busy = false;
-        if (failed && first && motion.matches) first = false;
-        schedule(failed ? 20000 : undefined);
+      button.hidden = media.matches;
+      button.textContent = paused ? "RESUME" : "PAUSE";
+      button.setAttribute("aria-pressed",String(paused));
+      if (moving()) {
+        if (frameId===null) { last=null; frameId=window.requestAnimationFrame(tick); }
+      } else {
+        if (frameId!==null) window.cancelAnimationFrame(frameId);
+        frameId=null; last=null;
       }
     }
-
-    pauseControl.addEventListener("click", () => {
-      paused = !paused;
-      clearTimer();
-      sync();
-    });
-    document.addEventListener("visibilitychange", sync);
-    if (motion.addEventListener) motion.addEventListener("change", sync);
-    else if (motion.addListener) motion.addListener(sync);
-    if (panel && "MutationObserver" in window) {
-      new MutationObserver(sync).observe(panel, {attributes:true, attributeFilter:["hidden"]});
-    }
-    if ("IntersectionObserver" in window) {
-      const observer = new IntersectionObserver(entries => {
-        inView = entries.some(entry => entry.isIntersecting);
-        sync();
-      }, {threshold:0});
-      observer.observe(root);
-    } else {
-      inView = true;
-      sync();
-    }
-    setGlitchPhoto(photo);
-    if (!motion.matches) camera(photo);
-    sync();
+    button.addEventListener("click",()=>{paused=!paused; sync();});
+    if (media.addEventListener) media.addEventListener("change",sync);
+    else media.addListener(sync);
+    document.addEventListener("visibilitychange",sync);
+    if (panel && "MutationObserver" in window) new MutationObserver(sync).observe(panel,{attributes:true,attributeFilter:["hidden"]});
+    if ("IntersectionObserver" in window) new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();}).observe(root);
+    loadCatalogue(); draw(); sync();
   }
-
-  function boot() {
-    document.querySelectorAll("[data-retro]").forEach(init);
-  }
-
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot, {once:true});
-  else boot();
+  const start=()=>document.querySelectorAll("[data-retro-nodes]").forEach(init);
+  if (document.readyState==="loading") document.addEventListener("DOMContentLoaded",start,{once:true});
+  else start();
 })();
 </script>
 </body>
