@@ -304,6 +304,67 @@
   .klang-retro-photo,.klang-retro-photo.is-moving { transition:none; animation:none; transform:none; object-position:center; }
   .klang-retro.is-switching .klang-retro-stage::before,.klang-retro.is-switching .klang-retro-stage::after { animation:none; opacity:0; }
 }
+
+/* Layer 3: an ambient, visual-only stream of synthetic SysEx-framed hex.
+   Separate tracks are composited by CSS, not updated on every JS frame. */
+.klang-retro-data-layer {
+  --retro-hex-opacity:.25;
+  opacity:var(--retro-hex-opacity);
+  color:#b2b8b9;
+  font:400 11px/1.8 "SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  font-variant-numeric:tabular-nums;
+  letter-spacing:.11em;
+  mask-image:linear-gradient(90deg,transparent 0%,#0008 13%,#000 43%,#000 92%,transparent 100%);
+}
+.retro-hex-lane {
+  position:absolute;
+  overflow:hidden;
+  opacity:var(--lane-opacity,.78);
+  pointer-events:none;
+}
+.retro-hex-lane--horizontal {
+  left:0;
+  right:0;
+  top:var(--lane-position);
+  height:1.8em;
+  white-space:nowrap;
+  mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);
+}
+.retro-hex-lane--vertical {
+  top:0;
+  bottom:0;
+  left:var(--lane-position);
+  width:max-content;
+  white-space:nowrap;
+  mask-image:linear-gradient(180deg,transparent,#000 12%,#000 84%,transparent);
+}
+.retro-hex-track {
+  display:flex;
+  width:max-content;
+  animation-duration:var(--lane-duration);
+  animation-timing-function:linear;
+  animation-iteration-count:infinite;
+  animation-direction:var(--lane-direction,normal);
+  animation-delay:var(--lane-delay,0s);
+  animation-play-state:paused;
+}
+.retro-hex-lane--horizontal .retro-hex-track { animation-name:retro-hex-x; }
+.retro-hex-lane--vertical .retro-hex-track { flex-direction:column; animation-name:retro-hex-y; }
+.retro-hex-group { flex:none; }
+.retro-hex-lane--horizontal .retro-hex-group { padding-right:3em; white-space:pre; }
+.retro-hex-lane--vertical .retro-hex-group { padding-bottom:1.8em; }
+.retro-hex-row { display:block; }
+.retro-hex-lane--accent { color:#d39b72; }
+.klang-retro:not(.is-paused) .retro-hex-track { animation-play-state:running; }
+@keyframes retro-hex-x { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+@keyframes retro-hex-y { from { transform:translateY(0); } to { transform:translateY(-50%); } }
+@media(max-width:900px) {
+  .klang-retro-data-layer { --retro-hex-opacity:.17; font-size:10px; }
+  .retro-hex-lane:nth-child(even) { display:none; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .retro-hex-track { animation:none !important; }
+}
 </style>
 </head>
 <body>
@@ -345,7 +406,7 @@
             <div class="klang-retro-stage" aria-hidden="true">
                 <img class="klang-retro-photo" src="https://upload.wikimedia.org/wikipedia/commons/2/28/Yamaha_FB-01_%28low_resolution%29.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">
               </div>
-            <!-- Layer 3: reserved for a later SysEx visualization. -->
+            <!-- Layer 3: ambient synthetic SysEx hexadecimal streams. -->
             <div class="klang-retro-data-layer" aria-hidden="true"></div>
             <!-- Layer 4: editorial text. -->
             <div class="klang-retro-copy">
@@ -1932,8 +1993,60 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
     sync();
   }
 
+
+  // Layer 3 is decorative data, not captured or transmitted MIDI.
+  // Synthetic messages use F0 / 7D / 7-bit data / F7 framing.
+  function initDataLayer(root) {
+    const layer = root.querySelector(".klang-retro-data-layer");
+    if (!layer || layer.dataset.ready) return;
+    layer.dataset.ready = "true";
+    const hex = n => n.toString(16).toUpperCase().padStart(2,"0");
+    const byte = () => hex(Math.floor(Math.random()*128));
+    const packet = () => ["F0","7D",...Array.from({length:8+Math.floor(Math.random()*7)},byte),"F7"].join(" ");
+    // Different positions, rates, phases and directions; muted by the layer CSS.
+    const lanes = [
+      {axis:"horizontal",pos:10,speed:116,reverse:false,opacity:.62},
+      {axis:"horizontal",pos:34,speed:83,reverse:true,opacity:.88},
+      {axis:"horizontal",pos:61,speed:145,reverse:false,opacity:.66,accent:true},
+      {axis:"horizontal",pos:86,speed:97,reverse:true,opacity:.76},
+      {axis:"vertical",pos:43,speed:85,reverse:false,opacity:.52},
+      {axis:"vertical",pos:71,speed:61,reverse:true,opacity:.81,accent:true},
+      {axis:"vertical",pos:91,speed:113,reverse:false,opacity:.65}
+    ];
+    for (const config of lanes) {
+      const lane = document.createElement("div");
+      lane.className = "retro-hex-lane retro-hex-lane--"+config.axis+(config.accent?" retro-hex-lane--accent":"");
+      lane.style.setProperty("--lane-position",config.pos+"%");
+      lane.style.setProperty("--lane-duration",config.speed+"s");
+      lane.style.setProperty("--lane-direction",config.reverse?"reverse":"normal");
+      lane.style.setProperty("--lane-delay",-Math.random()*config.speed+"s");
+      lane.style.setProperty("--lane-opacity",String(config.opacity));
+      const track=document.createElement("div");
+      track.className="retro-hex-track";
+      const group=document.createElement("div");
+      group.className="retro-hex-group";
+      if (config.axis==="horizontal") {
+        group.textContent=Array.from({length:16},packet).join("     ");
+      } else {
+        for(let p=0;p<32;p++){
+          const bytes=packet().split(" ");
+          for(let i=0;i<bytes.length;i+=5){
+            const row=document.createElement("span");
+            row.className="retro-hex-row";
+            row.textContent=bytes.slice(i,i+5).join(" ");
+            group.append(row);
+          }
+        }
+      }
+      // Equal-length copies keep both directions looping without a visible jump.
+      track.append(group,group.cloneNode(true));
+      lane.append(track);
+      layer.append(lane);
+    }
+  }
+
   function boot() {
-    document.querySelectorAll("[data-retro-layers]").forEach(init);
+    document.querySelectorAll("[data-retro-layers]").forEach(root => { initDataLayer(root); init(root); });
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot, {once:true});

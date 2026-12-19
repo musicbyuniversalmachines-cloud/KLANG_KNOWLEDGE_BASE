@@ -277,8 +277,60 @@
     sync();
   }
 
+
+  // Layer 3 is decorative data, not captured or transmitted MIDI.
+  // Synthetic messages use F0 / 7D / 7-bit data / F7 framing.
+  function initDataLayer(root) {
+    const layer = root.querySelector(".klang-retro-data-layer");
+    if (!layer || layer.dataset.ready) return;
+    layer.dataset.ready = "true";
+    const hex = n => n.toString(16).toUpperCase().padStart(2,"0");
+    const byte = () => hex(Math.floor(Math.random()*128));
+    const packet = () => ["F0","7D",...Array.from({length:8+Math.floor(Math.random()*7)},byte),"F7"].join(" ");
+    // Different positions, rates, phases and directions; muted by the layer CSS.
+    const lanes = [
+      {axis:"horizontal",pos:10,speed:116,reverse:false,opacity:.62},
+      {axis:"horizontal",pos:34,speed:83,reverse:true,opacity:.88},
+      {axis:"horizontal",pos:61,speed:145,reverse:false,opacity:.66,accent:true},
+      {axis:"horizontal",pos:86,speed:97,reverse:true,opacity:.76},
+      {axis:"vertical",pos:43,speed:85,reverse:false,opacity:.52},
+      {axis:"vertical",pos:71,speed:61,reverse:true,opacity:.81,accent:true},
+      {axis:"vertical",pos:91,speed:113,reverse:false,opacity:.65}
+    ];
+    for (const config of lanes) {
+      const lane = document.createElement("div");
+      lane.className = "retro-hex-lane retro-hex-lane--"+config.axis+(config.accent?" retro-hex-lane--accent":"");
+      lane.style.setProperty("--lane-position",config.pos+"%");
+      lane.style.setProperty("--lane-duration",config.speed+"s");
+      lane.style.setProperty("--lane-direction",config.reverse?"reverse":"normal");
+      lane.style.setProperty("--lane-delay",-Math.random()*config.speed+"s");
+      lane.style.setProperty("--lane-opacity",String(config.opacity));
+      const track=document.createElement("div");
+      track.className="retro-hex-track";
+      const group=document.createElement("div");
+      group.className="retro-hex-group";
+      if (config.axis==="horizontal") {
+        group.textContent=Array.from({length:16},packet).join("     ");
+      } else {
+        for(let p=0;p<32;p++){
+          const bytes=packet().split(" ");
+          for(let i=0;i<bytes.length;i+=5){
+            const row=document.createElement("span");
+            row.className="retro-hex-row";
+            row.textContent=bytes.slice(i,i+5).join(" ");
+            group.append(row);
+          }
+        }
+      }
+      // Equal-length copies keep both directions looping without a visible jump.
+      track.append(group,group.cloneNode(true));
+      lane.append(track);
+      layer.append(lane);
+    }
+  }
+
   function boot() {
-    document.querySelectorAll("[data-retro-layers]").forEach(init);
+    document.querySelectorAll("[data-retro-layers]").forEach(root => { initDataLayer(root); init(root); });
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot, {once:true});

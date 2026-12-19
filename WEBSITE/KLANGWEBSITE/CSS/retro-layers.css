@@ -166,3 +166,64 @@
   .klang-retro-photo,.klang-retro-photo.is-moving { transition:none; animation:none; transform:none; object-position:center; }
   .klang-retro.is-switching .klang-retro-stage::before,.klang-retro.is-switching .klang-retro-stage::after { animation:none; opacity:0; }
 }
+
+/* Layer 3: an ambient, visual-only stream of synthetic SysEx-framed hex.
+   Separate tracks are composited by CSS, not updated on every JS frame. */
+.klang-retro-data-layer {
+  --retro-hex-opacity:.25;
+  opacity:var(--retro-hex-opacity);
+  color:#b2b8b9;
+  font:400 11px/1.8 "SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  font-variant-numeric:tabular-nums;
+  letter-spacing:.11em;
+  mask-image:linear-gradient(90deg,transparent 0%,#0008 13%,#000 43%,#000 92%,transparent 100%);
+}
+.retro-hex-lane {
+  position:absolute;
+  overflow:hidden;
+  opacity:var(--lane-opacity,.78);
+  pointer-events:none;
+}
+.retro-hex-lane--horizontal {
+  left:0;
+  right:0;
+  top:var(--lane-position);
+  height:1.8em;
+  white-space:nowrap;
+  mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);
+}
+.retro-hex-lane--vertical {
+  top:0;
+  bottom:0;
+  left:var(--lane-position);
+  width:max-content;
+  white-space:nowrap;
+  mask-image:linear-gradient(180deg,transparent,#000 12%,#000 84%,transparent);
+}
+.retro-hex-track {
+  display:flex;
+  width:max-content;
+  animation-duration:var(--lane-duration);
+  animation-timing-function:linear;
+  animation-iteration-count:infinite;
+  animation-direction:var(--lane-direction,normal);
+  animation-delay:var(--lane-delay,0s);
+  animation-play-state:paused;
+}
+.retro-hex-lane--horizontal .retro-hex-track { animation-name:retro-hex-x; }
+.retro-hex-lane--vertical .retro-hex-track { flex-direction:column; animation-name:retro-hex-y; }
+.retro-hex-group { flex:none; }
+.retro-hex-lane--horizontal .retro-hex-group { padding-right:3em; white-space:pre; }
+.retro-hex-lane--vertical .retro-hex-group { padding-bottom:1.8em; }
+.retro-hex-row { display:block; }
+.retro-hex-lane--accent { color:#d39b72; }
+.klang-retro:not(.is-paused) .retro-hex-track { animation-play-state:running; }
+@keyframes retro-hex-x { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+@keyframes retro-hex-y { from { transform:translateY(0); } to { transform:translateY(-50%); } }
+@media(max-width:900px) {
+  .klang-retro-data-layer { --retro-hex-opacity:.17; font-size:10px; }
+  .retro-hex-lane:nth-child(even) { display:none; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .retro-hex-track { animation:none !important; }
+}
