@@ -23,6 +23,8 @@
   function init(root) {
     const svg=root.querySelector("[data-retro-wires]");
     const holder=root.querySelector(".retro-nodes-cards");
+    const stage=root.querySelector(".retro-nodes-stage");
+    const core=root.querySelector(".retro-nodes-core");
     const creditHolder=root.querySelector(".retro-nodes-credits");
     const initial=Array.from(root.querySelectorAll(".retro-node"));
     const credits=Array.from(root.querySelectorAll("[data-node-credit]"));
@@ -31,13 +33,14 @@
     const media=window.matchMedia("(prefers-reduced-motion: reduce)");
     const panel=root.closest("[role=tabpanel]");
     let visible=!("IntersectionObserver" in window),paused=false,frameId=null,last=null;
-    let angle=-Math.PI*.79,target=angle,phase="settled",elapsed=0,duration=2000,signalTime=0;
+    const initialAngle=-Math.PI*.79;
+    let phase="settled",elapsed=0,duration=2000,signalTime=0;
     let catalogue=[],candidates=[],pending=null,loading=false,nextID=1;
     const width=n=>({2:29,3:28,4:26,5:22}[n]||22);
-    const makeState=(node,credit)=>({id:String(nextID++),node,credit,name:node.dataset.name,fromA:0,toA:0,fromR:1,toR:1,fromO:1,toO:1,fromW:26,toW:26});
+    const makeState=(node,credit)=>({id:String(nextID++),node,credit,name:node.dataset.name,fromA:0,toA:0,fromR:1,toR:1,fromO:1,toO:1,fromW:26,toW:26,halfH:125});
     let nodes=initial.map((node,i)=>makeState(node,credits[i]));
     let nextNodes=nodes.slice();
-    nodes.forEach((n,i)=>{n.fromA=n.toA=angle+i*tau/nodes.length;});
+    nodes.forEach((n,i)=>{n.fromA=n.toA=initialAngle+i*tau/nodes.length;});
     const edges=new Map();
     svg.replaceChildren();
     function path(cls){
@@ -80,7 +83,10 @@
       nodes.forEach((n,i)=>{
         const a=mix(n.fromA,n.toA,t),r=mix(n.fromR,n.toR,t)*(1+.035*Math.sin(i*1.8+u*tau)*swing);
         const opacity=mix(n.fromO,n.toO,t),w=mix(n.fromW,n.toW,t);
-        const x=500+Math.cos(a)*317*r,y=500+Math.sin(a)*310*r;
+        // Keep the swishing cards within the stage even on noncircular paths.
+        const halfW=w*5+7;
+        const x=clamp(500+Math.cos(a)*317*r,halfW,1000-halfW);
+        const y=clamp(500+Math.sin(a)*310*r,n.halfH,1000-n.halfH);
         n.node.style.left=x/10+"%";n.node.style.top=y/10+"%";n.node.style.width=w+"%";
         n.node.style.opacity=String(opacity);
         n.node.style.transform="translate(-50%,-50%) rotate("+(swing*Math.sin(i*1.7+u*3)*7)+"deg) scale("+(.45+.55*opacity)+")";
@@ -131,9 +137,52 @@
       const entry=makeState(node,credit);entry.fromR=.12;entry.fromO=0;entry.fromW=width(nodes.length);
       return entry;
     }
+    const wrapAngle=a=>Math.atan2(Math.sin(a),Math.cos(a));
+    function polar(x,y){
+      const px=(x-500)/317,py=(y-500)/310;
+      return {a:Math.atan2(py,px),r:Math.hypot(px,py)};
+    }
+    function overlaps(a,b,pad=18){
+      return Math.abs(a.x-b.x)<a.hw+b.hw+pad&&Math.abs(a.y-b.y)<a.hh+b.hh+pad;
+    }
+    // Sample independent positions across the stage, not angles on a circle.
+    // Measure the real card height at the proposed width, then reject positions
+    // that would hide KLANG, overlap another resting card, or leave the frame.
+    function chooseLayout(list){
+      const rect=stage?.getBoundingClientRect?.();
+      const sw=rect?.width||700,sh=rect?.height||515;
+      const cw=core?.offsetWidth||sw*.25,ch=core?.offsetHeight||sh*.15;
+      const centre={x:500,y:500,hw:cw/sw*500,hh:ch/sh*500};
+      const desired=width(list.length);
+      let sizes=[];
+      for(const factor of [1,.91,.82,.73]){
+        const w=desired*factor;
+        sizes=list.map(n=>{
+          n.node.style.width=w+"%";
+          const pxH=n.node.offsetHeight||sw*w/100/1.72+32;
+          return {n,w,hw:w*5+8,hh:pxH/sh*500+8};
+        }).sort((a,b)=>b.hh-a.hh);
+        for(let attempt=0;attempt<35;attempt++){
+          const placed=[];
+          for(const size of sizes){
+            let found=null;
+            for(let sample=0;sample<110;sample++){
+              const p={...size,x:range(size.hw,1000-size.hw),y:range(size.hh,1000-size.hh)};
+              if(!overlaps(p,centre)&&!placed.some(q=>overlaps(p,q))){found=p;break;}
+            }
+            if(!found)break;
+            placed.push(found);
+          }
+          if(placed.length===sizes.length)return placed;
+        }
+      }
+      // Compact, irregular grid fallback for exceptionally narrow stages.
+      const positions=shuffle([[160,160],[500,160],[840,160],[160,500],[840,500],[160,840],[500,840],[840,840]]);
+      return sizes.map((size,i)=>({...size,x:positions[i][0],y:positions[i][1]}));
+    }
     function chooseMove(){
       phase="swish";elapsed=0;duration=range(1250,2350);
-      target=angle+(Math.random()<.5?-1:1)*(Math.PI/2*(Math.random()<.65?1:2)+range(-.18,.18));
+      const rotation=(Math.random()<.5?-1:1)*range(Math.PI*.55,Math.PI*1.05);
       nextNodes=nodes.slice();
       const count=nodes.length;
       // Usually change the population, sometimes simply rewire the current patch.
@@ -146,18 +195,21 @@
         const newNode=addPending();
         if(newNode){nextNodes.splice(Math.floor(Math.random()*(count+1)),0,newNode);nodes.push(newNode);}
       }
+      const layout=chooseLayout(nextNodes);
       for(const n of nodes){
-        const i=nextNodes.indexOf(n);
         n.fromA=n.toA;n.fromW=n.toW;
-        if(i<0){n.toA=n.fromA+target-angle;n.toR=.12;n.toO=0;continue;}
-        n.toA=target+i*tau/nextNodes.length;n.toR=1;n.toO=1;n.toW=width(nextNodes.length);
-        if(n.fromO===0){n.fromA=n.toA-(target-angle);n.fromW=width(nextNodes.length);}
+        const p=layout.find(item=>item.n===n);
+        if(!p){n.toA=n.fromA+rotation;n.toR=.12;n.toO=0;continue;}
+        const dest=polar(p.x,p.y),desired=n.fromA+rotation;
+        n.toA=desired+wrapAngle(dest.a-desired);
+        n.toR=dest.r;n.toO=1;n.toW=p.w;n.halfH=p.hh;
+        if(n.fromO===0){n.fromA=n.toA-rotation;n.fromW=p.w;}
       }
       setGraph(topology(nextNodes));
       prepare();
     }
     function finishMove(){
-      angle=target;phase="settled";elapsed=0;
+      phase="settled";elapsed=0;
       for(const n of nodes){
         if(!nextNodes.includes(n)){n.node.remove();n.credit.remove();}
         else {n.fromA=n.toA;n.fromR=n.toR;n.fromO=n.toO;n.fromW=n.toW;}
