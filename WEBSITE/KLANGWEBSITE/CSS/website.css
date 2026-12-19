@@ -78,3 +78,13 @@ footer { border-top:1px solid var(--line); padding:24px 36px; color:var(--muted)
   .create-journey .journey-tabs { gap:4px; }
   .create-journey .journey-tabs button { padding-inline:4px; letter-spacing:.04em; }
 }
+
+/* RESOURCES variation: category selection instead of a long list of download rows. */
+.resource-journey .journey-tabs { margin-top:clamp(28px,4vw,48px); flex-wrap:wrap; }
+.resource-journey .journey-tabs button { white-space:normal; min-width:0; text-align:left; }
+.reference-resources.resource-journey .journey-panel .editorial-download-row,
+.reference-resources.resource-journey .journey-panel .editorial-subrow { border-top:0; margin-top:0; padding-top:0; }
+@media(max-width:560px) {
+  .resource-journey .journey-tabs { gap:4px; }
+  .resource-journey .journey-tabs button { padding-inline:8px; letter-spacing:.04em; }
+}

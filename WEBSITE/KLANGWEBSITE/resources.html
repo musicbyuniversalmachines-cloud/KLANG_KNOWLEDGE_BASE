@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RESOURCES — Robot Software / KLANG</title>
-<link rel="stylesheet" href="CSS/website.css?v=9">
+<link rel="stylesheet" href="CSS/website.css?v=11">
 <style>
 /* STYLE_EDITORIAL_TEST — open editorial layout, adapted from the Guides page. */
 .robot-editorial-test { background:#000; color:#eee; padding:clamp(22px,3vw,48px) clamp(16px,2.5vw,36px); text-align:left; }
@@ -231,7 +231,7 @@
 <!-- RESOURCES_SECTION_1 | LAYOUT_COPY_LOCATION_ACTION | STYLE_EDITORIAL_TEST -->
 
 
-<section class="robot-editorial-test reference-resources" aria-labelledby="klang-resources-title">
+<section class="robot-editorial-test reference-resources resource-journey" data-journey aria-labelledby="klang-resources-title">
   <div class="resource-section-number">Resources #1</div>
   <div class="editorial-grid">
     <div class="editorial-heading">
@@ -262,6 +262,13 @@
     </div>
     <div class="editorial-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
   </div>
+  <div class="journey-tabs" role="tablist" aria-label="KLANG downloadable resources">
+    <button type="button" role="tab" id="resources-tab-synth" aria-controls="resources-panel-synth" aria-selected="true" tabindex="0">SYNTH CCS</button>
+    <button type="button" role="tab" id="resources-tab-drums" aria-controls="resources-panel-drums" aria-selected="false" tabindex="-1">DRUM MACHINES</button>
+    <button type="button" role="tab" id="resources-tab-materials" aria-controls="resources-panel-materials" aria-selected="false" tabindex="-1">MATERIALS + DATA</button>
+    <button type="button" role="tab" id="resources-tab-general" aria-controls="resources-panel-general" aria-selected="false" tabindex="-1">GENERAL</button>
+  </div>
+  <div class="journey-panel" id="resources-panel-synth" role="tabpanel" aria-labelledby="resources-tab-synth" tabindex="0">
   <div class="editorial-download-row">
     <h3>Synth CC Components - More Synth Support</h3>
     <div class="editorial-copy">
@@ -311,6 +318,8 @@
            target="_top">Take me to the Drive &rarr;</a>
     </div>
   </div>
+  </div>
+  <div class="journey-panel" id="resources-panel-drums" role="tabpanel" aria-labelledby="resources-tab-drums" tabindex="0" hidden>
   <div class="editorial-download-row">
     <h3>Synth Drum Player Components</h3>
     <div class="editorial-copy">
@@ -349,6 +358,8 @@
            target="_top">Take me to the Drive &rarr;</a>
     </div>
   </div>
+  </div>
+  <div class="journey-panel" id="resources-panel-materials" role="tabpanel" aria-labelledby="resources-tab-materials" tabindex="0" hidden>
   <div class="editorial-download-row">
     <h3>Materials + Data</h3>
     <div class="editorial-copy">
@@ -400,6 +411,8 @@
            target="_top">Take me to the Drive &rarr;</a>
     </div>
   </div>
+  </div>
+  <div class="journey-panel" id="resources-panel-general" role="tabpanel" aria-labelledby="resources-tab-general" tabindex="0" hidden>
   <div class="editorial-download-row">
     <h3>General KLANG Resources</h3>
     <div class="editorial-copy">
@@ -423,6 +436,7 @@
            target="_top">Take me to the Drive &rarr;</a>
     </div>
   </div>
+  </div>
   <div class="editorial-installation-note">
     <h3>Installation note</h3>
     <div class="editorial-copy"><p class="resource-note">
@@ -437,7 +451,7 @@
 <!-- RESOURCES_SECTION_2 | LAYOUT_COPY_LOCATION_ACTION | STYLE_EDITORIAL_TEST -->
 
 
-<section class="robot-editorial-test reference-resources" aria-labelledby="klang-shader-resources-title">
+<section class="robot-editorial-test reference-resources resource-journey" data-journey aria-labelledby="klang-shader-resources-title">
   <div class="resource-section-number">Resources #2</div>
   <div class="editorial-grid">
     <div class="editorial-heading">
@@ -472,6 +486,12 @@
     </div>
     <div class="editorial-spectrum" aria-hidden="true"><span style="--marker:#ff711c"></span><span style="--marker:#f4d436"></span><span style="--marker:#4dde64"></span><span style="--marker:#36c9d9"></span><span style="--marker:#3d73e5"></span><span style="--marker:#a13ed1"></span></div>
   </div>
+  <div class="journey-tabs" role="tablist" aria-label="KLANG visual resources">
+    <button type="button" role="tab" id="visual-resources-tab-shaders" aria-controls="visual-resources-panel-shaders" aria-selected="true" tabindex="0">IMAGE SHADERS</button>
+    <button type="button" role="tab" id="visual-resources-tab-xyz" aria-controls="visual-resources-panel-xyz" aria-selected="false" tabindex="-1">XYZ MODELS</button>
+    <button type="button" role="tab" id="visual-resources-tab-make" aria-controls="visual-resources-panel-make" aria-selected="false" tabindex="-1">MAKE YOUR OWN</button>
+  </div>
+  <div class="journey-panel" id="visual-resources-panel-shaders" role="tabpanel" aria-labelledby="visual-resources-tab-shaders" tabindex="0">
   <div class="editorial-download-row">
     <h3>Image Processing Shaders</h3>
     <div class="editorial-copy">
@@ -511,6 +531,8 @@
            target="_top">Take me to the Drive &rarr;</a>
     </div>
   </div>
+  </div>
+  <div class="journey-panel" id="visual-resources-panel-xyz" role="tabpanel" aria-labelledby="visual-resources-tab-xyz" tabindex="0" hidden>
   <div class="editorial-download-row">
     <h3>XYZ Models + Visualisations</h3>
     <div class="editorial-copy">
@@ -558,6 +580,8 @@
            target="_top">Take me to the Drive &rarr;</a>
     </div>
   </div>
+  </div>
+  <div class="journey-panel" id="visual-resources-panel-make" role="tabpanel" aria-labelledby="visual-resources-tab-make" tabindex="0" hidden>
   <div class="editorial-grid editorial-subrow">
     <div class="editorial-heading">
       <h3>Make Your Own</h3>
@@ -586,6 +610,7 @@
       </p>
     </div>
     
+  </div>
   </div>
   <div class="editorial-installation-note">
     <h3>Installation note</h3>
@@ -845,5 +870,6 @@
 </section>
 </main>
 <footer>robot software. / KLANG</footer>
+<script src="JS/journey-tabs.js?v=1"></script>
 </body>
 </html>
