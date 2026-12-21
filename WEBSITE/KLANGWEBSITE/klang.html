@@ -116,7 +116,14 @@
 .klang-synth-list h3 { margin:0 0 12px; color:var(--fg); font:400 clamp(16px,1.6vw,24px)/1.2 Arial,Helvetica,sans-serif; }
 .klang-synth-list p { margin:0; color:var(--muted); font:400 clamp(14px,1.35vw,20px)/1.5 Arial,Helvetica,sans-serif; overflow-wrap:break-word; }
 @media(max-width:1000px) { .klang-synth-list { grid-column:1/-1; } }
-@media(min-width:1001px) { #drum-renderers .klang-synth-list { grid-column:span 3; } }
+#drum-renderers .klang-synth-list { grid-column:1/-1; }
+.klang-drum-demo { grid-column:span 3; min-width:0; align-self:start; }
+.klang-drum-demo iframe { display:block; width:100%; aspect-ratio:16/9; border:0; border-radius:12px; background:#171717; }
+@media(max-width:1000px) { .klang-drum-demo { grid-column:span 2; } }
+@media(max-width:650px) {
+  #drum-renderers .klang-beat-renderer { grid-column:1/-1; width:100%; max-width:340px; }
+  .klang-drum-demo { grid-column:1/-1; }
+}
 
 /* Supported instruments use the same gallery tiles and responsive layout. */
 .klang-instrument-group + .klang-instrument-group { margin-top:clamp(36px,5vw,64px); }
@@ -746,10 +753,13 @@
     <h2 id="drum-renderers-title">DRUM RENDERERS.</h2>
     <p class="klang-component-gallery-note">General-purpose and instrument-specific MIDI drum renderers.</p>
     <div class="klang-behaviour-grid" aria-label="Drum renderers">
-      <figure class="klang-behaviour-tile">
+      <figure class="klang-behaviour-tile klang-beat-renderer">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineKlangGeneralMidiDrumPlayerViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
         <figcaption><span class="klang-behaviour-name">MIDI Beat Renderer</span><span class="klang-behaviour-description">General-purpose MIDI drum triggering with named drum sounds.</span></figcaption>
       </figure>
+      <div class="klang-drum-demo">
+        <iframe src="https://www.youtube-nocookie.com/embed/_TnGlIuYeWo" title="KLANG drum renderer demonstration" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineKlangSynthDrumPlayerView_KORG_VOLCA_DRUMTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
         <figcaption><span class="klang-behaviour-name">Korg Volca Drum</span><span class="klang-behaviour-description">Six-part drum synthesis triggering.</span></figcaption>
