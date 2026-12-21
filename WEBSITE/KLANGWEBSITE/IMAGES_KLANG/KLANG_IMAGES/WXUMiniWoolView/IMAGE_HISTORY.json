@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUMiniWoolView",
+  "latestCapture": "07.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "07.png",
+      "registeredClass": "WXUMiniWoolView",
+      "visibleTitle": "Wool",
+      "captureDate": "2026-12-21T18:33:10",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 18.33.10.png",
+      "sourceDimensions": [
+        1448,
+        1434
+      ],
+      "sourceSha256": "7f5565c6ec2c534010768284f974ca67ce92a3c7b6d7c7426f935b400e020d8d",
+      "cropRectangle": {
+        "x": 876,
+        "y": 900,
+        "width": 473,
+        "height": 473
+      },
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T18:40:04Z",
+      "dimensions": [
+        473,
+        473
+      ],
+      "variant": "Initial visible wool trace",
+      "sha256": "ccfda98d636521e3987298b69c073a28862dde47b2dc2b662723dab55bf7a317",
+      "gitBlobSha": "e722da7d394ef9a925b6661c61dcb7a8d753b297",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": "07.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUMiniWoolView": {
+      "DARK_MODE": {
+        "filename": "07.png",
+        "gitBlobSha": "e722da7d394ef9a925b6661c61dcb7a8d753b297",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T18:33:10",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T18:40:04Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUMiniWoolView",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "07.png",
+      "gitBlobSha": "e722da7d394ef9a925b6661c61dcb7a8d753b297",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineOneVoltVCAView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUGangBangOneVoltVCAMidiProcess",
+      "visibleTitle": "MODULE 1V/OCT + VCA",
+      "captureDate": "2026-12-21T20:34:29",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.34.29.png",
+      "sourceDimensions": [
+        844,
+        956
+      ],
+      "sourceSha256": "81bfaae39f2c2f91f4f83619b1e07f99de6ea64a1d04d3f4f875367156df5414",
+      "cropRectangle": {
+        "x": 444,
+        "y": 486,
+        "width": 299,
+        "height": 344
+      },
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:37:50Z",
+      "dimensions": [
+        299,
+        344
+      ],
+      "variant": "48; 0; 127; 0.00ms",
+      "sha256": "887267953e0bc7ba7e33eed787791b46e37ab6253ab56642bf502dc799171461",
+      "gitBlobSha": "1a9801cd4b0c4a6128a3a42ea21669280446ac03",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "captureKindConfirmedDate": "2026-12-21",
+      "captureGroup": "81bfaae39f2c2f91f4f83619b1e07f99de6ea64a1d04d3f4f875367156df5414"
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUGangBangOneVoltVCAMidiProcess": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "1a9801cd4b0c4a6128a3a42ea21669280446ac03",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T20:34:29",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T20:37:50Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUGangBangOneVoltVCAMidiProcess",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "1a9801cd4b0c4a6128a3a42ea21669280446ac03",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:37:50Z"
+    }
+  ]
+}

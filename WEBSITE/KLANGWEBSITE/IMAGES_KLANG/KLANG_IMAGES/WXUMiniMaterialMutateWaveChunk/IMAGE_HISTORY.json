@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUMiniMaterialMutateWaveChunk",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUMiniMaterialMutateWaveChunk",
+      "visibleTitle": "Chunker",
+      "captureDate": "2026-12-21T20:28:52",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.28.52.png",
+      "sourceDimensions": [
+        1708,
+        1070
+      ],
+      "sourceSha256": "f491177a773c42d006179bf4b183b87fbd56157fbf9b03217f0debbbc23a963d",
+      "cropRectangle": {
+        "x": 1355,
+        "y": 742,
+        "width": 249,
+        "height": 185
+      },
+      "sha256": "cac8d6321c3811c05432c3e4bda5a00925e384dd5fe92d49a92dfaaf4c51447b",
+      "gitBlobSha": "10fbd1fcffe8e1b8771b2967334f7a82a2010924",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z",
+      "captureGroup": "f491177a773c42d006179bf4b183b87fbd56157fbf9b03217f0debbbc23a963d",
+      "dimensions": [
+        249,
+        185
+      ],
+      "variant": "0; 4 8 16 32 64 options",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUMiniMaterialMutateWaveChunk": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "10fbd1fcffe8e1b8771b2967334f7a82a2010924",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T20:28:52",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T20:34:07Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUMiniMaterialMutateWaveChunk",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "10fbd1fcffe8e1b8771b2967334f7a82a2010924",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z"
+    }
+  ]
+}

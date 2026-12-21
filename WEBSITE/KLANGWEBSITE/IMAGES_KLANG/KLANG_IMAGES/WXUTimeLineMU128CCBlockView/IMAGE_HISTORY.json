@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineMU128CCBlockView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUMU128PartSynthCCBlock",
+      "hardwareProfileId": "YAMAHA_MU128",
+      "visibleTitle": "MU128 CC",
+      "captureDate": "2026-12-21T17:34:28",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 17.34.28.png",
+      "sourceDimensions": [
+        1884,
+        782
+      ],
+      "cropRectangle": {
+        "x": 593,
+        "y": 87,
+        "width": 349,
+        "height": 450
+      },
+      "dimensions": [
+        349,
+        450
+      ],
+      "variant": "Slider Mode; part 1 selected; sixteen part tabs",
+      "sha256": "8963b2998557ead447a5201316ef1b2a5b6488fa6e27cf8a7343b3363b031c1b",
+      "gitBlobSha": "397a4636c05e9a7a6cd89263d6e63cd125018542",
+      "captureGroup": "6070d2bf7b793826b48c02e68724a6f77f8cfe3549b5521522c5eb86e6a0e102",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "GENERAL",
+      "captureKindProvenance": "OWNER_SELECTED_GENERAL",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": null,
+  "latestAsAddedBasis": null,
+  "mastersByComponentAndStyle": {},
+  "masterPromotionHistory": []
+}

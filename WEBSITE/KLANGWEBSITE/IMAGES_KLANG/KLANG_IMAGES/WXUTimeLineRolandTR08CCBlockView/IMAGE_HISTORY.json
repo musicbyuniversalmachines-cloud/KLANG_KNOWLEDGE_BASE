@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineRolandTR08CCBlockView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXURolandTR08CCBlock",
+      "hardwareProfileId": "ROLAND_TR_08",
+      "visibleTitle": "ROLANDTR08 CC",
+      "captureDate": "2026-12-21T17:34:28",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 17.34.28.png",
+      "sourceDimensions": [
+        1884,
+        782
+      ],
+      "cropRectangle": {
+        "x": 1384,
+        "y": 61,
+        "width": 383,
+        "height": 635
+      },
+      "dimensions": [
+        383,
+        635
+      ],
+      "variant": "Slider Mode; drum parameter slider bank",
+      "sha256": "a2d78cb5792973f64e12115ea1d7bd4de4108dc75626290ad50e5972a7d46075",
+      "gitBlobSha": "3469a47121e28da4a66563890c83f4ae2d74e165",
+      "captureGroup": "6070d2bf7b793826b48c02e68724a6f77f8cfe3549b5521522c5eb86e6a0e102",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "GENERAL",
+      "captureKindProvenance": "OWNER_SELECTED_GENERAL",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": null,
+  "latestAsAddedBasis": null,
+  "mastersByComponentAndStyle": {},
+  "masterPromotionHistory": []
+}

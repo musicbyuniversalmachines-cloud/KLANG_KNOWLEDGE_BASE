@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUMini_TriggerExtension_Trill",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUMini_TriggerExtension_Trill",
+      "visibleTitle": "MIDI Trill",
+      "captureDate": "2026-12-21T20:25:02",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.25.02.png",
+      "sourceDimensions": [
+        2048,
+        1308
+      ],
+      "sourceSha256": "140bb70f1906e95be457b5c6a791d89b375387535091256deee3ee9efb9a3c1e",
+      "cropRectangle": {
+        "x": 1197,
+        "y": 201,
+        "width": 272,
+        "height": 156
+      },
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:29:51Z",
+      "dimensions": [
+        272,
+        156
+      ],
+      "variant": "slider 0",
+      "sha256": "a72753218e0b9fc3b18da53b39328a0e71230f8d3053bff06a73c59e4138c35d",
+      "gitBlobSha": "f4ce80b729d1c77ad12579fad395a3726c1bb536",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "captureKindConfirmedDate": "2026-12-21",
+      "captureGroup": "140bb70f1906e95be457b5c6a791d89b375387535091256deee3ee9efb9a3c1e"
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUMini_TriggerExtension_Trill": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "f4ce80b729d1c77ad12579fad395a3726c1bb536",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T20:25:02",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T20:29:51Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUMini_TriggerExtension_Trill",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "f4ce80b729d1c77ad12579fad395a3726c1bb536",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:29:51Z"
+    }
+  ]
+}

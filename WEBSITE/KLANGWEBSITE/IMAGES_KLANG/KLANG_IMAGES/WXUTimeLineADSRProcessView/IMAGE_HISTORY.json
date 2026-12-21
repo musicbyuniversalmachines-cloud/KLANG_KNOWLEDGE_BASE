@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineADSRProcessView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUGangBangADSRProcess",
+      "visibleTitle": "ADSR PROCESS",
+      "captureDate": "2026-12-21T11:58:51",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 11.58.51(1).png",
+      "sourceDimensions": [
+        2048,
+        1196
+      ],
+      "cropRectangle": {
+        "x": 1122,
+        "y": 117,
+        "width": 310,
+        "height": 393
+      },
+      "dimensions": [
+        310,
+        393
+      ],
+      "variant": null,
+      "sha256": "f8a960ae33d5a265c328236f51f4a9af9d476687f6f0efee94ff7869d06e5a69",
+      "gitBlobSha": "13fdee7eca964a00750f624bb191e368080e550f",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUGangBangADSRProcess": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "13fdee7eca964a00750f624bb191e368080e550f",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T11:58:51",
+        "ingestionDate": "2026-12-21",
+        "masterBasis": "OWNER_DECLARED_RETROSPECTIVE_CONFIRMATION",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUGangBangADSRProcess",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "13fdee7eca964a00750f624bb191e368080e550f",
+      "masterBasis": "OWNER_DECLARED_RETROSPECTIVE_CONFIRMATION",
+      "promotionDate": "2026-12-21"
+    }
+  ]
+}

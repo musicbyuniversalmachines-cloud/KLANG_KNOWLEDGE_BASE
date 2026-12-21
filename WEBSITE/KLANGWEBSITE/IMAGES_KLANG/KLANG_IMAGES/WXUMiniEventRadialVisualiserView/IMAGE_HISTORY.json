@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUMiniEventRadialVisualiserView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUMiniEventRadialVisualiserView",
+      "visibleTitle": "Event Radial Trend Score",
+      "captureDate": "2026-12-21T18:34:14",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 18.34.14.png",
+      "sourceDimensions": [
+        1978,
+        1224
+      ],
+      "sourceSha256": "b06442b2148f2aabefbb4ad49b675ad65aa07774a8412c177b45a6cf5edef228",
+      "cropRectangle": {
+        "x": 1047,
+        "y": 154,
+        "width": 881,
+        "height": 881
+      },
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T18:40:04Z",
+      "dimensions": [
+        881,
+        881
+      ],
+      "variant": "Note density, avg velocity, avg pitch all --",
+      "sha256": "bb8f8e523acba56cdfc36dde8e743489c12d8fc46182e42a03429c3f75f52fb5",
+      "gitBlobSha": "09d26d4dc278f643bdc859d16de72e42c22ffd11",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUMiniEventRadialVisualiserView": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "09d26d4dc278f643bdc859d16de72e42c22ffd11",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T18:34:14",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T18:40:04Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUMiniEventRadialVisualiserView",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "09d26d4dc278f643bdc859d16de72e42c22ffd11",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUMini_Extension_RangeHacker",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUMini_Extension_RangeHacker",
+      "visibleTitle": "Range Glitcher",
+      "captureDate": "2026-12-21T20:27:51",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.27.51.png",
+      "sourceDimensions": [
+        1028,
+        716
+      ],
+      "sourceSha256": "f64b7326b06998618c998c0ddba9133ecb7ba23e207f8f8408c8fa2043277ce0",
+      "cropRectangle": {
+        "x": 607,
+        "y": 288,
+        "width": 249,
+        "height": 105
+      },
+      "sha256": "00f9926b6318a00e7e4982f67b05b818383e305664dce130f95aab275c441278",
+      "gitBlobSha": "3a5e760cc98f65879d9cc35228c3537a8ad79ae1",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z",
+      "captureGroup": "f64b7326b06998618c998c0ddba9133ecb7ba23e207f8f8408c8fa2043277ce0",
+      "dimensions": [
+        249,
+        105
+      ],
+      "variant": "slider 0",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKindConfirmedDate": "2026-12-21",
+      "asAddedObservations": [
+        {
+          "captureDate": "2026-12-21T20:28:56",
+          "captureDateEvidence": "source filename (local time; timezone not encoded)",
+          "sourceFilename": "Screenshot 2026-12-21 at 20.28.56.png",
+          "sourceDimensions": [
+            954,
+            788
+          ],
+          "sourceSha256": "11f1fe4f26dc163aef878744a880720238708bd4197dea9c80c30121922dbdc7",
+          "cropRectangle": {
+            "x": 551,
+            "y": 286,
+            "width": 249,
+            "height": 105
+          },
+          "sha256": "00f9926b6318a00e7e4982f67b05b818383e305664dce130f95aab275c441278",
+          "gitBlobSha": "3a5e760cc98f65879d9cc35228c3537a8ad79ae1",
+          "displayMode": "DARK_MODE",
+          "displayModeProvenance": "OWNER_DECLARED",
+          "captureKind": "AS_ADDED",
+          "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+          "ingestionDate": "2026-12-21",
+          "ingestionTime": "2026-12-21T20:34:07Z",
+          "captureGroup": "11f1fe4f26dc163aef878744a880720238708bd4197dea9c80c30121922dbdc7"
+        }
+      ]
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUMini_Extension_RangeHacker": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "3a5e760cc98f65879d9cc35228c3537a8ad79ae1",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T20:28:56",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T20:34:07Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUMini_Extension_RangeHacker",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "3a5e760cc98f65879d9cc35228c3537a8ad79ae1",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z"
+    }
+  ]
+}

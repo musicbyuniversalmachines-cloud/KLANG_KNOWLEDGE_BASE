@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUMiniMaterialMutateWaveShuffler",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUMiniMaterialMutateWaveShuffler",
+      "visibleTitle": "Shuffler",
+      "captureDate": "2026-12-21T20:28:52",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.28.52.png",
+      "sourceDimensions": [
+        1708,
+        1070
+      ],
+      "sourceSha256": "f491177a773c42d006179bf4b183b87fbd56157fbf9b03217f0debbbc23a963d",
+      "cropRectangle": {
+        "x": 606,
+        "y": 712,
+        "width": 248,
+        "height": 184
+      },
+      "sha256": "e743b594d91ff8266fff34f65afa108ef829dde9e701357c60b19045a73aef88",
+      "gitBlobSha": "8028dc5613b52b917d7de56c85603cc1723ac44f",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z",
+      "captureGroup": "f491177a773c42d006179bf4b183b87fbd56157fbf9b03217f0debbbc23a963d",
+      "dimensions": [
+        248,
+        184
+      ],
+      "variant": "0; 4 8 16 32 64 options",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUMiniMaterialMutateWaveShuffler": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "8028dc5613b52b917d7de56c85603cc1723ac44f",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T20:28:52",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T20:34:07Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUMiniMaterialMutateWaveShuffler",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "8028dc5613b52b917d7de56c85603cc1723ac44f",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z"
+    }
+  ]
+}

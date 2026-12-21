@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUMiniImageProcessingVisualiserView",
+  "latestCapture": "05.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "05.png",
+      "registeredClass": "WXUMiniImageProcessingVisualiserView",
+      "visibleTitle": "Image Processor",
+      "captureDate": "2026-12-21T20:23:47",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.23.47.png",
+      "sourceDimensions": [
+        2048,
+        1308
+      ],
+      "sourceSha256": "4684ccfc418cf42239505b67a7cb58e467dc281d5cd0a40affe78f11738d39cf",
+      "cropRectangle": {
+        "x": 1199,
+        "y": 430,
+        "width": 746,
+        "height": 790
+      },
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:29:51Z",
+      "dimensions": [
+        746,
+        790
+      ],
+      "variant": "pixelated colour image displayed",
+      "sha256": "753a8ac4c3045e55f446dd30e808dcc3f7237f07bb8d3a2408c2f6f5b353c219",
+      "gitBlobSha": "b09de802d31a5780b85b21177b01d8f38c9d06b7",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "captureKindConfirmedDate": "2026-12-21",
+      "captureGroup": "4684ccfc418cf42239505b67a7cb58e467dc281d5cd0a40affe78f11738d39cf"
+    }
+  ],
+  "latestAsAddedCapture": "05.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUMiniImageProcessingVisualiserView": {
+      "DARK_MODE": {
+        "filename": "05.png",
+        "gitBlobSha": "b09de802d31a5780b85b21177b01d8f38c9d06b7",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T20:23:47",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T20:29:51Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUMiniImageProcessingVisualiserView",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "05.png",
+      "gitBlobSha": "b09de802d31a5780b85b21177b01d8f38c9d06b7",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:29:51Z"
+    }
+  ]
+}

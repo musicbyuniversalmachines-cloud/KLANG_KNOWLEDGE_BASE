@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUMiniSimpleTimerTriggerSurface",
+  "latestCapture": "04.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "04.png",
+      "registeredClass": "WXUMiniSimpleTimerTriggerSurface",
+      "visibleTitle": null,
+      "captureDate": "2026-12-21T12:23:03",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T12:42:46Z",
+      "sourceFilename": "Screenshot 2026-12-21 at 12.23.03.png",
+      "sourceDimensions": [
+        920,
+        1154
+      ],
+      "sourceSha256": "2126f7b2f29d91bc8545dfbbcf7398d06c47e8129ec099b033f11ab26e962761",
+      "cropRectangle": {
+        "x": 129,
+        "y": 120,
+        "width": 473,
+        "height": 61
+      },
+      "dimensions": [
+        473,
+        61
+      ],
+      "variant": "1000 displayed",
+      "sha256": "a5357af972a7100da2862e451b0722a068f870905b0747dc2ca22c3430667fdb",
+      "gitBlobSha": "818c4337b128c5800e7a75a85f9e6fe46d1cce8b",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": "04.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUMiniSimpleTimerTriggerSurface": {
+      "DARK_MODE": {
+        "filename": "04.png",
+        "gitBlobSha": "818c4337b128c5800e7a75a85f9e6fe46d1cce8b",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T12:23:03",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T12:42:46Z",
+        "masterBasis": "OWNER_DECLARED_RETROSPECTIVE_CONFIRMATION",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUMiniSimpleTimerTriggerSurface",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "04.png",
+      "gitBlobSha": "818c4337b128c5800e7a75a85f9e6fe46d1cce8b",
+      "masterBasis": "OWNER_DECLARED_RETROSPECTIVE_CONFIRMATION",
+      "promotionDate": "2026-12-21"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUMiniFineRangeControlSurface",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUMiniFineRangeControlSurface",
+      "visibleTitle": "Fine Range Control",
+      "captureDate": "2026-12-21T20:30:03",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.30.03.png",
+      "sourceDimensions": [
+        2048,
+        1008
+      ],
+      "sourceSha256": "eeacb7e1a8463e94fba4013f2a0b34af6a9344996b423b90acb2c1a4aa4dff94",
+      "cropRectangle": {
+        "x": 92,
+        "y": 81,
+        "width": 219,
+        "height": 204
+      },
+      "sha256": "815af42f788ce76f19b021253b96193a2cc90c75aa40fd5b5e63950c8548c777",
+      "gitBlobSha": "7f6e5caf3d0bd277525629b895ee7cada1cfe8c7",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z",
+      "captureGroup": "eeacb7e1a8463e94fba4013f2a0b34af6a9344996b423b90acb2c1a4aa4dff94",
+      "dimensions": [
+        219,
+        204
+      ],
+      "variant": "1.0 selected; two sliders",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUMiniFineRangeControlSurface": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "7f6e5caf3d0bd277525629b895ee7cada1cfe8c7",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T20:30:03",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T20:34:07Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUMiniFineRangeControlSurface",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "7f6e5caf3d0bd277525629b895ee7cada1cfe8c7",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z"
+    }
+  ]
+}

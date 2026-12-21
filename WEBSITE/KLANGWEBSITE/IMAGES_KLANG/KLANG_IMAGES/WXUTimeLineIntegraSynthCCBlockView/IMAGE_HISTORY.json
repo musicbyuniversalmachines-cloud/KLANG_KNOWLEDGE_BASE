@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineIntegraSynthCCBlockView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUIntegraSynthCCBlock",
+      "hardwareProfileId": "ROLAND_INTEGRA_7",
+      "visibleTitle": "INTEGRA7 CC",
+      "captureDate": "2026-12-21T17:34:28",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 17.34.28.png",
+      "sourceDimensions": [
+        1884,
+        782
+      ],
+      "cropRectangle": {
+        "x": 991,
+        "y": 83,
+        "width": 315,
+        "height": 426
+      },
+      "dimensions": [
+        315,
+        426
+      ],
+      "variant": "Slider Mode; part 1 selected; sixteen part tabs",
+      "sha256": "100c175e487254193e7cb4318a03ad12528c9f6cf52899befb30f3321f43ce86",
+      "gitBlobSha": "730c2b618cc3d2d165d3820f9b1d6dd44b66ff10",
+      "captureGroup": "6070d2bf7b793826b48c02e68724a6f77f8cfe3549b5521522c5eb86e6a0e102",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "GENERAL",
+      "captureKindProvenance": "OWNER_SELECTED_GENERAL",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": null,
+  "latestAsAddedBasis": null,
+  "mastersByComponentAndStyle": {},
+  "masterPromotionHistory": []
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineYamahaFB01CCBlockView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUYamahaFB01CCBlock",
+      "hardwareProfileId": "YAMAHA_FB_01",
+      "visibleTitle": "YAMAHA FB01 FM",
+      "identityProvenance": "OWNER_CONFIRMED_CC_BLOCK_DESPITE_VISIBLE_FM_TITLE",
+      "identityConfirmedDate": "2026-12-21",
+      "captureDate": "2026-12-21T17:43:28",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 17.43.28.png",
+      "sourceDimensions": [
+        1070,
+        1316
+      ],
+      "cropRectangle": {
+        "x": 131,
+        "y": 87,
+        "width": 841,
+        "height": 1147
+      },
+      "dimensions": [
+        841,
+        1147
+      ],
+      "variant": "SINGLE; part 1; Init FM; Algo8; Slider Mode; four operator envelopes and parameters visible",
+      "sha256": "60798d982cc5f7ccf8200b4572a9647696f8cf1498a656a194c156457555500c",
+      "gitBlobSha": "7682332d5c7f04eff71e1158bf89efaf90852b78",
+      "captureGroup": "766c57633e3c59610c52a96970c7013488aedd9b2325733bf389c2b1c988b024",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "GENERAL",
+      "captureKindProvenance": "OWNER_SELECTED_GENERAL",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": null,
+  "latestAsAddedBasis": null,
+  "mastersByComponentAndStyle": {},
+  "masterPromotionHistory": []
+}

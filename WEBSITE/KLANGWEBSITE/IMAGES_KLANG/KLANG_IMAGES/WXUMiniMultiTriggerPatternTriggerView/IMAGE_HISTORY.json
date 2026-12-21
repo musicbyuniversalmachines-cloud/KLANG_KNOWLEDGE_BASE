@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUMiniMultiTriggerPatternTriggerView",
+  "latestCapture": "05.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "05.png",
+      "registeredClass": "WXUMiniMultiTriggerPatternTriggerView",
+      "visibleTitle": "Pattern Sequencer",
+      "captureDate": "2026-12-21T18:31:47",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 18.31.47.png",
+      "sourceDimensions": [
+        2048,
+        741
+      ],
+      "sourceSha256": "57b9f154e27452d14ae707a3e3f2686c990dbd63e10e4e488b13f9d18e777c88",
+      "cropRectangle": {
+        "x": 41,
+        "y": 63,
+        "width": 590,
+        "height": 346
+      },
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T18:40:04Z",
+      "dimensions": [
+        590,
+        346
+      ],
+      "variant": "8 steps; 4 tracks; empty pattern",
+      "sha256": "b9a91ff7590496e781ff656011d2794cd10a743d729048c8bdc078da250c23ce",
+      "gitBlobSha": "94b491768218f5e5faf8f8b116de35f971e56dab",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": "05.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUMiniMultiTriggerPatternTriggerView": {
+      "DARK_MODE": {
+        "filename": "05.png",
+        "gitBlobSha": "94b491768218f5e5faf8f8b116de35f971e56dab",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T18:31:47",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T18:40:04Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUMiniMultiTriggerPatternTriggerView",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "05.png",
+      "gitBlobSha": "94b491768218f5e5faf8f8b116de35f971e56dab",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21"
+    }
+  ]
+}

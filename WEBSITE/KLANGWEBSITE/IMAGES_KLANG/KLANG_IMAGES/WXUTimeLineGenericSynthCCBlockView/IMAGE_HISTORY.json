@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineGenericSynthCCBlockView",
+  "latestCapture": "06.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUMidiGuideGenericSynthCCBlock",
+      "hardwareProfileId": "ERICA_SYNTHS_LXR_02",
+      "visibleTitle": "ERICA SYNTHS LXR-02 CC PROCESS",
+      "captureDate": "2026-12-21T17:40:42",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 17.40.42.png",
+      "sourceDimensions": [
+        2047,
+        979
+      ],
+      "cropRectangle": {
+        "x": 91,
+        "y": 69,
+        "width": 497,
+        "height": 401
+      },
+      "dimensions": [
+        497,
+        401
+      ],
+      "variant": "Input Mode; part 1 selected; six part tabs",
+      "sha256": "ddee3fde486357b16b175c01c9cd049396dcbf78921eb77481111ad27be834af",
+      "gitBlobSha": "33bcd24d15a5a45129a1b318749cb388f8f7ee5d",
+      "captureGroup": "c31edb61382e4f38aad3390378b18d5fddc74069e3ee705f3234462143bbd40d",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "GENERAL",
+      "captureKindProvenance": "OWNER_SELECTED_GENERAL",
+      "captureKindConfirmedDate": "2026-12-21"
+    },
+    {
+      "filename": "02.png",
+      "registeredClass": "WXUMidiGuideGenericSynthCCBlock",
+      "hardwareProfileId": "DREADBOX_NYMPHES",
+      "visibleTitle": "DREADBOX NYMPHES CC PROCESS",
+      "captureDate": "2026-12-21T17:40:42",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 17.40.42.png",
+      "sourceDimensions": [
+        2047,
+        979
+      ],
+      "cropRectangle": {
+        "x": 627,
+        "y": 78,
+        "width": 707,
+        "height": 699
+      },
+      "dimensions": [
+        707,
+        699
+      ],
+      "variant": "Input Mode; parameter bank",
+      "sha256": "962af535cf93077e776534595d4611f76b6810b33d12cdcc36ba246d7d6e6c4d",
+      "gitBlobSha": "710dc8a90427ab5e97ea2c91c4966faba8904603",
+      "captureGroup": "c31edb61382e4f38aad3390378b18d5fddc74069e3ee705f3234462143bbd40d",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "GENERAL",
+      "captureKindProvenance": "OWNER_SELECTED_GENERAL",
+      "captureKindConfirmedDate": "2026-12-21"
+    },
+    {
+      "filename": "03.png",
+      "registeredClass": "WXUMidiGuideGenericSynthCCBlock",
+      "hardwareProfileId": "DREADBOX_TYPHON",
+      "visibleTitle": "DREADBOX TYPHON (FW 4.2+) CC PROCESS",
+      "captureDate": "2026-12-21T17:40:42",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 17.40.42.png",
+      "sourceDimensions": [
+        2047,
+        979
+      ],
+      "cropRectangle": {
+        "x": 1444,
+        "y": 135,
+        "width": 497,
+        "height": 717
+      },
+      "dimensions": [
+        497,
+        717
+      ],
+      "variant": "Input Mode; title indicates FW 4.2+; cursor obscures top-left border",
+      "sha256": "e189973410a3c1de4c908467001539b1f3b87fe5c5e86a753ae1c86c0cbe8069",
+      "gitBlobSha": "58530fec42f56e323ac3e46117688473ba25b128",
+      "captureGroup": "c31edb61382e4f38aad3390378b18d5fddc74069e3ee705f3234462143bbd40d",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "GENERAL",
+      "captureKindProvenance": "OWNER_SELECTED_GENERAL",
+      "captureKindConfirmedDate": "2026-12-21",
+      "qualityStatus": "NEEDS_CLEAN_CAPTURE",
+      "qualityNote": "Owner approved current capture; cursor partially obscures top-left border. Retain as GENERAL reference until clean capture is supplied."
+    },
+    {
+      "filename": "04.png",
+      "registeredClass": "WXUMidiGuideGenericSynthCCBlock",
+      "hardwareProfileId": "KORG_VOLCA_KEYS",
+      "visibleTitle": "KORG VOLCA KEYS CC PROCESS",
+      "captureDate": "2026-12-21T17:41:47",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 17.41.47.png",
+      "sourceDimensions": [
+        1372,
+        1290
+      ],
+      "cropRectangle": {
+        "x": 158,
+        "y": 51,
+        "width": 535,
+        "height": 358
+      },
+      "dimensions": [
+        535,
+        358
+      ],
+      "variant": "Input Mode; parameter bank",
+      "sha256": "07a79a4a42e2282a0784f0c2c2c86077d5c998d173c29a305fd257d62d7bde51",
+      "gitBlobSha": "f91b74d8efb53aa59f43ef8e19e679945e07eb9f",
+      "captureGroup": "194144eb26fc01ad9efe10178aa7fa33647c13e1905b73b8e176d95561aa6b08",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "GENERAL",
+      "captureKindProvenance": "OWNER_SELECTED_GENERAL",
+      "captureKindConfirmedDate": "2026-12-21"
+    },
+    {
+      "filename": "05.png",
+      "registeredClass": "WXUMidiGuideGenericSynthCCBlock",
+      "hardwareProfileId": "KORG_VOLCA_NUBASS",
+      "visibleTitle": "KORG VOLCA NUBASS CC PROCESS",
+      "captureDate": "2026-12-21T17:41:47",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 17.41.47.png",
+      "sourceDimensions": [
+        1372,
+        1290
+      ],
+      "cropRectangle": {
+        "x": 795,
+        "y": 55,
+        "width": 523,
+        "height": 340
+      },
+      "dimensions": [
+        523,
+        340
+      ],
+      "variant": "Input Mode; parameter bank",
+      "sha256": "2a383903a0686c5da31c203389cbc2a860d7a187f0ef1af9220e62ffce0cd7bc",
+      "gitBlobSha": "28b8586a27b0ccb152d1baebdbf3db53a1bebb89",
+      "captureGroup": "194144eb26fc01ad9efe10178aa7fa33647c13e1905b73b8e176d95561aa6b08",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "GENERAL",
+      "captureKindProvenance": "OWNER_SELECTED_GENERAL",
+      "captureKindConfirmedDate": "2026-12-21"
+    },
+    {
+      "filename": "06.png",
+      "registeredClass": "WXUMidiGuideGenericSynthCCBlock",
+      "hardwareProfileId": "BLACK_CORPORATION_DECKARDS_DREAM",
+      "visibleTitle": "BLACK CORPORATION DECKARD'S DREAM CC PROCESS",
+      "captureDate": "2026-12-21T17:41:47",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 17.41.47.png",
+      "sourceDimensions": [
+        1372,
+        1290
+      ],
+      "cropRectangle": {
+        "x": 185,
+        "y": 573,
+        "width": 751,
+        "height": 663
+      },
+      "dimensions": [
+        751,
+        663
+      ],
+      "variant": "Input Mode; parameter bank",
+      "sha256": "58cbc1bdd2d6525cbc49af1eea55dcc2acb62cdd737a4b4ad91aa39a4ce4cf43",
+      "gitBlobSha": "a1ad294a1edfeb28448bcf631738e2f50536f24d",
+      "captureGroup": "194144eb26fc01ad9efe10178aa7fa33647c13e1905b73b8e176d95561aa6b08",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "GENERAL",
+      "captureKindProvenance": "OWNER_SELECTED_GENERAL",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": null,
+  "latestAsAddedBasis": null,
+  "mastersByComponentAndStyle": {},
+  "mastersByHardwareProfileAndStyle": {},
+  "masterPromotionHistory": []
+}
