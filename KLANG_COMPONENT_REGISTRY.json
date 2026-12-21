@@ -266,9 +266,9 @@
     },
     {
       "class": "WXUMiniParametrixVisualiser",
-      "name": "Paravis",
+      "name": "Parametrix Visualiser",
       "menu": "Surface",
-      "menuGroup": "Modifiable Generators",
+      "menuGroup": "Generators",
       "type": "SURFACE",
       "library": null,
       "knowledgeRef": "WXUMiniParametrixVisualiser",
@@ -281,6 +281,16 @@
       "imageRef": "WXUMiniParametrixVisualiser",
       "sharedImageRefs": [],
       "registrations": [
+        {
+          "name": "Parametrix Visualiser",
+          "menu": "Surface",
+          "menuGroup": "Generators",
+          "type": "SURFACE",
+          "library": null,
+          "sourceMethod": "surfacesArray"
+        }
+      ],
+      "previousRegistrations": [
         {
           "name": "Paravis",
           "menu": "Surface",
@@ -295,13 +305,14 @@
           "type": "SURFACE",
           "library": null
         }
-      ]
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json"
     },
     {
       "class": "WXUMiniEventLinearVisualiserView",
       "name": "Linear Surface",
       "menu": "Surface",
-      "menuGroup": "Modifiable Generators",
+      "menuGroup": "Generators",
       "type": "SURFACE",
       "library": null,
       "knowledgeRef": "WXUMiniEventLinearVisualiserView",
@@ -317,17 +328,28 @@
         {
           "name": "Linear Surface",
           "menu": "Surface",
+          "menuGroup": "Generators",
+          "type": "SURFACE",
+          "library": null,
+          "sourceMethod": "surfacesArray"
+        }
+      ],
+      "previousRegistrations": [
+        {
+          "name": "Linear Surface",
+          "menu": "Surface",
           "menuGroup": "Modifiable Generators",
           "type": "SURFACE",
           "library": null
         }
-      ]
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json"
     },
     {
       "class": "WXUMiniEventVisualiserView",
       "name": "Events Surface",
       "menu": "Surface",
-      "menuGroup": "Modifiable Generators",
+      "menuGroup": "Generators",
       "type": "SURFACE",
       "library": null,
       "knowledgeRef": "WXUMiniEventVisualiserView",
@@ -344,17 +366,28 @@
         {
           "name": "Events Surface",
           "menu": "Surface",
+          "menuGroup": "Generators",
+          "type": "SURFACE",
+          "library": null,
+          "sourceMethod": "surfacesArray"
+        }
+      ],
+      "previousRegistrations": [
+        {
+          "name": "Events Surface",
+          "menu": "Surface",
           "menuGroup": "Modifiable Generators",
           "type": "SURFACE",
           "library": null
         }
-      ]
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json"
     },
     {
       "class": "WXUMiniEventRadialVisualiserView",
       "name": "Radial Surface",
       "menu": "Surface",
-      "menuGroup": "Modifiable Generators",
+      "menuGroup": "Generators",
       "type": "SURFACE",
       "library": null,
       "knowledgeRef": "WXUMiniEventRadialVisualiserView",
@@ -370,11 +403,22 @@
         {
           "name": "Radial Surface",
           "menu": "Surface",
+          "menuGroup": "Generators",
+          "type": "SURFACE",
+          "library": null,
+          "sourceMethod": "surfacesArray"
+        }
+      ],
+      "previousRegistrations": [
+        {
+          "name": "Radial Surface",
+          "menu": "Surface",
           "menuGroup": "Modifiable Generators",
           "type": "SURFACE",
           "library": null
         }
-      ]
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json"
     },
     {
       "class": "WXUMiniUserPlotTriggerSurface",
@@ -3937,6 +3981,2115 @@
           "library": null
         }
       ]
+    },
+    {
+      "class": "WXUKlangTimeMorpherBasic",
+      "name": "Klang",
+      "menu": "klangArray",
+      "menuGroup": "KLANG",
+      "type": "KLANG",
+      "library": null,
+      "knowledgeRef": "WXUKlangTimeMorpherBasic",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Klang",
+          "menu": "klangArray",
+          "menuGroup": "KLANG",
+          "type": "KLANG",
+          "library": null,
+          "sourceMethod": "klangArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUMiniSynthFB01SpectralGestureSurfaceView",
+      "name": "Yamaha FB01 Extension",
+      "menu": "Surface",
+      "menuGroup": "Modifiable Generators",
+      "type": "SURFACE",
+      "library": null,
+      "knowledgeRef": "WXUMiniSynthFB01SpectralGestureSurfaceView",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Yamaha FB01 Extension",
+          "menu": "Surface",
+          "menuGroup": "Modifiable Generators",
+          "type": "SURFACE",
+          "library": null,
+          "sourceMethod": "surfacesArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUMiniSynthFB01SpectralGestureSurfaceView",
+      "visualClassStatus": "REGISTERED_SURFACE_CLASS",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUKlangModuleNoteOnEvent",
+      "name": "Note 1V/Oct",
+      "menu": "eventProcesses",
+      "menuGroup": "Module 1V/Oct Events",
+      "type": "EVENT",
+      "library": null,
+      "knowledgeRef": "WXUKlangModuleNoteOnEvent",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Note 1V/Oct",
+          "menu": "eventProcesses",
+          "menuGroup": "Module 1V/Oct Events",
+          "type": "EVENT",
+          "library": null,
+          "sourceMethod": "eventProcesses",
+          "processView": "WXUTimeLineModuleNoteOnEventView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineModuleNoteOnEventView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUKlangModuleMicroToneNoteOnEvent",
+      "name": "Micro Note 1V/Oct",
+      "menu": "eventProcesses",
+      "menuGroup": "Module 1V/Oct Events",
+      "type": "EVENT",
+      "library": null,
+      "knowledgeRef": "WXUKlangModuleMicroToneNoteOnEvent",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Micro Note 1V/Oct",
+          "menu": "eventProcesses",
+          "menuGroup": "Module 1V/Oct Events",
+          "type": "EVENT",
+          "library": null,
+          "sourceMethod": "eventProcesses",
+          "processView": "WXUTimeLineModuleMicroToneNoteOnEventView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineModuleMicroToneNoteOnEventView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUKlangModuleSlewedNoteOnEvent",
+      "name": "Slew 1V/Oct",
+      "menu": "eventProcesses",
+      "menuGroup": "Module 1V/Oct Events",
+      "type": "EVENT",
+      "library": null,
+      "knowledgeRef": "WXUKlangModuleSlewedNoteOnEvent",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Slew 1V/Oct",
+          "menu": "eventProcesses",
+          "menuGroup": "Module 1V/Oct Events",
+          "type": "EVENT",
+          "library": null,
+          "sourceMethod": "eventProcesses",
+          "processView": "WXUTimeLineModuleSlewedNoteOnEventView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineModuleSlewedNoteOnEventView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUGangBangOneVoltVCAMidiProcess",
+      "name": "Note 1V/OCT + VCA",
+      "menu": "eventProcesses",
+      "menuGroup": "Module 1V/Oct Events",
+      "type": "PROCESS",
+      "library": null,
+      "knowledgeRef": "WXUGangBangOneVoltVCAMidiProcess",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Note 1V/OCT + VCA",
+          "menu": "eventProcesses",
+          "menuGroup": "Module 1V/Oct Events",
+          "type": "PROCESS",
+          "library": null,
+          "sourceMethod": "eventProcesses",
+          "processView": "WXUTimeLineOneVoltVCAView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineOneVoltVCAView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUGangBangSemiModularBlackCorpVoiceBreak",
+      "name": "Black Cooperation ISE-NIN + Breakout",
+      "menu": "semiModularProcesses",
+      "menuGroup": "SEMI MODULARS",
+      "type": "PROCESS",
+      "library": null,
+      "knowledgeRef": "WXUGangBangSemiModularBlackCorpVoiceBreak",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Black Cooperation ISE-NIN + Breakout",
+          "menu": "semiModularProcesses",
+          "menuGroup": "SEMI MODULARS",
+          "type": "PROCESS",
+          "library": null,
+          "sourceMethod": "semiModularProcesses",
+          "processView": "WXUSemiModularBlackCorpVoiceBreakView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUSemiModularBlackCorpVoiceBreakView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUGangBangSemiModularDFAM",
+      "name": "Moog DFAM",
+      "menu": "semiModularProcesses",
+      "menuGroup": "SEMI MODULARS",
+      "type": "PROCESS",
+      "library": null,
+      "knowledgeRef": "WXUGangBangSemiModularDFAM",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Moog DFAM",
+          "menu": "semiModularProcesses",
+          "menuGroup": "SEMI MODULARS",
+          "type": "PROCESS",
+          "library": null,
+          "sourceMethod": "semiModularProcesses",
+          "processView": "WXUSemiModularDFAMView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUSemiModularDFAMView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUGangBangSemiModularMother",
+      "name": "Moog Mother",
+      "menu": "semiModularProcesses",
+      "menuGroup": "SEMI MODULARS",
+      "type": "PROCESS",
+      "library": null,
+      "knowledgeRef": "WXUGangBangSemiModularMother",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Moog Mother",
+          "menu": "semiModularProcesses",
+          "menuGroup": "SEMI MODULARS",
+          "type": "PROCESS",
+          "library": null,
+          "sourceMethod": "semiModularProcesses",
+          "processView": "WXUSemiModularMotherView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUSemiModularMotherView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUGangBangSemiModularSubharmonicon",
+      "name": "Moog Subharmonicon",
+      "menu": "semiModularProcesses",
+      "menuGroup": "SEMI MODULARS",
+      "type": "PROCESS",
+      "library": null,
+      "knowledgeRef": "WXUGangBangSemiModularSubharmonicon",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Moog Subharmonicon",
+          "menu": "semiModularProcesses",
+          "menuGroup": "SEMI MODULARS",
+          "type": "PROCESS",
+          "library": null,
+          "sourceMethod": "semiModularProcesses",
+          "processView": "WXUSemiModularSubharmoniconView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUSemiModularSubharmoniconView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUGangKlangMIXER",
+      "name": "Mixer",
+      "menu": "utilityProcesses",
+      "menuGroup": "Utilities",
+      "type": "PROCESS",
+      "library": null,
+      "knowledgeRef": "WXUGangKlangMIXER",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Mixer",
+          "menu": "utilityProcesses",
+          "menuGroup": "Utilities",
+          "type": "PROCESS",
+          "library": null,
+          "sourceMethod": "utilityProcesses",
+          "processView": "WXUTimeLineMixerProcessView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineMixerProcessView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": "WXUTImeLineElementCompositeBasicView",
+      "visualSourceFamily": "TIMELINE_PROCESSES"
+    },
+    {
+      "class": "WXUGangBangDELAY",
+      "name": "Trigger Delay",
+      "menu": "utilityProcesses",
+      "menuGroup": "Utilities",
+      "type": "PROCESS",
+      "library": null,
+      "knowledgeRef": "WXUGangBangDELAY",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Trigger Delay",
+          "menu": "utilityProcesses",
+          "menuGroup": "Utilities",
+          "type": "PROCESS",
+          "library": null,
+          "sourceMethod": "utilityProcesses",
+          "processView": "WXUTimeLineDELAYProcessView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineDELAYProcessView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": "WXUTImeLineElementCompositeBasicView",
+      "visualSourceFamily": "TIMELINE_PROCESSES"
+    },
+    {
+      "class": "WXUGangBangBPM",
+      "name": "BPM",
+      "menu": "utilityProcesses",
+      "menuGroup": "Utilities",
+      "type": "PROCESS",
+      "library": null,
+      "knowledgeRef": "WXUGangBangBPM",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "BPM",
+          "menu": "utilityProcesses",
+          "menuGroup": "Utilities",
+          "type": "PROCESS",
+          "library": null,
+          "sourceMethod": "utilityProcesses",
+          "processView": "WXUTimeLineBPMProcessView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineBPMProcessView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": "WXUTImeLineElementCompositeBasicView",
+      "visualSourceFamily": "TIMELINE_PROCESSES"
+    },
+    {
+      "class": "WXUGangKlangUserPlotProcess",
+      "name": "Wavetable Process",
+      "menu": "bangProcesses",
+      "menuGroup": "PROCESSES",
+      "type": "PROCESS",
+      "library": "PLOTS",
+      "knowledgeRef": "WXUGangKlangUserPlotProcess",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUTimeLineUserPlotProcessView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Wavetable Process",
+          "menu": "bangProcesses",
+          "menuGroup": "PROCESSES",
+          "type": "PROCESS",
+          "library": "PLOTS",
+          "sourceMethod": "bangProcesses",
+          "processView": "WXUTimeLineUserPlotProcessView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineUserPlotProcessView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": "WXUTImeLineElementCompositeBasicView",
+      "visualSourceFamily": "TIMELINE_PROCESSES"
+    },
+    {
+      "class": "WXUGangBangADSRProcess",
+      "name": "ADSR Process",
+      "menu": "bangProcesses",
+      "menuGroup": "PROCESSES",
+      "type": "PROCESS",
+      "library": "ADSR",
+      "knowledgeRef": "WXUGangBangADSRProcess",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUTimeLineADSRProcessView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "ADSR Process",
+          "menu": "bangProcesses",
+          "menuGroup": "PROCESSES",
+          "type": "PROCESS",
+          "library": "ADSR",
+          "sourceMethod": "bangProcesses",
+          "processView": "WXUTimeLineADSRProcessView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineADSRProcessView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": "WXUTImeLineElementCompositeBasicView",
+      "visualSourceFamily": "TIMELINE_PROCESSES"
+    },
+    {
+      "class": "WXUGangBangOneVoltADSRVCAMidiProcess",
+      "name": "1V/OCT ADSR",
+      "menu": "bangProcesses",
+      "menuGroup": "PROCESSES",
+      "type": "PROCESS",
+      "library": "PROCESS",
+      "knowledgeRef": "WXUGangBangOneVoltADSRVCAMidiProcess",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUTimeLineOneVoltADSRProcessView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "1V/OCT ADSR",
+          "menu": "bangProcesses",
+          "menuGroup": "PROCESSES",
+          "type": "PROCESS",
+          "library": "PROCESS",
+          "sourceMethod": "bangProcesses",
+          "processView": "WXUTimeLineOneVoltADSRProcessView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineOneVoltADSRProcessView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": "WXUTimeLineADSRProcessView",
+      "visualSourceFamily": "TIMELINE_PROCESSES"
+    },
+    {
+      "class": "WXUGangKlangImpulseProcess",
+      "name": "Impulse",
+      "menu": "bangProcesses",
+      "menuGroup": "Excitables",
+      "type": "PROCESS",
+      "library": "ADSR",
+      "knowledgeRef": "WXUGangKlangImpulseProcess",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUTimeLineImpulseProcessView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Impulse",
+          "menu": "bangProcesses",
+          "menuGroup": "Excitables",
+          "type": "PROCESS",
+          "library": "ADSR",
+          "sourceMethod": "bangProcesses",
+          "processView": "WXUTimeLineImpulseProcessView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineImpulseProcessView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": "WXUTimeLineKlangProcessView",
+      "visualSourceFamily": "TIMELINE_PROCESSES"
+    },
+    {
+      "class": "WXUGangKlangBopImpulseProcess",
+      "name": "Impulse Turbulent",
+      "menu": "bangProcesses",
+      "menuGroup": "Excitables",
+      "type": "PROCESS",
+      "library": "ADSR",
+      "knowledgeRef": "WXUGangKlangBopImpulseProcess",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUTimeLineBopImpulseProcessView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Impulse Turbulent",
+          "menu": "bangProcesses",
+          "menuGroup": "Excitables",
+          "type": "PROCESS",
+          "library": "ADSR",
+          "sourceMethod": "bangProcesses",
+          "processView": "WXUTimeLineBopImpulseProcessView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineBopImpulseProcessView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": "WXUTimeLineImpulseProcessView",
+      "visualSourceFamily": "TIMELINE_PROCESSES"
+    },
+    {
+      "class": "WXUMidiSynthRenderMidiProcess",
+      "name": "Synth Midi Renderer",
+      "menu": "synthProcesses",
+      "menuGroup": "Synth Midi Players",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXUMidiSynthRenderMidiProcess",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Synth Midi Renderer",
+          "menu": "synthProcesses",
+          "menuGroup": "Synth Midi Players",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineMidiNotePlayerView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineMidiNotePlayerView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUNoteOnOffMidiSynthProcess",
+      "name": "Synth NoteOn/Off Responder",
+      "menu": "synthProcesses",
+      "menuGroup": "Synth Midi Players",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXUNoteOnOffMidiSynthProcess",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Synth NoteOn/Off Responder",
+          "menu": "synthProcesses",
+          "menuGroup": "Synth Midi Players",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineMidiMonoNotePlayerView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineMidiMonoNotePlayerView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUGeneralMidiDrumPlayerProcess",
+      "name": "Midi Beat Renderer",
+      "menu": "synthProcesses",
+      "menuGroup": "Synth Midi Players",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXUGeneralMidiDrumPlayerProcess",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Midi Beat Renderer",
+          "menu": "synthProcesses",
+          "menuGroup": "Synth Midi Players",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineKlangGeneralMidiDrumPlayerView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineKlangGeneralMidiDrumPlayerView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUKlangSynthMonoSeqEvent",
+      "name": "Mono Seq Midi Gen",
+      "menu": "synthProcesses",
+      "menuGroup": "Synth Midi Players",
+      "type": "EVENT",
+      "library": "NOTES",
+      "knowledgeRef": "WXUKlangSynthMonoSeqEvent",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Mono Seq Midi Gen",
+          "menu": "synthProcesses",
+          "menuGroup": "Synth Midi Players",
+          "type": "EVENT",
+          "library": "NOTES",
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineKlangMonoSeqEventView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineKlangMonoSeqEventView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUGeneralMidiSynthVOICEBlock",
+      "name": "GM Voices",
+      "menu": "synthProcesses",
+      "menuGroup": "Synth Midi Monitors",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXUGeneralMidiSynthVOICEBlock",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "GM Voices",
+          "menu": "synthProcesses",
+          "menuGroup": "Synth Midi Monitors",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineKlangGeneralMidiVoiceView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineKlangGeneralMidiVoiceView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUClockMonitorSynthProcess",
+      "name": "Synth Midi Monitors (CC / Clock)",
+      "menu": "synthProcesses",
+      "menuGroup": "Synth Midi Monitors",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXUClockMonitorSynthProcess",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Synth Midi Monitors (CC / Clock)",
+          "menu": "synthProcesses",
+          "menuGroup": "Synth Midi Monitors",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineKlangSynthMonitorView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineKlangSynthMonitorView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUVolcaDrumPartSynthCCBlock",
+      "name": "Volca Drum CC Block",
+      "menu": "synthProcesses",
+      "menuGroup": "KORG VOLCA",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXUVolcaDrumPartSynthCCBlock",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Volca Drum CC Block",
+          "menu": "synthProcesses",
+          "menuGroup": "KORG VOLCA",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineVolcaDrumCCBlockView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineVolcaDrumCCBlockView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUVolcaDrumSynthProcess",
+      "name": "Volca Drum Player",
+      "menu": "synthProcesses",
+      "menuGroup": "KORG VOLCA",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXUVolcaDrumSynthProcess",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Volca Drum Player",
+          "menu": "synthProcesses",
+          "menuGroup": "KORG VOLCA",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineVolcaDrumPlayerView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineVolcaDrumPlayerView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUVolcaFMPartSynthCCBlock",
+      "name": "Volca FM CC Block",
+      "menu": "synthProcesses",
+      "menuGroup": "KORG VOLCA",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXUVolcaFMPartSynthCCBlock",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Volca FM CC Block",
+          "menu": "synthProcesses",
+          "menuGroup": "KORG VOLCA",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineVolcaFMCCBlockView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineVolcaFMCCBlockView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUMU128PartSynthCCBlock",
+      "name": "MU128 CC Block",
+      "menu": "synthProcesses",
+      "menuGroup": "YAMAHA",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXUMU128PartSynthCCBlock",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "MU128 CC Block",
+          "menu": "synthProcesses",
+          "menuGroup": "YAMAHA",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineMU128CCBlockView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineMU128CCBlockView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUMU128EffectSendBlock",
+      "name": "MU128 FX",
+      "menu": "synthProcesses",
+      "menuGroup": "YAMAHA",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXUMU128EffectSendBlock",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "MU128 FX",
+          "menu": "synthProcesses",
+          "menuGroup": "YAMAHA",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineMU128EffectSendView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineMU128EffectSendView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUMU128EqSendBlock",
+      "name": "MU128 MASTER EQ",
+      "menu": "synthProcesses",
+      "menuGroup": "YAMAHA",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXUMU128EqSendBlock",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "MU128 MASTER EQ",
+          "menu": "synthProcesses",
+          "menuGroup": "YAMAHA",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineMU128EqSendView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineMU128EqSendView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUMU128PartSynthVOICEBlock",
+      "name": "MU128 VOICES",
+      "menu": "synthProcesses",
+      "menuGroup": "YAMAHA",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXUMU128PartSynthVOICEBlock",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "MU128 VOICES",
+          "menu": "synthProcesses",
+          "menuGroup": "YAMAHA",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineKlangMU128VoiceView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineKlangMU128VoiceView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUYamahaFB01CCBlock",
+      "name": "FB01 CC Block",
+      "menu": "synthProcesses",
+      "menuGroup": "YAMAHA",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXUYamahaFB01CCBlock",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "FB01 CC Block",
+          "menu": "synthProcesses",
+          "menuGroup": "YAMAHA",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineYamahaFB01CCBlockView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineYamahaFB01CCBlockView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUYamahaFB01FMBlock",
+      "name": "FB01 FM Block",
+      "menu": "synthProcesses",
+      "menuGroup": "YAMAHA",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXUYamahaFB01FMBlock",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "FB01 FM Block",
+          "menu": "synthProcesses",
+          "menuGroup": "YAMAHA",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineYamahaFB01FMBlockView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineYamahaFB01FMBlockView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUArturiaDrumBruteSynthProcess",
+      "name": "ARTURIA DRUM BRUTE Player & MIDI-IN",
+      "menu": "synthProcesses",
+      "menuGroup": "ARTURIA",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXUArturiaDrumBruteSynthProcess",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "ARTURIA DRUM BRUTE Player & MIDI-IN",
+          "menu": "synthProcesses",
+          "menuGroup": "ARTURIA",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineArturiaDrumBrutePlayerView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineArturiaDrumBrutePlayerView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXURolandTR08CCBlock",
+      "name": "ROLAND TR08 CC Block",
+      "menu": "synthProcesses",
+      "menuGroup": "ROLAND",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXURolandTR08CCBlock",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "ROLAND TR08 CC Block",
+          "menu": "synthProcesses",
+          "menuGroup": "ROLAND",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineRolandTR08CCBlockView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineRolandTR08CCBlockView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXURolandTR08SynthProcess",
+      "name": "ROLAND TR08 Drum Player",
+      "menu": "synthProcesses",
+      "menuGroup": "ROLAND",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXURolandTR08SynthProcess",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "ROLAND TR08 Drum Player",
+          "menu": "synthProcesses",
+          "menuGroup": "ROLAND",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineRolandTR08PlayerView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineRolandTR08PlayerView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUSoundCanvasCCBlock",
+      "name": "ROLAND SOUND CANVAS CC Block",
+      "menu": "synthProcesses",
+      "menuGroup": "ROLAND",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXUSoundCanvasCCBlock",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "ROLAND SOUND CANVAS CC Block",
+          "menu": "synthProcesses",
+          "menuGroup": "ROLAND",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineSoundCanvasCCBlockView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineSoundCanvasCCBlockView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUIntegraSynthCCBlock",
+      "name": "INTEGRA-7 CC Block",
+      "menu": "synthProcesses",
+      "menuGroup": "ROLAND",
+      "type": "SYNTH",
+      "library": null,
+      "knowledgeRef": "WXUIntegraSynthCCBlock",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "INTEGRA-7 CC Block",
+          "menu": "synthProcesses",
+          "menuGroup": "ROLAND",
+          "type": "SYNTH",
+          "library": null,
+          "sourceMethod": "synthProcesses",
+          "processView": "WXUTimeLineIntegraSynthCCBlockView"
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineIntegraSynthCCBlockView",
+      "visualClassStatus": "DECLARED_PROCESS_VIEW",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXFH214BitEvent",
+      "name": "Module-CV Event Algo 1",
+      "menu": "moduleEventsArray",
+      "menuGroup": null,
+      "type": "MODULE_EVENT",
+      "library": null,
+      "knowledgeRef": "WXFH214BitEvent",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Module-CV Event Algo 1",
+          "menu": "moduleEventsArray",
+          "menuGroup": null,
+          "type": "MODULE_EVENT",
+          "library": null,
+          "sourceMethod": "moduleEventsArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXFH214BitReleaseEvent",
+      "name": "Module-CV Event + Release Algo 1",
+      "menu": "moduleEventsArray",
+      "menuGroup": null,
+      "type": "MODULE_EVENT",
+      "library": null,
+      "knowledgeRef": "WXFH214BitReleaseEvent",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Module-CV Event + Release Algo 1",
+          "menu": "moduleEventsArray",
+          "menuGroup": null,
+          "type": "MODULE_EVENT",
+          "library": null,
+          "sourceMethod": "moduleEventsArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXFH214BitModuleEvent",
+      "name": "Module-CV Event Algorithm 2",
+      "menu": "moduleEventsArray",
+      "menuGroup": null,
+      "type": "MODULE_EVENT",
+      "library": null,
+      "knowledgeRef": "WXFH214BitModuleEvent",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Module-CV Event Algorithm 2",
+          "menu": "moduleEventsArray",
+          "menuGroup": null,
+          "type": "MODULE_EVENT",
+          "library": null,
+          "sourceMethod": "moduleEventsArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXFH214BitAttackSlewEvent",
+      "name": "Module-CV Event Smoothing Algo 3",
+      "menu": "moduleEventsArray",
+      "menuGroup": null,
+      "type": "MODULE_EVENT",
+      "library": null,
+      "knowledgeRef": "WXFH214BitAttackSlewEvent",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Module-CV Event Smoothing Algo 3",
+          "menu": "moduleEventsArray",
+          "menuGroup": null,
+          "type": "MODULE_EVENT",
+          "library": null,
+          "sourceMethod": "moduleEventsArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXFH214BitSlewReleaseEvent",
+      "name": "Module-CV Event Smoothing Algo 4",
+      "menu": "moduleEventsArray",
+      "menuGroup": null,
+      "type": "MODULE_EVENT",
+      "library": null,
+      "knowledgeRef": "WXFH214BitSlewReleaseEvent",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Module-CV Event Smoothing Algo 4",
+          "menu": "moduleEventsArray",
+          "menuGroup": null,
+          "type": "MODULE_EVENT",
+          "library": null,
+          "sourceMethod": "moduleEventsArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXCalculatorSineWave",
+      "name": "Sine Wave",
+      "menu": "morphersArray",
+      "menuGroup": "MORPHERS",
+      "type": "EVENT",
+      "library": null,
+      "knowledgeRef": "WXCalculatorSineWave",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": "WXUTimeLineProcessMorphBaseView",
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Sine Wave",
+          "menu": "morphersArray",
+          "menuGroup": "MORPHERS",
+          "type": "EVENT",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": "WXUTimeLineProcessMorphBaseView",
+      "visualClassStatus": "OWNER_CONFIRMED",
+      "visualSuperclass": "WXUTImeLineElementCompositeBasicView",
+      "visualSourceFamily": "TIMELINE_PROCESSES"
+    },
+    {
+      "class": "WXCalculatorCosineWave",
+      "name": "Cosine Wave",
+      "menu": "morphersArray",
+      "menuGroup": "MORPHERS",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXCalculatorCosineWave",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Cosine Wave",
+          "menu": "morphersArray",
+          "menuGroup": "MORPHERS",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXCalculatorSawWave",
+      "name": "Saw Wave",
+      "menu": "morphersArray",
+      "menuGroup": "MORPHERS",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXCalculatorSawWave",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Saw Wave",
+          "menu": "morphersArray",
+          "menuGroup": "MORPHERS",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXCalculatorSquareWave",
+      "name": "Square Wave",
+      "menu": "morphersArray",
+      "menuGroup": "MORPHERS",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXCalculatorSquareWave",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Square Wave",
+          "menu": "morphersArray",
+          "menuGroup": "MORPHERS",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXCalculatorRampWave",
+      "name": "Ramp Wave",
+      "menu": "morphersArray",
+      "menuGroup": "MORPHERS",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXCalculatorRampWave",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Ramp Wave",
+          "menu": "morphersArray",
+          "menuGroup": "MORPHERS",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXCalculatorSmoothSine",
+      "name": "Warped Sine",
+      "menu": "morphersArray",
+      "menuGroup": "MORPHERS",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXCalculatorSmoothSine",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Warped Sine",
+          "menu": "morphersArray",
+          "menuGroup": "MORPHERS",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUCalculatorNoise",
+      "name": "Noise",
+      "menu": "morphersArray",
+      "menuGroup": "Noise",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXUCalculatorNoise",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Noise",
+          "menu": "morphersArray",
+          "menuGroup": "Noise",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUCalculatorGrainNoise",
+      "name": "Chunky Noise",
+      "menu": "morphersArray",
+      "menuGroup": "Noise",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXUCalculatorGrainNoise",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Chunky Noise",
+          "menu": "morphersArray",
+          "menuGroup": "Noise",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXCalculatorsPINKNOISE",
+      "name": "Pink Noise",
+      "menu": "morphersArray",
+      "menuGroup": "Noise",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXCalculatorsPINKNOISE",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Pink Noise",
+          "menu": "morphersArray",
+          "menuGroup": "Noise",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXCalculatorRandomWalk",
+      "name": "Random Walk",
+      "menu": "morphersArray",
+      "menuGroup": "Noise",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXCalculatorRandomWalk",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Random Walk",
+          "menu": "morphersArray",
+          "menuGroup": "Noise",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUCalculatorPlotter",
+      "name": "Plot Morpher",
+      "menu": "morphersArray",
+      "menuGroup": "Extended",
+      "type": "MORPHER",
+      "library": "NONE",
+      "knowledgeRef": "WXUCalculatorPlotter",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Plot Morpher",
+          "menu": "morphersArray",
+          "menuGroup": "Extended",
+          "type": "MORPHER",
+          "library": "NONE",
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXCalculatorExponential",
+      "name": "Exponential",
+      "menu": "morphersArray",
+      "menuGroup": "Exponentials",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXCalculatorExponential",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Exponential",
+          "menu": "morphersArray",
+          "menuGroup": "Exponentials",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXCalculatorExponentialMirror",
+      "name": "Exponential Mirror",
+      "menu": "morphersArray",
+      "menuGroup": "Exponentials",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXCalculatorExponentialMirror",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Exponential Mirror",
+          "menu": "morphersArray",
+          "menuGroup": "Exponentials",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXCalculatorLog",
+      "name": "Log",
+      "menu": "morphersArray",
+      "menuGroup": "Exponentials",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXCalculatorLog",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Log",
+          "menu": "morphersArray",
+          "menuGroup": "Exponentials",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXCalculatorLogMirror",
+      "name": "Log Mirror",
+      "menu": "morphersArray",
+      "menuGroup": "Exponentials",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXCalculatorLogMirror",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Log Mirror",
+          "menu": "morphersArray",
+          "menuGroup": "Exponentials",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUCalculatorExpLogShaper",
+      "name": "Exp-Log Shaper",
+      "menu": "morphersArray",
+      "menuGroup": "Exponentials",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXUCalculatorExpLogShaper",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Exp-Log Shaper",
+          "menu": "morphersArray",
+          "menuGroup": "Exponentials",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUCalculatorLogExpShaper",
+      "name": "Log-Exp Shaper",
+      "menu": "morphersArray",
+      "menuGroup": "Exponentials",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXUCalculatorLogExpShaper",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Log-Exp Shaper",
+          "menu": "morphersArray",
+          "menuGroup": "Exponentials",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUCalculatorFourSine",
+      "name": "Four Sine",
+      "menu": "morphersArray",
+      "menuGroup": "4 Parts",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXUCalculatorFourSine",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Four Sine",
+          "menu": "morphersArray",
+          "menuGroup": "4 Parts",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUCalculator4PartRamp",
+      "name": "Four Part Ramp",
+      "menu": "morphersArray",
+      "menuGroup": "4 Parts",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXUCalculator4PartRamp",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Four Part Ramp",
+          "menu": "morphersArray",
+          "menuGroup": "4 Parts",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUCalculator4PartExponential",
+      "name": "Four Part Exponential",
+      "menu": "morphersArray",
+      "menuGroup": "4 Parts",
+      "type": "MORPHER",
+      "library": "NONE",
+      "knowledgeRef": "WXUCalculator4PartExponential",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Four Part Exponential",
+          "menu": "morphersArray",
+          "menuGroup": "4 Parts",
+          "type": "MORPHER",
+          "library": "NONE",
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUCalculatorADRRamp",
+      "name": "ADR Ramp",
+      "menu": "morphersArray",
+      "menuGroup": "Attack Decay Release",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXUCalculatorADRRamp",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "ADR Ramp",
+          "menu": "morphersArray",
+          "menuGroup": "Attack Decay Release",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUCalculatorADRExponential",
+      "name": "ADR Exponential",
+      "menu": "morphersArray",
+      "menuGroup": "Attack Decay Release",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXUCalculatorADRExponential",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "ADR Exponential",
+          "menu": "morphersArray",
+          "menuGroup": "Attack Decay Release",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXCalculatorRandomLines",
+      "name": "Random Lines",
+      "menu": "morphersArray",
+      "menuGroup": "Other",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXCalculatorRandomLines",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Random Lines",
+          "menu": "morphersArray",
+          "menuGroup": "Other",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXCalculatorVerhurst",
+      "name": "Verhurst",
+      "menu": "morphersArray",
+      "menuGroup": "Other",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXCalculatorVerhurst",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Verhurst",
+          "menu": "morphersArray",
+          "menuGroup": "Other",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXCalculatorModulatedWaver",
+      "name": "Waver",
+      "menu": "morphersArray",
+      "menuGroup": "Other",
+      "type": "MORPHER",
+      "library": null,
+      "knowledgeRef": "WXCalculatorModulatedWaver",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Waver",
+          "menu": "morphersArray",
+          "menuGroup": "Other",
+          "type": "MORPHER",
+          "library": null,
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUCalculatorRelease",
+      "name": "Release",
+      "menu": "morphersArray",
+      "menuGroup": "Other",
+      "type": "MORPHER",
+      "library": "NONE",
+      "knowledgeRef": "WXUCalculatorRelease",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Release",
+          "menu": "morphersArray",
+          "menuGroup": "Other",
+          "type": "MORPHER",
+          "library": "NONE",
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
+    },
+    {
+      "class": "WXUCalculatorExpRelease",
+      "name": "Exp-Release 􁘳",
+      "menu": "morphersArray",
+      "menuGroup": "Other",
+      "type": "MORPHER",
+      "library": "NONE",
+      "knowledgeRef": "WXUCalculatorExpRelease",
+      "superclass": null,
+      "sourceFamily": null,
+      "sourceFamilies": [],
+      "knowledgeStatus": "PLACEHOLDER",
+      "imageRef": null,
+      "sharedImageRefs": [],
+      "registrations": [
+        {
+          "name": "Exp-Release 􁘳",
+          "menu": "morphersArray",
+          "menuGroup": "Other",
+          "type": "MORPHER",
+          "library": "NONE",
+          "sourceMethod": "morphersArray",
+          "processView": null
+        }
+      ],
+      "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+      "visualClass": null,
+      "visualClassStatus": "PENDING",
+      "visualSuperclass": null
     }
   ]
 }

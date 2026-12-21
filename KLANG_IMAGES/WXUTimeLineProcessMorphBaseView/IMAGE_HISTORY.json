@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineProcessMorphBaseView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXCalculatorSineWave",
+      "visibleTitle": "SINE",
+      "captureDate": "2026-12-21T11:58:51",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 11.58.51(1).png",
+      "sourceDimensions": [
+        2048,
+        1196
+      ],
+      "cropRectangle": {
+        "x": 264,
+        "y": 112,
+        "width": 311,
+        "height": 457
+      },
+      "dimensions": [
+        311,
+        457
+      ],
+      "variant": null,
+      "sha256": "e80112fc9afc2f9d49bb6f8f3debf9193a1e013551ca5131c60b66923cf575dd",
+      "gitBlobSha": "df324e3a1376cf7936306309cb3b2b1fe0b3348f"
+    }
+  ]
+}

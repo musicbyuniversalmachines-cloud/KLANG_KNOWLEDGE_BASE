@@ -1,0 +1,31 @@
+{
+  "class": "WXUGangKlangMIXER",
+  "name": "Mixer",
+  "menu": "utilityProcesses",
+  "menuGroup": "Utilities",
+  "type": "PROCESS",
+  "library": null,
+  "knowledgeRef": "WXUGangKlangMIXER",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Mixer",
+      "menu": "utilityProcesses",
+      "menuGroup": "Utilities",
+      "type": "PROCESS",
+      "library": null,
+      "sourceMethod": "utilityProcesses",
+      "processView": "WXUTimeLineMixerProcessView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineMixerProcessView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": "WXUTImeLineElementCompositeBasicView",
+  "visualSourceFamily": "TIMELINE_PROCESSES"
+}

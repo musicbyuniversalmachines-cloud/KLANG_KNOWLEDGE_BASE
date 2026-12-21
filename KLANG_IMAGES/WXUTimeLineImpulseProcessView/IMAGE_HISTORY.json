@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineImpulseProcessView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUGangKlangImpulseProcess",
+      "visibleTitle": "IMPULSE",
+      "captureDate": "2026-12-21T11:58:51",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 11.58.51(1).png",
+      "sourceDimensions": [
+        2048,
+        1196
+      ],
+      "cropRectangle": {
+        "x": 302,
+        "y": 679,
+        "width": 311,
+        "height": 417
+      },
+      "dimensions": [
+        311,
+        417
+      ],
+      "variant": null,
+      "sha256": "da9d67b833aafbe9c913fbe714f8f2ff8dd0ec54452b0325f9e46d8ce37791fc",
+      "gitBlobSha": "1c6b906b5666d67c5da28b07431429bc9b26e8fa"
+    }
+  ]
+}

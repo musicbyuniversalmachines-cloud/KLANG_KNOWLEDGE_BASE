@@ -1,0 +1,30 @@
+{
+  "class": "WXUCalculatorADRRamp",
+  "name": "ADR Ramp",
+  "menu": "morphersArray",
+  "menuGroup": "Attack Decay Release",
+  "type": "MORPHER",
+  "library": null,
+  "knowledgeRef": "WXUCalculatorADRRamp",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "ADR Ramp",
+      "menu": "morphersArray",
+      "menuGroup": "Attack Decay Release",
+      "type": "MORPHER",
+      "library": null,
+      "sourceMethod": "morphersArray",
+      "processView": null
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": null,
+  "visualClassStatus": "PENDING",
+  "visualSuperclass": null
+}

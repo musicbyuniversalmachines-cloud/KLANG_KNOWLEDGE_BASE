@@ -1,10 +1,13 @@
-# Paravis
+# Parametrix Visualiser
 
 Class: `WXUMiniParametrixVisualiser`
 
 Status: PLACEHOLDER — registration extracted, detailed component behaviour not yet reviewed.
 
 ## Menu registrations
+- Surface / Generators / Parametrix Visualiser
+
+Historical registrations (preserved for reference):
 - Surface / Modifiable Generators / Paravis
 - Surface / Generators / ParaVis
 

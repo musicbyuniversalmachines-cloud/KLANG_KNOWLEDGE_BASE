@@ -1,0 +1,30 @@
+{
+  "class": "WXUGeneralMidiSynthVOICEBlock",
+  "name": "GM Voices",
+  "menu": "synthProcesses",
+  "menuGroup": "Synth Midi Monitors",
+  "type": "SYNTH",
+  "library": null,
+  "knowledgeRef": "WXUGeneralMidiSynthVOICEBlock",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "GM Voices",
+      "menu": "synthProcesses",
+      "menuGroup": "Synth Midi Monitors",
+      "type": "SYNTH",
+      "library": null,
+      "sourceMethod": "synthProcesses",
+      "processView": "WXUTimeLineKlangGeneralMidiVoiceView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineKlangGeneralMidiVoiceView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": null
+}

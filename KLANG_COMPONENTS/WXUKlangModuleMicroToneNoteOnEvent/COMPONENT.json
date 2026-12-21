@@ -1,0 +1,30 @@
+{
+  "class": "WXUKlangModuleMicroToneNoteOnEvent",
+  "name": "Micro Note 1V/Oct",
+  "menu": "eventProcesses",
+  "menuGroup": "Module 1V/Oct Events",
+  "type": "EVENT",
+  "library": null,
+  "knowledgeRef": "WXUKlangModuleMicroToneNoteOnEvent",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Micro Note 1V/Oct",
+      "menu": "eventProcesses",
+      "menuGroup": "Module 1V/Oct Events",
+      "type": "EVENT",
+      "library": null,
+      "sourceMethod": "eventProcesses",
+      "processView": "WXUTimeLineModuleMicroToneNoteOnEventView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineModuleMicroToneNoteOnEventView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": null
+}

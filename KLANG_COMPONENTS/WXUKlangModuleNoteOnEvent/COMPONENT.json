@@ -1,0 +1,30 @@
+{
+  "class": "WXUKlangModuleNoteOnEvent",
+  "name": "Note 1V/Oct",
+  "menu": "eventProcesses",
+  "menuGroup": "Module 1V/Oct Events",
+  "type": "EVENT",
+  "library": null,
+  "knowledgeRef": "WXUKlangModuleNoteOnEvent",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Note 1V/Oct",
+      "menu": "eventProcesses",
+      "menuGroup": "Module 1V/Oct Events",
+      "type": "EVENT",
+      "library": null,
+      "sourceMethod": "eventProcesses",
+      "processView": "WXUTimeLineModuleNoteOnEventView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineModuleNoteOnEventView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": null
+}

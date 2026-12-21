@@ -718,6 +718,286 @@
     "WXUMiniChordPianoView": {
       "imageRef": null,
       "sharedImageRefs": []
+    },
+    "WXUKlangTimeMorpherBasic": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMiniSynthFB01SpectralGestureSurfaceView": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUKlangModuleNoteOnEvent": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUKlangModuleMicroToneNoteOnEvent": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUKlangModuleSlewedNoteOnEvent": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUGangBangOneVoltVCAMidiProcess": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUGangBangSemiModularBlackCorpVoiceBreak": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUGangBangSemiModularDFAM": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUGangBangSemiModularMother": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUGangBangSemiModularSubharmonicon": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUGangKlangMIXER": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUGangBangDELAY": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUGangBangBPM": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUGangKlangUserPlotProcess": {
+      "imageRef": "WXUTimeLineUserPlotProcessView",
+      "sharedImageRefs": []
+    },
+    "WXUGangBangADSRProcess": {
+      "imageRef": "WXUTimeLineADSRProcessView",
+      "sharedImageRefs": []
+    },
+    "WXUGangBangOneVoltADSRVCAMidiProcess": {
+      "imageRef": "WXUTimeLineOneVoltADSRProcessView",
+      "sharedImageRefs": []
+    },
+    "WXUGangKlangImpulseProcess": {
+      "imageRef": "WXUTimeLineImpulseProcessView",
+      "sharedImageRefs": []
+    },
+    "WXUGangKlangBopImpulseProcess": {
+      "imageRef": "WXUTimeLineBopImpulseProcessView",
+      "sharedImageRefs": []
+    },
+    "WXUMidiSynthRenderMidiProcess": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUNoteOnOffMidiSynthProcess": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUGeneralMidiDrumPlayerProcess": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUKlangSynthMonoSeqEvent": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUGeneralMidiSynthVOICEBlock": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUClockMonitorSynthProcess": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUVolcaDrumPartSynthCCBlock": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUVolcaDrumSynthProcess": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUVolcaFMPartSynthCCBlock": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMU128PartSynthCCBlock": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMU128EffectSendBlock": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMU128EqSendBlock": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUMU128PartSynthVOICEBlock": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUYamahaFB01CCBlock": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUYamahaFB01FMBlock": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUArturiaDrumBruteSynthProcess": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXURolandTR08CCBlock": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXURolandTR08SynthProcess": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUSoundCanvasCCBlock": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUIntegraSynthCCBlock": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXFH214BitEvent": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXFH214BitReleaseEvent": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXFH214BitModuleEvent": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXFH214BitAttackSlewEvent": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXFH214BitSlewReleaseEvent": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXCalculatorSineWave": {
+      "imageRef": "WXUTimeLineProcessMorphBaseView",
+      "sharedImageRefs": []
+    },
+    "WXCalculatorCosineWave": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXCalculatorSawWave": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXCalculatorSquareWave": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXCalculatorRampWave": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXCalculatorSmoothSine": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUCalculatorNoise": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUCalculatorGrainNoise": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXCalculatorsPINKNOISE": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXCalculatorRandomWalk": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUCalculatorPlotter": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXCalculatorExponential": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXCalculatorExponentialMirror": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXCalculatorLog": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXCalculatorLogMirror": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUCalculatorExpLogShaper": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUCalculatorLogExpShaper": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUCalculatorFourSine": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUCalculator4PartRamp": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUCalculator4PartExponential": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUCalculatorADRRamp": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUCalculatorADRExponential": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXCalculatorRandomLines": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXCalculatorVerhurst": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXCalculatorModulatedWaver": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUCalculatorRelease": {
+      "imageRef": null,
+      "sharedImageRefs": []
+    },
+    "WXUCalculatorExpRelease": {
+      "imageRef": null,
+      "sharedImageRefs": []
     }
   }
 }

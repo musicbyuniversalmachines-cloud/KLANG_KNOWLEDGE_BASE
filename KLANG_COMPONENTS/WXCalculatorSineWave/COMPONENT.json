@@ -1,0 +1,31 @@
+{
+  "class": "WXCalculatorSineWave",
+  "name": "Sine Wave",
+  "menu": "morphersArray",
+  "menuGroup": "MORPHERS",
+  "type": "EVENT",
+  "library": null,
+  "knowledgeRef": "WXCalculatorSineWave",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUTimeLineProcessMorphBaseView",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Sine Wave",
+      "menu": "morphersArray",
+      "menuGroup": "MORPHERS",
+      "type": "EVENT",
+      "library": null,
+      "sourceMethod": "morphersArray",
+      "processView": null
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineProcessMorphBaseView",
+  "visualClassStatus": "OWNER_CONFIRMED",
+  "visualSuperclass": "WXUTImeLineElementCompositeBasicView",
+  "visualSourceFamily": "TIMELINE_PROCESSES"
+}

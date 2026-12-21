@@ -1,0 +1,30 @@
+{
+  "class": "WXUKlangSynthMonoSeqEvent",
+  "name": "Mono Seq Midi Gen",
+  "menu": "synthProcesses",
+  "menuGroup": "Synth Midi Players",
+  "type": "EVENT",
+  "library": "NOTES",
+  "knowledgeRef": "WXUKlangSynthMonoSeqEvent",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Mono Seq Midi Gen",
+      "menu": "synthProcesses",
+      "menuGroup": "Synth Midi Players",
+      "type": "EVENT",
+      "library": "NOTES",
+      "sourceMethod": "synthProcesses",
+      "processView": "WXUTimeLineKlangMonoSeqEventView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineKlangMonoSeqEventView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": null
+}

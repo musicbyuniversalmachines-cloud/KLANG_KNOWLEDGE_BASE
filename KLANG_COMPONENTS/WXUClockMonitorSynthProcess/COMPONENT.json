@@ -1,0 +1,30 @@
+{
+  "class": "WXUClockMonitorSynthProcess",
+  "name": "Synth Midi Monitors (CC / Clock)",
+  "menu": "synthProcesses",
+  "menuGroup": "Synth Midi Monitors",
+  "type": "SYNTH",
+  "library": null,
+  "knowledgeRef": "WXUClockMonitorSynthProcess",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Synth Midi Monitors (CC / Clock)",
+      "menu": "synthProcesses",
+      "menuGroup": "Synth Midi Monitors",
+      "type": "SYNTH",
+      "library": null,
+      "sourceMethod": "synthProcesses",
+      "processView": "WXUTimeLineKlangSynthMonitorView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineKlangSynthMonitorView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": null
+}

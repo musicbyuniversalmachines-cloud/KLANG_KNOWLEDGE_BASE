@@ -5,6 +5,9 @@ Class: `WXUMiniEventVisualiserView`
 Status: PLACEHOLDER — registration extracted, detailed component behaviour not yet reviewed.
 
 ## Menu registrations
+- Surface / Generators / Events Surface
+
+Historical registrations (preserved for reference):
 - Surface / Modifiable Generators / Events Surface
 
 ## Source classification

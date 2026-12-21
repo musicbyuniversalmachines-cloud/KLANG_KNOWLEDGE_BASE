@@ -1,0 +1,31 @@
+{
+  "class": "WXUGangKlangImpulseProcess",
+  "name": "Impulse",
+  "menu": "bangProcesses",
+  "menuGroup": "Excitables",
+  "type": "PROCESS",
+  "library": "ADSR",
+  "knowledgeRef": "WXUGangKlangImpulseProcess",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUTimeLineImpulseProcessView",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Impulse",
+      "menu": "bangProcesses",
+      "menuGroup": "Excitables",
+      "type": "PROCESS",
+      "library": "ADSR",
+      "sourceMethod": "bangProcesses",
+      "processView": "WXUTimeLineImpulseProcessView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineImpulseProcessView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": "WXUTimeLineKlangProcessView",
+  "visualSourceFamily": "TIMELINE_PROCESSES"
+}

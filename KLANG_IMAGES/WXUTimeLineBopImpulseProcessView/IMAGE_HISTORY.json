@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineBopImpulseProcessView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUGangKlangBopImpulseProcess",
+      "visibleTitle": "TURBULENT IMPULSE",
+      "captureDate": "2026-12-21T11:58:51",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 11.58.51(1).png",
+      "sourceDimensions": [
+        2048,
+        1196
+      ],
+      "cropRectangle": {
+        "x": 740,
+        "y": 689,
+        "width": 310,
+        "height": 438
+      },
+      "dimensions": [
+        310,
+        438
+      ],
+      "variant": null,
+      "sha256": "db7b70a7e5d01d76e4c4244adc0bee5a630bf1cd653b63ed8e5f5d1af702d6ed",
+      "gitBlobSha": "bf6fbddf1621f0ae578b7fd9df4330e64366ebde"
+    }
+  ]
+}

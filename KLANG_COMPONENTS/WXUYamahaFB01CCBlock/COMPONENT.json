@@ -1,0 +1,30 @@
+{
+  "class": "WXUYamahaFB01CCBlock",
+  "name": "FB01 CC Block",
+  "menu": "synthProcesses",
+  "menuGroup": "YAMAHA",
+  "type": "SYNTH",
+  "library": null,
+  "knowledgeRef": "WXUYamahaFB01CCBlock",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "FB01 CC Block",
+      "menu": "synthProcesses",
+      "menuGroup": "YAMAHA",
+      "type": "SYNTH",
+      "library": null,
+      "sourceMethod": "synthProcesses",
+      "processView": "WXUTimeLineYamahaFB01CCBlockView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineYamahaFB01CCBlockView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": null
+}

@@ -1,0 +1,30 @@
+{
+  "class": "WXUCalculatorFourSine",
+  "name": "Four Sine",
+  "menu": "morphersArray",
+  "menuGroup": "4 Parts",
+  "type": "MORPHER",
+  "library": null,
+  "knowledgeRef": "WXUCalculatorFourSine",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Four Sine",
+      "menu": "morphersArray",
+      "menuGroup": "4 Parts",
+      "type": "MORPHER",
+      "library": null,
+      "sourceMethod": "morphersArray",
+      "processView": null
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": null,
+  "visualClassStatus": "PENDING",
+  "visualSuperclass": null
+}

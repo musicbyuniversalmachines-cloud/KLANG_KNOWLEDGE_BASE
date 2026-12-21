@@ -1,0 +1,30 @@
+{
+  "class": "WXUGangBangSemiModularMother",
+  "name": "Moog Mother",
+  "menu": "semiModularProcesses",
+  "menuGroup": "SEMI MODULARS",
+  "type": "PROCESS",
+  "library": null,
+  "knowledgeRef": "WXUGangBangSemiModularMother",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Moog Mother",
+      "menu": "semiModularProcesses",
+      "menuGroup": "SEMI MODULARS",
+      "type": "PROCESS",
+      "library": null,
+      "sourceMethod": "semiModularProcesses",
+      "processView": "WXUSemiModularMotherView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUSemiModularMotherView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": null
+}

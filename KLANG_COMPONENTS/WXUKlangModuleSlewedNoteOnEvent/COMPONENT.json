@@ -1,0 +1,30 @@
+{
+  "class": "WXUKlangModuleSlewedNoteOnEvent",
+  "name": "Slew 1V/Oct",
+  "menu": "eventProcesses",
+  "menuGroup": "Module 1V/Oct Events",
+  "type": "EVENT",
+  "library": null,
+  "knowledgeRef": "WXUKlangModuleSlewedNoteOnEvent",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Slew 1V/Oct",
+      "menu": "eventProcesses",
+      "menuGroup": "Module 1V/Oct Events",
+      "type": "EVENT",
+      "library": null,
+      "sourceMethod": "eventProcesses",
+      "processView": "WXUTimeLineModuleSlewedNoteOnEventView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineModuleSlewedNoteOnEventView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": null
+}

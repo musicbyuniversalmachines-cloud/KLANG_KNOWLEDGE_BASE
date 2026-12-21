@@ -1,0 +1,30 @@
+{
+  "class": "WXFH214BitReleaseEvent",
+  "name": "Module-CV Event + Release Algo 1",
+  "menu": "moduleEventsArray",
+  "menuGroup": null,
+  "type": "MODULE_EVENT",
+  "library": null,
+  "knowledgeRef": "WXFH214BitReleaseEvent",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Module-CV Event + Release Algo 1",
+      "menu": "moduleEventsArray",
+      "menuGroup": null,
+      "type": "MODULE_EVENT",
+      "library": null,
+      "sourceMethod": "moduleEventsArray",
+      "processView": null
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": null,
+  "visualClassStatus": "PENDING",
+  "visualSuperclass": null
+}

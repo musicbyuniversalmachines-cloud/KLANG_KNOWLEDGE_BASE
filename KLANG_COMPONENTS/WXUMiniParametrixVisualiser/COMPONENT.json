@@ -1,8 +1,8 @@
 {
   "class": "WXUMiniParametrixVisualiser",
-  "name": "Paravis",
+  "name": "Parametrix Visualiser",
   "menu": "Surface",
-  "menuGroup": "Modifiable Generators",
+  "menuGroup": "Generators",
   "type": "SURFACE",
   "library": null,
   "knowledgeRef": "WXUMiniParametrixVisualiser",
@@ -15,6 +15,16 @@
   "imageRef": "WXUMiniParametrixVisualiser",
   "sharedImageRefs": [],
   "registrations": [
+    {
+      "name": "Parametrix Visualiser",
+      "menu": "Surface",
+      "menuGroup": "Generators",
+      "type": "SURFACE",
+      "library": null,
+      "sourceMethod": "surfacesArray"
+    }
+  ],
+  "previousRegistrations": [
     {
       "name": "Paravis",
       "menu": "Surface",
@@ -29,5 +39,6 @@
       "type": "SURFACE",
       "library": null
     }
-  ]
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json"
 }

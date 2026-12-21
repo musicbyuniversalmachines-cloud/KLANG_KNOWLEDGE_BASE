@@ -1,0 +1,31 @@
+{
+  "class": "WXUGangBangADSRProcess",
+  "name": "ADSR Process",
+  "menu": "bangProcesses",
+  "menuGroup": "PROCESSES",
+  "type": "PROCESS",
+  "library": "ADSR",
+  "knowledgeRef": "WXUGangBangADSRProcess",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUTimeLineADSRProcessView",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "ADSR Process",
+      "menu": "bangProcesses",
+      "menuGroup": "PROCESSES",
+      "type": "PROCESS",
+      "library": "ADSR",
+      "sourceMethod": "bangProcesses",
+      "processView": "WXUTimeLineADSRProcessView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineADSRProcessView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": "WXUTImeLineElementCompositeBasicView",
+  "visualSourceFamily": "TIMELINE_PROCESSES"
+}

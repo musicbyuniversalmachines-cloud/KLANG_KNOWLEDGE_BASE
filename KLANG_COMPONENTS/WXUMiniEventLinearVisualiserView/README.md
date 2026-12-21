@@ -5,6 +5,9 @@ Class: `WXUMiniEventLinearVisualiserView`
 Status: PLACEHOLDER — registration extracted, detailed component behaviour not yet reviewed.
 
 ## Menu registrations
+- Surface / Generators / Linear Surface
+
+Historical registrations (preserved for reference):
 - Surface / Modifiable Generators / Linear Surface
 
 ## Source classification

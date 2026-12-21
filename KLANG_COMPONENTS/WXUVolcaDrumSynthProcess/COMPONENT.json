@@ -1,0 +1,30 @@
+{
+  "class": "WXUVolcaDrumSynthProcess",
+  "name": "Volca Drum Player",
+  "menu": "synthProcesses",
+  "menuGroup": "KORG VOLCA",
+  "type": "SYNTH",
+  "library": null,
+  "knowledgeRef": "WXUVolcaDrumSynthProcess",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Volca Drum Player",
+      "menu": "synthProcesses",
+      "menuGroup": "KORG VOLCA",
+      "type": "SYNTH",
+      "library": null,
+      "sourceMethod": "synthProcesses",
+      "processView": "WXUTimeLineVolcaDrumPlayerView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineVolcaDrumPlayerView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": null
+}

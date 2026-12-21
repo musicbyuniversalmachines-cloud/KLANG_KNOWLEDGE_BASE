@@ -1,0 +1,30 @@
+{
+  "class": "WXUNoteOnOffMidiSynthProcess",
+  "name": "Synth NoteOn/Off Responder",
+  "menu": "synthProcesses",
+  "menuGroup": "Synth Midi Players",
+  "type": "SYNTH",
+  "library": null,
+  "knowledgeRef": "WXUNoteOnOffMidiSynthProcess",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Synth NoteOn/Off Responder",
+      "menu": "synthProcesses",
+      "menuGroup": "Synth Midi Players",
+      "type": "SYNTH",
+      "library": null,
+      "sourceMethod": "synthProcesses",
+      "processView": "WXUTimeLineMidiMonoNotePlayerView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineMidiMonoNotePlayerView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": null
+}

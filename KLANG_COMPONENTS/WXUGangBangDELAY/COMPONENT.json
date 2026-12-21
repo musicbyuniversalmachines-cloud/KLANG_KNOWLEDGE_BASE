@@ -1,0 +1,31 @@
+{
+  "class": "WXUGangBangDELAY",
+  "name": "Trigger Delay",
+  "menu": "utilityProcesses",
+  "menuGroup": "Utilities",
+  "type": "PROCESS",
+  "library": null,
+  "knowledgeRef": "WXUGangBangDELAY",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Trigger Delay",
+      "menu": "utilityProcesses",
+      "menuGroup": "Utilities",
+      "type": "PROCESS",
+      "library": null,
+      "sourceMethod": "utilityProcesses",
+      "processView": "WXUTimeLineDELAYProcessView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineDELAYProcessView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": "WXUTImeLineElementCompositeBasicView",
+  "visualSourceFamily": "TIMELINE_PROCESSES"
+}

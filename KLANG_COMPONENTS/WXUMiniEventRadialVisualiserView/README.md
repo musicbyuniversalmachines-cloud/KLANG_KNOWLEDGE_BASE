@@ -5,6 +5,9 @@ Class: `WXUMiniEventRadialVisualiserView`
 Status: PLACEHOLDER — registration extracted, detailed component behaviour not yet reviewed.
 
 ## Menu registrations
+- Surface / Generators / Radial Surface
+
+Historical registrations (preserved for reference):
 - Surface / Modifiable Generators / Radial Surface
 
 ## Source classification

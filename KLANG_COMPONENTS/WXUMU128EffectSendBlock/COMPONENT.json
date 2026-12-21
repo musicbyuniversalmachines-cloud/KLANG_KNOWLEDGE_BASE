@@ -1,0 +1,30 @@
+{
+  "class": "WXUMU128EffectSendBlock",
+  "name": "MU128 FX",
+  "menu": "synthProcesses",
+  "menuGroup": "YAMAHA",
+  "type": "SYNTH",
+  "library": null,
+  "knowledgeRef": "WXUMU128EffectSendBlock",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "MU128 FX",
+      "menu": "synthProcesses",
+      "menuGroup": "YAMAHA",
+      "type": "SYNTH",
+      "library": null,
+      "sourceMethod": "synthProcesses",
+      "processView": "WXUTimeLineMU128EffectSendView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineMU128EffectSendView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": null
+}

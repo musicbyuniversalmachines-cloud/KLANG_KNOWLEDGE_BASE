@@ -1,0 +1,31 @@
+{
+  "class": "WXUGangBangOneVoltADSRVCAMidiProcess",
+  "name": "1V/OCT ADSR",
+  "menu": "bangProcesses",
+  "menuGroup": "PROCESSES",
+  "type": "PROCESS",
+  "library": "PROCESS",
+  "knowledgeRef": "WXUGangBangOneVoltADSRVCAMidiProcess",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUTimeLineOneVoltADSRProcessView",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "1V/OCT ADSR",
+      "menu": "bangProcesses",
+      "menuGroup": "PROCESSES",
+      "type": "PROCESS",
+      "library": "PROCESS",
+      "sourceMethod": "bangProcesses",
+      "processView": "WXUTimeLineOneVoltADSRProcessView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineOneVoltADSRProcessView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": "WXUTimeLineADSRProcessView",
+  "visualSourceFamily": "TIMELINE_PROCESSES"
+}

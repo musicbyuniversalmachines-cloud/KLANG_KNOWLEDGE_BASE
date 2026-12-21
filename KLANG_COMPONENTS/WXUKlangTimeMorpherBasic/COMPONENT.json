@@ -1,0 +1,30 @@
+{
+  "class": "WXUKlangTimeMorpherBasic",
+  "name": "Klang",
+  "menu": "klangArray",
+  "menuGroup": "KLANG",
+  "type": "KLANG",
+  "library": null,
+  "knowledgeRef": "WXUKlangTimeMorpherBasic",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Klang",
+      "menu": "klangArray",
+      "menuGroup": "KLANG",
+      "type": "KLANG",
+      "library": null,
+      "sourceMethod": "klangArray",
+      "processView": null
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": null,
+  "visualClassStatus": "PENDING",
+  "visualSuperclass": null
+}

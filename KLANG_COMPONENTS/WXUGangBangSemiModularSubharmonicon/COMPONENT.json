@@ -1,0 +1,30 @@
+{
+  "class": "WXUGangBangSemiModularSubharmonicon",
+  "name": "Moog Subharmonicon",
+  "menu": "semiModularProcesses",
+  "menuGroup": "SEMI MODULARS",
+  "type": "PROCESS",
+  "library": null,
+  "knowledgeRef": "WXUGangBangSemiModularSubharmonicon",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Moog Subharmonicon",
+      "menu": "semiModularProcesses",
+      "menuGroup": "SEMI MODULARS",
+      "type": "PROCESS",
+      "library": null,
+      "sourceMethod": "semiModularProcesses",
+      "processView": "WXUSemiModularSubharmoniconView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUSemiModularSubharmoniconView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": null
+}

@@ -1,0 +1,30 @@
+{
+  "class": "WXUGangBangSemiModularDFAM",
+  "name": "Moog DFAM",
+  "menu": "semiModularProcesses",
+  "menuGroup": "SEMI MODULARS",
+  "type": "PROCESS",
+  "library": null,
+  "knowledgeRef": "WXUGangBangSemiModularDFAM",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Moog DFAM",
+      "menu": "semiModularProcesses",
+      "menuGroup": "SEMI MODULARS",
+      "type": "PROCESS",
+      "library": null,
+      "sourceMethod": "semiModularProcesses",
+      "processView": "WXUSemiModularDFAMView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUSemiModularDFAMView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": null
+}

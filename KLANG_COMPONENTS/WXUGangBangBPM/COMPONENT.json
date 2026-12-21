@@ -1,0 +1,31 @@
+{
+  "class": "WXUGangBangBPM",
+  "name": "BPM",
+  "menu": "utilityProcesses",
+  "menuGroup": "Utilities",
+  "type": "PROCESS",
+  "library": null,
+  "knowledgeRef": "WXUGangBangBPM",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "BPM",
+      "menu": "utilityProcesses",
+      "menuGroup": "Utilities",
+      "type": "PROCESS",
+      "library": null,
+      "sourceMethod": "utilityProcesses",
+      "processView": "WXUTimeLineBPMProcessView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineBPMProcessView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": "WXUTImeLineElementCompositeBasicView",
+  "visualSourceFamily": "TIMELINE_PROCESSES"
+}

@@ -1,0 +1,30 @@
+{
+  "class": "WXUGangBangOneVoltVCAMidiProcess",
+  "name": "Note 1V/OCT + VCA",
+  "menu": "eventProcesses",
+  "menuGroup": "Module 1V/Oct Events",
+  "type": "PROCESS",
+  "library": null,
+  "knowledgeRef": "WXUGangBangOneVoltVCAMidiProcess",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Note 1V/OCT + VCA",
+      "menu": "eventProcesses",
+      "menuGroup": "Module 1V/Oct Events",
+      "type": "PROCESS",
+      "library": null,
+      "sourceMethod": "eventProcesses",
+      "processView": "WXUTimeLineOneVoltVCAView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineOneVoltVCAView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": null
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "scope": "Header declarations in supplied ZIP; graph may be incomplete",
+  "scope": "Header declarations in supplied Surface Widgets and Timeline Processes source; graph may be incomplete. Includes model and visual classes; not proof of active registration.",
   "classes": {
     "ASSEMBLAGELayerOpenGLES2UserPaintView": [
       "NSView"
@@ -958,6 +958,42 @@
     ],
     "WXUVisualiserEventModel": [
       "WXGangBangPersistedObject"
+    ],
+    "WXUTimeLineMorphBaseView": [
+      "WXUTImeLineElementCompositeBasicView"
+    ],
+    "WXUTimeLineProcessMorphBaseView": [
+      "WXUTImeLineElementCompositeBasicView"
+    ],
+    "WXUTimeLineBPMProcessView": [
+      "WXUTImeLineElementCompositeBasicView"
+    ],
+    "WXUTimeLineMixerProcessView": [
+      "WXUTImeLineElementCompositeBasicView"
+    ],
+    "WXUTimeLineBopImpulseProcessView": [
+      "WXUTimeLineImpulseProcessView"
+    ],
+    "WXUTimeLineOneVoltADSRProcessView": [
+      "WXUTimeLineADSRProcessView"
+    ],
+    "WXUTimeLineImpulseProcessView": [
+      "WXUTimeLineKlangProcessView"
+    ],
+    "WXUTimeLineUserPlotProcessView": [
+      "WXUTImeLineElementCompositeBasicView"
+    ],
+    "WXUTimeLineADSRProcessView": [
+      "WXUTImeLineElementCompositeBasicView"
+    ],
+    "WXUTimeLinePhaseView": [
+      "WXUTImeLineElementCompositeBasicView"
+    ],
+    "WXUTimeLineTriggerProcessView": [
+      "WXUTimeLineKlangProcessView"
+    ],
+    "WXUTimeLineDELAYProcessView": [
+      "WXUTImeLineElementCompositeBasicView"
     ]
   },
   "unresolvedRegisteredClasses": [

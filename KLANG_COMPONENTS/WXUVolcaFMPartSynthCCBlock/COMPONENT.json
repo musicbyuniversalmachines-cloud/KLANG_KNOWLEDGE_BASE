@@ -1,0 +1,30 @@
+{
+  "class": "WXUVolcaFMPartSynthCCBlock",
+  "name": "Volca FM CC Block",
+  "menu": "synthProcesses",
+  "menuGroup": "KORG VOLCA",
+  "type": "SYNTH",
+  "library": null,
+  "knowledgeRef": "WXUVolcaFMPartSynthCCBlock",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Volca FM CC Block",
+      "menu": "synthProcesses",
+      "menuGroup": "KORG VOLCA",
+      "type": "SYNTH",
+      "library": null,
+      "sourceMethod": "synthProcesses",
+      "processView": "WXUTimeLineVolcaFMCCBlockView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineVolcaFMCCBlockView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": null
+}

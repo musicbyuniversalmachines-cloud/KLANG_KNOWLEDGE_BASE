@@ -1,0 +1,31 @@
+{
+  "class": "WXUGangKlangUserPlotProcess",
+  "name": "Wavetable Process",
+  "menu": "bangProcesses",
+  "menuGroup": "PROCESSES",
+  "type": "PROCESS",
+  "library": "PLOTS",
+  "knowledgeRef": "WXUGangKlangUserPlotProcess",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUTimeLineUserPlotProcessView",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "Wavetable Process",
+      "menu": "bangProcesses",
+      "menuGroup": "PROCESSES",
+      "type": "PROCESS",
+      "library": "PLOTS",
+      "sourceMethod": "bangProcesses",
+      "processView": "WXUTimeLineUserPlotProcessView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineUserPlotProcessView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": "WXUTImeLineElementCompositeBasicView",
+  "visualSourceFamily": "TIMELINE_PROCESSES"
+}

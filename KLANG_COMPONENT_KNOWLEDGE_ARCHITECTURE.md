@@ -17,3 +17,12 @@ Do not infer behaviour from class names. Pending fields are null, not empty veri
 ## Next pass
 
 Review existing MDs, then extract interface, semantic and style specifications using a small set of representative components. Validate inheritance against the current application source; review shared imagery and image annotations. Do not publish private implementation knowledge without review.
+
+## Registration expansion — 21 December 2026
+
+The registry now includes static manager registrations across all declared types, keyed by registered Objective-C class. For timeline/synth/event processes, the declared processView identifies the separate visual class; the image archive is keyed by that visual class. A registered model's imageRef therefore resolves to its verified visual-class folder, not necessarily its own class name. VisualClassStatus distinguishes explicit source mapping, owner-confirmed binding, registered Surface class and pending. Shared visual references are not inferred. The registration snapshot contains the declared source method and group; new non-Surface menu index keys use source method identifiers, not claims about UI menu labels. Historical registration facts are preserved in previousRegistrations when changed. Header-derived visual superclass is separate from registered model inheritance. Static declarations may be conditional; runtime availability is not claimed.
+
+- [Current registration snapshot pointer](KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/LATEST.json)
+- [Dated source registration snapshot](KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json)
+
+Image history is append-only in per-visual-class IMAGE_HISTORY.json; numbered authentic PNGs are retained. Unverified interface, property, behavioural, semantic, style and example fields remain pending.

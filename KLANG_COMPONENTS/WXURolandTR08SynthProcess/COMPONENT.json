@@ -1,0 +1,30 @@
+{
+  "class": "WXURolandTR08SynthProcess",
+  "name": "ROLAND TR08 Drum Player",
+  "menu": "synthProcesses",
+  "menuGroup": "ROLAND",
+  "type": "SYNTH",
+  "library": null,
+  "knowledgeRef": "WXURolandTR08SynthProcess",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": null,
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "ROLAND TR08 Drum Player",
+      "menu": "synthProcesses",
+      "menuGroup": "ROLAND",
+      "type": "SYNTH",
+      "library": null,
+      "sourceMethod": "synthProcesses",
+      "processView": "WXUTimeLineRolandTR08PlayerView"
+    }
+  ],
+  "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
+  "visualClass": "WXUTimeLineRolandTR08PlayerView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": null
+}

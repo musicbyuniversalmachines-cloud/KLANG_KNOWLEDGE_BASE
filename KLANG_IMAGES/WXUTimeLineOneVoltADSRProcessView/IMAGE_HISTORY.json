@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineOneVoltADSRProcessView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUGangBangOneVoltADSRVCAMidiProcess",
+      "visibleTitle": "1V/OCT + ADSR",
+      "captureDate": "2026-12-21T11:58:51",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 11.58.51(1).png",
+      "sourceDimensions": [
+        2048,
+        1196
+      ],
+      "cropRectangle": {
+        "x": 1505,
+        "y": 123,
+        "width": 310,
+        "height": 416
+      },
+      "dimensions": [
+        310,
+        416
+      ],
+      "variant": null,
+      "sha256": "eac381b5f6df41402e41cb4b6a4b35ed81b924352ef6d57aecaaa2d378d4bd76",
+      "gitBlobSha": "af8ec5c467aa232e7357f89220f5c760e81ed400"
+    }
+  ]
+}
