@@ -1,0 +1,2917 @@
+{
+  "schemaVersion": 1,
+  "generatedDate": "2026-12-21",
+  "sourceCommit": "cea1ae02ed3aa81a3a028b99cc23eefcad5b0627",
+  "sourceOfTruth": "KLANG_IMAGES/*/IMAGE_HISTORY.json mastersByComponentAndStyle / mastersByHardwareProfileAndStyle, DARK_MODE only",
+  "scope": "Verified current MASTER captures; legacy/general-only website assets are intentionally not listed or replaced.",
+  "variants": {
+    "THUMB": {
+      "canvas": [
+        320,
+        220
+      ],
+      "fit": [
+        304,
+        204
+      ],
+      "padding": "transparent",
+      "resampling": "Lanczos",
+      "upscale": false
+    },
+    "MEDIUM": {
+      "maxDimensions": [
+        960,
+        660
+      ],
+      "padding": "none",
+      "resampling": "Lanczos when needed",
+      "upscale": false
+    },
+    "FULL": {
+      "exactOriginal": true
+    }
+  },
+  "count": 96,
+  "records": [
+    {
+      "registeredClass": "WXCalculatorCosineWave",
+      "visualClass": "WXUTimeLineProcessMorphBaseView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineProcessMorphBaseView/03.png",
+      "sourceGitBlobSha": "950ab940a8ad76e491e223746eaba13bee6b2132",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXCalculatorCosineWaveTHUMB.png",
+          "gitBlobSha": "47a29db7ee9de6164ecc3dcce53826b50f230f6d",
+          "width": 320,
+          "height": 220,
+          "bytes": 24262
+        },
+        "MEDIUM": {
+          "filename": "WXCalculatorCosineWaveMEDIUM.png",
+          "gitBlobSha": "950ab940a8ad76e491e223746eaba13bee6b2132",
+          "width": 334,
+          "height": 493,
+          "bytes": 25382
+        },
+        "FULL": {
+          "filename": "WXCalculatorCosineWaveFULL.png",
+          "gitBlobSha": "950ab940a8ad76e491e223746eaba13bee6b2132",
+          "width": 334,
+          "height": 493,
+          "bytes": 25382
+        }
+      }
+    },
+    {
+      "registeredClass": "WXCalculatorSawWave",
+      "visualClass": "WXUTimeLineProcessMorphBaseView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineProcessMorphBaseView/04.png",
+      "sourceGitBlobSha": "0502dadba7c09460e02bcfda96dd68d41e5369a0",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXCalculatorSawWaveTHUMB.png",
+          "gitBlobSha": "170bdf91b122d363d37a1add927f5db7c7777737",
+          "width": 320,
+          "height": 220,
+          "bytes": 22701
+        },
+        "MEDIUM": {
+          "filename": "WXCalculatorSawWaveMEDIUM.png",
+          "gitBlobSha": "0502dadba7c09460e02bcfda96dd68d41e5369a0",
+          "width": 335,
+          "height": 493,
+          "bytes": 27077
+        },
+        "FULL": {
+          "filename": "WXCalculatorSawWaveFULL.png",
+          "gitBlobSha": "0502dadba7c09460e02bcfda96dd68d41e5369a0",
+          "width": 335,
+          "height": 493,
+          "bytes": 27077
+        }
+      }
+    },
+    {
+      "registeredClass": "WXCalculatorSineWave",
+      "visualClass": "WXUTimeLineProcessMorphBaseView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineProcessMorphBaseView/02.png",
+      "sourceGitBlobSha": "c1a07031846975cfb865e2c671f2b2a45f8c6997",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUTimeLineProcessMorphBaseViewTHUMB.png",
+          "gitBlobSha": "ff41b6295fa9c69a627f470a72c8a9aeeb91c9c7",
+          "width": 320,
+          "height": 220,
+          "bytes": 24137
+        },
+        "MEDIUM": {
+          "filename": "WXUTimeLineProcessMorphBaseViewMEDIUM.png",
+          "gitBlobSha": "c1a07031846975cfb865e2c671f2b2a45f8c6997",
+          "width": 334,
+          "height": 492,
+          "bytes": 24897
+        },
+        "FULL": {
+          "filename": "WXUTimeLineProcessMorphBaseViewFULL.png",
+          "gitBlobSha": "c1a07031846975cfb865e2c671f2b2a45f8c6997",
+          "width": 334,
+          "height": 492,
+          "bytes": 24897
+        }
+      }
+    },
+    {
+      "registeredClass": "WXCalculatorSmoothSine",
+      "visualClass": "WXUTimeLineProcessMorphBaseView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineProcessMorphBaseView/05.png",
+      "sourceGitBlobSha": "bb68e324a0f19681fe120740c3ad020af7c204c5",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXCalculatorSmoothSineTHUMB.png",
+          "gitBlobSha": "d1a1b9b0f63a6ecb599c2394c2db8efb05d5e109",
+          "width": 320,
+          "height": 220,
+          "bytes": 23940
+        },
+        "MEDIUM": {
+          "filename": "WXCalculatorSmoothSineMEDIUM.png",
+          "gitBlobSha": "bb68e324a0f19681fe120740c3ad020af7c204c5",
+          "width": 334,
+          "height": 493,
+          "bytes": 27156
+        },
+        "FULL": {
+          "filename": "WXCalculatorSmoothSineFULL.png",
+          "gitBlobSha": "bb68e324a0f19681fe120740c3ad020af7c204c5",
+          "width": 334,
+          "height": 493,
+          "bytes": 27156
+        }
+      }
+    },
+    {
+      "registeredClass": "WXMusicPianoPlayView",
+      "visualClass": "WXMusicPianoPlayView",
+      "sourcePath": "KLANG_IMAGES/WXMusicPianoPlayView/04.png",
+      "sourceGitBlobSha": "675395760a62cc0d3e0212782ab37a9865298629",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXMusicPianoPlayViewTHUMB.png",
+          "gitBlobSha": "853220d7b80f53e9958634769a77bd9a90177f0a",
+          "width": 320,
+          "height": 220,
+          "bytes": 23395
+        },
+        "MEDIUM": {
+          "filename": "WXMusicPianoPlayViewMEDIUM.png",
+          "gitBlobSha": "cac9256f738030d95031244c9484a5c65775c565",
+          "width": 960,
+          "height": 305,
+          "bytes": 51688
+        },
+        "FULL": {
+          "filename": "WXMusicPianoPlayViewFULL.png",
+          "gitBlobSha": "675395760a62cc0d3e0212782ab37a9865298629",
+          "width": 1108,
+          "height": 352,
+          "bytes": 24345
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUGangBangADSRProcess",
+      "visualClass": "WXUTimeLineADSRProcessView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineADSRProcessView/01.png",
+      "sourceGitBlobSha": "13fdee7eca964a00750f624bb191e368080e550f",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUTimeLineADSRProcessViewTHUMB.png",
+          "gitBlobSha": "23fee5a258efc2ac4ce653f8f05eea66289798a2",
+          "width": 320,
+          "height": 220,
+          "bytes": 28154
+        },
+        "MEDIUM": {
+          "filename": "WXUTimeLineADSRProcessViewMEDIUM.png",
+          "gitBlobSha": "13fdee7eca964a00750f624bb191e368080e550f",
+          "width": 310,
+          "height": 393,
+          "bytes": 40132
+        },
+        "FULL": {
+          "filename": "WXUTimeLineADSRProcessViewFULL.png",
+          "gitBlobSha": "13fdee7eca964a00750f624bb191e368080e550f",
+          "width": 310,
+          "height": 393,
+          "bytes": 40132
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUGangBangBPM",
+      "visualClass": "WXUTimeLineBPMProcessView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineBPMProcessView/01.png",
+      "sourceGitBlobSha": "3fefa034cc6a3e548d1f8ce6a7bd9f7eb758ab69",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUTimeLineBPMProcessViewTHUMB.png",
+          "gitBlobSha": "ce8fc5b6047dc85ad2cd8fa6a310519333d1a943",
+          "width": 320,
+          "height": 220,
+          "bytes": 11149
+        },
+        "MEDIUM": {
+          "filename": "WXUTimeLineBPMProcessViewMEDIUM.png",
+          "gitBlobSha": "3fefa034cc6a3e548d1f8ce6a7bd9f7eb758ab69",
+          "width": 180,
+          "height": 41,
+          "bytes": 6640
+        },
+        "FULL": {
+          "filename": "WXUTimeLineBPMProcessViewFULL.png",
+          "gitBlobSha": "3fefa034cc6a3e548d1f8ce6a7bd9f7eb758ab69",
+          "width": 180,
+          "height": 41,
+          "bytes": 6640
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUGangBangDELAY",
+      "visualClass": "WXUTimeLineDELAYProcessView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineDELAYProcessView/01.png",
+      "sourceGitBlobSha": "adbe0ca06cec328f9d64490ed0803b6a105b9955",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUTimeLineDELAYProcessViewTHUMB.png",
+          "gitBlobSha": "bc287a4da356ce6397530f0e487a77a9c96d72bd",
+          "width": 320,
+          "height": 220,
+          "bytes": 10201
+        },
+        "MEDIUM": {
+          "filename": "WXUTimeLineDELAYProcessViewMEDIUM.png",
+          "gitBlobSha": "adbe0ca06cec328f9d64490ed0803b6a105b9955",
+          "width": 213,
+          "height": 41,
+          "bytes": 5741
+        },
+        "FULL": {
+          "filename": "WXUTimeLineDELAYProcessViewFULL.png",
+          "gitBlobSha": "adbe0ca06cec328f9d64490ed0803b6a105b9955",
+          "width": 213,
+          "height": 41,
+          "bytes": 5741
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUGangBangOneVoltADSRVCAMidiProcess",
+      "visualClass": "WXUTimeLineOneVoltADSRProcessView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineOneVoltADSRProcessView/01.png",
+      "sourceGitBlobSha": "af8ec5c467aa232e7357f89220f5c760e81ed400",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUTimeLineOneVoltADSRProcessViewTHUMB.png",
+          "gitBlobSha": "cddca3e23247c6b341b4a0dd5cca2c5b6c7689a6",
+          "width": 320,
+          "height": 220,
+          "bytes": 27653
+        },
+        "MEDIUM": {
+          "filename": "WXUTimeLineOneVoltADSRProcessViewMEDIUM.png",
+          "gitBlobSha": "af8ec5c467aa232e7357f89220f5c760e81ed400",
+          "width": 310,
+          "height": 416,
+          "bytes": 42599
+        },
+        "FULL": {
+          "filename": "WXUTimeLineOneVoltADSRProcessViewFULL.png",
+          "gitBlobSha": "af8ec5c467aa232e7357f89220f5c760e81ed400",
+          "width": 310,
+          "height": 416,
+          "bytes": 42599
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUGangBangOneVoltVCAMidiProcess",
+      "visualClass": "WXUTimeLineOneVoltVCAView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineOneVoltVCAView/01.png",
+      "sourceGitBlobSha": "1a9801cd4b0c4a6128a3a42ea21669280446ac03",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUTimeLineOneVoltVCAViewTHUMB.png",
+          "gitBlobSha": "545ed5614e5a0274efef9d1f15305afd4b16a859",
+          "width": 320,
+          "height": 220,
+          "bytes": 27341
+        },
+        "MEDIUM": {
+          "filename": "WXUTimeLineOneVoltVCAViewMEDIUM.png",
+          "gitBlobSha": "1a9801cd4b0c4a6128a3a42ea21669280446ac03",
+          "width": 299,
+          "height": 344,
+          "bytes": 18081
+        },
+        "FULL": {
+          "filename": "WXUTimeLineOneVoltVCAViewFULL.png",
+          "gitBlobSha": "1a9801cd4b0c4a6128a3a42ea21669280446ac03",
+          "width": 299,
+          "height": 344,
+          "bytes": 18081
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUGangBangSemiModularBlackCorpVoiceBreak",
+      "visualClass": "WXUSemiModularBlackCorpVoiceBreakView",
+      "sourcePath": "KLANG_IMAGES/WXUSemiModularBlackCorpVoiceBreakView/01.png",
+      "sourceGitBlobSha": "3b68675903f87106583e37d9df52cf8b0a621888",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUSemiModularBlackCorpVoiceBreakViewTHUMB.png",
+          "gitBlobSha": "8df7c04a17ae875491d78032efe4a7cc688ebd65",
+          "width": 320,
+          "height": 220,
+          "bytes": 31790
+        },
+        "MEDIUM": {
+          "filename": "WXUSemiModularBlackCorpVoiceBreakViewMEDIUM.png",
+          "gitBlobSha": "3b68675903f87106583e37d9df52cf8b0a621888",
+          "width": 469,
+          "height": 516,
+          "bytes": 38823
+        },
+        "FULL": {
+          "filename": "WXUSemiModularBlackCorpVoiceBreakViewFULL.png",
+          "gitBlobSha": "3b68675903f87106583e37d9df52cf8b0a621888",
+          "width": 469,
+          "height": 516,
+          "bytes": 38823
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUGangBangSemiModularDFAM",
+      "visualClass": "WXUSemiModularDFAMView",
+      "sourcePath": "KLANG_IMAGES/WXUSemiModularDFAMView/02.png",
+      "sourceGitBlobSha": "2ea5c88ced81e86db933d1a70bdc68aff4b2a160",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUSemiModularDFAMViewTHUMB.png",
+          "gitBlobSha": "d3166487fadd40299006fba79f69e149add7bfc5",
+          "width": 320,
+          "height": 220,
+          "bytes": 23328
+        },
+        "MEDIUM": {
+          "filename": "WXUSemiModularDFAMViewMEDIUM.png",
+          "gitBlobSha": "2ea5c88ced81e86db933d1a70bdc68aff4b2a160",
+          "width": 217,
+          "height": 497,
+          "bytes": 30360
+        },
+        "FULL": {
+          "filename": "WXUSemiModularDFAMViewFULL.png",
+          "gitBlobSha": "2ea5c88ced81e86db933d1a70bdc68aff4b2a160",
+          "width": 217,
+          "height": 497,
+          "bytes": 30360
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUGangBangSemiModularMother",
+      "visualClass": "WXUSemiModularMotherView",
+      "sourcePath": "KLANG_IMAGES/WXUSemiModularMotherView/01.png",
+      "sourceGitBlobSha": "8bae06cdb111f4b18ce73f93c913796b413ae36c",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUSemiModularMotherViewTHUMB.png",
+          "gitBlobSha": "cc538fbdb086107eaa3bd5d9d8395e7a63b43854",
+          "width": 320,
+          "height": 220,
+          "bytes": 22601
+        },
+        "MEDIUM": {
+          "filename": "WXUSemiModularMotherViewMEDIUM.png",
+          "gitBlobSha": "8bae06cdb111f4b18ce73f93c913796b413ae36c",
+          "width": 280,
+          "height": 561,
+          "bytes": 27380
+        },
+        "FULL": {
+          "filename": "WXUSemiModularMotherViewFULL.png",
+          "gitBlobSha": "8bae06cdb111f4b18ce73f93c913796b413ae36c",
+          "width": 280,
+          "height": 561,
+          "bytes": 27380
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUGangBangSemiModularSubharmonicon",
+      "visualClass": "WXUSemiModularSubharmoniconView",
+      "sourcePath": "KLANG_IMAGES/WXUSemiModularSubharmoniconView/01.png",
+      "sourceGitBlobSha": "e74b1153c1699619d5aebb4872fd850305a3d161",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUSemiModularSubharmoniconViewTHUMB.png",
+          "gitBlobSha": "d9abc25e2ffedf9e51b7fd1834f4a22fc8cc55fe",
+          "width": 320,
+          "height": 220,
+          "bytes": 25438
+        },
+        "MEDIUM": {
+          "filename": "WXUSemiModularSubharmoniconViewMEDIUM.png",
+          "gitBlobSha": "e74b1153c1699619d5aebb4872fd850305a3d161",
+          "width": 284,
+          "height": 441,
+          "bytes": 25574
+        },
+        "FULL": {
+          "filename": "WXUSemiModularSubharmoniconViewFULL.png",
+          "gitBlobSha": "e74b1153c1699619d5aebb4872fd850305a3d161",
+          "width": 284,
+          "height": 441,
+          "bytes": 25574
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUGangKlangBopImpulseProcess",
+      "visualClass": "WXUTimeLineBopImpulseProcessView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineBopImpulseProcessView/01.png",
+      "sourceGitBlobSha": "bf6fbddf1621f0ae578b7fd9df4330e64366ebde",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUTimeLineBopImpulseProcessViewTHUMB.png",
+          "gitBlobSha": "0e6d658cc5594af48350efd63093c942b52f3668",
+          "width": 320,
+          "height": 220,
+          "bytes": 15683
+        },
+        "MEDIUM": {
+          "filename": "WXUTimeLineBopImpulseProcessViewMEDIUM.png",
+          "gitBlobSha": "bf6fbddf1621f0ae578b7fd9df4330e64366ebde",
+          "width": 310,
+          "height": 438,
+          "bytes": 30048
+        },
+        "FULL": {
+          "filename": "WXUTimeLineBopImpulseProcessViewFULL.png",
+          "gitBlobSha": "bf6fbddf1621f0ae578b7fd9df4330e64366ebde",
+          "width": 310,
+          "height": 438,
+          "bytes": 30048
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUGangKlangImpulseProcess",
+      "visualClass": "WXUTimeLineImpulseProcessView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineImpulseProcessView/01.png",
+      "sourceGitBlobSha": "1c6b906b5666d67c5da28b07431429bc9b26e8fa",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUTimeLineImpulseProcessViewTHUMB.png",
+          "gitBlobSha": "048fdee1b9dcccaf8a4cb6e5253c2caef0df5bbb",
+          "width": 320,
+          "height": 220,
+          "bytes": 17532
+        },
+        "MEDIUM": {
+          "filename": "WXUTimeLineImpulseProcessViewMEDIUM.png",
+          "gitBlobSha": "1c6b906b5666d67c5da28b07431429bc9b26e8fa",
+          "width": 311,
+          "height": 417,
+          "bytes": 28101
+        },
+        "FULL": {
+          "filename": "WXUTimeLineImpulseProcessViewFULL.png",
+          "gitBlobSha": "1c6b906b5666d67c5da28b07431429bc9b26e8fa",
+          "width": 311,
+          "height": 417,
+          "bytes": 28101
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUGangKlangMIXER",
+      "visualClass": "WXUTimeLineMixerProcessView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineMixerProcessView/01.png",
+      "sourceGitBlobSha": "ce7baa173b7b2a7193adc94deaf72f5917ca6eda",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUTimeLineMixerProcessViewTHUMB.png",
+          "gitBlobSha": "f9cb991238f3778de0aacb6dc44076355acf0f22",
+          "width": 320,
+          "height": 220,
+          "bytes": 20250
+        },
+        "MEDIUM": {
+          "filename": "WXUTimeLineMixerProcessViewMEDIUM.png",
+          "gitBlobSha": "ce7baa173b7b2a7193adc94deaf72f5917ca6eda",
+          "width": 205,
+          "height": 208,
+          "bytes": 8048
+        },
+        "FULL": {
+          "filename": "WXUTimeLineMixerProcessViewFULL.png",
+          "gitBlobSha": "ce7baa173b7b2a7193adc94deaf72f5917ca6eda",
+          "width": 205,
+          "height": 208,
+          "bytes": 8048
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUGangKlangUserPlotProcess",
+      "visualClass": "WXUTimeLineUserPlotProcessView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineUserPlotProcessView/01.png",
+      "sourceGitBlobSha": "f9f9e20fe147197b19de68b583683385290f99a8",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUTimeLineUserPlotProcessViewTHUMB.png",
+          "gitBlobSha": "165baa6acd873476efd2a9649eb167644a4d6b1e",
+          "width": 320,
+          "height": 220,
+          "bytes": 19248
+        },
+        "MEDIUM": {
+          "filename": "WXUTimeLineUserPlotProcessViewMEDIUM.png",
+          "gitBlobSha": "f9f9e20fe147197b19de68b583683385290f99a8",
+          "width": 310,
+          "height": 468,
+          "bytes": 38659
+        },
+        "FULL": {
+          "filename": "WXUTimeLineUserPlotProcessViewFULL.png",
+          "gitBlobSha": "f9f9e20fe147197b19de68b583683385290f99a8",
+          "width": 310,
+          "height": 468,
+          "bytes": 38659
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUGridButtonDisplay",
+      "visualClass": "WXUGridButtonDisplay",
+      "sourcePath": "KLANG_IMAGES/WXUGridButtonDisplay/01.png",
+      "sourceGitBlobSha": "feae1a6c504369c4581f5c784f748df81c2ece23",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUGridButtonDisplayTHUMB.png",
+          "gitBlobSha": "287b088cc4488c217d26672b181d190eb9ac6ca6",
+          "width": 320,
+          "height": 220,
+          "bytes": 18791
+        },
+        "MEDIUM": {
+          "filename": "WXUGridButtonDisplayMEDIUM.png",
+          "gitBlobSha": "feae1a6c504369c4581f5c784f748df81c2ece23",
+          "width": 573,
+          "height": 459,
+          "bytes": 32839
+        },
+        "FULL": {
+          "filename": "WXUGridButtonDisplayFULL.png",
+          "gitBlobSha": "feae1a6c504369c4581f5c784f748df81c2ece23",
+          "width": 573,
+          "height": 459,
+          "bytes": 32839
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUGridKnobDisplay",
+      "visualClass": "WXUGridKnobDisplay",
+      "sourcePath": "KLANG_IMAGES/WXUGridKnobDisplay/01.png",
+      "sourceGitBlobSha": "d47e1e0ec2b4d202c5850d1826c03d4825d04af2",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUGridKnobDisplayTHUMB.png",
+          "gitBlobSha": "0d3730ff842c4cbbf9d2c9bbd254b6316753bd83",
+          "width": 320,
+          "height": 220,
+          "bytes": 31126
+        },
+        "MEDIUM": {
+          "filename": "WXUGridKnobDisplayMEDIUM.png",
+          "gitBlobSha": "d47e1e0ec2b4d202c5850d1826c03d4825d04af2",
+          "width": 573,
+          "height": 459,
+          "bytes": 59674
+        },
+        "FULL": {
+          "filename": "WXUGridKnobDisplayFULL.png",
+          "gitBlobSha": "d47e1e0ec2b4d202c5850d1826c03d4825d04af2",
+          "width": 573,
+          "height": 459,
+          "bytes": 59674
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUKlangModuleMicroToneNoteOnEvent",
+      "visualClass": "WXUTimeLineModuleMicroToneNoteOnEventView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineModuleMicroToneNoteOnEventView/01.png",
+      "sourceGitBlobSha": "8716ac82a016c66a24f6ae7af65d53783a02cb48",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUTimeLineModuleMicroToneNoteOnEventViewTHUMB.png",
+          "gitBlobSha": "40e2f123fce4ba5fb2529a6651bc307a9baf8620",
+          "width": 320,
+          "height": 220,
+          "bytes": 23457
+        },
+        "MEDIUM": {
+          "filename": "WXUTimeLineModuleMicroToneNoteOnEventViewMEDIUM.png",
+          "gitBlobSha": "8716ac82a016c66a24f6ae7af65d53783a02cb48",
+          "width": 298,
+          "height": 329,
+          "bytes": 16368
+        },
+        "FULL": {
+          "filename": "WXUTimeLineModuleMicroToneNoteOnEventViewFULL.png",
+          "gitBlobSha": "8716ac82a016c66a24f6ae7af65d53783a02cb48",
+          "width": 298,
+          "height": 329,
+          "bytes": 16368
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUKlangModuleNoteOnEvent",
+      "visualClass": "WXUTimeLineModuleNoteOnEventView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineModuleNoteOnEventView/01.png",
+      "sourceGitBlobSha": "28357a3d9e3049ab585252f4a3aa35caa22d5e0a",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUTimeLineModuleNoteOnEventViewTHUMB.png",
+          "gitBlobSha": "a142c0bb28f882cc072c4cd563b42f4ff9dcc71e",
+          "width": 320,
+          "height": 220,
+          "bytes": 21510
+        },
+        "MEDIUM": {
+          "filename": "WXUTimeLineModuleNoteOnEventViewMEDIUM.png",
+          "gitBlobSha": "28357a3d9e3049ab585252f4a3aa35caa22d5e0a",
+          "width": 299,
+          "height": 328,
+          "bytes": 14637
+        },
+        "FULL": {
+          "filename": "WXUTimeLineModuleNoteOnEventViewFULL.png",
+          "gitBlobSha": "28357a3d9e3049ab585252f4a3aa35caa22d5e0a",
+          "width": 299,
+          "height": 328,
+          "bytes": 14637
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUKlangModuleSlewedNoteOnEvent",
+      "visualClass": "WXUTimeLineModuleSlewedNoteOnEventView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineModuleSlewedNoteOnEventView/01.png",
+      "sourceGitBlobSha": "3f7b1f3757cb5c2db5a568dcc8ea8907a9268fcc",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUTimeLineModuleSlewedNoteOnEventViewTHUMB.png",
+          "gitBlobSha": "cc2aff9dbcff8704242512e89897a3de7c3aa96d",
+          "width": 320,
+          "height": 220,
+          "bytes": 22747
+        },
+        "MEDIUM": {
+          "filename": "WXUTimeLineModuleSlewedNoteOnEventViewMEDIUM.png",
+          "gitBlobSha": "3f7b1f3757cb5c2db5a568dcc8ea8907a9268fcc",
+          "width": 298,
+          "height": 329,
+          "bytes": 15176
+        },
+        "FULL": {
+          "filename": "WXUTimeLineModuleSlewedNoteOnEventViewFULL.png",
+          "gitBlobSha": "3f7b1f3757cb5c2db5a568dcc8ea8907a9268fcc",
+          "width": 298,
+          "height": 329,
+          "bytes": 15176
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUKlangTimeMorpherBasic",
+      "visualClass": "WXUTimeLineKlangMetalView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineKlangMetalView/01.png",
+      "sourceGitBlobSha": "6f9d32e856a4522e04b141b86a0a02e2742c9abe",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUTimeLineKlangMetalViewTHUMB.png",
+          "gitBlobSha": "ece1ee749b5e6701f63651e204b41c278ee1e4e6",
+          "width": 320,
+          "height": 220,
+          "bytes": 23261
+        },
+        "MEDIUM": {
+          "filename": "WXUTimeLineKlangMetalViewMEDIUM.png",
+          "gitBlobSha": "6f9d32e856a4522e04b141b86a0a02e2742c9abe",
+          "width": 802,
+          "height": 645,
+          "bytes": 35872
+        },
+        "FULL": {
+          "filename": "WXUTimeLineKlangMetalViewFULL.png",
+          "gitBlobSha": "6f9d32e856a4522e04b141b86a0a02e2742c9abe",
+          "width": 802,
+          "height": 645,
+          "bytes": 35872
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_Extension_DurationHacker",
+      "visualClass": "WXUMini_Extension_DurationHacker",
+      "sourcePath": "KLANG_IMAGES/WXUMini_Extension_DurationHacker/01.png",
+      "sourceGitBlobSha": "b21e8ba3365d400d3259a4adbe160064adb7cf6d",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_Extension_DurationHackerTHUMB.png",
+          "gitBlobSha": "ee2fb6813a84fe1aa4294dd4649f59ca6de2cc33",
+          "width": 320,
+          "height": 220,
+          "bytes": 14407
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_Extension_DurationHackerMEDIUM.png",
+          "gitBlobSha": "b21e8ba3365d400d3259a4adbe160064adb7cf6d",
+          "width": 249,
+          "height": 105,
+          "bytes": 10131
+        },
+        "FULL": {
+          "filename": "WXUMini_Extension_DurationHackerFULL.png",
+          "gitBlobSha": "b21e8ba3365d400d3259a4adbe160064adb7cf6d",
+          "width": 249,
+          "height": 105,
+          "bytes": 10131
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_Extension_RangeHacker",
+      "visualClass": "WXUMini_Extension_RangeHacker",
+      "sourcePath": "KLANG_IMAGES/WXUMini_Extension_RangeHacker/01.png",
+      "sourceGitBlobSha": "3a5e760cc98f65879d9cc35228c3537a8ad79ae1",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_Extension_RangeHackerTHUMB.png",
+          "gitBlobSha": "2caf633d664e027aeeaa2ea59d2228275ff4177c",
+          "width": 320,
+          "height": 220,
+          "bytes": 13783
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_Extension_RangeHackerMEDIUM.png",
+          "gitBlobSha": "3a5e760cc98f65879d9cc35228c3537a8ad79ae1",
+          "width": 249,
+          "height": 105,
+          "bytes": 9547
+        },
+        "FULL": {
+          "filename": "WXUMini_Extension_RangeHackerFULL.png",
+          "gitBlobSha": "3a5e760cc98f65879d9cc35228c3537a8ad79ae1",
+          "width": 249,
+          "height": 105,
+          "bytes": 9547
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_Extension_Signal_Drift",
+      "visualClass": "WXUMini_Extension_Signal_Drift",
+      "sourcePath": "KLANG_IMAGES/WXUMini_Extension_Signal_Drift/01.png",
+      "sourceGitBlobSha": "9d9b76a557c505c33f8a5fae218d910a3acd5e7d",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_Extension_Signal_DriftTHUMB.png",
+          "gitBlobSha": "8080c235f0d30dc666caca64b9e76994b9241160",
+          "width": 320,
+          "height": 220,
+          "bytes": 13118
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_Extension_Signal_DriftMEDIUM.png",
+          "gitBlobSha": "9d9b76a557c505c33f8a5fae218d910a3acd5e7d",
+          "width": 249,
+          "height": 105,
+          "bytes": 8838
+        },
+        "FULL": {
+          "filename": "WXUMini_Extension_Signal_DriftFULL.png",
+          "gitBlobSha": "9d9b76a557c505c33f8a5fae218d910a3acd5e7d",
+          "width": 249,
+          "height": 105,
+          "bytes": 8838
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_Extension_Signal_Flutter",
+      "visualClass": "WXUMini_Extension_Signal_Flutter",
+      "sourcePath": "KLANG_IMAGES/WXUMini_Extension_Signal_Flutter/01.png",
+      "sourceGitBlobSha": "873ea3044bfc4a34a2c4219821787716d619fbda",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_Extension_Signal_FlutterTHUMB.png",
+          "gitBlobSha": "89d6c02f52c091f96885b175cf70aaeeda5b38b4",
+          "width": 320,
+          "height": 220,
+          "bytes": 13094
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_Extension_Signal_FlutterMEDIUM.png",
+          "gitBlobSha": "873ea3044bfc4a34a2c4219821787716d619fbda",
+          "width": 249,
+          "height": 105,
+          "bytes": 8845
+        },
+        "FULL": {
+          "filename": "WXUMini_Extension_Signal_FlutterFULL.png",
+          "gitBlobSha": "873ea3044bfc4a34a2c4219821787716d619fbda",
+          "width": 249,
+          "height": 105,
+          "bytes": 8845
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_Extension_Signal_Modulate",
+      "visualClass": "WXUMini_Extension_Signal_Modulate",
+      "sourcePath": "KLANG_IMAGES/WXUMini_Extension_Signal_Modulate/01.png",
+      "sourceGitBlobSha": "7e92fdf02d941cfc109ae690a0348ac8eac9b049",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_Extension_Signal_ModulateTHUMB.png",
+          "gitBlobSha": "41d67b141c98b3c7838e01445b00e22cfcba1f46",
+          "width": 320,
+          "height": 220,
+          "bytes": 16800
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_Extension_Signal_ModulateMEDIUM.png",
+          "gitBlobSha": "7e92fdf02d941cfc109ae690a0348ac8eac9b049",
+          "width": 249,
+          "height": 177,
+          "bytes": 12587
+        },
+        "FULL": {
+          "filename": "WXUMini_Extension_Signal_ModulateFULL.png",
+          "gitBlobSha": "7e92fdf02d941cfc109ae690a0348ac8eac9b049",
+          "width": 249,
+          "height": 177,
+          "bytes": 12587
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_Extension_Signal_Momentum",
+      "visualClass": "WXUMini_Extension_Signal_Momentum",
+      "sourcePath": "KLANG_IMAGES/WXUMini_Extension_Signal_Momentum/01.png",
+      "sourceGitBlobSha": "117d7c27a7545ee288319c501e81edca167a22f5",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_Extension_Signal_MomentumTHUMB.png",
+          "gitBlobSha": "b80fa3e4a4f2d5f46054144fce2a8f1fe91fc414",
+          "width": 320,
+          "height": 220,
+          "bytes": 13151
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_Extension_Signal_MomentumMEDIUM.png",
+          "gitBlobSha": "117d7c27a7545ee288319c501e81edca167a22f5",
+          "width": 249,
+          "height": 104,
+          "bytes": 8880
+        },
+        "FULL": {
+          "filename": "WXUMini_Extension_Signal_MomentumFULL.png",
+          "gitBlobSha": "117d7c27a7545ee288319c501e81edca167a22f5",
+          "width": 249,
+          "height": 104,
+          "bytes": 8880
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_Extension_Signal_Noise",
+      "visualClass": "WXUMini_Extension_Signal_Noise",
+      "sourcePath": "KLANG_IMAGES/WXUMini_Extension_Signal_Noise/01.png",
+      "sourceGitBlobSha": "4d2ae08ed8a1e63840daf58719b7947238f2215e",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_Extension_Signal_NoiseTHUMB.png",
+          "gitBlobSha": "9a107818a092816b02d6608f841e39c3774a80ec",
+          "width": 320,
+          "height": 220,
+          "bytes": 13400
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_Extension_Signal_NoiseMEDIUM.png",
+          "gitBlobSha": "4d2ae08ed8a1e63840daf58719b7947238f2215e",
+          "width": 248,
+          "height": 105,
+          "bytes": 8979
+        },
+        "FULL": {
+          "filename": "WXUMini_Extension_Signal_NoiseFULL.png",
+          "gitBlobSha": "4d2ae08ed8a1e63840daf58719b7947238f2215e",
+          "width": 248,
+          "height": 105,
+          "bytes": 8979
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_Extension_Signal_Vibrato",
+      "visualClass": "WXUMini_Extension_Signal_Vibrato",
+      "sourcePath": "KLANG_IMAGES/WXUMini_Extension_Signal_Vibrato/01.png",
+      "sourceGitBlobSha": "eeee851915694a5b5ab1d1a1c2f2728b7ecf1748",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_Extension_Signal_VibratoTHUMB.png",
+          "gitBlobSha": "65fd059ca85c8dfcaff1c1d8df8db3c8dc9a4268",
+          "width": 320,
+          "height": 220,
+          "bytes": 16445
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_Extension_Signal_VibratoMEDIUM.png",
+          "gitBlobSha": "eeee851915694a5b5ab1d1a1c2f2728b7ecf1748",
+          "width": 249,
+          "height": 177,
+          "bytes": 12440
+        },
+        "FULL": {
+          "filename": "WXUMini_Extension_Signal_VibratoFULL.png",
+          "gitBlobSha": "eeee851915694a5b5ab1d1a1c2f2728b7ecf1748",
+          "width": 249,
+          "height": 177,
+          "bytes": 12440
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_Extension_Timepoint_Glitcher",
+      "visualClass": "WXUMini_Extension_Timepoint_Glitcher",
+      "sourcePath": "KLANG_IMAGES/WXUMini_Extension_Timepoint_Glitcher/01.png",
+      "sourceGitBlobSha": "67de37c7a085261840c0a630e4623d05f2414ea9",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_Extension_Timepoint_GlitcherTHUMB.png",
+          "gitBlobSha": "5899edd4f2e7185982885af0aff8a679f1572ad3",
+          "width": 320,
+          "height": 220,
+          "bytes": 13785
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_Extension_Timepoint_GlitcherMEDIUM.png",
+          "gitBlobSha": "67de37c7a085261840c0a630e4623d05f2414ea9",
+          "width": 249,
+          "height": 105,
+          "bytes": 9435
+        },
+        "FULL": {
+          "filename": "WXUMini_Extension_Timepoint_GlitcherFULL.png",
+          "gitBlobSha": "67de37c7a085261840c0a630e4623d05f2414ea9",
+          "width": 249,
+          "height": 105,
+          "bytes": 9435
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_Extension_TriggerSurpressor",
+      "visualClass": "WXUMini_Extension_TriggerSurpressor",
+      "sourcePath": "KLANG_IMAGES/WXUMini_Extension_TriggerSurpressor/01.png",
+      "sourceGitBlobSha": "7c86ab2bc5ead7f86b731faf64671baf2e5c04b1",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_Extension_TriggerSurpressorTHUMB.png",
+          "gitBlobSha": "3dd6c9411051fa279a3535fc69d5941d0882a812",
+          "width": 320,
+          "height": 220,
+          "bytes": 14378
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_Extension_TriggerSurpressorMEDIUM.png",
+          "gitBlobSha": "7c86ab2bc5ead7f86b731faf64671baf2e5c04b1",
+          "width": 249,
+          "height": 105,
+          "bytes": 10158
+        },
+        "FULL": {
+          "filename": "WXUMini_Extension_TriggerSurpressorFULL.png",
+          "gitBlobSha": "7c86ab2bc5ead7f86b731faf64671baf2e5c04b1",
+          "width": 249,
+          "height": 105,
+          "bytes": 10158
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_Extension_VelocityHacker",
+      "visualClass": "WXUMini_Extension_VelocityHacker",
+      "sourcePath": "KLANG_IMAGES/WXUMini_Extension_VelocityHacker/01.png",
+      "sourceGitBlobSha": "fcb150564e7dfbbde82324a353d4fe2c937df648",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_Extension_VelocityHackerTHUMB.png",
+          "gitBlobSha": "32c77a36e83c0062cc4b261a34933877c22de279",
+          "width": 320,
+          "height": 220,
+          "bytes": 14137
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_Extension_VelocityHackerMEDIUM.png",
+          "gitBlobSha": "fcb150564e7dfbbde82324a353d4fe2c937df648",
+          "width": 248,
+          "height": 105,
+          "bytes": 9879
+        },
+        "FULL": {
+          "filename": "WXUMini_Extension_VelocityHackerFULL.png",
+          "gitBlobSha": "fcb150564e7dfbbde82324a353d4fe2c937df648",
+          "width": 248,
+          "height": 105,
+          "bytes": 9879
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_TriggerExtension_ArpegChord",
+      "visualClass": "WXUMini_TriggerExtension_ArpegChord",
+      "sourcePath": "KLANG_IMAGES/WXUMini_TriggerExtension_ArpegChord/01.png",
+      "sourceGitBlobSha": "bfea128f3eeb028d7546857fb157972afc38c7af",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_TriggerExtension_ArpegChordTHUMB.png",
+          "gitBlobSha": "5f5fae2f8946e0b9ac304a52e6c8a27abc39ac65",
+          "width": 320,
+          "height": 220,
+          "bytes": 11557
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_TriggerExtension_ArpegChordMEDIUM.png",
+          "gitBlobSha": "bfea128f3eeb028d7546857fb157972afc38c7af",
+          "width": 272,
+          "height": 155,
+          "bytes": 11175
+        },
+        "FULL": {
+          "filename": "WXUMini_TriggerExtension_ArpegChordFULL.png",
+          "gitBlobSha": "bfea128f3eeb028d7546857fb157972afc38c7af",
+          "width": 272,
+          "height": 155,
+          "bytes": 11175
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_TriggerExtension_Chord",
+      "visualClass": "WXUMini_TriggerExtension_Chord",
+      "sourcePath": "KLANG_IMAGES/WXUMini_TriggerExtension_Chord/01.png",
+      "sourceGitBlobSha": "0d6a4f62744e0c4d02cf3b8d29e01f59c8c9c4d8",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_TriggerExtension_ChordTHUMB.png",
+          "gitBlobSha": "02e0804f9afd796778c91089423b7dff4917ceec",
+          "width": 320,
+          "height": 220,
+          "bytes": 8870
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_TriggerExtension_ChordMEDIUM.png",
+          "gitBlobSha": "0d6a4f62744e0c4d02cf3b8d29e01f59c8c9c4d8",
+          "width": 273,
+          "height": 131,
+          "bytes": 8485
+        },
+        "FULL": {
+          "filename": "WXUMini_TriggerExtension_ChordFULL.png",
+          "gitBlobSha": "0d6a4f62744e0c4d02cf3b8d29e01f59c8c9c4d8",
+          "width": 273,
+          "height": 131,
+          "bytes": 8485
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_TriggerExtension_Cluster",
+      "visualClass": "WXUMini_TriggerExtension_Cluster",
+      "sourcePath": "KLANG_IMAGES/WXUMini_TriggerExtension_Cluster/01.png",
+      "sourceGitBlobSha": "7a8da8dbaeb22c7df92ecb87a11895850377b5ab",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_TriggerExtension_ClusterTHUMB.png",
+          "gitBlobSha": "2a68e5dece599f14090601832f483d7d991fbbd4",
+          "width": 320,
+          "height": 220,
+          "bytes": 6838
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_TriggerExtension_ClusterMEDIUM.png",
+          "gitBlobSha": "7a8da8dbaeb22c7df92ecb87a11895850377b5ab",
+          "width": 273,
+          "height": 103,
+          "bytes": 6306
+        },
+        "FULL": {
+          "filename": "WXUMini_TriggerExtension_ClusterFULL.png",
+          "gitBlobSha": "7a8da8dbaeb22c7df92ecb87a11895850377b5ab",
+          "width": 273,
+          "height": 103,
+          "bytes": 6306
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_TriggerExtension_Echo",
+      "visualClass": "WXUMini_TriggerExtension_Echo",
+      "sourcePath": "KLANG_IMAGES/WXUMini_TriggerExtension_Echo/01.png",
+      "sourceGitBlobSha": "51161e40852a4e436584176af652f666af42df3f",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_TriggerExtension_EchoTHUMB.png",
+          "gitBlobSha": "459be13fb184a6a506aa0836c184ce1b94919820",
+          "width": 320,
+          "height": 220,
+          "bytes": 7796
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_TriggerExtension_EchoMEDIUM.png",
+          "gitBlobSha": "51161e40852a4e436584176af652f666af42df3f",
+          "width": 273,
+          "height": 97,
+          "bytes": 7272
+        },
+        "FULL": {
+          "filename": "WXUMini_TriggerExtension_EchoFULL.png",
+          "gitBlobSha": "51161e40852a4e436584176af652f666af42df3f",
+          "width": 273,
+          "height": 97,
+          "bytes": 7272
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_TriggerExtension_Fan",
+      "visualClass": "WXUMini_TriggerExtension_Fan",
+      "sourcePath": "KLANG_IMAGES/WXUMini_TriggerExtension_Fan/01.png",
+      "sourceGitBlobSha": "44422364b17ad71dd23fb4839001aae336d8b55e",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_TriggerExtension_FanTHUMB.png",
+          "gitBlobSha": "e530dab3f8cb9cdcc008c02e8bc13daa33731853",
+          "width": 320,
+          "height": 220,
+          "bytes": 6945
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_TriggerExtension_FanMEDIUM.png",
+          "gitBlobSha": "44422364b17ad71dd23fb4839001aae336d8b55e",
+          "width": 272,
+          "height": 90,
+          "bytes": 6335
+        },
+        "FULL": {
+          "filename": "WXUMini_TriggerExtension_FanFULL.png",
+          "gitBlobSha": "44422364b17ad71dd23fb4839001aae336d8b55e",
+          "width": 272,
+          "height": 90,
+          "bytes": 6335
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_TriggerExtension_Linear",
+      "visualClass": "WXUMini_TriggerExtension_Linear",
+      "sourcePath": "KLANG_IMAGES/WXUMini_TriggerExtension_Linear/01.png",
+      "sourceGitBlobSha": "231f117d1f1cffb667d26d364d3203c4648069d9",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_TriggerExtension_LinearTHUMB.png",
+          "gitBlobSha": "e8d9169a3b19421936cb3d5f77372c757c3812be",
+          "width": 320,
+          "height": 220,
+          "bytes": 9910
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_TriggerExtension_LinearMEDIUM.png",
+          "gitBlobSha": "231f117d1f1cffb667d26d364d3203c4648069d9",
+          "width": 272,
+          "height": 97,
+          "bytes": 9251
+        },
+        "FULL": {
+          "filename": "WXUMini_TriggerExtension_LinearFULL.png",
+          "gitBlobSha": "231f117d1f1cffb667d26d364d3203c4648069d9",
+          "width": 272,
+          "height": 97,
+          "bytes": 9251
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_TriggerExtension_Mordent",
+      "visualClass": "WXUMini_TriggerExtension_Mordent",
+      "sourcePath": "KLANG_IMAGES/WXUMini_TriggerExtension_Mordent/01.png",
+      "sourceGitBlobSha": "47ae2ceae392d7fd4bd2a6cc288feca29b10c09f",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_TriggerExtension_MordentTHUMB.png",
+          "gitBlobSha": "48738afe5122d1d55ca49d53a9d75448a04aa0b0",
+          "width": 320,
+          "height": 220,
+          "bytes": 10719
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_TriggerExtension_MordentMEDIUM.png",
+          "gitBlobSha": "47ae2ceae392d7fd4bd2a6cc288feca29b10c09f",
+          "width": 272,
+          "height": 156,
+          "bytes": 10375
+        },
+        "FULL": {
+          "filename": "WXUMini_TriggerExtension_MordentFULL.png",
+          "gitBlobSha": "47ae2ceae392d7fd4bd2a6cc288feca29b10c09f",
+          "width": 272,
+          "height": 156,
+          "bytes": 10375
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_TriggerExtension_Scatter",
+      "visualClass": "WXUMini_TriggerExtension_Scatter",
+      "sourcePath": "KLANG_IMAGES/WXUMini_TriggerExtension_Scatter/01.png",
+      "sourceGitBlobSha": "dff9ef3ae66e9ede4b95bfcfa2f8df97c51887b0",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_TriggerExtension_ScatterTHUMB.png",
+          "gitBlobSha": "086a57b2409a3f8a07f20a09fea8556d346419ff",
+          "width": 320,
+          "height": 220,
+          "bytes": 7711
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_TriggerExtension_ScatterMEDIUM.png",
+          "gitBlobSha": "dff9ef3ae66e9ede4b95bfcfa2f8df97c51887b0",
+          "width": 273,
+          "height": 96,
+          "bytes": 7135
+        },
+        "FULL": {
+          "filename": "WXUMini_TriggerExtension_ScatterFULL.png",
+          "gitBlobSha": "dff9ef3ae66e9ede4b95bfcfa2f8df97c51887b0",
+          "width": 273,
+          "height": 96,
+          "bytes": 7135
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_TriggerExtension_Spiral",
+      "visualClass": "WXUMini_TriggerExtension_Spiral",
+      "sourcePath": "KLANG_IMAGES/WXUMini_TriggerExtension_Spiral/01.png",
+      "sourceGitBlobSha": "87e690cce449016b0332cd971839944f9a7779d6",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_TriggerExtension_SpiralTHUMB.png",
+          "gitBlobSha": "2400158ddae7e867d29506e47ae408037a8955d2",
+          "width": 320,
+          "height": 220,
+          "bytes": 7581
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_TriggerExtension_SpiralMEDIUM.png",
+          "gitBlobSha": "87e690cce449016b0332cd971839944f9a7779d6",
+          "width": 271,
+          "height": 97,
+          "bytes": 7025
+        },
+        "FULL": {
+          "filename": "WXUMini_TriggerExtension_SpiralFULL.png",
+          "gitBlobSha": "87e690cce449016b0332cd971839944f9a7779d6",
+          "width": 271,
+          "height": 97,
+          "bytes": 7025
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_TriggerExtension_Trill",
+      "visualClass": "WXUMini_TriggerExtension_Trill",
+      "sourcePath": "KLANG_IMAGES/WXUMini_TriggerExtension_Trill/01.png",
+      "sourceGitBlobSha": "f4ce80b729d1c77ad12579fad395a3726c1bb536",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_TriggerExtension_TrillTHUMB.png",
+          "gitBlobSha": "9b489ef0616dcced66403778b0f947703db1aa55",
+          "width": 320,
+          "height": 220,
+          "bytes": 9761
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_TriggerExtension_TrillMEDIUM.png",
+          "gitBlobSha": "f4ce80b729d1c77ad12579fad395a3726c1bb536",
+          "width": 272,
+          "height": 156,
+          "bytes": 9363
+        },
+        "FULL": {
+          "filename": "WXUMini_TriggerExtension_TrillFULL.png",
+          "gitBlobSha": "f4ce80b729d1c77ad12579fad395a3726c1bb536",
+          "width": 272,
+          "height": 156,
+          "bytes": 9363
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMini_TriggerExtension_Turn",
+      "visualClass": "WXUMini_TriggerExtension_Turn",
+      "sourcePath": "KLANG_IMAGES/WXUMini_TriggerExtension_Turn/01.png",
+      "sourceGitBlobSha": "29da9969b595ef6b8887a74c12643f964306f6e3",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMini_TriggerExtension_TurnTHUMB.png",
+          "gitBlobSha": "3a251fbe5dd330ffaf6af2241bc9f14984a43795",
+          "width": 320,
+          "height": 220,
+          "bytes": 6150
+        },
+        "MEDIUM": {
+          "filename": "WXUMini_TriggerExtension_TurnMEDIUM.png",
+          "gitBlobSha": "29da9969b595ef6b8887a74c12643f964306f6e3",
+          "width": 273,
+          "height": 157,
+          "bytes": 5869
+        },
+        "FULL": {
+          "filename": "WXUMini_TriggerExtension_TurnFULL.png",
+          "gitBlobSha": "29da9969b595ef6b8887a74c12643f964306f6e3",
+          "width": 273,
+          "height": 157,
+          "bytes": 5869
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniADSRTriggerSurface",
+      "visualClass": "WXUMiniADSRTriggerSurface",
+      "sourcePath": "KLANG_IMAGES/WXUMiniADSRTriggerSurface/06.png",
+      "sourceGitBlobSha": "ec72fcd83695fa58f9dc51cb07f8993ed426f238",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniADSRTriggerSurfaceTHUMB.png",
+          "gitBlobSha": "1a4ba8267b8aa6874d521ad1ee260b3bf6362fb1",
+          "width": 320,
+          "height": 220,
+          "bytes": 39037
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniADSRTriggerSurfaceMEDIUM.png",
+          "gitBlobSha": "ec72fcd83695fa58f9dc51cb07f8993ed426f238",
+          "width": 473,
+          "height": 431,
+          "bytes": 39708
+        },
+        "FULL": {
+          "filename": "WXUMiniADSRTriggerSurfaceFULL.png",
+          "gitBlobSha": "ec72fcd83695fa58f9dc51cb07f8993ed426f238",
+          "width": 473,
+          "height": 431,
+          "bytes": 39708
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniAnnotationView",
+      "visualClass": "WXUMiniAnnotationView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniAnnotationView/01.png",
+      "sourceGitBlobSha": "09bfef38a4e4c406e9f73d02c60b16e339c2262a",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniAnnotationViewTHUMB.png",
+          "gitBlobSha": "b4a58c4aff7629a3b3d6b6e69346cb75fabc8b1e",
+          "width": 320,
+          "height": 220,
+          "bytes": 12238
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniAnnotationViewMEDIUM.png",
+          "gitBlobSha": "09bfef38a4e4c406e9f73d02c60b16e339c2262a",
+          "width": 596,
+          "height": 207,
+          "bytes": 17936
+        },
+        "FULL": {
+          "filename": "WXUMiniAnnotationViewFULL.png",
+          "gitBlobSha": "09bfef38a4e4c406e9f73d02c60b16e339c2262a",
+          "width": 596,
+          "height": 207,
+          "bytes": 17936
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniBigBangButtonSurface",
+      "visualClass": "WXUMiniBigBangButtonSurface",
+      "sourcePath": "KLANG_IMAGES/WXUMiniBigBangButtonSurface/01.png",
+      "sourceGitBlobSha": "ae5535560f1eb0d13c718832962c04ef0d7e3cc8",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniBigBangButtonSurfaceTHUMB.png",
+          "gitBlobSha": "39965e50992c7a83072c8173079ed3e289d8df89",
+          "width": 320,
+          "height": 220,
+          "bytes": 19877
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniBigBangButtonSurfaceMEDIUM.png",
+          "gitBlobSha": "ae5535560f1eb0d13c718832962c04ef0d7e3cc8",
+          "width": 201,
+          "height": 216,
+          "bytes": 14914
+        },
+        "FULL": {
+          "filename": "WXUMiniBigBangButtonSurfaceFULL.png",
+          "gitBlobSha": "ae5535560f1eb0d13c718832962c04ef0d7e3cc8",
+          "width": 201,
+          "height": 216,
+          "bytes": 14914
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniBigOnOffButtonSurface",
+      "visualClass": "WXUMiniBigOnOffButtonSurface",
+      "sourcePath": "KLANG_IMAGES/WXUMiniBigOnOffButtonSurface/01.png",
+      "sourceGitBlobSha": "375da819509ca25dca6adce6928ceeabfb36dcea",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniBigOnOffButtonSurfaceTHUMB.png",
+          "gitBlobSha": "25461f31cf4ecf20dcb2e71b9bc3548ada231da8",
+          "width": 320,
+          "height": 220,
+          "bytes": 5668
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniBigOnOffButtonSurfaceMEDIUM.png",
+          "gitBlobSha": "375da819509ca25dca6adce6928ceeabfb36dcea",
+          "width": 178,
+          "height": 189,
+          "bytes": 5279
+        },
+        "FULL": {
+          "filename": "WXUMiniBigOnOffButtonSurfaceFULL.png",
+          "gitBlobSha": "375da819509ca25dca6adce6928ceeabfb36dcea",
+          "width": 178,
+          "height": 189,
+          "bytes": 5279
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniBigOnOffSwitcherButtonSurface",
+      "visualClass": "WXUMiniBigOnOffSwitcherButtonSurface",
+      "sourcePath": "KLANG_IMAGES/WXUMiniBigOnOffSwitcherButtonSurface/01.png",
+      "sourceGitBlobSha": "c1031af4d2d5c9e4a0818306d5005d36d13d4ea7",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniBigOnOffSwitcherButtonSurfaceTHUMB.png",
+          "gitBlobSha": "f0bf010981f963cac673d5f38962f5e936252194",
+          "width": 320,
+          "height": 220,
+          "bytes": 5145
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniBigOnOffSwitcherButtonSurfaceMEDIUM.png",
+          "gitBlobSha": "c1031af4d2d5c9e4a0818306d5005d36d13d4ea7",
+          "width": 176,
+          "height": 189,
+          "bytes": 4750
+        },
+        "FULL": {
+          "filename": "WXUMiniBigOnOffSwitcherButtonSurfaceFULL.png",
+          "gitBlobSha": "c1031af4d2d5c9e4a0818306d5005d36d13d4ea7",
+          "width": 176,
+          "height": 189,
+          "bytes": 4750
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniButtonAssignView",
+      "visualClass": "WXUMiniButtonAssignView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniButtonAssignView/01.png",
+      "sourceGitBlobSha": "722166b440562290a581bea0d67700a4e2a5854f",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniButtonAssignViewTHUMB.png",
+          "gitBlobSha": "3df13ecaf8f230486e02c220270cb835caddee96",
+          "width": 320,
+          "height": 220,
+          "bytes": 12529
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniButtonAssignViewMEDIUM.png",
+          "gitBlobSha": "722166b440562290a581bea0d67700a4e2a5854f",
+          "width": 416,
+          "height": 166,
+          "bytes": 13430
+        },
+        "FULL": {
+          "filename": "WXUMiniButtonAssignViewFULL.png",
+          "gitBlobSha": "722166b440562290a581bea0d67700a4e2a5854f",
+          "width": 416,
+          "height": 166,
+          "bytes": 13430
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniCalculatorSurfaceView",
+      "visualClass": "WXUMiniCalculatorSurfaceView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniCalculatorSurfaceView/07.png",
+      "sourceGitBlobSha": "f47694970829bcea0356a473c5ae1a831d2eea4d",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniCalculatorSurfaceViewTHUMB.png",
+          "gitBlobSha": "1be78df9d2e5efda0054c8fedd9ce78fad68640e",
+          "width": 320,
+          "height": 220,
+          "bytes": 36471
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniCalculatorSurfaceViewMEDIUM.png",
+          "gitBlobSha": "f47694970829bcea0356a473c5ae1a831d2eea4d",
+          "width": 473,
+          "height": 431,
+          "bytes": 34086
+        },
+        "FULL": {
+          "filename": "WXUMiniCalculatorSurfaceViewFULL.png",
+          "gitBlobSha": "f47694970829bcea0356a473c5ae1a831d2eea4d",
+          "width": 473,
+          "height": 431,
+          "bytes": 34086
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniChordPianoView",
+      "visualClass": "WXUMiniChordPianoView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniChordPianoView/01.png",
+      "sourceGitBlobSha": "0765746125e3b1883e9f218c37e39dede5769c6c",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniChordPianoViewTHUMB.png",
+          "gitBlobSha": "55e2211f96da5e37ba6b8ee15b52f269e3d2f02c",
+          "width": 320,
+          "height": 220,
+          "bytes": 24512
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniChordPianoViewMEDIUM.png",
+          "gitBlobSha": "d8b689a04bd1d8d7cacda74df4765c906f4f482f",
+          "width": 960,
+          "height": 361,
+          "bytes": 56828
+        },
+        "FULL": {
+          "filename": "WXUMiniChordPianoViewFULL.png",
+          "gitBlobSha": "0765746125e3b1883e9f218c37e39dede5769c6c",
+          "width": 1108,
+          "height": 417,
+          "bytes": 30654
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniCountDownTriggerSurface",
+      "visualClass": "WXUMiniCountDownTriggerSurface",
+      "sourcePath": "KLANG_IMAGES/WXUMiniCountDownTriggerSurface/01.png",
+      "sourceGitBlobSha": "498b27e9966d494090492205dd0033b690f74f10",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniCountDownTriggerSurfaceTHUMB.png",
+          "gitBlobSha": "42fc5fe2b62a80c290bce9ceb237ca23120c7623",
+          "width": 320,
+          "height": 220,
+          "bytes": 26145
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniCountDownTriggerSurfaceMEDIUM.png",
+          "gitBlobSha": "498b27e9966d494090492205dd0033b690f74f10",
+          "width": 472,
+          "height": 341,
+          "bytes": 24185
+        },
+        "FULL": {
+          "filename": "WXUMiniCountDownTriggerSurfaceFULL.png",
+          "gitBlobSha": "498b27e9966d494090492205dd0033b690f74f10",
+          "width": 472,
+          "height": 341,
+          "bytes": 24185
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniDialConnectorView",
+      "visualClass": "WXUMiniDialConnectorView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniDialConnectorView/01.png",
+      "sourceGitBlobSha": "8e27c57151ded5803782497d07898f6377f66d2a",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniDialConnectorViewTHUMB.png",
+          "gitBlobSha": "4fcec39191851e2ac11d0cb0061cb6c2719ebfc6",
+          "width": 320,
+          "height": 220,
+          "bytes": 5678
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniDialConnectorViewMEDIUM.png",
+          "gitBlobSha": "8e27c57151ded5803782497d07898f6377f66d2a",
+          "width": 416,
+          "height": 105,
+          "bytes": 6001
+        },
+        "FULL": {
+          "filename": "WXUMiniDialConnectorViewFULL.png",
+          "gitBlobSha": "8e27c57151ded5803782497d07898f6377f66d2a",
+          "width": 416,
+          "height": 105,
+          "bytes": 6001
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniDrumPatternRachetMakerView",
+      "visualClass": "WXUMiniDrumPatternRachetMakerView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniDrumPatternRachetMakerView/01.png",
+      "sourceGitBlobSha": "816add34ca37b1cd9f4a10273631477b27a02e85",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniDrumPatternRachetMakerViewTHUMB.png",
+          "gitBlobSha": "0cfb9a624eb4d20bff8866966cb7effbebf38347",
+          "width": 320,
+          "height": 220,
+          "bytes": 21522
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniDrumPatternRachetMakerViewMEDIUM.png",
+          "gitBlobSha": "816add34ca37b1cd9f4a10273631477b27a02e85",
+          "width": 272,
+          "height": 254,
+          "bytes": 19783
+        },
+        "FULL": {
+          "filename": "WXUMiniDrumPatternRachetMakerViewFULL.png",
+          "gitBlobSha": "816add34ca37b1cd9f4a10273631477b27a02e85",
+          "width": 272,
+          "height": 254,
+          "bytes": 19783
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniDrumPatternView",
+      "visualClass": "WXUMiniDrumPatternView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniDrumPatternView/05.png",
+      "sourceGitBlobSha": "4329e3036ee73fcb3543ba3256d096a938d994e1",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniDrumPatternViewTHUMB.png",
+          "gitBlobSha": "56f7a105a519da84a23dbd210c76a43e25112455",
+          "width": 320,
+          "height": 220,
+          "bytes": 30333
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniDrumPatternViewMEDIUM.png",
+          "gitBlobSha": "4329e3036ee73fcb3543ba3256d096a938d994e1",
+          "width": 524,
+          "height": 482,
+          "bytes": 47934
+        },
+        "FULL": {
+          "filename": "WXUMiniDrumPatternViewFULL.png",
+          "gitBlobSha": "4329e3036ee73fcb3543ba3256d096a938d994e1",
+          "width": 524,
+          "height": 482,
+          "bytes": 47934
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniEquationSurface",
+      "visualClass": "WXUMiniEquationSurface",
+      "sourcePath": "KLANG_IMAGES/WXUMiniEquationSurface/06.png",
+      "sourceGitBlobSha": "6d1038952d6b083dcd6ecc82546aca9e8084fdc1",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniEquationSurfaceTHUMB.png",
+          "gitBlobSha": "b273d69869211fff58ee48fd124c65c86bc27133",
+          "width": 320,
+          "height": 220,
+          "bytes": 39718
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniEquationSurfaceMEDIUM.png",
+          "gitBlobSha": "6d1038952d6b083dcd6ecc82546aca9e8084fdc1",
+          "width": 473,
+          "height": 520,
+          "bytes": 48365
+        },
+        "FULL": {
+          "filename": "WXUMiniEquationSurfaceFULL.png",
+          "gitBlobSha": "6d1038952d6b083dcd6ecc82546aca9e8084fdc1",
+          "width": 473,
+          "height": 520,
+          "bytes": 48365
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniEventLinearVisualiserView",
+      "visualClass": "WXUMiniEventLinearVisualiserView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniEventLinearVisualiserView/01.png",
+      "sourceGitBlobSha": "d203553a416edadd9c8370c23e5ad8e7c5a31565",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniEventLinearVisualiserViewTHUMB.png",
+          "gitBlobSha": "13f59e1e95a3ac84cc3de2e938a0645caaa5093f",
+          "width": 320,
+          "height": 220,
+          "bytes": 23136
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniEventLinearVisualiserViewMEDIUM.png",
+          "gitBlobSha": "d203553a416edadd9c8370c23e5ad8e7c5a31565",
+          "width": 881,
+          "height": 449,
+          "bytes": 30760
+        },
+        "FULL": {
+          "filename": "WXUMiniEventLinearVisualiserViewFULL.png",
+          "gitBlobSha": "d203553a416edadd9c8370c23e5ad8e7c5a31565",
+          "width": 881,
+          "height": 449,
+          "bytes": 30760
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniEventProcessorView",
+      "visualClass": "WXUMiniEventProcessorView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniEventProcessorView/05.png",
+      "sourceGitBlobSha": "9de78c5da413732814a5615bc547066d5977f7f0",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniEventProcessorViewTHUMB.png",
+          "gitBlobSha": "c87088e4bad2e4f6ec1c73ebb4be71a526259910",
+          "width": 320,
+          "height": 220,
+          "bytes": 25237
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniEventProcessorViewMEDIUM.png",
+          "gitBlobSha": "9de78c5da413732814a5615bc547066d5977f7f0",
+          "width": 301,
+          "height": 229,
+          "bytes": 15701
+        },
+        "FULL": {
+          "filename": "WXUMiniEventProcessorViewFULL.png",
+          "gitBlobSha": "9de78c5da413732814a5615bc547066d5977f7f0",
+          "width": 301,
+          "height": 229,
+          "bytes": 15701
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniEventRadialVisualiserView",
+      "visualClass": "WXUMiniEventRadialVisualiserView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniEventRadialVisualiserView/01.png",
+      "sourceGitBlobSha": "09d26d4dc278f643bdc859d16de72e42c22ffd11",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniEventRadialVisualiserViewTHUMB.png",
+          "gitBlobSha": "6a4340aed93e0e25f97e91f8e97658ace2bd1bda",
+          "width": 320,
+          "height": 220,
+          "bytes": 12614
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniEventRadialVisualiserViewMEDIUM.png",
+          "gitBlobSha": "bed8434ebaa60901df14391bd48d61fe926f055e",
+          "width": 660,
+          "height": 660,
+          "bytes": 29684
+        },
+        "FULL": {
+          "filename": "WXUMiniEventRadialVisualiserViewFULL.png",
+          "gitBlobSha": "09d26d4dc278f643bdc859d16de72e42c22ffd11",
+          "width": 881,
+          "height": 881,
+          "bytes": 23054
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniEventVisualiserView",
+      "visualClass": "WXUMiniEventVisualiserView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniEventVisualiserView/01.png",
+      "sourceGitBlobSha": "2ae75fbff9e85ff3a393146845ead9fd60729ac0",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniEventVisualiserViewTHUMB.png",
+          "gitBlobSha": "6057825e9551ae4d4fbd90b37091d21e3e5e9460",
+          "width": 320,
+          "height": 220,
+          "bytes": 14527
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniEventVisualiserViewMEDIUM.png",
+          "gitBlobSha": "2ae75fbff9e85ff3a393146845ead9fd60729ac0",
+          "width": 881,
+          "height": 448,
+          "bytes": 14155
+        },
+        "FULL": {
+          "filename": "WXUMiniEventVisualiserViewFULL.png",
+          "gitBlobSha": "2ae75fbff9e85ff3a393146845ead9fd60729ac0",
+          "width": 881,
+          "height": 448,
+          "bytes": 14155
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniFineRangeControlSurface",
+      "visualClass": "WXUMiniFineRangeControlSurface",
+      "sourcePath": "KLANG_IMAGES/WXUMiniFineRangeControlSurface/01.png",
+      "sourceGitBlobSha": "7f6e5caf3d0bd277525629b895ee7cada1cfe8c7",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniFineRangeControlSurfaceTHUMB.png",
+          "gitBlobSha": "83a63be804c71accaf4dec0b06f0036b84f8e1cc",
+          "width": 320,
+          "height": 220,
+          "bytes": 14743
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniFineRangeControlSurfaceMEDIUM.png",
+          "gitBlobSha": "7f6e5caf3d0bd277525629b895ee7cada1cfe8c7",
+          "width": 219,
+          "height": 204,
+          "bytes": 14333
+        },
+        "FULL": {
+          "filename": "WXUMiniFineRangeControlSurfaceFULL.png",
+          "gitBlobSha": "7f6e5caf3d0bd277525629b895ee7cada1cfe8c7",
+          "width": 219,
+          "height": 204,
+          "bytes": 14333
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniImageProcessingVisualiserView",
+      "visualClass": "WXUMiniImageProcessingVisualiserView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniImageProcessingVisualiserView/05.png",
+      "sourceGitBlobSha": "b09de802d31a5780b85b21177b01d8f38c9d06b7",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniImageProcessingVisualiserViewTHUMB.png",
+          "gitBlobSha": "110fd8930a5a887a4386e94ac8073f4bd5941081",
+          "width": 320,
+          "height": 220,
+          "bytes": 61667
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniImageProcessingVisualiserViewMEDIUM.png",
+          "gitBlobSha": "05aba24bf1d8fb9ea76d91298e8a638a77edd526",
+          "width": 623,
+          "height": 660,
+          "bytes": 392705
+        },
+        "FULL": {
+          "filename": "WXUMiniImageProcessingVisualiserViewFULL.png",
+          "gitBlobSha": "b09de802d31a5780b85b21177b01d8f38c9d06b7",
+          "width": 746,
+          "height": 790,
+          "bytes": 517549
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniMaterialMutateWaveChunk",
+      "visualClass": "WXUMiniMaterialMutateWaveChunk",
+      "sourcePath": "KLANG_IMAGES/WXUMiniMaterialMutateWaveChunk/01.png",
+      "sourceGitBlobSha": "10fbd1fcffe8e1b8771b2967334f7a82a2010924",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniMaterialMutateWaveChunkTHUMB.png",
+          "gitBlobSha": "f6fc7388b27d21c0bd2b5838b2139d5b08b0f2e6",
+          "width": 320,
+          "height": 220,
+          "bytes": 18380
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniMaterialMutateWaveChunkMEDIUM.png",
+          "gitBlobSha": "10fbd1fcffe8e1b8771b2967334f7a82a2010924",
+          "width": 249,
+          "height": 185,
+          "bytes": 14286
+        },
+        "FULL": {
+          "filename": "WXUMiniMaterialMutateWaveChunkFULL.png",
+          "gitBlobSha": "10fbd1fcffe8e1b8771b2967334f7a82a2010924",
+          "width": 249,
+          "height": 185,
+          "bytes": 14286
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniMaterialMutateWaveMirrorChunk",
+      "visualClass": "WXUMiniMaterialMutateWaveMirrorChunk",
+      "sourcePath": "KLANG_IMAGES/WXUMiniMaterialMutateWaveMirrorChunk/01.png",
+      "sourceGitBlobSha": "ed0f50e457a2efb360764bffd3af309edfcf2ed9",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniMaterialMutateWaveMirrorChunkTHUMB.png",
+          "gitBlobSha": "a678789f14a8ce95fc6ace4a2a2b5d1869469f6f",
+          "width": 320,
+          "height": 220,
+          "bytes": 17223
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniMaterialMutateWaveMirrorChunkMEDIUM.png",
+          "gitBlobSha": "ed0f50e457a2efb360764bffd3af309edfcf2ed9",
+          "width": 248,
+          "height": 184,
+          "bytes": 13155
+        },
+        "FULL": {
+          "filename": "WXUMiniMaterialMutateWaveMirrorChunkFULL.png",
+          "gitBlobSha": "ed0f50e457a2efb360764bffd3af309edfcf2ed9",
+          "width": 248,
+          "height": 184,
+          "bytes": 13155
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniMaterialMutateWaveReverseChunk",
+      "visualClass": "WXUMiniMaterialMutateWaveReverseChunk",
+      "sourcePath": "KLANG_IMAGES/WXUMiniMaterialMutateWaveReverseChunk/01.png",
+      "sourceGitBlobSha": "5799ead94bbca9b5d9346cb7261afd82ac200732",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniMaterialMutateWaveReverseChunkTHUMB.png",
+          "gitBlobSha": "38067c36722eb0db15ad7af6d04579a6de5d9a3e",
+          "width": 320,
+          "height": 220,
+          "bytes": 18258
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniMaterialMutateWaveReverseChunkMEDIUM.png",
+          "gitBlobSha": "5799ead94bbca9b5d9346cb7261afd82ac200732",
+          "width": 248,
+          "height": 185,
+          "bytes": 14145
+        },
+        "FULL": {
+          "filename": "WXUMiniMaterialMutateWaveReverseChunkFULL.png",
+          "gitBlobSha": "5799ead94bbca9b5d9346cb7261afd82ac200732",
+          "width": 248,
+          "height": 185,
+          "bytes": 14145
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniMaterialMutateWaveShuffler",
+      "visualClass": "WXUMiniMaterialMutateWaveShuffler",
+      "sourcePath": "KLANG_IMAGES/WXUMiniMaterialMutateWaveShuffler/01.png",
+      "sourceGitBlobSha": "8028dc5613b52b917d7de56c85603cc1723ac44f",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniMaterialMutateWaveShufflerTHUMB.png",
+          "gitBlobSha": "58272df1ede910c16d1e78289046410e52a98084",
+          "width": 320,
+          "height": 220,
+          "bytes": 17115
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniMaterialMutateWaveShufflerMEDIUM.png",
+          "gitBlobSha": "8028dc5613b52b917d7de56c85603cc1723ac44f",
+          "width": 248,
+          "height": 184,
+          "bytes": 13082
+        },
+        "FULL": {
+          "filename": "WXUMiniMaterialMutateWaveShufflerFULL.png",
+          "gitBlobSha": "8028dc5613b52b917d7de56c85603cc1723ac44f",
+          "width": 248,
+          "height": 184,
+          "bytes": 13082
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniMaterialMutateWaveStutter",
+      "visualClass": "WXUMiniMaterialMutateWaveStutter",
+      "sourcePath": "KLANG_IMAGES/WXUMiniMaterialMutateWaveStutter/01.png",
+      "sourceGitBlobSha": "7b80118318e6fc1afecb2c7ad364eeb8bba87be3",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniMaterialMutateWaveStutterTHUMB.png",
+          "gitBlobSha": "d635bef1b74362b95523cd8833f15d842ab2ca3a",
+          "width": 320,
+          "height": 220,
+          "bytes": 18345
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniMaterialMutateWaveStutterMEDIUM.png",
+          "gitBlobSha": "7b80118318e6fc1afecb2c7ad364eeb8bba87be3",
+          "width": 249,
+          "height": 185,
+          "bytes": 14216
+        },
+        "FULL": {
+          "filename": "WXUMiniMaterialMutateWaveStutterFULL.png",
+          "gitBlobSha": "7b80118318e6fc1afecb2c7ad364eeb8bba87be3",
+          "width": 249,
+          "height": 185,
+          "bytes": 14216
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniMaterialResourceView",
+      "visualClass": "WXUMiniMaterialResourceView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniMaterialResourceView/01.png",
+      "sourceGitBlobSha": "0749e8eac4362966fab94bf38b781879a8f7111e",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniMaterialResourceViewTHUMB.png",
+          "gitBlobSha": "8e81621c68cdd173b8c493d17ad48d733313917e",
+          "width": 320,
+          "height": 220,
+          "bytes": 12608
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniMaterialResourceViewMEDIUM.png",
+          "gitBlobSha": "0749e8eac4362966fab94bf38b781879a8f7111e",
+          "width": 353,
+          "height": 183,
+          "bytes": 10706
+        },
+        "FULL": {
+          "filename": "WXUMiniMaterialResourceViewFULL.png",
+          "gitBlobSha": "0749e8eac4362966fab94bf38b781879a8f7111e",
+          "width": 353,
+          "height": 183,
+          "bytes": 10706
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniMaterialTransformerWaveElastic",
+      "visualClass": "WXUMiniMaterialTransformerWaveElastic",
+      "sourcePath": "KLANG_IMAGES/WXUMiniMaterialTransformerWaveElastic/01.png",
+      "sourceGitBlobSha": "35c16baf4aaee454612bf959f921c6c61dcf15c6",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniMaterialTransformerWaveElasticTHUMB.png",
+          "gitBlobSha": "2f2f304d94d21f85e2ea3a78112e42b4c914acb3",
+          "width": 320,
+          "height": 220,
+          "bytes": 16265
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniMaterialTransformerWaveElasticMEDIUM.png",
+          "gitBlobSha": "35c16baf4aaee454612bf959f921c6c61dcf15c6",
+          "width": 249,
+          "height": 152,
+          "bytes": 12037
+        },
+        "FULL": {
+          "filename": "WXUMiniMaterialTransformerWaveElasticFULL.png",
+          "gitBlobSha": "35c16baf4aaee454612bf959f921c6c61dcf15c6",
+          "width": 249,
+          "height": 152,
+          "bytes": 12037
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniMaterialTransformerWaveOrganic",
+      "visualClass": "WXUMiniMaterialTransformerWaveOrganic",
+      "sourcePath": "KLANG_IMAGES/WXUMiniMaterialTransformerWaveOrganic/01.png",
+      "sourceGitBlobSha": "58543e6701d66cc2907a40e6583da4a016add1de",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniMaterialTransformerWaveOrganicTHUMB.png",
+          "gitBlobSha": "c2a863e5e3065f6f59a6fcf0fc27870d905dfc53",
+          "width": 320,
+          "height": 220,
+          "bytes": 17057
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniMaterialTransformerWaveOrganicMEDIUM.png",
+          "gitBlobSha": "58543e6701d66cc2907a40e6583da4a016add1de",
+          "width": 249,
+          "height": 153,
+          "bytes": 12818
+        },
+        "FULL": {
+          "filename": "WXUMiniMaterialTransformerWaveOrganicFULL.png",
+          "gitBlobSha": "58543e6701d66cc2907a40e6583da4a016add1de",
+          "width": 249,
+          "height": 153,
+          "bytes": 12818
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniMaterialTransformerWavePercussive",
+      "visualClass": "WXUMiniMaterialTransformerWavePercussive",
+      "sourcePath": "KLANG_IMAGES/WXUMiniMaterialTransformerWavePercussive/01.png",
+      "sourceGitBlobSha": "94ec1e3a2b4115b942b3560892e279af956eed56",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniMaterialTransformerWavePercussiveTHUMB.png",
+          "gitBlobSha": "830b071a739e1f7375d650bad4c5d717b80bd40c",
+          "width": 320,
+          "height": 220,
+          "bytes": 16321
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniMaterialTransformerWavePercussiveMEDIUM.png",
+          "gitBlobSha": "94ec1e3a2b4115b942b3560892e279af956eed56",
+          "width": 249,
+          "height": 153,
+          "bytes": 12061
+        },
+        "FULL": {
+          "filename": "WXUMiniMaterialTransformerWavePercussiveFULL.png",
+          "gitBlobSha": "94ec1e3a2b4115b942b3560892e279af956eed56",
+          "width": 249,
+          "height": 153,
+          "bytes": 12061
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniMaterialTransformerWaveQuantizer",
+      "visualClass": "WXUMiniMaterialTransformerWaveQuantizer",
+      "sourcePath": "KLANG_IMAGES/WXUMiniMaterialTransformerWaveQuantizer/01.png",
+      "sourceGitBlobSha": "33caa937b4c95a625912aad0e0cd4eeab64487cc",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniMaterialTransformerWaveQuantizerTHUMB.png",
+          "gitBlobSha": "084a510d2af3b764c3a037cc520148c63eb0b694",
+          "width": 320,
+          "height": 220,
+          "bytes": 16096
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniMaterialTransformerWaveQuantizerMEDIUM.png",
+          "gitBlobSha": "33caa937b4c95a625912aad0e0cd4eeab64487cc",
+          "width": 249,
+          "height": 153,
+          "bytes": 11724
+        },
+        "FULL": {
+          "filename": "WXUMiniMaterialTransformerWaveQuantizerFULL.png",
+          "gitBlobSha": "33caa937b4c95a625912aad0e0cd4eeab64487cc",
+          "width": 249,
+          "height": 153,
+          "bytes": 11724
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniMaterialTransformerWaveRanger",
+      "visualClass": "WXUMiniMaterialTransformerWaveRanger",
+      "sourcePath": "KLANG_IMAGES/WXUMiniMaterialTransformerWaveRanger/01.png",
+      "sourceGitBlobSha": "79f5c40b6b17d9bbdff58e21d353d8e5dab86b32",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniMaterialTransformerWaveRangerTHUMB.png",
+          "gitBlobSha": "68abb4417e049300b9bd7bbdc768b2486d36bb7c",
+          "width": 320,
+          "height": 220,
+          "bytes": 18763
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniMaterialTransformerWaveRangerMEDIUM.png",
+          "gitBlobSha": "79f5c40b6b17d9bbdff58e21d353d8e5dab86b32",
+          "width": 249,
+          "height": 185,
+          "bytes": 14688
+        },
+        "FULL": {
+          "filename": "WXUMiniMaterialTransformerWaveRangerFULL.png",
+          "gitBlobSha": "79f5c40b6b17d9bbdff58e21d353d8e5dab86b32",
+          "width": 249,
+          "height": 185,
+          "bytes": 14688
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniMonophonicSequenceEditorView",
+      "visualClass": "WXUMiniMonophonicSequenceEditorView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniMonophonicSequenceEditorView/05.png",
+      "sourceGitBlobSha": "2ea8db732a1e0837e24520db422d7d742dfb40d7",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniMonophonicSequenceEditorViewTHUMB.png",
+          "gitBlobSha": "2009a64a44e2cc7fdc7f6155457c753e16fe7095",
+          "width": 320,
+          "height": 220,
+          "bytes": 30979
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniMonophonicSequenceEditorViewMEDIUM.png",
+          "gitBlobSha": "2ea8db732a1e0837e24520db422d7d742dfb40d7",
+          "width": 523,
+          "height": 586,
+          "bytes": 60508
+        },
+        "FULL": {
+          "filename": "WXUMiniMonophonicSequenceEditorViewFULL.png",
+          "gitBlobSha": "2ea8db732a1e0837e24520db422d7d742dfb40d7",
+          "width": 523,
+          "height": 586,
+          "bytes": 60508
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniMultiTriggerPatternTriggerView",
+      "visualClass": "WXUMiniMultiTriggerPatternTriggerView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniMultiTriggerPatternTriggerView/05.png",
+      "sourceGitBlobSha": "94b491768218f5e5faf8f8b116de35f971e56dab",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniMultiTriggerPatternTriggerViewTHUMB.png",
+          "gitBlobSha": "2cf297d6102aa42ab4b727dd144bcf48db22cfd7",
+          "width": 320,
+          "height": 220,
+          "bytes": 28394
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniMultiTriggerPatternTriggerViewMEDIUM.png",
+          "gitBlobSha": "94b491768218f5e5faf8f8b116de35f971e56dab",
+          "width": 590,
+          "height": 346,
+          "bytes": 47868
+        },
+        "FULL": {
+          "filename": "WXUMiniMultiTriggerPatternTriggerViewFULL.png",
+          "gitBlobSha": "94b491768218f5e5faf8f8b116de35f971e56dab",
+          "width": 590,
+          "height": 346,
+          "bytes": 47868
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniParametrixActiveConnectorView",
+      "visualClass": "WXUMiniParametrixActiveConnectorView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniParametrixActiveConnectorView/01.png",
+      "sourceGitBlobSha": "ac36400c81ff19c552b767d52058ea4c159706f5",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniParametrixActiveConnectorViewTHUMB.png",
+          "gitBlobSha": "7cf71c31206af4aff209ecffeb54cad1a323b98c",
+          "width": 320,
+          "height": 220,
+          "bytes": 5235
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniParametrixActiveConnectorViewMEDIUM.png",
+          "gitBlobSha": "ac36400c81ff19c552b767d52058ea4c159706f5",
+          "width": 415,
+          "height": 115,
+          "bytes": 5654
+        },
+        "FULL": {
+          "filename": "WXUMiniParametrixActiveConnectorViewFULL.png",
+          "gitBlobSha": "ac36400c81ff19c552b767d52058ea4c159706f5",
+          "width": 415,
+          "height": 115,
+          "bytes": 5654
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniParametrixControlConnectorView",
+      "visualClass": "WXUMiniParametrixControlConnectorView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniParametrixControlConnectorView/01.png",
+      "sourceGitBlobSha": "681699031dc9a24e14f219a46da670581ce19ef6",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniParametrixControlConnectorViewTHUMB.png",
+          "gitBlobSha": "1db7242ae5aab03b2789b2b4faf14bf879297d64",
+          "width": 320,
+          "height": 220,
+          "bytes": 7171
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniParametrixControlConnectorViewMEDIUM.png",
+          "gitBlobSha": "681699031dc9a24e14f219a46da670581ce19ef6",
+          "width": 416,
+          "height": 124,
+          "bytes": 7280
+        },
+        "FULL": {
+          "filename": "WXUMiniParametrixControlConnectorViewFULL.png",
+          "gitBlobSha": "681699031dc9a24e14f219a46da670581ce19ef6",
+          "width": 416,
+          "height": 124,
+          "bytes": 7280
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniParametrixSnapShotsView",
+      "visualClass": "WXUMiniParametrixSnapShotsView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniParametrixSnapShotsView/01.png",
+      "sourceGitBlobSha": "c59673d0eb3ac1f1703f52b9a0462ff58379ed81",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniParametrixSnapShotsViewTHUMB.png",
+          "gitBlobSha": "40ff0a193cdd3a8deb80d00841d7d532e03fbf8e",
+          "width": 320,
+          "height": 220,
+          "bytes": 20613
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniParametrixSnapShotsViewMEDIUM.png",
+          "gitBlobSha": "c59673d0eb3ac1f1703f52b9a0462ff58379ed81",
+          "width": 352,
+          "height": 247,
+          "bytes": 19554
+        },
+        "FULL": {
+          "filename": "WXUMiniParametrixSnapShotsViewFULL.png",
+          "gitBlobSha": "c59673d0eb3ac1f1703f52b9a0462ff58379ed81",
+          "width": 352,
+          "height": 247,
+          "bytes": 19554
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniPropertyActivationSurface",
+      "visualClass": "WXUMiniPropertyActivationSurface",
+      "sourcePath": "KLANG_IMAGES/WXUMiniPropertyActivationSurface/01.png",
+      "sourceGitBlobSha": "e9792f316b2ad10fd87fb7bf692676ba0a043be6",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniPropertyActivationSurfaceTHUMB.png",
+          "gitBlobSha": "79265c95042e84ccc540f99037d3254ecea0c223",
+          "width": 320,
+          "height": 220,
+          "bytes": 7985
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniPropertyActivationSurfaceMEDIUM.png",
+          "gitBlobSha": "e9792f316b2ad10fd87fb7bf692676ba0a043be6",
+          "width": 389,
+          "height": 103,
+          "bytes": 7534
+        },
+        "FULL": {
+          "filename": "WXUMiniPropertyActivationSurfaceFULL.png",
+          "gitBlobSha": "e9792f316b2ad10fd87fb7bf692676ba0a043be6",
+          "width": 389,
+          "height": 103,
+          "bytes": 7534
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniSimplePPQTriggerSurface",
+      "visualClass": "WXUMiniSimplePPQTriggerSurface",
+      "sourcePath": "KLANG_IMAGES/WXUMiniSimplePPQTriggerSurface/05.png",
+      "sourceGitBlobSha": "cc28b6cedf7fd0818321ab0d8e05a5a97be304b3",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniSimplePPQTriggerSurfaceTHUMB.png",
+          "gitBlobSha": "cf51b3e72528b590fc73f000abe1d24a4ebbf480",
+          "width": 320,
+          "height": 220,
+          "bytes": 15453
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniSimplePPQTriggerSurfaceMEDIUM.png",
+          "gitBlobSha": "cc28b6cedf7fd0818321ab0d8e05a5a97be304b3",
+          "width": 613,
+          "height": 93,
+          "bytes": 17266
+        },
+        "FULL": {
+          "filename": "WXUMiniSimplePPQTriggerSurfaceFULL.png",
+          "gitBlobSha": "cc28b6cedf7fd0818321ab0d8e05a5a97be304b3",
+          "width": 613,
+          "height": 93,
+          "bytes": 17266
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniSimpleTimerTriggerSurface",
+      "visualClass": "WXUMiniSimpleTimerTriggerSurface",
+      "sourcePath": "KLANG_IMAGES/WXUMiniSimpleTimerTriggerSurface/04.png",
+      "sourceGitBlobSha": "818c4337b128c5800e7a75a85f9e6fe46d1cce8b",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniSimpleTimerTriggerSurfaceTHUMB.png",
+          "gitBlobSha": "842048b3510ce1c1e58cacbbc9d9eb24b177850e",
+          "width": 320,
+          "height": 220,
+          "bytes": 13289
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniSimpleTimerTriggerSurfaceMEDIUM.png",
+          "gitBlobSha": "818c4337b128c5800e7a75a85f9e6fe46d1cce8b",
+          "width": 473,
+          "height": 61,
+          "bytes": 12474
+        },
+        "FULL": {
+          "filename": "WXUMiniSimpleTimerTriggerSurfaceFULL.png",
+          "gitBlobSha": "818c4337b128c5800e7a75a85f9e6fe46d1cce8b",
+          "width": 473,
+          "height": 61,
+          "bytes": 12474
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniSINGLESliderWithMappersView",
+      "visualClass": "WXUMiniSINGLESliderWithMappersView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniSINGLESliderWithMappersView/01.png",
+      "sourceGitBlobSha": "b9d382789728f1068827b2f5bc883f538532366e",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniSINGLESliderWithMappersViewTHUMB.png",
+          "gitBlobSha": "6843a65a0adf6d8c0e96702165710492dbb6fb73",
+          "width": 320,
+          "height": 220,
+          "bytes": 5659
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniSINGLESliderWithMappersViewMEDIUM.png",
+          "gitBlobSha": "b9d382789728f1068827b2f5bc883f538532366e",
+          "width": 123,
+          "height": 296,
+          "bytes": 5425
+        },
+        "FULL": {
+          "filename": "WXUMiniSINGLESliderWithMappersViewFULL.png",
+          "gitBlobSha": "b9d382789728f1068827b2f5bc883f538532366e",
+          "width": 123,
+          "height": 296,
+          "bytes": 5425
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniSliderConnectorView",
+      "visualClass": "WXUMiniSliderConnectorView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniSliderConnectorView/01.png",
+      "sourceGitBlobSha": "7ded7ab2c90294de49a499e6aee10799456ad7c6",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniSliderConnectorViewTHUMB.png",
+          "gitBlobSha": "27c06c3098b3b00645fb18c4da0729620a8f72a7",
+          "width": 320,
+          "height": 220,
+          "bytes": 6050
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniSliderConnectorViewMEDIUM.png",
+          "gitBlobSha": "7ded7ab2c90294de49a499e6aee10799456ad7c6",
+          "width": 416,
+          "height": 105,
+          "bytes": 6267
+        },
+        "FULL": {
+          "filename": "WXUMiniSliderConnectorViewFULL.png",
+          "gitBlobSha": "7ded7ab2c90294de49a499e6aee10799456ad7c6",
+          "width": 416,
+          "height": 105,
+          "bytes": 6267
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniSliderTriggerSurface",
+      "visualClass": "WXUMiniSliderTriggerSurface",
+      "sourcePath": "KLANG_IMAGES/WXUMiniSliderTriggerSurface/06.png",
+      "sourceGitBlobSha": "c26b8a052931bfa7b639709f18676f549ab948e8",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniSliderTriggerSurfaceTHUMB.png",
+          "gitBlobSha": "3a9d8d91f8df12396821101609974c3312507a12",
+          "width": 320,
+          "height": 220,
+          "bytes": 36963
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniSliderTriggerSurfaceMEDIUM.png",
+          "gitBlobSha": "c26b8a052931bfa7b639709f18676f549ab948e8",
+          "width": 472,
+          "height": 431,
+          "bytes": 28410
+        },
+        "FULL": {
+          "filename": "WXUMiniSliderTriggerSurfaceFULL.png",
+          "gitBlobSha": "c26b8a052931bfa7b639709f18676f549ab948e8",
+          "width": 472,
+          "height": 431,
+          "bytes": 28410
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniSliderWithMappersView",
+      "visualClass": "WXUMiniSliderWithMappersView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniSliderWithMappersView/01.png",
+      "sourceGitBlobSha": "bcf0d0bcf43762e097b2e7d52212f07e7b18748b",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniSliderWithMappersViewTHUMB.png",
+          "gitBlobSha": "b12e6f164e81dad4195e9334f1d1dfd139190eac",
+          "width": 320,
+          "height": 220,
+          "bytes": 8416
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniSliderWithMappersViewMEDIUM.png",
+          "gitBlobSha": "bcf0d0bcf43762e097b2e7d52212f07e7b18748b",
+          "width": 124,
+          "height": 296,
+          "bytes": 8257
+        },
+        "FULL": {
+          "filename": "WXUMiniSliderWithMappersViewFULL.png",
+          "gitBlobSha": "bcf0d0bcf43762e097b2e7d52212f07e7b18748b",
+          "width": 124,
+          "height": 296,
+          "bytes": 8257
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniSnapShotView",
+      "visualClass": "WXUMiniSnapShotView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniSnapShotView/01.png",
+      "sourceGitBlobSha": "8c0373c6a4589efea8bbecc090d332916e4c9269",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniSnapShotViewTHUMB.png",
+          "gitBlobSha": "928aaa389b465ddc17ec1c4db44b109c56be75a3",
+          "width": 320,
+          "height": 220,
+          "bytes": 8924
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniSnapShotViewMEDIUM.png",
+          "gitBlobSha": "8c0373c6a4589efea8bbecc090d332916e4c9269",
+          "width": 347,
+          "height": 184,
+          "bytes": 7692
+        },
+        "FULL": {
+          "filename": "WXUMiniSnapShotViewFULL.png",
+          "gitBlobSha": "8c0373c6a4589efea8bbecc090d332916e4c9269",
+          "width": 347,
+          "height": 184,
+          "bytes": 7692
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniTextFieldNumberTriggerView",
+      "visualClass": "WXUMiniTextFieldNumberTriggerView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniTextFieldNumberTriggerView/04.png",
+      "sourceGitBlobSha": "dc44bca525d609bab287628c4663dc7e867891ab",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniTextFieldNumberTriggerViewTHUMB.png",
+          "gitBlobSha": "141ab33021d0063a1eea546ac36002c775247bb8",
+          "width": 320,
+          "height": 220,
+          "bytes": 35159
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniTextFieldNumberTriggerViewMEDIUM.png",
+          "gitBlobSha": "dc44bca525d609bab287628c4663dc7e867891ab",
+          "width": 473,
+          "height": 317,
+          "bytes": 29257
+        },
+        "FULL": {
+          "filename": "WXUMiniTextFieldNumberTriggerViewFULL.png",
+          "gitBlobSha": "dc44bca525d609bab287628c4663dc7e867891ab",
+          "width": 473,
+          "height": 317,
+          "bytes": 29257
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniTextFieldPatternTriggerView",
+      "visualClass": "WXUMiniTextFieldPatternTriggerView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniTextFieldPatternTriggerView/04.png",
+      "sourceGitBlobSha": "ac777ce2e8822fb0c53d1a0f41afb7007348d26a",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniTextFieldPatternTriggerViewTHUMB.png",
+          "gitBlobSha": "767c8df11112dfea53edee604c63bb8d45dd2d51",
+          "width": 320,
+          "height": 220,
+          "bytes": 32084
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniTextFieldPatternTriggerViewMEDIUM.png",
+          "gitBlobSha": "ac777ce2e8822fb0c53d1a0f41afb7007348d26a",
+          "width": 472,
+          "height": 301,
+          "bytes": 27140
+        },
+        "FULL": {
+          "filename": "WXUMiniTextFieldPatternTriggerViewFULL.png",
+          "gitBlobSha": "ac777ce2e8822fb0c53d1a0f41afb7007348d26a",
+          "width": 472,
+          "height": 301,
+          "bytes": 27140
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniTrackerSequencerView",
+      "visualClass": "WXUMiniTrackerSequencerView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniTrackerSequencerView/01.png",
+      "sourceGitBlobSha": "75c642a151ccbf16ed9b599f3bf5e62237b4d5e2",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniTrackerSequencerViewTHUMB.png",
+          "gitBlobSha": "69b3d06bedec7f5169a4e8b91ea611599e36ca2d",
+          "width": 320,
+          "height": 220,
+          "bytes": 26448
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniTrackerSequencerViewMEDIUM.png",
+          "gitBlobSha": "099f8bd3831bfc9766979622a991d1be36880715",
+          "width": 355,
+          "height": 660,
+          "bytes": 87709
+        },
+        "FULL": {
+          "filename": "WXUMiniTrackerSequencerViewFULL.png",
+          "gitBlobSha": "75c642a151ccbf16ed9b599f3bf5e62237b4d5e2",
+          "width": 577,
+          "height": 1072,
+          "bytes": 67141
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniUserPlotTriggerSurface",
+      "visualClass": "WXUMiniUserPlotTriggerSurface",
+      "sourcePath": "KLANG_IMAGES/WXUMiniUserPlotTriggerSurface/07.png",
+      "sourceGitBlobSha": "803e89d50e3126d6add943f96b9ee7bd6693e78d",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniUserPlotTriggerSurfaceTHUMB.png",
+          "gitBlobSha": "232b9c9ef20089543700724b72272dd578d747f0",
+          "width": 320,
+          "height": 220,
+          "bytes": 42530
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniUserPlotTriggerSurfaceMEDIUM.png",
+          "gitBlobSha": "803e89d50e3126d6add943f96b9ee7bd6693e78d",
+          "width": 473,
+          "height": 430,
+          "bytes": 38224
+        },
+        "FULL": {
+          "filename": "WXUMiniUserPlotTriggerSurfaceFULL.png",
+          "gitBlobSha": "803e89d50e3126d6add943f96b9ee7bd6693e78d",
+          "width": 473,
+          "height": 430,
+          "bytes": 38224
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniVisualiserView",
+      "visualClass": "WXUMiniVisualiserView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniVisualiserView/02.png",
+      "sourceGitBlobSha": "a22f23ccedf5331216fc50f736ca423cd05e6bdf",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniVisualiserViewTHUMB.png",
+          "gitBlobSha": "7191593daa05787b5fee2567b14c94cdc2490496",
+          "width": 320,
+          "height": 220,
+          "bytes": 20614
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniVisualiserViewMEDIUM.png",
+          "gitBlobSha": "a22f23ccedf5331216fc50f736ca423cd05e6bdf",
+          "width": 374,
+          "height": 373,
+          "bytes": 26981
+        },
+        "FULL": {
+          "filename": "WXUMiniVisualiserViewFULL.png",
+          "gitBlobSha": "a22f23ccedf5331216fc50f736ca423cd05e6bdf",
+          "width": 374,
+          "height": 373,
+          "bytes": 26981
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniWavetableSkewSurface",
+      "visualClass": "WXUMiniWavetableSkewSurface",
+      "sourcePath": "KLANG_IMAGES/WXUMiniWavetableSkewSurface/01.png",
+      "sourceGitBlobSha": "eee3110fbf3da9d0b4dfe9d2d6ab60bc81c1f235",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniWavetableSkewSurfaceTHUMB.png",
+          "gitBlobSha": "6e03b7c9c7e01942c79b64ea1d3a953d9870aaba",
+          "width": 320,
+          "height": 220,
+          "bytes": 16864
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniWavetableSkewSurfaceMEDIUM.png",
+          "gitBlobSha": "eee3110fbf3da9d0b4dfe9d2d6ab60bc81c1f235",
+          "width": 273,
+          "height": 158,
+          "bytes": 12757
+        },
+        "FULL": {
+          "filename": "WXUMiniWavetableSkewSurfaceFULL.png",
+          "gitBlobSha": "eee3110fbf3da9d0b4dfe9d2d6ab60bc81c1f235",
+          "width": 273,
+          "height": 158,
+          "bytes": 12757
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMiniWoolView",
+      "visualClass": "WXUMiniWoolView",
+      "sourcePath": "KLANG_IMAGES/WXUMiniWoolView/07.png",
+      "sourceGitBlobSha": "e722da7d394ef9a925b6661c61dcb7a8d753b297",
+      "displayMode": "DARK_MODE",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUMiniWoolViewTHUMB.png",
+          "gitBlobSha": "6887c9541df72e30c809bddb727c2d4b93ab9b65",
+          "width": 320,
+          "height": 220,
+          "bytes": 25368
+        },
+        "MEDIUM": {
+          "filename": "WXUMiniWoolViewMEDIUM.png",
+          "gitBlobSha": "e722da7d394ef9a925b6661c61dcb7a8d753b297",
+          "width": 473,
+          "height": 473,
+          "bytes": 33432
+        },
+        "FULL": {
+          "filename": "WXUMiniWoolViewFULL.png",
+          "gitBlobSha": "e722da7d394ef9a925b6661c61dcb7a8d753b297",
+          "width": 473,
+          "height": 473,
+          "bytes": 33432
+        }
+      }
+    }
+  ]
+}
