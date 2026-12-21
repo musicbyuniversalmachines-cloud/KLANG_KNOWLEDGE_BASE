@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUGangKlangBopImpulseProcess",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing Timeline view source and authentic DARK_MODE MASTER review, 2026-12-21. Registered model implementation not reviewed; interface/visual knowledge only and tentative purpose, not live runtime QA.",
+    "purpose": "Timeline excitable control process with a turbulent/chaotic visualisation variant.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "The dedicated view inherits the Impulse interface and supports a Lorenz-style display for compatible chaotic models, alongside membrane and energy-field views.",
+      "Named tension, damping, pressure, radial and turbulence parameters are available as controls; their exact dynamic equations and response remain unverified."
+    ],
+    "limitations": [
+      "Registered model implementation was not found; excitation, evolution, reset and signal-output behaviour need model review. Visual mode is not proof of the mathematical output."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

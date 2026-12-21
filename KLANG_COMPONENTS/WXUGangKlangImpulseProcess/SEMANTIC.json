@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUGangKlangImpulseProcess",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing Timeline view source and authentic DARK_MODE MASTER review, 2026-12-21. Registered model implementation not reviewed; interface/visual knowledge only and tentative purpose, not live runtime QA.",
+    "purpose": "Timeline excitable control process with impulse-oriented visualisation.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "The view renders an impact/excitor model when available and supports different visual representations or scope mode.",
+      "The named inputs expose the control dimensions for impulse behaviour; actual excitation and decay law need source verification."
+    ],
+    "limitations": [
+      "Registered model implementation was not found; do not infer exact simulation, trigger response or mapping from the displayed grid."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

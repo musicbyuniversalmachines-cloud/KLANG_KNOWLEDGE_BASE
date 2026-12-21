@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUMiniSimpleTimerTriggerSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing class source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge, not live runtime QA.",
+    "purpose": "Millisecond-based repeating trigger source.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "While enabled, each millisecond timer tick issues a trigger and schedules its off event.",
+      "The selected interval also supplies the initial duration passed through common duration processing. Changing rate updates scheduling."
+    ],
+    "limitations": [
+      "Timing precision, simultaneous off/on ordering and actual output delivery are not runtime-tested."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

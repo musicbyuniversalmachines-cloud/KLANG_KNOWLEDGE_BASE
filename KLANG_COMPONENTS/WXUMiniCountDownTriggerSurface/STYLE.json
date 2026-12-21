@@ -1,5 +1,13 @@
 {
   "knowledgeRef": "WXUMiniCountDownTriggerSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing class source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge, not live runtime QA.",
+    "displayMode": "DARK_MODE",
+    "masterFilename": "01.png",
+    "masterImageRef": "KLANG_IMAGES/WXUMiniCountDownTriggerSurface/01.png",
+    "masterGitBlobSha": "498b27e9966d494090492205dd0033b690f74f10",
+    "observableLayout": "Two count fields above live DOWN/UP readouts with timing at the bottom.",
+    "otherStyles": "PENDING"
+  }
 }

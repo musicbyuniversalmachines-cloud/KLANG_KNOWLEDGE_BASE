@@ -1,5 +1,13 @@
 {
   "knowledgeRef": "WXUGangKlangImpulseProcess",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing Timeline view source and authentic DARK_MODE MASTER review, 2026-12-21. Registered model implementation not reviewed; interface/visual knowledge only and tentative purpose, not live runtime QA.",
+    "displayMode": "DARK_MODE",
+    "masterFilename": "01.png",
+    "masterImageRef": "KLANG_IMAGES/WXUTimeLineImpulseProcessView/01.png",
+    "masterGitBlobSha": "1c6b906b5666d67c5da28b07431429bc9b26e8fa",
+    "observableLayout": "Dark cell grid with two mode dots; duration tabs and named parameter inputs.",
+    "otherStyles": "PENDING"
+  }
 }

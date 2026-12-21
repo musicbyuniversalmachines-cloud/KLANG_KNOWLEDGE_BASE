@@ -1,5 +1,30 @@
 {
   "knowledgeRef": "WXUMiniBigBangButtonSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing class source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge, not live runtime QA.",
+    "visibleTitle": "BANG",
+    "displayName": "BANG",
+    "commonInterfaceRef": "KLANG_FAMILIES/SURFACE_COMMON_INTERFACE.md",
+    "controls": [
+      "BANG click area",
+      "Editable millisecond field",
+      "Minimum rate and quantisation rate in the inspector",
+      "Shared trigger pitch/velocity and duration controls where exposed"
+    ],
+    "initialState": [
+      "1000 displayed (ms)",
+      "Minimum 10 ms, quantisation 1 ms in source initializer"
+    ],
+    "inputs": [
+      "Manual click or incoming KLANG trigger"
+    ],
+    "outputs": [
+      "One primary trigger output; no declared numeric value outputs"
+    ],
+    "limitations": [
+      "Exact interaction of extension timing and custom duration settings remains to be tested."
+    ],
+    "evidence": "Class source review and owner-declared as-added image"
+  }
 }

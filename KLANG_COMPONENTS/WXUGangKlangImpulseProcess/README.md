@@ -21,4 +21,7 @@ Status: PLACEHOLDER — static registration extracted; detailed component behavi
 
 ## Further extraction
 
-Interface, properties, behaviour, semantics, style and examples remain pending. Model inheritance and source family remain pending unless separately verified.
+- [Component knowledge](COMPONENT.md)
+- [Interface](INTERFACE.json), [semantic purpose and behaviour](SEMANTIC.json), [style and MASTER](STYLE.json)
+- [Common Timeline interface](../../KLANG_FAMILIES/TIMELINE_COMMON_INTERFACE.md)
+- Verified musical patch examples, incomplete controls and runtime validation remain pending. Model inheritance, source family and underlying implementation remain unverified unless separately established.

@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUMiniSimplePPQTriggerSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing class source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge, not live runtime QA.",
+    "purpose": "Clock-synchronised trigger source with a selectable timing division.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "Each sequence step schedules a KLANG trigger and trigger-off, subject to configured extensions and trigger suppression.",
+      "The division selector determines pulse timing through the shared sequence engine."
+    ],
+    "limitations": [
+      "Exact timing conversion for all divisions, clock configuration dependencies and live trigger duration not verified."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

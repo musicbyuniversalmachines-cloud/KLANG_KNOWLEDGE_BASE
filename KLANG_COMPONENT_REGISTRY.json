@@ -17,7 +17,7 @@
       "sourceFamilies": [
         "SURFACE_TRIGGER_TYPES"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniSimpleTimerTriggerSurface",
       "sharedImageRefs": [],
       "registrations": [
@@ -43,7 +43,7 @@
       "sourceFamilies": [
         "SURFACE_TRIGGER_TYPES"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniSimplePPQTriggerSurface",
       "sharedImageRefs": [],
       "registrations": [
@@ -69,7 +69,7 @@
       "sourceFamilies": [
         "SURFACE_TRIGGER_TYPES"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniCountDownTriggerSurface",
       "sharedImageRefs": [],
       "registrations": [
@@ -95,7 +95,7 @@
       "sourceFamilies": [
         "SURFACE_TRIGGER_TYPES"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniBigBangButtonSurface",
       "sharedImageRefs": [],
       "registrations": [
@@ -4386,7 +4386,7 @@
       "superclass": null,
       "sourceFamily": null,
       "sourceFamilies": [],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUTimeLineUserPlotProcessView",
       "sharedImageRefs": [],
       "registrations": [
@@ -4417,7 +4417,7 @@
       "superclass": null,
       "sourceFamily": null,
       "sourceFamilies": [],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUTimeLineADSRProcessView",
       "sharedImageRefs": [],
       "registrations": [
@@ -4448,7 +4448,7 @@
       "superclass": null,
       "sourceFamily": null,
       "sourceFamilies": [],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUTimeLineOneVoltADSRProcessView",
       "sharedImageRefs": [],
       "registrations": [
@@ -4479,7 +4479,7 @@
       "superclass": null,
       "sourceFamily": null,
       "sourceFamilies": [],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUTimeLineImpulseProcessView",
       "sharedImageRefs": [],
       "registrations": [
@@ -4510,7 +4510,7 @@
       "superclass": null,
       "sourceFamily": null,
       "sourceFamilies": [],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUTimeLineBopImpulseProcessView",
       "sharedImageRefs": [],
       "registrations": [
@@ -5291,7 +5291,7 @@
       "superclass": null,
       "sourceFamily": null,
       "sourceFamilies": [],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUTimeLineProcessMorphBaseView",
       "sharedImageRefs": [],
       "registrations": [

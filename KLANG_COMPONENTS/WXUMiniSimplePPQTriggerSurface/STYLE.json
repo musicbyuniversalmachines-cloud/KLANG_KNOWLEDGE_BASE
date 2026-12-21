@@ -1,5 +1,13 @@
 {
   "knowledgeRef": "WXUMiniSimplePPQTriggerSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing class source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge, not live runtime QA.",
+    "displayMode": "DARK_MODE",
+    "masterFilename": "05.png",
+    "masterImageRef": "KLANG_IMAGES/WXUMiniSimplePPQTriggerSurface/05.png",
+    "masterGitBlobSha": "cc28b6cedf7fd0818321ab0d8e05a5a97be304b3",
+    "observableLayout": "Compact horizontal row of division tabs; 16 highlighted orange.",
+    "otherStyles": "PENDING"
+  }
 }

@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXCalculatorSineWave",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing Timeline view source and authentic DARK_MODE MASTER review, 2026-12-21. Registered model implementation not reviewed; interface/visual knowledge only and tentative purpose, not live runtime QA.",
+    "purpose": "Timeline sine-wave morpher for cyclic control material.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "The registered Sine Wave is bound to the generic Timeline morpher view by owner confirmation.",
+      "The plot visualises the selected morpher; visible cycle/range controls concern the control signal over time."
+    ],
+    "limitations": [
+      "Sine model implementation not found; exact formula, phase meaning of Degree 1/2, sample timing, Lo Fi Level behaviour and output configuration remain unverified."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

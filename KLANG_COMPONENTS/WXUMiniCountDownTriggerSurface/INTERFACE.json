@@ -1,5 +1,31 @@
 {
   "knowledgeRef": "WXUMiniCountDownTriggerSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing class source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge, not live runtime QA.",
+    "visibleTitle": "COUNT",
+    "displayName": "COUNT",
+    "commonInterfaceRef": "KLANG_FAMILIES/SURFACE_COMMON_INTERFACE.md",
+    "controls": [
+      "DOWN and UP editable counts with steppers (1–64)",
+      "Two live counter displays",
+      "Shared duration field and ×1–×8 selection"
+    ],
+    "initialState": [
+      "DOWN 16; UP 16",
+      "Both live counters displayed as 0 before playback",
+      "×1 selected; 0ms displayed"
+    ],
+    "inputs": [
+      "Incoming KLANG trigger events advance the counters",
+      "DOWN/UP thresholds through the inspector"
+    ],
+    "outputs": [
+      "One primary trigger output; no declared numeric value outputs"
+    ],
+    "limitations": [
+      "The UP label denotes the active phase; its displayed remaining count decreases in this revision. Exact boundary/off-by-one playback timing and clock-source interactions are not runtime-tested."
+    ],
+    "evidence": "Class source review and owner-declared as-added image"
+  }
 }

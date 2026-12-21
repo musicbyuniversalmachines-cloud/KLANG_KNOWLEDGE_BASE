@@ -1,5 +1,30 @@
 {
   "knowledgeRef": "WXCalculatorSineWave",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing Timeline view source and authentic DARK_MODE MASTER review, 2026-12-21. Registered model implementation not reviewed; interface/visual knowledge only and tentative purpose, not live runtime QA.",
+    "visibleTitle": "SINE",
+    "displayName": "SINE",
+    "commonInterfaceRef": "KLANG_FAMILIES/TIMELINE_COMMON_INTERFACE.md",
+    "controls": [
+      "Sine waveform preview",
+      "Calculator selector where exposed by generic morpher view",
+      "Duration stretch ×1–×8; range and cycle properties through input section",
+      "Module-event/FH-2 connection controls when exposed"
+    ],
+    "initialState": [
+      "One sine cycle displayed in MASTER; ×1 selected",
+      "No numeric parameter defaults asserted"
+    ],
+    "inputs": [
+      "Visible inputs: Cycles, Degree 1, Degree 2, Range 1, Range 2, Range Transpose, Range Ceiling, Range Floor, Lo Fi Level"
+    ],
+    "outputs": [
+      "Generic morpher view provides value outputs and module-event/FH-2 connection; forward trigger is conditional on model support. Exact sine-specific topology needs model review."
+    ],
+    "limitations": [
+      "Sine model implementation not found; exact formula, phase meaning of Degree 1/2, sample timing, Lo Fi Level behaviour and output configuration remain unverified."
+    ],
+    "evidence": "View source review, registered model-to-view binding and owner-declared as-added image; model not reviewed"
+  }
 }

@@ -1,5 +1,18 @@
 {
   "knowledgeRef": "WXUMiniBigBangButtonSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing class source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge, not live runtime QA.",
+    "purpose": "Manual or event-driven single trigger with a configurable millisecond duration.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "Clicking BANG or receiving a trigger invokes a single event and schedules its trigger-off.",
+      "The millisecond setting supplies the starting duration; common duration processing and configured extensions can affect it.",
+      "Control-click is reserved for moving the surface rather than firing BANG."
+    ],
+    "limitations": [
+      "Exact interaction of extension timing and custom duration settings remains to be tested."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

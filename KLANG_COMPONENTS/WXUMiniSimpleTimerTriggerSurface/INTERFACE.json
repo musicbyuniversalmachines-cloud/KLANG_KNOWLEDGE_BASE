@@ -1,5 +1,30 @@
 {
   "knowledgeRef": "WXUMiniSimpleTimerTriggerSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing class source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge, not live runtime QA.",
+    "visibleTitle": null,
+    "displayName": "Simple Trigger",
+    "commonInterfaceRef": "KLANG_FAMILIES/SURFACE_COMMON_INTERFACE.md",
+    "controls": [
+      "Editable rate in milliseconds",
+      "Activation control",
+      "Rate, minimum rate and quantisation settings in inspector"
+    ],
+    "initialState": [
+      "1000 ms",
+      "Minimum 1 ms and quantisation 1 ms in source initializer"
+    ],
+    "inputs": [
+      "Master playback starts timer scheduling",
+      "Rate and activation settings; reset chaining where enabled"
+    ],
+    "outputs": [
+      "One primary trigger output; no declared numeric value outputs"
+    ],
+    "limitations": [
+      "Timing precision, simultaneous off/on ordering and actual output delivery are not runtime-tested."
+    ],
+    "evidence": "Class source review and owner-declared as-added image"
+  }
 }
