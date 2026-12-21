@@ -73,6 +73,24 @@ article.component { cursor:default; }
 @media(max-width:500px){#sem-dialog .detail-head{flex-direction:column;align-items:stretch;}.sem-head-actions{justify-content:space-between;}}
 @media(prefers-reduced-motion:reduce){.sem-orb i,.sem-orb b{animation:none;}.sem-orb i:nth-child(1){transform:rotateX(60deg) rotateZ(40deg);}.sem-orb i:nth-child(2){transform:rotateY(55deg) rotateZ(30deg);}.sem-orb i:nth-child(3){transform:rotateZ(-40deg) rotateY(55deg);}}
 
+
+/* Fictional agent task ticker. Activity messages do not execute network operations. */
+.agent-telemetry { display:flex; align-items:center; gap:13px; min-width:0; background:#080808; border-bottom:1px solid #382819; border-top:1px solid #382819; padding:10px 22px; color:#e99a55; overflow:hidden; }
+.agent-telemetry-label { display:flex; align-items:center; gap:7px; flex:none; color:#9d8a7b; font:10px/1.3 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.07em; }
+.agent-telemetry-dot { width:6px; height:6px; display:block; background:#f49b4e; border-radius:50%; box-shadow:0 0 7px #e98950; animation:agent-telemetry-pulse 1.2s ease-in-out infinite; }
+.agent-telemetry-window { flex:1; min-width:0; overflow:hidden; position:relative; }
+.agent-telemetry-message { display:block; font:12px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.035em; white-space:nowrap; width:max-content; min-width:100%; text-shadow:0 0 6px #a34f24; }
+.agent-telemetry-message.agent-tick { animation:agent-telemetry-enter .4s ease-out both; }
+.agent-telemetry-message.agent-scroll { animation:agent-telemetry-scroll 5.2s linear both; }
+.agent-telemetry-scan { width:76px; height:3px; background:#3b291d; position:relative; overflow:hidden; flex:none; }
+.agent-telemetry-scan i { position:absolute; top:0; bottom:0; width:24px; left:-24px; background:#e98950; box-shadow:0 0 6px #e98950; animation:agent-telemetry-scan 1.5s linear infinite; }
+@keyframes agent-telemetry-pulse { 0%,100%{opacity:.45}50%{opacity:1} }
+@keyframes agent-telemetry-enter { from{transform:translateX(20px);opacity:0}to{transform:translateX(0);opacity:1} }
+@keyframes agent-telemetry-scroll { 0%,15%{transform:translateX(0)}100%{transform:translateX(var(--agent-shift,0px))} }
+@keyframes agent-telemetry-scan { to{left:100%} }
+@media(max-width:650px){.agent-telemetry{padding:9px 14px;gap:8px;flex-wrap:wrap;}.agent-telemetry-window{flex-basis:100%;order:3;}.agent-telemetry-scan{margin-left:auto;}.agent-telemetry-message{font-size:11px;}}
+@media(prefers-reduced-motion:reduce){.agent-telemetry-dot,.agent-telemetry-message,.agent-telemetry-message.agent-tick,.agent-telemetry-message.agent-scroll,.agent-telemetry-scan i{animation:none;}.agent-telemetry-message{white-space:normal;width:auto;min-width:0;}.agent-telemetry-scan i{left:24px;}}
+
 </style>
 </head>
 <body>
@@ -102,6 +120,11 @@ article.component { cursor:default; }
 <dialog id="detail" aria-labelledby="detail-title"><div class="detail-head"><div><h2 id="detail-title"></h2><p id="detail-class" class="class-name"></p></div><button id="close-detail" aria-label="Close component details">Close ×</button></div><div id="detail-body"></div></dialog>
 <dialog id="sem-dialog" aria-labelledby="sem-name">
   <div class="detail-head"><div><p class="sem-kicker">KLANG / COMPONENT KNOWLEDGE</p><h2 id="sem-name"></h2><p id="sem-class" class="class-name"></p></div><div class="sem-head-actions"><div class="sem-agent" aria-label="Self-learning agent concept visualization, not a live learning process"><div class="sem-orb" aria-hidden="true"><i></i><i></i><i></i><b></b></div><div><span class="sem-agent-title">SELF-LEARNING AGENT</span><span class="sem-agent-active">IN OPERATION</span><span class="sem-agent-sim">Concept visualisation</span></div></div><button id="sem-close" aria-label="Close component knowledge">Close ×</button></div></div>
+  <div class="agent-telemetry" aria-label="Simulated agent task stream">
+    <span class="agent-telemetry-label"><span class="agent-telemetry-dot" aria-hidden="true"></span>SIMULATED TELEMETRY</span>
+    <div class="agent-telemetry-window"><span id="agent-telemetry-message" class="agent-telemetry-message">&gt; SCANNING NASA.GOV — IN PROGRESS</span></div>
+    <span class="agent-telemetry-scan" aria-hidden="true"><i></i></span>
+  </div>
   <div id="sem-tabs" class="sem-tabs" aria-label="Knowledge views"><button type="button" data-tab="overview" aria-pressed="true">Overview</button><button type="button" data-tab="interface" aria-pressed="false">Interface</button><button type="button" data-tab="md" aria-pressed="false">MD</button><button type="button" data-tab="json" aria-pressed="false">JSON</button></div>
   <p id="sem-load-status" role="status" aria-live="polite"></p><div id="sem-body"></div>
 </dialog>
@@ -348,10 +371,31 @@ function renderSem(){
  else if(semState.tab==="interface")semInterface(target);
  else semFileView(target,semState.tab);
 }
+/* Simulated task stream: fetch an editable list of phrases from the public repo.
+   Never dereference the domains or execute the operations described by its messages. */
+const agentFallback=["SCANNING NASA.GOV — IN PROGRESS","EXTRACTING ROCKET SCIENCE","RECONSTRUCTING THE YEAR 1986","CALCULATING THE BPM OF THE UNIVERSE","NEGOTIATING WITH A YAMAHA FB-01"];
+let agentMessages=agentFallback.slice(),agentTimer=null,agentListRequest=null,agentLast="",agentCursor=0;
+function stopAgentTicker(){if(agentTimer!==null){clearTimeout(agentTimer);agentTimer=null}}
+function nextAgentTicker(){
+ if(!$("sem-dialog").open)return;
+ let msg;if(agentCursor<2){msg=agentFallback[agentCursor++]}else{const choices=agentMessages.filter(m=>m!==agentLast);msg=choices[Math.floor(Math.random()*choices.length)]||agentFallback[agentCursor++%agentFallback.length]}
+ agentLast=msg;const node=$("agent-telemetry-message");node.textContent="> "+msg;node.classList.remove("agent-tick","agent-scroll");
+ // Short messages appear as terminal updates; long ones pan across the readable viewport.
+ const overflow=Math.max(0,node.scrollWidth-node.parentElement.clientWidth);node.style.setProperty("--agent-shift",(-overflow)+"px");void node.offsetWidth;
+ node.classList.add(overflow>0?"agent-scroll":"agent-tick");agentTimer=setTimeout(nextAgentTicker,overflow>0?5500:2600+Math.random()*1700);
+}
+function startAgentTicker(){
+ stopAgentTicker();agentCursor=0;agentLast="";nextAgentTicker();
+ if(!agentListRequest){agentListRequest=getJSON("WEBSITE/KLANGWEBSITE/AGENT_TELEMETRY.json").then(data=>{
+  const valid=Array.isArray(data.messages)?data.messages.filter(x=>typeof x==="string"&&x.trim()&&x.length<=180):[];
+  if(valid.length>1)agentMessages=[...new Set(valid)];
+ }).catch(()=>{agentListRequest=null})}
+}
+
 async function openSem(row){
  // Registration knowledgeRef is a single folder name; no external/private paths.
  if(!/^[A-Za-z0-9_]+$/.test(row.knowledge))return;
- const generation=semState.generation+1;semState={row,tab:"overview",records:new Map(),generation,mdFile:"COMPONENT.md",jsonFile:"SEMANTIC.json"};renderSem();$("sem-dialog").showModal();
+ const generation=semState.generation+1;semState={row,tab:"overview",records:new Map(),generation,mdFile:"COMPONENT.md",jsonFile:"SEMANTIC.json"};renderSem();$("sem-dialog").showModal();startAgentTicker();
  await Promise.all(SEM_FILES.map(async file=>{
   const record=await readKnowledge(row,file);
   if(semState.generation!==generation||!$("sem-dialog").open)return;
@@ -360,7 +404,7 @@ async function openSem(row){
 }
 $("sem-tabs").addEventListener("click",e=>{const tab=e.target.closest("button[data-tab]")?.dataset.tab;if(tab&&Object.hasOwn(semNames,tab)){semState.tab=tab;renderSem()}});
 $("sem-close").addEventListener("click",()=>$("sem-dialog").close());
-$("sem-dialog").addEventListener("close",()=>{semState.generation++;semState.row=null});
+$("sem-dialog").addEventListener("close",()=>{semState.generation++;semState.row=null;stopAgentTicker()});
 
 load();
 </script>
