@@ -2,5 +2,10 @@
   "status": "REFERENCED",
   "imageRef": "WXUTimeLineKlangMU128VoiceView",
   "sharedImageRefs": [],
-  "root": "../../KLANG_IMAGES/"
+  "root": "../../KLANG_IMAGES/",
+  "inspectorRef": "WXUTimeLineKlangMU128VoiceView/INSPECTOR",
+  "inspectorHistoryRef": "WXUTimeLineKlangMU128VoiceView/INSPECTOR/INSPECTOR_HISTORY.json",
+  "inspectorCaptureCount": 1,
+  "inspectorDisplayMode": "DARK_MODE",
+  "inspectorCoverage": "PARTIAL"
 }

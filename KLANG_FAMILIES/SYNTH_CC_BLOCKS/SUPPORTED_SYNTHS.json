@@ -90,7 +90,12 @@
               "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
               "masterConfirmedDate": "2026-12-21"
             }
-          }
+          },
+          "inspectorRef": "WXUTimeLineMU128EffectSendView/INSPECTOR",
+          "inspectorHistoryRef": "WXUTimeLineMU128EffectSendView/INSPECTOR/INSPECTOR_HISTORY.json",
+          "inspectorCaptureCount": 2,
+          "inspectorDisplayMode": "DARK_MODE",
+          "inspectorCoverage": "PARTIAL"
         },
         "SYSEX_EQ": {
           "moduleType": "SYSEX_EQ",
@@ -119,7 +124,12 @@
               "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
               "masterConfirmedDate": "2026-12-21"
             }
-          }
+          },
+          "inspectorRef": "WXUTimeLineMU128EqSendView/INSPECTOR",
+          "inspectorHistoryRef": "WXUTimeLineMU128EqSendView/INSPECTOR/INSPECTOR_HISTORY.json",
+          "inspectorCaptureCount": 2,
+          "inspectorDisplayMode": "DARK_MODE",
+          "inspectorCoverage": "PARTIAL"
         },
         "SYSEX_VOICE": {
           "moduleType": "SYSEX_VOICE",
@@ -148,7 +158,12 @@
               "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
               "masterConfirmedDate": "2026-12-21"
             }
-          }
+          },
+          "inspectorRef": "WXUTimeLineKlangMU128VoiceView/INSPECTOR",
+          "inspectorHistoryRef": "WXUTimeLineKlangMU128VoiceView/INSPECTOR/INSPECTOR_HISTORY.json",
+          "inspectorCaptureCount": 1,
+          "inspectorDisplayMode": "DARK_MODE",
+          "inspectorCoverage": "PARTIAL"
         }
       }
     },

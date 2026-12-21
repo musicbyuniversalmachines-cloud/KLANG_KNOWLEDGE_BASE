@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "registeredClass": "WXUMU128EqSendBlock",
+  "visualClass": "WXUTimeLineMU128EqSendView",
+  "captureCategory": "INSPECTOR",
+  "coverage": "PARTIAL",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUMU128EqSendBlock",
+      "visualClass": "WXUTimeLineMU128EqSendView",
+      "hardwareProfileId": "YAMAHA_MU128",
+      "moduleType": "SYSEX_EQ",
+      "captureKind": "INSPECTOR",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED_SESSION",
+      "scrollPosition": "UPPER",
+      "scrollOrder": 1,
+      "visibleSections": [
+        "PROCESS_HEADER",
+        "SYNTH_DESTINATION",
+        "MASTER_EQ_TYPE_SELECTION",
+        "MIDI_THROTTLING",
+        "INPUT_RATE_LIMIT",
+        "PARAMETRIX"
+      ],
+      "coverage": "PARTIAL_SCROLL_VIEWPORT",
+      "coverageNotes": "Lower Parametrix content is clipped by the native viewport.",
+      "captureDate": "2026-12-21T21:45:50",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 21.45.50(1).png",
+      "sourceDimensions": [
+        2048,
+        1308
+      ],
+      "sourceSha256": "56fa135cfa0ac04d8d61377da8ea4704ebf57215999b5205fa32dbbcb528facb",
+      "cropRectangle": {
+        "x": 45,
+        "y": 92,
+        "width": 490,
+        "height": 1172
+      },
+      "dimensions": [
+        490,
+        1172
+      ],
+      "privacyRedactions": [
+        {
+          "x": 68,
+          "y": 150,
+          "width": 290,
+          "height": 19,
+          "reason": "runtime component instance identifier"
+        },
+        {
+          "x": 276,
+          "y": 451,
+          "width": 243,
+          "height": 26,
+          "reason": "local MIDI port name"
+        }
+      ],
+      "redactionCoordinateSystem": "original screenshot pixels",
+      "sha256": "ffecd59d38a0aa91ada78bdf7bb5c8ca8bce2e901d8ab4559fb93397590d3890",
+      "gitBlobSha": "03bbe35d3e35b16b736c7b103857a225662fe0d1",
+      "byteSize": 119992
+    },
+    {
+      "filename": "02.png",
+      "registeredClass": "WXUMU128EqSendBlock",
+      "visualClass": "WXUTimeLineMU128EqSendView",
+      "hardwareProfileId": "YAMAHA_MU128",
+      "moduleType": "SYSEX_EQ",
+      "captureKind": "INSPECTOR",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED_SESSION",
+      "scrollPosition": "LOWER",
+      "scrollOrder": 2,
+      "visibleSections": [
+        "PROCESS_HEADER",
+        "BURST_CONTROLS",
+        "PARAMETRIX_PARAMETER_EDITOR",
+        "EQ_PARAMETER_BANK"
+      ],
+      "coverage": "PARTIAL_SCROLL_VIEWPORT",
+      "coverageNotes": "Upper content clipped by native scrolling; parameter bank visible. Intermediate content not assumed complete.",
+      "captureDate": "2026-12-21T21:46:08",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 21.46.08(1).png",
+      "sourceDimensions": [
+        2048,
+        1308
+      ],
+      "sourceSha256": "10d26c2f4afae698778f50b053035273f4197ac83afdb919a596418b4a5def68",
+      "cropRectangle": {
+        "x": 45,
+        "y": 92,
+        "width": 490,
+        "height": 1172
+      },
+      "dimensions": [
+        490,
+        1172
+      ],
+      "privacyRedactions": [
+        {
+          "x": 68,
+          "y": 150,
+          "width": 290,
+          "height": 19,
+          "reason": "runtime component instance identifier"
+        }
+      ],
+      "redactionCoordinateSystem": "original screenshot pixels",
+      "sha256": "b68615a9bd0d40e91be51f4d683de7b5ef9effdbbb3da023664afb79ef8a5487",
+      "gitBlobSha": "a46f93dfbcbd953e437f20334e1151c1cf4d3b50",
+      "byteSize": 115347
+    }
+  ]
+}

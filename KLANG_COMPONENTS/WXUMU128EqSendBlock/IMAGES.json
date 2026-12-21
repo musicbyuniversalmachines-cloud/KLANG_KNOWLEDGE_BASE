@@ -2,5 +2,10 @@
   "status": "REFERENCED",
   "imageRef": "WXUTimeLineMU128EqSendView",
   "sharedImageRefs": [],
-  "root": "../../KLANG_IMAGES/"
+  "root": "../../KLANG_IMAGES/",
+  "inspectorRef": "WXUTimeLineMU128EqSendView/INSPECTOR",
+  "inspectorHistoryRef": "WXUTimeLineMU128EqSendView/INSPECTOR/INSPECTOR_HISTORY.json",
+  "inspectorCaptureCount": 2,
+  "inspectorDisplayMode": "DARK_MODE",
+  "inspectorCoverage": "PARTIAL"
 }
