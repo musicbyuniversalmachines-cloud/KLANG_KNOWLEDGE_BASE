@@ -896,11 +896,11 @@
       "sharedImageRefs": []
     },
     "WXCalculatorCosineWave": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineProcessMorphBaseView",
       "sharedImageRefs": []
     },
     "WXCalculatorSawWave": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineProcessMorphBaseView",
       "sharedImageRefs": []
     },
     "WXCalculatorSquareWave": {
@@ -912,7 +912,7 @@
       "sharedImageRefs": []
     },
     "WXCalculatorSmoothSine": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineProcessMorphBaseView",
       "sharedImageRefs": []
     },
     "WXUCalculatorNoise": {

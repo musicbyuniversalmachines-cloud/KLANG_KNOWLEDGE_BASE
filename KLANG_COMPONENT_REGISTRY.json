@@ -5323,7 +5323,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUTimeLineProcessMorphBaseView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -5337,9 +5337,10 @@
         }
       ],
       "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
-      "visualClass": null,
-      "visualClassStatus": "PENDING",
-      "visualSuperclass": null
+      "visualClass": "WXUTimeLineProcessMorphBaseView",
+      "visualClassStatus": "OWNER_CONFIRMED",
+      "visualSuperclass": "WXUTImeLineElementCompositeBasicView",
+      "visualSourceFamily": "TIMELINE_PROCESSES"
     },
     {
       "class": "WXCalculatorSawWave",
@@ -5353,7 +5354,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUTimeLineProcessMorphBaseView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -5367,9 +5368,10 @@
         }
       ],
       "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
-      "visualClass": null,
-      "visualClassStatus": "PENDING",
-      "visualSuperclass": null
+      "visualClass": "WXUTimeLineProcessMorphBaseView",
+      "visualClassStatus": "OWNER_CONFIRMED",
+      "visualSuperclass": "WXUTImeLineElementCompositeBasicView",
+      "visualSourceFamily": "TIMELINE_PROCESSES"
     },
     {
       "class": "WXCalculatorSquareWave",
@@ -5443,7 +5445,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUTimeLineProcessMorphBaseView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -5457,9 +5459,10 @@
         }
       ],
       "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
-      "visualClass": null,
-      "visualClassStatus": "PENDING",
-      "visualSuperclass": null
+      "visualClass": "WXUTimeLineProcessMorphBaseView",
+      "visualClassStatus": "OWNER_CONFIRMED",
+      "visualSuperclass": "WXUTImeLineElementCompositeBasicView",
+      "visualSourceFamily": "TIMELINE_PROCESSES"
     },
     {
       "class": "WXUCalculatorNoise",

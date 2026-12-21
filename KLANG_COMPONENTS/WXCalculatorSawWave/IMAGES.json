@@ -1,6 +1,6 @@
 {
-  "status": "NOT_FOUND",
-  "imageRef": null,
+  "status": "REFERENCED",
+  "imageRef": "WXUTimeLineProcessMorphBaseView",
   "sharedImageRefs": [],
   "root": "../../KLANG_IMAGES/"
 }
