@@ -62,3 +62,11 @@
   .ug-guide-thumb { flex-basis:72px; }
   .ug-guide-row { gap:8px; }
 }
+
+/* Adjacent guide entries and useful status for unwritten guides. */
+.ug-index .ug-guide-row + .ug-guide-row { border-top:0; }
+.ug-guide-thumb { grid-template: minmax(0,1fr) / minmax(0,1fr); }
+.ug-guide-thumb img { min-width:0; min-height:0; }
+.ug-guide-row--pending:hover h3 { color:var(--fg); }
+.ug-guide-row > .ug-guide-pending { color:var(--muted); font-size:12px; line-height:1.4; text-align:right; }
+@media(max-width:600px) { .ug-guide-row > .ug-guide-pending { font-size:10px; max-width:58px; } }
