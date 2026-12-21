@@ -1,6 +1,6 @@
 # KLANG WEBSITE DESIGN
 
-Updated: 19 December 2026
+Updated: 21 December 2026
 
 ## Purpose
 
@@ -73,6 +73,29 @@ No fixed tab count is required. A fragment link to a panel or an element inside 
 5. Reuse the shared CSS and JS. Adjust a named layout variation only when needed.
 6. Check unique IDs, label-to-panel mappings, default selection, keyboard navigation (left/right, Home and End), independent groups, video pause, deep links, mobile wrapping, and existing form/download actions. Confirm every original piece of required content and destination remains present.
 7. Commit changes to GitHub. If shared CSS changes, invalidate the appropriate stylesheet version. Upload the affected HTML and shared asset files to the GoDaddy host; verify those live pages after deployment.
+
+## Reusable component: COMPONENT THUMBNAIL GALLERY
+
+Established 21 December 2026 on `klang.html`: a static COMPONENTS. section below (not inside) the carousel, showing a selection of real KLANG components. The current gallery is experimental, not a complete component catalogue.
+
+### Source-to-website thumbnail workflow
+
+1. Resolve the component's exact registered class and image reference from the KLANG knowledge base (`KLANG_COMPONENTS/` and `KLANG_IMAGES/`). Inspect available image/style/history records and choose a clean, representative isolated component capture. Prefer a verified current-style MASTER when available; otherwise use a suitable archived capture (e.g. `01.png`) without claiming it represents the current release. Do not select Inspector-only, annotated, whole-machine or mixed-control captures for a component tile.
+2. Download the authentic source PNG from GitHub. Keep the knowledge-base original untouched. Record the source path/identity (and blob SHA or revision when available) so future refreshes can target the same component.
+3. Prepare a derivative thumbnail using aspect-ratio-preserving high-quality resampling (Lanczos). Fit the component within 304 × 204 pixels, without cropping, stretching or unnecessary upscaling, centred on a 320 × 220 pixel transparent PNG canvas. Optimise PNG output. Do not generate or redraw the UI.
+4. Name the derivative `<RegisteredClass>THUMB.png` (e.g. `WXUMiniMultiTriggerPatternTriggerViewTHUMB.png`) and write it into `WEBSITE/KLANGWEBSITE/IMAGES_KLANG/`. The source remains in the knowledge base; the website uses its own optimised asset rather than a raw GitHub image URL.
+5. Inspect the thumbnail contact sheet at intended display size. Check component identity, recognisability, aspect ratio, alpha/padding, consistent dimensions and file size. Reject unsuitable source images and choose a better capture. Verify actual PNG bytes and exact paths after upload.
+6. Update gallery markup with the local relative `IMAGES_KLANG/<RegisteredClass>THUMB.png` path, image dimensions, meaningful component name and a short factual functional description. Use visible captions as the accessible label for the thumbnail; avoid redundant alt text when the image merely illustrates that caption. Do not invent capabilities. If the corresponding guide exists, linking to it may be added later with approval.
+7. Commit the website page and its prepared image assets together. Verify the committed references and files. Hosting deployment is separate; upload the changed HTML and new/updated thumbnails to GoDaddy and then check the live page. When source images change, regenerate only the affected thumbnail(s) using the same stable destination filename, and check/update cache references as needed.
+
+### Gallery layout
+
+- Four columns on desktop, three at medium widths, and two on narrow screens. Keep the gallery outside the carousel, so all components remain browsable.
+- Use the established KLANG dark palette: borderless image tiles with subtly lighter charcoal (`#171717`), 12px rounded corners, internal padding and generous spacing. Keep images contained and centred; preserve each UI's proportions.
+- Keep the component name and concise description below the image tile, with name in the site's foreground colour and description in muted grey.
+- Mark the incomplete gallery with “Work in progress — not all components are shown.” Do not imply every component is represented or that an experimental guide exists for each image.
+
+First test: 18 component thumbnails prepared and committed from the existing knowledge base on 21 December 2026, approximately 366 KB total. The contact sheet was visually inspected; unsuitable Inspector/whole-view captures were replaced with clean Slow Wave and Visualiser examples. All files and page references were verified in GitHub; live visual review after hosting upload remains separate.
 
 ## Current status
 
