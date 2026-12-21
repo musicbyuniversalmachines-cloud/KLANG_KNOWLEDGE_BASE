@@ -1,0 +1,973 @@
+{
+  "schemaVersion": 1,
+  "imageRoot": "KLANG_IMAGES",
+  "classificationDate": "2026-12-21",
+  "provenance": "OWNER_DECLARED",
+  "scope": "Owner confirmed the ten dated new component captures from 21 December 2026 are DARK_MODE and the preceding archive images are LEGACY_DARK_MODE. No capture dates, empty-state provenance, or visual verification inferred for earlier images. Display mode is independent of capture kind. Future images require separate classification; do not infer style from ingestion date.",
+  "displayModes": {
+    "DARK_MODE": "Dark Mode",
+    "LEGACY_DARK_MODE": "Legacy Dark Mode"
+  },
+  "images": {
+    "CONTROLS_MIXED/CONTROLS_01/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "c8556960bbc89a5276d6bb5be89d46ceaf88a6f7"
+    },
+    "CONTROLS_MIXED/CONTROLS_01/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "e59ecfa439ce87a3db89cd2f3cb78265c6c6e0ab"
+    },
+    "CONTROLS_MIXED/CONTROLS_01/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "49f31b8df0b93793f4cfa7b8cd1ce24b60be4c72"
+    },
+    "CONTROLS_MIXED/CONTROLS_01/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "60bc568e9d7bb906436b3e0ca4c2a828e2ba8bef"
+    },
+    "CONTROLS_MIXED/CONTROLS_01/05.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "a134abe0ba628a303660a439a202d69ae01da2f3"
+    },
+    "CONTROLS_MIXED/CONTROLS_01/06.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "e9e6cb24391126a92c71b63f7e2600824f29a0fc"
+    },
+    "CONTROLS_MIXED/CONTROLS_01/07.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "9917f37dba495ecd8a5362cf6e74857ec978453a"
+    },
+    "CONTROLS_MIXED/CONTROLS_01/08.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "2e53b9a824e276651f198037587bfdb4dce90168"
+    },
+    "CONTROLS_MIXED/CONTROLS_01/09.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "a744b75c0d6c73ee94a694e6a6fbb1a32286bb94"
+    },
+    "CONTROLS_MIXED/CONTROLS_01/10.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "b2802c427cef1f731fe85cef369b1baaa88f615e"
+    },
+    "CONTROLS_MIXED/CONTROLS_01/11.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "07c119c90cd07db4210e0d5c0d86c225a44834db"
+    },
+    "CONTROLS_MIXED/CONTROLS_01/12.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "4848998bd88193c9091167772da4cfe78745398a"
+    },
+    "CONTROLS_MIXED/CONTROLS_01/13.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "b82605105df4f497604ca4153d7f9f2eebe9d846"
+    },
+    "CONTROLS_MIXED/CONTROLS_01/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "b38984caab32ae0affdd557f57d371e62f2fbf8a"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "46c168818b3a1482aad10b3a8c71535a62ea8536"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "d465e292e6e081888510673b132215c2187c1aba"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "bea2e63b07fd6091d905e0f72e98c65d6e1d5f19"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "07c057e2283fa20939aa20e4362ce848d639a1dc"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/05.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "58c2e613f9c14bfc3efa77d35783d9cd3ab2c3c2"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/06.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "90a3d6e088cc622d246176a2c4243782487b004f"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/07.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "d637ea0ee482b81e8155df6f29f8cef26613675c"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/08.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "fd7eb481f1cafd6339d9b14c58778c4ea91b1428"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/09.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "be1dc77de387c8b64c0a28cd5b973424361203d2"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "a49b1f3485da56a7f68dcebeed1ddbd9d7ffb760"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/FULL_DIALS.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "c8018226d58f052c4edcacb32b89f076c98342b3"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/FULL_ON_OFF.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "20f70136c8d7a14cfe5be62b1579018f5eaf1077"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/FULL_PARAMETRIX_ACTIVE_MULTIPLE.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "2cdc27b627d24fc4a5918cb5291184161f76fa23"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/FULL_PARAMETRIX_ACTIVE_SINGLE.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "3b4648b9c44e3728c17423ceae0d92c8c8bda3fa"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/FULL_PARAMETRIX_RANGES.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "3034c2b6536b9ea75a26d5b5c1f87c2801368ca7"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/FULL_SLIDERS.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "7d5f461b8a734406efedbba770766db91ff6c242"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/FULL_SWITCHER.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "455ce5b20ae60d4df729b92ed8c76595c9ac8fe0"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/IN_USE_DIALS.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "e18349fed836202bef5bd2c5f29d4f70a8123823"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/IN_USE_ON_OFF.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "252593ea25a904107f8d927172b82588afad7826"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/IN_USE_PARAMETRIX_ACTIVE_MULTIPLE.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "0a6ebb3177de4c0ac78df107b0eff4ac6ecf637e"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/IN_USE_PARAMETRIX_ACTIVE_SINGLE.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "4c62db4cd5873b85308c300b551191fe143787af"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/IN_USE_PARAMETRIX_RANGES.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "95edc727623f16a719d3852317f6c865a6ae2f88"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/IN_USE_SLIDERS.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "613e045b6a45b9a2573ca022ce8686335f017a92"
+    },
+    "CONTROLS_MIXED/CONTROLS_MIXED_02/IN_USE_SWITCHER.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "d58cc74d3d16a758969f64a4792c74d2a1a62dad"
+    },
+    "WXMusicPianoPlayView/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "03f06767d826cc456b5fce472cedb1b6b1860d67"
+    },
+    "WXMusicPianoPlayView/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "35d95a6ba93a0a8e71637d551fd2eeb09b11174b"
+    },
+    "WXMusicPianoPlayView/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "7535f06d17497040112743cf2bf901d8b1e4478b"
+    },
+    "WXMusicPianoPlayView/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "205db70fd3d3a8720bbb31e054720c263712d9a9"
+    },
+    "WXMusicPianoPlayView/ANNOTATED_CHORD.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "11f161c54f5214f7d4c2f5fd257b857d214d820a"
+    },
+    "WXMusicPianoPlayView/ANNOTATED_MONO.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "3e2ba697d5a6f1a775561c71d22440b33d19f1b3"
+    },
+    "WXMusicPianoPlayView/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "c67180f4a0323a5cf67022cb8fa1038cc43f20c0"
+    },
+    "WXMusicPianoPlayView/FULL_MENU.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "4e993ac15d2f09374f9ea38bbc047b55a376dc6a"
+    },
+    "WXUMiniADSRTriggerSurface/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "c1345e37c974e914262868342c7ba9f7b6c32678"
+    },
+    "WXUMiniADSRTriggerSurface/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "daf2b4b6365537f1363b99f2d0973a6b0e798b84"
+    },
+    "WXUMiniADSRTriggerSurface/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "a05feb066faf1d27f8ea448e0b9993465bad4fda"
+    },
+    "WXUMiniADSRTriggerSurface/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "05cdb8b65199af838b0fc44463cbb7b1b91fba70"
+    },
+    "WXUMiniADSRTriggerSurface/05.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "9d4b9a3cd01e2201283f4bf4623a460f02ba04af"
+    },
+    "WXUMiniADSRTriggerSurface/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "7ada3d95e56ef6e57fa44cd09c3a970f3fd54d66"
+    },
+    "WXUMiniADSRTriggerSurface/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "68f71edfd0ab1520209c0ed74db09ee013314094"
+    },
+    "WXUMiniBigBangButtonSurface/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "ae5535560f1eb0d13c718832962c04ef0d7e3cc8"
+    },
+    "WXUMiniCalculatorSurfaceView/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "38166f76af111a44846a0d56847b53c359760bed"
+    },
+    "WXUMiniCalculatorSurfaceView/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "e7dcc2561ffdb0bd2c0177212915b4811ac91ec4"
+    },
+    "WXUMiniCalculatorSurfaceView/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "441819fe5900088e9d624962fff7aa0174165451"
+    },
+    "WXUMiniCalculatorSurfaceView/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "7298570fa947817a7392756afa849f4c7c755857"
+    },
+    "WXUMiniCalculatorSurfaceView/05.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "623fa73af938a69f80a595192f7c7c9b35d064b4"
+    },
+    "WXUMiniCalculatorSurfaceView/06.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "b3003ab6efe14279088d8a885b9e8f8f8e9051b5"
+    },
+    "WXUMiniCalculatorSurfaceView/FULL_SCREEN.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "335ec030d187817d927dfa7e82663d562b858a6e"
+    },
+    "WXUMiniClockNumbersView/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "6f8e2d0b24061c818d25b53dc0514b4e30d2d3e3"
+    },
+    "WXUMiniClockNumbersView/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "5361dfe29363927efe9d569efb8d90091786d36a"
+    },
+    "WXUMiniClockNumbersView/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "d1f4a146df3cc3e14c2f036954f2c88b912a6221"
+    },
+    "WXUMiniClockNumbersView/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "07ae228808d38a4d045c0f4aaae8f4401997b4cd"
+    },
+    "WXUMiniClockNumbersView/05.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "ddccc51bbf05fb9ca1f6aa9fff24d8427456ffb8"
+    },
+    "WXUMiniClockNumbersView/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "9c20b5ca9762f30f8130230669d67067b7045c03"
+    },
+    "WXUMiniCountDownTriggerSurface/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "498b27e9966d494090492205dd0033b690f74f10"
+    },
+    "WXUMiniDrumPatternView/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "e8b6720eec91bbeefdf1a150b374c80a4d509948"
+    },
+    "WXUMiniDrumPatternView/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "6b7b25ac78d41c0daf7d4a42b3a6c803f2c30a96"
+    },
+    "WXUMiniDrumPatternView/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "8743db7b299cc60c5fdbcf6f79cf6f3f624c189b"
+    },
+    "WXUMiniDrumPatternView/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "81cbf5b4ef025a41445e17587bd33d457b66d391"
+    },
+    "WXUMiniDrumPatternView/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "9c1896a8ef5fafbfec51dc08960bf45d73667cc4"
+    },
+    "WXUMiniDrumPatternView/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "efd71ea82e39b0ac39fcd593d6cc2de92d6dd91b"
+    },
+    "WXUMiniEquationSurface/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "16712c435415c1920488d4a3c202462436bff662"
+    },
+    "WXUMiniEquationSurface/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "f6ae2a96df010cc4d7732b8559babdd3147a0fd6"
+    },
+    "WXUMiniEquationSurface/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "7ea5651fbfb332102b8ba9d916b5a1c1befffe31"
+    },
+    "WXUMiniEquationSurface/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "03c7067afe9f618d74d403a7f2f2a9a1cd8536d7"
+    },
+    "WXUMiniEquationSurface/05.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "97d4cfd32c403775c2bf2dd6719c682be4e3ab00"
+    },
+    "WXUMiniEquationSurface/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "0d09fec24b90f7212e84d30d04062175e28c010c"
+    },
+    "WXUMiniEquationSurface/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "7bcb1ce7c82e5f6f7894f6bbfc854a786298b72d"
+    },
+    "WXUMiniEventProcessorView/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "724aba4f886a9428512f1f4f2ebbe394fa5df715"
+    },
+    "WXUMiniEventProcessorView/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "e968d113ac8c6f32808b81bc78e40c5c4ba0986e"
+    },
+    "WXUMiniEventProcessorView/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "d3c2ea232bb740bedac3aa3b67fdf4450059e04a"
+    },
+    "WXUMiniEventProcessorView/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "50371c0b945f4689311d8c44e34523389086976a"
+    },
+    "WXUMiniEventProcessorView/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "b11109ba9a2fa3ede8af5e7b865d92ebce2c9e1d"
+    },
+    "WXUMiniEventProcessorView/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "53e3d7f47232706e0bfd790e847c019295d3992b"
+    },
+    "WXUMiniImageProcessingVisualiserView/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "b68c4cdb790ba5b6a9ec24a1c18a16d9dd158f65"
+    },
+    "WXUMiniImageProcessingVisualiserView/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "6db820138e9cdee0f2a4a81afbd9aa0c85029f66"
+    },
+    "WXUMiniImageProcessingVisualiserView/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "a028ea909b7b4cb45a231e8b3c3edb11e38b36ff"
+    },
+    "WXUMiniImageProcessingVisualiserView/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "bde597b0629528712033e211d3006e6ad80678e0"
+    },
+    "WXUMiniImageProcessingVisualiserView/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "71b567bd64cafb27a83d69fee51832a364b934e0"
+    },
+    "WXUMiniImageProcessingVisualiserView/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "9afaa5d69c1dac94f029ce0366185642f3ff8fd1"
+    },
+    "WXUMiniKlangMutatorBasicSurface/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "a57ffb1e64129d5598b4c080684d9dddaf85f9a4"
+    },
+    "WXUMiniKlangMutatorBasicSurface/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "ab806e4a79156634e125b99c42a89ee5618dff77"
+    },
+    "WXUMiniKlangMutatorBasicSurface/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "79802686ee589e69aced16b8326e46f1f78e27e0"
+    },
+    "WXUMiniKlangMutatorBasicSurface/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "edaaf0f6a9c206016fd9208a4d7cfa91cb92439b"
+    },
+    "WXUMiniKlangMutatorBasicSurface/05.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "43fd198a2f8f2588679842c1418c714c7769ac44"
+    },
+    "WXUMiniKlangMutatorBasicSurface/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "3b87dd8f5e945e1ce88eadffec10d21d163314fd"
+    },
+    "WXUMiniKlangMutatorBasicSurface/ANNOTATED_MIX.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "fe62fc5cdf440716e23745b74664af35adc66068"
+    },
+    "WXUMiniKlangMutatorBasicSurface/ANNOTATED_PULL_MORPH.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "1cdcdd2ae245a81a05ee228becec6c88e4cc6c80"
+    },
+    "WXUMiniKlangMutatorBasicSurface/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "cb6ddf2796597d43eb8820e194772c402cdaee25"
+    },
+    "WXUMiniMetalTextureSequencerView/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "cdaf1bf0c26c3b6ca3d21d8a97e21b62da947126"
+    },
+    "WXUMiniMetalTextureSequencerView/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "f40569a3b9e1f314a18b45ff2f764a91ef68328d"
+    },
+    "WXUMiniMonophonicSequenceEditorView/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "bc07be5f4ac3a3650b8fbad4b16e03472eec11a3"
+    },
+    "WXUMiniMonophonicSequenceEditorView/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "241a72fc315f368f7352d0346b0b460b0cf0e550"
+    },
+    "WXUMiniMonophonicSequenceEditorView/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "0e7a244531dcfbf31ab5a9852b32acc15da1c61a"
+    },
+    "WXUMiniMonophonicSequenceEditorView/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "2c41d4954a8a434f9b852baa9f9ba784ccff2229"
+    },
+    "WXUMiniMonophonicSequenceEditorView/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "b214c932d8244afd38717ff1d67a0393d11b73a9"
+    },
+    "WXUMiniMonophonicSequenceEditorView/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "219cbf960f1b5051254b6115e9ea9d784f7dc5c0"
+    },
+    "WXUMiniMultiTriggerPatternTriggerView/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "94ad86352d5fa20c92e4e97e536cc59348cc7986"
+    },
+    "WXUMiniMultiTriggerPatternTriggerView/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "6c50364b6d34b7e0458ed52a6c09a7916f3c594d"
+    },
+    "WXUMiniMultiTriggerPatternTriggerView/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "b828732527cc0e7bdb3557ec90c087d85e885cd0"
+    },
+    "WXUMiniMultiTriggerPatternTriggerView/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "c1a3058c343ae510a382c4e86bed6ef14cf660e3"
+    },
+    "WXUMiniParametrixVisualiser/ParametrixVisualiser_01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "4dfc24efcc5d45ed33f3039a7606e04b2b18ba99"
+    },
+    "WXUMiniParametrixVisualiser/ParametrixVisualiser_IN_USE_3_COMPONENTS.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "a2bcb5a4663da743549c50e27caf936effbbd311"
+    },
+    "WXUMiniPropertyMutatorBasicSurface/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "7c7cd4ebde42c984111170eee28c364ffa457749"
+    },
+    "WXUMiniPropertyMutatorBasicSurface/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "b0cdad97693f2ce6dfb56426b34e352b3f2aa6d9"
+    },
+    "WXUMiniPropertyMutatorBasicSurface/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "2f84aee855e74af9af0e2fa1472ae49a413c04aa"
+    },
+    "WXUMiniPropertyMutatorBasicSurface/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "9299ff9615f692f765759869383d99f27b08f1b2"
+    },
+    "WXUMiniPropertyMutatorBasicSurface/05.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "00af938b9fb8e8b007a96c7f63560683e806521b"
+    },
+    "WXUMiniPropertyMutatorBasicSurface/06.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "6c52ceedc34af0ccdcbd5a8137ff0870717bb1ab"
+    },
+    "WXUMiniPropertyMutatorBasicSurface/07.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "952342b651fe14fe723d4d1713286c72a92e1d39"
+    },
+    "WXUMiniPropertyMutatorBasicSurface/08.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "73a5133806141b2800d02fd742887febfd9f4be5"
+    },
+    "WXUMiniPropertyMutatorBasicSurface/09.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "4a120c7152849dd058c43fbb51c26c8e55f6a4fd"
+    },
+    "WXUMiniPropertyMutatorBasicSurface/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "a66a4b25557a4ce715868d343a0e31e85da7f18e"
+    },
+    "WXUMiniPropertyMutatorBasicSurface/ANNOTATED_SHIFT.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "83c0e7711d73c0e120dc577a988103fb4987a056"
+    },
+    "WXUMiniPropertyMutatorBasicSurface/ANNOTATED_SLOWER.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "d9a46d63223c5bca42acb2869f50e5eb3a1f582d"
+    },
+    "WXUMiniPropertyMutatorBasicSurface/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "d8e7ef3b174882034a0d63f7ec70acb1d00c61c3"
+    },
+    "WXUMiniSimplePPQTriggerSurface/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "9539e2cec7b9c582e935a7df2434e3f8142875d8"
+    },
+    "WXUMiniSimplePPQTriggerSurface/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "3d7fd9d1cfd70c662e7a787347f1e170b577be53"
+    },
+    "WXUMiniSimplePPQTriggerSurface/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "6ea75aafbee4dc199582478b7ad3519762a6d999"
+    },
+    "WXUMiniSimplePPQTriggerSurface/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "dcc2ff07355204e3b7d69a0a8fd4ead5069256a5"
+    },
+    "WXUMiniSimplePPQTriggerSurface/05.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "cc28b6cedf7fd0818321ab0d8e05a5a97be304b3"
+    },
+    "WXUMiniSimplePPQTriggerSurface/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "4bd4758056e7f180fb9d2e37e20ae7a2e2ecb317"
+    },
+    "WXUMiniSimplePPQTriggerSurface/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "776402e3eec8e722f1f97c70877c64e0ec4da851"
+    },
+    "WXUMiniSimpleTimerTriggerSurface/04.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "818c4337b128c5800e7a75a85f9e6fe46d1cce8b"
+    },
+    "WXUMiniSliderTriggerSurface/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "7cfa98ea3ae11e6b46d6a34b83631fa2ceee81ff"
+    },
+    "WXUMiniSliderTriggerSurface/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "a40d413806bc4d14bb88365ccb0821d8f3461033"
+    },
+    "WXUMiniSliderTriggerSurface/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "cfa3aaeb07a4a47ba66b33327143ee4f1b3ecff0"
+    },
+    "WXUMiniSliderTriggerSurface/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "00ddc549899b217063675577898ad6cfb6804756"
+    },
+    "WXUMiniSliderTriggerSurface/05.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "033f1129e78c6489f15bf617627406ddf5f80206"
+    },
+    "WXUMiniSliderTriggerSurface/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "5345cb9ce938f5ac3ab38e83ef9ed04c264b2725"
+    },
+    "WXUMiniSliderTriggerSurface/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "87551f339a7f7d4dea894289aec21d7f253b796b"
+    },
+    "WXUMiniTextFieldNumberTriggerView/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "b78462f200e5a5afe4309e64339fa0f1fc208c92"
+    },
+    "WXUMiniTextFieldNumberTriggerView/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "55fbee23e777c1a5e2f2939fabb4dab38921cf30"
+    },
+    "WXUMiniTextFieldNumberTriggerView/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "dc00d10e42afd552a7a688f562729694cc1d6edd"
+    },
+    "WXUMiniTextFieldNumberTriggerView/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "56294714c57b7476c335da0f4f428c274bb3afa0"
+    },
+    "WXUMiniTextFieldNumberTriggerView/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "ccba68439c4690d6b30eec3e9a2d4c59a9965179"
+    },
+    "WXUMiniTextFieldPatternTriggerView/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "2623fc1c725fa3b27dfe0cb572cec4d10bfc5f86"
+    },
+    "WXUMiniTextFieldPatternTriggerView/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "00b25e489f2b391b8d99fcf55b1d11c227d038a2"
+    },
+    "WXUMiniTextFieldPatternTriggerView/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "949585505bee56b04515b29a45ca812294b2d295"
+    },
+    "WXUMiniTextFieldPatternTriggerView/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "5dac19e22e0db903822bdb719877b29bd92c7075"
+    },
+    "WXUMiniTextFieldPatternTriggerView/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "af4f223968b854d153ecc272c8664ecc1af1bc19"
+    },
+    "WXUMiniTrackerSequencerRowProtocol/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "bdf09c78a1b47dc47022abefbadda16c16154db5"
+    },
+    "WXUMiniTrackerSequencerRowProtocol/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "2965b088e47b1b558c6e378b019079dcc15cb0c5"
+    },
+    "WXUMiniTrackerSequencerRowProtocol/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "36e5c3189a673de5d56f16d9d1a1dd74715617a2"
+    },
+    "WXUMiniTrackerSequencerRowProtocol/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "3d41a12b85443e74902fdad4e0d552e07a8975fa"
+    },
+    "WXUMiniTrackerSequencerRowProtocol/05.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "8a78b29dba93da1753166de738c59e5a5965a31d"
+    },
+    "WXUMiniTrackerSequencerRowProtocol/06.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "39b49320bb5ac74df10a7f7e90394565139f3936"
+    },
+    "WXUMiniTrackerSequencerRowProtocol/07.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "d8e1a8e3c9c61096bddedf52bcc20b585aa0b47d"
+    },
+    "WXUMiniTrackerSequencerRowProtocol/08.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "4b6f58228e49bcf2c273269cec708d78d5a4c5c6"
+    },
+    "WXUMiniTrackerSequencerRowProtocol/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "c3845c37fbfefc2fd8602c4e58008fe5760f30a0"
+    },
+    "WXUMiniTrackerSequencerRowProtocol/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "aed3aa372e24e9a7e9ac487f81cde70fa713511a"
+    },
+    "WXUMiniTrackerSequencerRowProtocol/FULL_HIGH_RATE.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "32c095e30cebbbb05bd170e6dd24a4c52c9f9166"
+    },
+    "WXUMiniTrackerSequencerRowProtocol/FULL_RUNNING.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "9c9273dcd231e3febf8ef0594658b6ee9bb2e609"
+    },
+    "WXUMiniUserPlotTriggerSurface/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "ebd4dec0d972033aaa2f9c1688abd99932504fd3"
+    },
+    "WXUMiniUserPlotTriggerSurface/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "9b578b2091ae469ee2669402ff266fba9c05872d"
+    },
+    "WXUMiniUserPlotTriggerSurface/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "a06fef37c09b8d070e9f0bb7b0ea940218f4fbf2"
+    },
+    "WXUMiniUserPlotTriggerSurface/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "8bd981ae38ec82198272ad407e3dbbd7b7f0fb06"
+    },
+    "WXUMiniUserPlotTriggerSurface/05.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "13ae69c4e346e4e3068f6b661b136035736ecb87"
+    },
+    "WXUMiniUserPlotTriggerSurface/06.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "de31c0d190f1c23103f3626613a68f4bba3723d3"
+    },
+    "WXUMiniUserPlotTriggerSurface/FULL_SCREEN.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "efaef07ae2b5272ade20452911fdb0ef77bd31e5"
+    },
+    "WXUMiniVisualiserView/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "086c45725f613bf29cef15534cf412dd0c474630"
+    },
+    "WXUMiniVisualiserView/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "052fcdf9b8157057bbd1383d9074a205d58faa17"
+    },
+    "WXUMiniVisualiserView/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "c1b18a2658bbf19c61bbdfce85153b20dbe7f80c"
+    },
+    "WXUMiniWoolView/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "9416f18a81f2692156c1e238d7f2cf62bcf2c84b"
+    },
+    "WXUMiniWoolView/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "cc9a4578cab0dc4f147567d68702c6e913e32ba5"
+    },
+    "WXUMiniWoolView/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "bbe2383e1297d61bd21ecc4494f609c24fdc70d0"
+    },
+    "WXUMiniWoolView/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "22fee1bbb46d127e0064a0f0939e669bcb0ba3a5"
+    },
+    "WXUMiniWoolView/05.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "a0b610815f3751804d1b4e817fe276549a0803ad"
+    },
+    "WXUMiniWoolView/06.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "f144bb76e41153771aaee685ec3e46de594d77fb"
+    },
+    "WXUMiniWoolView/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "98d33dbc5fe09a5a5e0b7e459d1eaf5b550fbaf2"
+    },
+    "WXUMiniWoolView/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "1c575c7f199fbc7b55beaf146f7700297cea09b3"
+    },
+    "WXUMini_Behaviour_TimeBased_Modify_Base_Surface/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "61044afefa9874e7ebe48e5cf6d8aefff1cd67d6"
+    },
+    "WXUMini_Behaviour_TimeBased_Modify_Base_Surface/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "483e31cd3a1daa0e73b4c1a66fc113b06d81ef3d"
+    },
+    "WXUMini_Behaviour_TimeBased_Modify_Base_Surface/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "7a7fb9dd9b73bad4cf5020651abccf335a183f96"
+    },
+    "WXUMini_Behaviour_TimeBased_Modify_Base_Surface/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "3bb22a6efac35aec6fe802f6391cd4d454af4d6a"
+    },
+    "WXUMini_Behaviour_TimeBased_Modify_Base_Surface/ANNOTATED_BEAT_GLITCH.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "626643bd0e6cd38b9a3bf058d10b94bd0400371f"
+    },
+    "WXUMini_Behaviour_TimeBased_Modify_Base_Surface/ANNOTATED_DRIFTER.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "6da2ec54e968054010d8e6ee205c6988c1576b87"
+    },
+    "WXUMini_Behaviour_TimeBased_Modify_Base_Surface/ANNOTATED_GLITCH_PULSES.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "f193052c74fc1070b8763ce27b8e5d88ff9cc63c"
+    },
+    "WXUMini_Behaviour_TimeBased_Modify_Base_Surface/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "9eeb8340c64d4509927af8f1efd6286ef651724b"
+    },
+    "WXUMini_Extension_HackBasic_GLITCHERS/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "ebdf8187aefbb750f2cd0c6b17d910f6d08a63d6"
+    },
+    "WXUMini_Extension_HackBasic_GLITCHERS/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "6fa648e09e44383aa96a38f37519fdc8eecc0055"
+    },
+    "WXUMini_Extension_HackBasic_GLITCHERS/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "80b39fad3d8d5e208d81570856f4ce69ce050e50"
+    },
+    "WXUMini_Extension_HackBasic_GLITCHERS/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "7296d80c4b5a69cfab2d2cd11aad74f7dd392b69"
+    },
+    "WXUMini_Extension_HackBasic_GLITCHERS/05.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "d7eb74f91f69cc3fbf4972b438c8d473b0f031f7"
+    },
+    "WXUMini_Extension_HackBasic_GLITCHERS/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "5237722384864dab23e00422ff79c3b7ab4e2b0c"
+    },
+    "WXUMini_Extension_HackBasic_GLITCHERS/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "6abb81a4c1f996ddcf150363f35ae359bf56862b"
+    },
+    "WXUMini_Extension_HackBasic_META_TRIGGERS/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "1ef8fbe7271417d41dbdf4a6fe24e51bf72659cf"
+    },
+    "WXUMini_Extension_HackBasic_META_TRIGGERS/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "4f4662708007d9ad64f0f04b61a9bf4d23464589"
+    },
+    "WXUMini_Extension_HackBasic_META_TRIGGERS/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "095d2a34ce1193740985fd01e4eb8ee4a305d1a2"
+    },
+    "WXUMini_Extension_HackBasic_META_TRIGGERS/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "b6603cd0454db2e2b77fdd1532340f5e32ce151d"
+    },
+    "WXUMini_Extension_HackBasic_META_TRIGGERS/05.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "9d0d81fdede2e6677645745beccad345fca8da5d"
+    },
+    "WXUMini_Extension_HackBasic_META_TRIGGERS/06.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "7eec9c5c8ea615f453116badb3bc8f787d0e34ed"
+    },
+    "WXUMini_Extension_HackBasic_META_TRIGGERS/07.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "f995ee54632ef3c368634e164e5875f07c009c65"
+    },
+    "WXUMini_Extension_HackBasic_META_TRIGGERS/08.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "098dd3e8a99ddcfa5538e0af59b89e30831969da"
+    },
+    "WXUMini_Extension_HackBasic_META_TRIGGERS/09.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "02f8dbed6c0c1b1080be0171ba68376e1f04eae1"
+    },
+    "WXUMini_Extension_HackBasic_META_TRIGGERS/10.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "056b1c85511640d13a8a8409962f2d685c1a7873"
+    },
+    "WXUMini_Extension_HackBasic_META_TRIGGERS/11.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "be48d6df8ca82029f62e685bb78a1826be41662f"
+    },
+    "WXUMini_Extension_HackBasic_META_TRIGGERS/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "f3338a1d9275c72ec4ceb7b1ad66438ba05af788"
+    },
+    "WXUMini_Extension_HackBasic_META_TRIGGERS/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "04b250fb91e75ce516455e47ff136c737f72c948"
+    },
+    "WXUMini_Extension_Signal_Base/01.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "6a1a9ac3534f278aaa6f19ff717505bd21e666ff"
+    },
+    "WXUMini_Extension_Signal_Base/02.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "664e95b493fc2fb6dd53735653319250e36d1e18"
+    },
+    "WXUMini_Extension_Signal_Base/03.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "1e5bf8c78b95f525551ef16bd7a1e6259052efa1"
+    },
+    "WXUMini_Extension_Signal_Base/04.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "6c8b232b871ada71e5f4e81de521d45467c240f3"
+    },
+    "WXUMini_Extension_Signal_Base/05.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "47a5427502a3658e4d1e6d592c8190cadc28c371"
+    },
+    "WXUMini_Extension_Signal_Base/06.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "82e0dee56c4916c30718d69472530880efcc1766"
+    },
+    "WXUMini_Extension_Signal_Base/07.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "0e3da2adabbc59c8fa1c221f210f09f02eff8346"
+    },
+    "WXUMini_Extension_Signal_Base/08.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "2991efaba4348b07b0f047ec440825f7912b674e"
+    },
+    "WXUMini_Extension_Signal_Base/09.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "0a460a57f8c4f36f7a553b1f0cbcc1b4314c7d87"
+    },
+    "WXUMini_Extension_Signal_Base/10.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "2f7f92f82ac598ca0da6b89f03c6ce8123cc644c"
+    },
+    "WXUMini_Extension_Signal_Base/ANNOTATED.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "be56ca62d18f341d960647bc1b06781cb7a8497b"
+    },
+    "WXUMini_Extension_Signal_Base/ANNOTATED_1V_OCT.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "91284bcd4c86df7adb59c1958b9bbe6e07e2cc29"
+    },
+    "WXUMini_Extension_Signal_Base/ANNOTATED_BIT_CRUSH.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "39dd1ef316815c86499d26b514862326c676ce1f"
+    },
+    "WXUMini_Extension_Signal_Base/ANNOTATED_DRIFT.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "754cb9aacab90168dbd7f5778db993e3d4b6a799"
+    },
+    "WXUMini_Extension_Signal_Base/ANNOTATED_HYSTERESIS.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "cb2818419d7adf7977665045fc2bc3eda6cf1b6f"
+    },
+    "WXUMini_Extension_Signal_Base/ANNOTATED_MODULATE.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "6f203382ece59fc2bd864a36b4afa5887605487d"
+    },
+    "WXUMini_Extension_Signal_Base/ANNOTATED_MOMENTUM.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "a2437779e691032c0169f99bb890d316ca1e7406"
+    },
+    "WXUMini_Extension_Signal_Base/ANNOTATED_NOISE.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "352a24599a32b8b4e48cb5ce312246851173d451"
+    },
+    "WXUMini_Extension_Signal_Base/ANNOTATED_TIME_WARP.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "4a634e0772fad870599e9fbbb0f3d441c9393232"
+    },
+    "WXUMini_Extension_Signal_Base/ANNOTATED_VIBRATO.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "a0d9232bdff0b3e85d4d2720ce19ccdf02941a25"
+    },
+    "WXUMini_Extension_Signal_Base/ANNOTATED_WAVE_FOLD.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "773a1726ec3626bfca4a515676b1e57e601743f7"
+    },
+    "WXUMini_Extension_Signal_Base/FULL.png": {
+      "displayMode": "LEGACY_DARK_MODE",
+      "gitBlobSha": "30154580d01aa5ab827a796590cdbda9dc7f6bed"
+    },
+    "WXUTimeLineADSRProcessView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "13fdee7eca964a00750f624bb191e368080e550f"
+    },
+    "WXUTimeLineBopImpulseProcessView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "bf6fbddf1621f0ae578b7fd9df4330e64366ebde"
+    },
+    "WXUTimeLineImpulseProcessView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "1c6b906b5666d67c5da28b07431429bc9b26e8fa"
+    },
+    "WXUTimeLineOneVoltADSRProcessView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "af8ec5c467aa232e7357f89220f5c760e81ed400"
+    },
+    "WXUTimeLineProcessMorphBaseView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "df324e3a1376cf7936306309cb3b2b1fe0b3348f"
+    },
+    "WXUTimeLineUserPlotProcessView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "f9f9e20fe147197b19de68b583683385290f99a8"
+    }
+  }
+}

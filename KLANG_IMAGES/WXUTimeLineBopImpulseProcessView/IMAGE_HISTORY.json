@@ -28,7 +28,10 @@
       ],
       "variant": null,
       "sha256": "db7b70a7e5d01d76e4c4244adc0bee5a630bf1cd653b63ed8e5f5d1af702d6ed",
-      "gitBlobSha": "bf6fbddf1621f0ae578b7fd9df4330e64366ebde"
+      "gitBlobSha": "bf6fbddf1621f0ae578b7fd9df4330e64366ebde",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21"
     }
   ],
   "latestAsAddedCapture": null,
