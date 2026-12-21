@@ -68,7 +68,13 @@
       return data;
     }
   }
-  const imagePath = (ref, filename) => endpoint("KLANG_IMAGES/" + ref + "/" + filename);
+  // Original captures are mirrored under the host's website image directory.
+  // GitHub remains authoritative and is the fallback when a host image fails.
+  function originalSources(ref, filename, sha) {
+    const path="KLANG_IMAGES/"+ref+"/"+filename;
+    const version=/^[a-f0-9]{40}$/.test(sha||"") ? "?v="+sha.slice(0,12) : "";
+    return ["IMAGES_KLANG/"+path.split("/").map(encodeURIComponent).join("/")+version,endpoint(path)+version];
+  }
   function history(ref) {
     if (!histories.has(ref)) histories.set(ref, get("KLANG_IMAGES/" + ref + "/IMAGE_HISTORY.json").catch(() => null));
     return histories.get(ref);
@@ -141,9 +147,11 @@
     const original=selectedView && captures.find(c=>c.filename===selectedView);
     const v=row.master?.variants[mode==="full"?"FULL":"MEDIUM"];
     // Alternative captures have no derived manifest files: request only the selected one.
-    let sources=original?[imagePath(row.ref,original.filename)]:v?variantSources(v):row.sources;
-    // FIT falls back to THUMB; FULL can request the raw same MASTER only on explicit selection.
-    if(v && !original) sources.push(...(mode==="full" ? [imagePath(row.ref,row.master.sourcePath.split("/").pop())] : row.sources));
+    // Original-sized images (including chosen alternate captures) use the
+    // HOST MIRROR first. FIT retains the optimized MEDIUM pipeline.
+    let sources=original?originalSources(row.ref,original.filename,original.gitBlobSha):
+      v&&mode==="full"?[...originalSources(row.ref,row.master.sourcePath.split("/").pop(),row.master.sourceGitBlobSha),...variantSources(v)]:
+      v?[...variantSources(v),...row.sources]:row.sources;
     fitButton.setAttribute("aria-pressed",String(mode==="fit"));
     fullButton.setAttribute("aria-pressed",String(mode==="full"));
     fullButton.disabled=!v&&!original;

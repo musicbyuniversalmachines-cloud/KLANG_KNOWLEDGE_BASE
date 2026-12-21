@@ -137,7 +137,12 @@ const state={rows:[],styles:{},histories:new Map(),refs:[],generation:0,historyC
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n};
 const url=path=>RAW+path.split("/").map(encodeURIComponent).join("/");
 const git=path=>REPO+"/tree/main/"+path.split("/").map(encodeURIComponent).join("/");
-const imgUrl=(ref,file)=>url("KLANG_IMAGES/"+ref+"/"+file);
+// Public original captures: HOST MIRROR first; GitHub raw is authoritative fallback.
+const imageSources=(ref,file)=>{
+ const path="KLANG_IMAGES/"+ref+"/"+file,sha=state.styles[ref+"/"+file]?.gitBlobSha;
+ const version=/^[a-f0-9]{40}$/.test(sha||"")?"?v="+sha.slice(0,12):"";
+ return ["IMAGES_KLANG/"+path.split("/").map(encodeURIComponent).join("/")+version,url(path)+version];
+};
 const str=x=>String(x??"");
 function link(text,href){const a=el("a","",text);a.href=href;a.target="_blank";a.rel="noopener noreferrer";return a}
 function badge(label,cls=""){return el("span","badge "+cls,label)}
@@ -174,10 +179,14 @@ function preview(row){
  return null;
 }
 function imageWell(ref,file,alt,asLink=false){
- const w=asLink?link("",imgUrl(ref,file)):el("div");w.className="imagewell";
- const img=el("img");img.src=imgUrl(ref,file);img.alt=alt;img.loading="lazy";img.decoding="async";
- img.addEventListener("error",()=>{w.replaceChildren(el("span","empty-image","Image unavailable · "+file));});
- w.append(img);return w;
+ const sources=imageSources(ref,file);let index=0;
+ const w=asLink?link("",sources[0]):el("div");w.className="imagewell";
+ const img=el("img");img.alt=alt;img.loading="lazy";img.decoding="async";
+ img.addEventListener("error",()=>{
+  if(++index<sources.length){if(asLink)w.href=sources[index];img.src=sources[index];return;}
+  if(asLink)w.removeAttribute("href");w.replaceChildren(el("span","empty-image","Image unavailable · "+file));
+ });
+ w.append(img);img.src=sources[0];return w;
 }
 function placeholder(text){const w=el("div","imagewell");w.append(el("span","empty-image",text));return w}
 function setFilter(type,status){if(type!==null)$("type-filter").value=type;if(status!==null)$("image-filter").value=status;state.limit=48;renderGallery();$("search").focus({preventScroll:true})}
