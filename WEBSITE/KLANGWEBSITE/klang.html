@@ -125,6 +125,9 @@
 @media(max-width:1000px) { .klang-drum-intro .klang-beat-renderer { width:100%; max-width:340px; } }
 @media(max-width:650px) { .klang-drum-intro { grid-template-columns:minmax(0,1fr); } }
 
+#classic-support .klang-classic-featured { grid-column:span 2; }
+@media(max-width:650px) { #classic-support .klang-classic-featured { grid-column:1/-1; } }
+
 /* Supported instruments use the same gallery tiles and responsive layout. */
 .klang-instrument-group + .klang-instrument-group { margin-top:clamp(36px,5vw,64px); }
 .klang-instrument-group h3 { margin:0 0 20px; font:400 clamp(18px,2vw,28px)/1.2 Arial,Helvetica,sans-serif; color:var(--fg); letter-spacing:.035em; }
@@ -790,8 +793,8 @@
     <h2 id="classic-support-title">COMING SOON.</h2>
     <p class="klang-component-gallery-note">Specialised CLASSIC support — dedicated components for classic synthesisers.</p>
     <div class="klang-behaviour-grid" aria-label="Specialised classic synth support in development">
-      <figure class="klang-behaviour-tile">
-        <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineYamahaFB01CCBlockViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
+      <figure class="klang-behaviour-tile klang-classic-featured">
+        <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineYamahaFB01CCBlockViewDETAIL.png" width="960" height="660" alt="" loading="lazy" decoding="async"></div>
         <figcaption><span class="klang-behaviour-name">Yamaha FB-01 FM Block</span><span class="klang-behaviour-description">Four-operator FM control — in development.</span></figcaption>
       </figure>
     </div>
