@@ -1368,6 +1368,10 @@
     "WXUTimeLineDELAYProcessView/01.png": {
       "displayMode": "DARK_MODE",
       "gitBlobSha": "adbe0ca06cec328f9d64490ed0803b6a105b9955"
+    },
+    "WXUTimeLineProcessMorphBaseView/02.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "c1a07031846975cfb865e2c671f2b2a45f8c6997"
     }
   }
 }

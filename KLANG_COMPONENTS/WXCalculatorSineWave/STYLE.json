@@ -4,9 +4,9 @@
   "data": {
     "scope": "First-pass user-facing Timeline view source and authentic DARK_MODE MASTER review, 2026-12-21. Registered model implementation not reviewed; interface/visual knowledge only and tentative purpose, not live runtime QA.",
     "displayMode": "DARK_MODE",
-    "masterFilename": "01.png",
-    "masterImageRef": "KLANG_IMAGES/WXUTimeLineProcessMorphBaseView/01.png",
-    "masterGitBlobSha": "df324e3a1376cf7936306309cb3b2b1fe0b3348f",
+    "masterFilename": "02.png",
+    "masterImageRef": "KLANG_IMAGES/WXUTimeLineProcessMorphBaseView/02.png",
+    "masterGitBlobSha": "c1a07031846975cfb865e2c671f2b2a45f8c6997",
     "observableLayout": "Red sinusoidal plot on a centre line; duration tabs and two columns of inputs.",
     "otherStyles": "PENDING"
   }

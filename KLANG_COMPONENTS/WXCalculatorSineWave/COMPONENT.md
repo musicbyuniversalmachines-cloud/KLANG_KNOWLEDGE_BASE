@@ -6,7 +6,7 @@ First-pass user-facing Timeline view source and authentic DARK_MODE MASTER revie
 
 ## Initial state
 
-![SINE — DARK_MODE as added](../../KLANG_IMAGES/WXUTimeLineProcessMorphBaseView/01.png)
+![SINE — DARK_MODE as added](../../KLANG_IMAGES/WXUTimeLineProcessMorphBaseView/02.png)
 
 - One sine cycle displayed in MASTER; ×1 selected
 - No numeric parameter defaults asserted

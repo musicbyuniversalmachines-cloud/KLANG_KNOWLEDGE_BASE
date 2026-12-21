@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "visualClass": "WXUTimeLineProcessMorphBaseView",
-  "latestCapture": "01.png",
+  "latestCapture": "02.png",
   "latestBasis": "captureDate",
   "captures": [
     {
@@ -35,21 +35,57 @@
       "captureKind": "AS_ADDED",
       "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
       "captureKindConfirmedDate": "2026-12-21"
+    },
+    {
+      "filename": "02.png",
+      "registeredClass": "WXCalculatorSineWave",
+      "visibleTitle": "SINE",
+      "captureDate": "2026-12-21T20:38:34",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.38.34.png",
+      "sourceDimensions": [
+        862,
+        1244
+      ],
+      "sourceSha256": "048a5b6f846c2d3b25f5a14c5c594aee463ee8db74750a4d8e5fc5888234a87b",
+      "cropRectangle": {
+        "x": 98,
+        "y": 83,
+        "width": 334,
+        "height": 492
+      },
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:41:26Z",
+      "dimensions": [
+        334,
+        492
+      ],
+      "variant": "×1; sine displayed",
+      "sha256": "bb5e4afcd2ca09b31ce12fbd162269673ee7b75d231ea932cfe44df9340fe576",
+      "gitBlobSha": "c1a07031846975cfb865e2c671f2b2a45f8c6997",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "captureKindConfirmedDate": "2026-12-21",
+      "captureGroup": "048a5b6f846c2d3b25f5a14c5c594aee463ee8db74750a4d8e5fc5888234a87b"
     }
   ],
-  "latestAsAddedCapture": "01.png",
+  "latestAsAddedCapture": "02.png",
   "latestAsAddedBasis": "captureDate",
   "mastersByComponentAndStyle": {
     "WXCalculatorSineWave": {
       "DARK_MODE": {
-        "filename": "01.png",
-        "gitBlobSha": "df324e3a1376cf7936306309cb3b2b1fe0b3348f",
+        "filename": "02.png",
+        "gitBlobSha": "c1a07031846975cfb865e2c671f2b2a45f8c6997",
         "captureKind": "AS_ADDED",
         "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
         "displayMode": "DARK_MODE",
-        "captureDate": "2026-12-21T11:58:51",
+        "captureDate": "2026-12-21T20:38:34",
         "ingestionDate": "2026-12-21",
-        "masterBasis": "OWNER_DECLARED_RETROSPECTIVE_CONFIRMATION",
+        "ingestionTime": "2026-12-21T20:41:26Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
         "masterConfirmedDate": "2026-12-21"
       }
     }
@@ -63,6 +99,16 @@
       "gitBlobSha": "df324e3a1376cf7936306309cb3b2b1fe0b3348f",
       "masterBasis": "OWNER_DECLARED_RETROSPECTIVE_CONFIRMATION",
       "promotionDate": "2026-12-21"
+    },
+    {
+      "registeredClass": "WXCalculatorSineWave",
+      "displayMode": "DARK_MODE",
+      "previousFilename": "01.png",
+      "newFilename": "02.png",
+      "gitBlobSha": "c1a07031846975cfb865e2c671f2b2a45f8c6997",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:41:26Z"
     }
   ]
 }

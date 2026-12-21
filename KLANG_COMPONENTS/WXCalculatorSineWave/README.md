@@ -16,7 +16,7 @@ Status: PLACEHOLDER — static registration extracted; detailed component behavi
 
 ## Visual references
 
-- [SINE — authentic capture](../../KLANG_IMAGES/WXUTimeLineProcessMorphBaseView/01.png)
+- [SINE — authentic capture](../../KLANG_IMAGES/WXUTimeLineProcessMorphBaseView/02.png)
 - [Capture history](../../KLANG_IMAGES/WXUTimeLineProcessMorphBaseView/IMAGE_HISTORY.json)
 
 ## Further extraction
