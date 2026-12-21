@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>KLANG / CONTROL PANEL</title>
+<style>
+:root{color-scheme:dark;--bg:#090909;--panel:#151515;--tile:#1d1d1d;--ink:#e9e6e0;--muted:#a6a4a0;--line:#303030;--accent:#ed9149;--green:#8bc69a;--amber:#e5b26d;--red:#db8582}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Arial,Helvetica,sans-serif}button,input,select{font:inherit;color:inherit}button,select,input{background:#181818;border:1px solid #454545;border-radius:5px;padding:9px 12px}button,select{cursor:pointer}button:hover,button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}main{max-width:1500px;margin:auto;padding:28px 38px 64px}header{border-bottom:1px solid var(--line);padding-bottom:20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}h1{font-size:clamp(26px,4.8vw,54px);line-height:1.05;letter-spacing:-.055em;font-weight:400;margin:0}h2{font-size:17px;letter-spacing:.06em;font-weight:500;margin:0}h3{font-size:16px;font-weight:500;margin:0}p{margin:0}.sub{color:var(--muted);font-size:12px}.toolbar,.filters,.panel-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.panel-head{justify-content:space-between}.tabs{display:flex;gap:26px;border-bottom:1px solid var(--line);margin:22px 0}.tabs button{background:none;border:0;border-radius:0;padding:10px 0;border-bottom:2px solid transparent;font-size:13px;letter-spacing:.05em}.tabs button[aria-pressed=true]{border-bottom-color:var(--accent)}.status{margin:12px 0;color:var(--muted);font-size:13px;min-height:20px}.error{color:var(--red)}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.stat{text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px;min-width:0}.stat span{display:block;color:var(--muted);font-size:11px;letter-spacing:.07em}.num{font:400 clamp(29px,4vw,46px)/1.2 Arial,sans-serif;font-variant-numeric:tabular-nums;margin-top:5px}.direct{color:var(--green)}.shared{color:var(--amber)}.missing{color:var(--red)}.coverage-bar{height:8px;background:#272727;border-radius:4px;display:flex;overflow:hidden;margin:12px 0 24px}.coverage-bar span{height:100%}.coverage-bar .direct{background:var(--green)}.coverage-bar .shared{background:var(--amber)}.coverage-bar .missing{background:#a95e5c}.summary{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;margin-bottom:32px}.summary section{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px;min-width:0}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin-top:10px}td,th{text-align:right;padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap}th{font-size:11px;font-weight:400;color:var(--muted);text-transform:uppercase}td:first-child,th:first-child{text-align:left;padding-left:0}td button{padding:0;border:0;background:transparent;text-align:left}.metrics{display:grid;gap:12px;margin:16px 0 8px}.metric{display:flex;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--line)}.metric strong{font-variant-numeric:tabular-nums;font-weight:500}.filters{margin:15px 0}.filters input{flex:1;min-width:180px}.filters select{max-width:100%}.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.component{display:flex;flex-direction:column;gap:9px;min-width:0;background:var(--panel);border:1px solid var(--line);padding:12px;border-radius:9px;text-align:left;cursor:pointer}.component:hover{border-color:#777;color:inherit}.imagewell{background:#080808;border-radius:6px;display:grid;place-items:center;aspect-ratio:320/220;overflow:hidden;min-width:0}.imagewell img{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;padding:9px}.empty-image{color:#777;text-align:center;font-size:12px;padding:8px}.component h3{overflow-wrap:anywhere}.class-name{font:11px/1.3 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--muted);overflow-wrap:anywhere}.badges{display:flex;gap:5px;flex-wrap:wrap;align-items:center}.badge{font-size:10px;letter-spacing:.03em;border:1px solid #494949;color:var(--muted);padding:3px 6px;border-radius:4px;display:inline-block}.badge.direct,.badge.master{color:var(--green);border-color:#345b41}.badge.shared,.badge.general{color:var(--amber);border-color:#70552f}.badge.missing{color:var(--red);border-color:#754a48}.badge.dark{color:var(--accent);border-color:#754b33}.muted{color:var(--muted)}.pager{margin-top:16px;text-align:center}.recent .component{cursor:default}.recent a.imagewell{display:grid}.recent .imagewell img{padding:8px}dialog{width:min(1100px,calc(100% - 28px));max-height:90vh;border:1px solid #555;background:var(--panel);color:var(--ink);border-radius:10px;padding:0}dialog::backdrop{background:#000c}.detail-head{position:sticky;top:0;z-index:1;background:var(--panel);border-bottom:1px solid var(--line);padding:18px 22px;display:flex;gap:12px;justify-content:space-between;align-items:start}.detail-head h2{letter-spacing:0;font-size:23px;overflow-wrap:anywhere}#detail-body{padding:20px 22px}.detail-group{margin-bottom:26px}.detail-group>h3{margin-bottom:12px;overflow-wrap:anywhere}.detail-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.capture{min-width:0;border:1px solid var(--line);background:var(--tile);padding:10px;border-radius:6px}.capture h3{font-size:13px;overflow-wrap:anywhere;margin:8px 0}.capture p{overflow-wrap:anywhere}.capture .badges{margin-top:7px}.details-links{margin:8px 0 18px;display:flex;gap:15px;flex-wrap:wrap}.empty{padding:32px;text-align:center;color:var(--muted);border:1px dashed #444;border-radius:8px}.footer-note{border-top:1px solid var(--line);margin-top:35px;padding-top:14px}.hide,[hidden]{display:none!important}
+@media(max-width:1080px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.summary{grid-template-columns:1fr 1fr;gap:12px}}@media(max-width:760px){main{padding:19px 16px 40px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.summary{grid-template-columns:1fr}.gallery,.detail-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs{gap:16px}.stat{padding:12px}.detail-head,#detail-body{padding:14px}.filters select{flex:1;min-width:0}}@media(max-width:380px){.gallery,.detail-gallery{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header><div><h1>KLANG / CONTROL PANEL</h1><p class="sub">Knowledge base · read-only inspection</p></div><div class="toolbar"><a id="source-link" href="https://github.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE" target="_blank" rel="noopener">GitHub ↗</a><button id="refresh">Refresh data</button></div></header>
+<div id="status" class="status" role="status" aria-live="polite">Loading the component registry…</div>
+<div class="tabs" aria-label="Control panel views"><button id="tab-components" aria-pressed="true">COMPONENTS &amp; IMAGES</button><button id="tab-recent" aria-pressed="false">RECENT CAPTURES</button></div>
+<section id="components-view" hidden>
+<div class="stats" id="stats"></div><div class="coverage-bar" id="coverage-bar" aria-hidden="true"></div>
+<div class="summary">
+<section><h2>IMAGE COVERAGE BY TYPE</h2><div class="table-wrap"><table><thead><tr><th>Type</th><th>Total</th><th>Direct</th><th>Shared only</th><th>No ref.</th></tr></thead><tbody id="coverage-table"></tbody></table></div><p class="sub">Counts are registered classes, not hardware profiles or files. Select a type to filter below.</p></section>
+<section><h2>IMAGE KNOWLEDGE</h2><div id="metrics" class="metrics"></div><p class="sub" id="history-status">Checking capture history…</p><p class="sub" style="margin-top:8px">A direct reference is not necessarily a verified MASTER. Shared family images do not establish individual coverage.</p></section>
+</div>
+<div class="panel-head"><h2>COMPONENT EXPLORER</h2><span id="result-count" class="sub" aria-live="polite"></span></div>
+<div class="filters">
+<input id="search" type="search" placeholder="Search name, class, type, menu…" aria-label="Search components">
+<select id="type-filter" aria-label="Component type"><option value="">All types</option></select>
+<select id="image-filter" aria-label="Image status"><option value="">All image statuses</option><option value="direct">Direct reference</option><option value="shared">Shared reference only</option><option value="missing">No image reference</option><option value="master">Verified DARK_MODE MASTER</option><option value="general">GENERAL capture</option><option value="dark">DARK_MODE direct reference</option><option value="legacy">Legacy-only direct reference</option></select>
+<select id="sort" aria-label="Sort components"><option value="images">Images first</option><option value="name">Name A–Z</option><option value="recent">Recent ingestion first</option></select>
+<button id="reset">Reset</button>
+</div>
+<div id="gallery" class="gallery"></div><div class="pager"><button id="more" hidden>Show more</button></div>
+</section>
+<section id="recent-view" hidden class="recent"><div class="panel-head"><h2>RECENT IMAGE ADDITIONS</h2><span id="recent-count" class="sub"></span></div><p class="sub" style="margin:8px 0 16px">Dated IMAGE_HISTORY entries, sorted by recorded ingestion time or date. Unknown dates are not invented.</p><div id="recent-gallery" class="gallery"></div><div class="pager"><button id="more-recent" hidden>Show more</button></div></section>
+<p class="sub footer-note">This page is intentionally unlinked and requests no private Drive data. It is not access-controlled. Images and metadata are read from the public KLANG knowledge base.</p>
+</main>
+<dialog id="detail" aria-labelledby="detail-title"><div class="detail-head"><div><h2 id="detail-title"></h2><p id="detail-class" class="class-name"></p></div><button id="close-detail" aria-label="Close component details">Close ×</button></div><div id="detail-body"></div></dialog>
+<script>
+"use strict";
+const REPO="https://github.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE";
+const RAW="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/";
+const $=id=>document.getElementById(id);
+const state={rows:[],styles:{},histories:new Map(),refs:[],generation:0,historyComplete:false,limit:48,recentLimit:48,tab:"components",selected:null};
+const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n};
+const url=path=>RAW+path.split("/").map(encodeURIComponent).join("/");
+const git=path=>REPO+"/tree/main/"+path.split("/").map(encodeURIComponent).join("/");
+const imgUrl=(ref,file)=>url("KLANG_IMAGES/"+ref+"/"+file);
+const str=x=>String(x??"");
+function link(text,href){const a=el("a","",text);a.href=href;a.target="_blank";a.rel="noopener noreferrer";return a}
+function badge(label,cls=""){return el("span","badge "+cls,label)}
+function safeRef(r){return typeof r==="string"&&r.length>0&&!r.split("/").some(x=>!x||x==="."||x==="..")}
+function safeFile(f){return typeof f==="string"&&/^[^/\\]+\.(png|jpe?g|webp)$/i.test(f)}
+function groupStatus(r){return r.direct?"direct":r.shared.length?"shared":"missing"}
+function history(ref){return state.histories.get(ref)}
+function filesFor(ref){
+ const files=new Map();
+ for(const [path,val] of Object.entries(state.styles)){if(path.startsWith(ref+"/")){const f=path.slice(ref.length+1);if(safeFile(f))files.set(f,{filename:f,...val})}}
+ const h=history(ref)?.data;
+ if(h)for(const c of h.captures||[]){if(safeFile(c.filename))files.set(c.filename,{...files.get(c.filename),...c})}
+ return [...files.values()];
+}
+function mastersFor(ref,row){
+ const h=history(ref)?.data;if(!h)return [];
+ const map=h.mastersByComponentAndStyle?.[row.cls]||{};
+ const out=Object.entries(map).filter(([,m])=>safeFile(m?.filename)).map(([style,m])=>({...m,displayMode:style}));
+ // Hardware MASTER records are not counted as the generic class's own MASTER.
+ return out;
+}
+function captureMatches(c,row){return !c.registeredClass||c.registeredClass===row.cls}
+function ownCaptures(row){return row.direct?filesFor(row.direct).filter(c=>captureMatches(c,row)):[]}
+function darkMaster(row){return row.direct&&mastersFor(row.direct,row).find(m=>m.displayMode==="DARK_MODE")||null}
+function isGeneral(row){return ownCaptures(row).some(c=>c.captureKind==="GENERAL")}
+function dateOf(c){return c.ingestionTime||c.ingestionDate||""}
+function latestDate(row){return ownCaptures(row).map(dateOf).filter(Boolean).sort().at(-1)||""}
+function darkRef(row){return ownCaptures(row).some(c=>c.displayMode==="DARK_MODE")}
+function legacyRef(row){const caps=ownCaptures(row);return caps.length>0&&caps.every(c=>c.displayMode==="LEGACY_DARK_MODE")}
+function preview(row){
+ const master=darkMaster(row);if(master)return {ref:row.direct,...master,master:true};
+ const refs=row.direct?[row.direct]:row.shared;
+ for(const ref of refs){const fs=filesFor(ref).filter(c=>!row.direct||captureMatches(c,row));const preferred=fs.filter(c=>c.displayMode==="DARK_MODE");const candidates=preferred.length?preferred:fs;const f=[...candidates].sort((a,b)=>str(b.captureDate||dateOf(b)).localeCompare(str(a.captureDate||dateOf(a)))||b.filename.localeCompare(a.filename,undefined,{numeric:true}))[0];if(f)return {ref,...f}}
+ return null;
+}
+function imageWell(ref,file,alt,asLink=false){
+ const w=asLink?link("",imgUrl(ref,file)):el("div");w.className="imagewell";
+ const img=el("img");img.src=imgUrl(ref,file);img.alt=alt;img.loading="lazy";img.decoding="async";
+ img.addEventListener("error",()=>{w.replaceChildren(el("span","empty-image","Image unavailable · "+file));});
+ w.append(img);return w;
+}
+function placeholder(text){const w=el("div","imagewell");w.append(el("span","empty-image",text));return w}
+function setFilter(type,status){if(type!==null)$("type-filter").value=type;if(status!==null)$("image-filter").value=status;state.limit=48;renderGallery();$("search").focus({preventScroll:true})}
+function stats(){
+ const totals={direct:0,shared:0,missing:0};for(const r of state.rows)totals[groupStatus(r)]++;
+ const entries=[["REGISTERED",state.rows.length,"",""],["DIRECT IMAGE REF.",totals.direct,"direct","direct"],["SHARED REF. ONLY",totals.shared,"shared","shared"],["NO IMAGE REF.",totals.missing,"missing","missing"]];
+ $("stats").replaceChildren(...entries.map(([name,count,cls,filter])=>{const b=el("button","stat");b.append(el("span","",name),el("div","num "+cls,count));b.addEventListener("click",()=>setFilter("",filter));return b}));
+ $("coverage-bar").replaceChildren(...Object.keys(totals).map(k=>{const n=el("span",k);n.style.width=(totals[k]/(state.rows.length||1)*100)+"%";return n}));
+ const types=[...new Set(state.rows.map(r=>r.type))];
+ $("coverage-table").replaceChildren(...types.map(type=>{const rows=state.rows.filter(r=>r.type===type);const cells=[type,rows.length,...["direct","shared","missing"].map(k=>rows.filter(r=>groupStatus(r)===k).length)];const tr=el("tr");cells.forEach((value,i)=>{const td=el("td",["","","direct","shared","missing"][i]);if(i===0){const b=el("button","",value);b.addEventListener("click",()=>setFilter(type,""));td.append(b)}else td.textContent=value;tr.append(td)});return tr}));
+ renderMetrics();
+}
+function renderMetrics(){
+ const hs=[...state.histories.values()],loaded=hs.filter(x=>x.status==="ok").length,absent=hs.filter(x=>x.status==="absent").length,failed=hs.filter(x=>x.status==="failed").length;
+ const rows=[["Referenced visual folders",state.refs.length],["Classes with DARK_MODE direct images",state.rows.filter(darkRef).length],["Verified DARK_MODE MASTER classes",state.rows.filter(darkMaster).length],["Classes with documented GENERAL captures",state.rows.filter(isGeneral).length]];
+ $("metrics").replaceChildren(...rows.map(([name,num])=>{const n=el("div","metric");n.append(el("span","",name),el("strong","",num));return n}));
+ $("history-status").textContent=(state.historyComplete?"History check complete: ":"Checking histories: ")+loaded+" loaded · "+absent+" not present · "+failed+" failed / "+state.refs.length+" folders. MASTER and GENERAL counts reflect loaded histories only.";
+}
+function filterRows(){
+ const q=$("search").value.trim().toLowerCase(),type=$("type-filter").value,filter=$("image-filter").value,sort=$("sort").value;
+ const rows=state.rows.filter(r=>(!q||[r.name,r.cls,r.type,r.menu,r.group,r.visual,...r.shared,r.direct].map(str).join(" ").toLowerCase().includes(q))&&(!type||r.type===type)&&(!filter||(["direct","shared","missing"].includes(filter)?groupStatus(r)===filter:filter==="master"?!!darkMaster(r):filter==="general"?isGeneral(r):filter==="dark"?darkRef(r):legacyRef(r))));
+ return rows.sort((a,b)=>sort==="name"?a.name.localeCompare(b.name):sort==="recent"?latestDate(b).localeCompare(latestDate(a))||a.name.localeCompare(b.name):({direct:0,shared:1,missing:2}[groupStatus(a)]-({direct:0,shared:1,missing:2}[groupStatus(b)])||Number(!!darkMaster(b))-Number(!!darkMaster(a))||a.name.localeCompare(b.name)));
+}
+function componentCard(row){
+ const p=preview(row),k=groupStatus(row),b=el("button","component");
+ b.append(p?imageWell(p.ref,p.filename,row.name+(k==="shared"?" shared reference":"")):placeholder(k==="missing"?"No image reference":"No indexed preview"));
+ b.append(el("h3","",row.name),el("span","class-name",row.cls));
+ const badges=el("div","badges");badges.append(badge(row.type),badge(k==="direct"?"DIRECT REF.":k==="shared"?"SHARED ONLY":"NO REF.",k));if(p?.master)badges.append(badge("MASTER","master"));if(p?.displayMode)badges.append(badge(p.displayMode,p.displayMode==="DARK_MODE"?"dark":""));else if(p)badges.append(badge("STYLE UNKNOWN"));
+ b.append(badges);if(p?.hardwareProfileId)b.append(el("p","sub",p.visibleTitle||p.hardwareProfileId));b.addEventListener("click",()=>openDetail(row));return b;
+}
+function renderGallery(){
+ const rows=filterRows();$("result-count").textContent=rows.length+" / "+state.rows.length+" registered classes";$("gallery").replaceChildren(...rows.slice(0,state.limit).map(componentCard));if(!rows.length)$("gallery").append(el("div","empty","No components match these filters."));$("more").hidden=rows.length<=state.limit;
+}
+function captureCard(ref,c,master=false){
+ const n=el("article","capture");n.append(imageWell(ref,c.filename,c.visibleTitle||c.filename,true),el("h3","",c.visibleTitle||c.hardwareProfileId||c.filename));
+ const tags=el("div","badges");if(master)tags.append(badge("MASTER","master"));if(c.captureKind)tags.append(badge(c.captureKind,c.captureKind==="GENERAL"?"general":""));else tags.append(badge("KIND UNKNOWN"));if(c.displayMode)tags.append(badge(c.displayMode,c.displayMode==="DARK_MODE"?"dark":""));else tags.append(badge("STYLE UNKNOWN"));if(c.qualityStatus)tags.append(badge(c.qualityStatus,"general"));n.append(tags);
+ if(c.variant)n.append(el("p","sub",c.variant));n.append(el("p","sub",c.filename+" · "+(c.captureDate?"Captured "+c.captureDate.replace("T"," "):"Capture date unknown")));
+ if(dateOf(c))n.append(el("p","sub","Ingested "+dateOf(c).replace("T"," ")));return n;
+}
+function renderDetail(row){
+ $("detail-title").textContent=row.name;$("detail-class").textContent=row.cls+" · "+row.type+(row.visual?" · Visual: "+row.visual:"");
+ const body=$("detail-body"),links=el("div","details-links");links.append(link("Registered component knowledge ↗",git("KLANG_COMPONENTS/"+row.knowledge)));body.replaceChildren(links);
+ const refs=[...(row.direct?[row.direct]:[]),...row.shared.filter(x=>x!==row.direct)];
+ if(!refs.length){body.append(el("p","empty","No image reference has been registered for this component."));return}
+ for(const ref of refs){
+ const section=el("section","detail-group");const head=el("div","panel-head");head.append(el("h3","",ref+(ref===row.direct?" · DIRECT REFERENCE":" · SHARED FAMILY REFERENCE")),link("Image folder ↗",git("KLANG_IMAGES/"+ref)));section.append(head);
+ const hs=history(ref);if(!hs)section.append(el("p","sub","Loading image history…"));else if(hs.status!=="ok")section.append(el("p","sub",hs.status==="absent"?"No IMAGE_HISTORY.json found. Showing indexed captures; MASTER / capture kind not inferred.":"Image history unavailable. Showing indexed captures only."));else section.append(link("IMAGE_HISTORY.json ↗",url("KLANG_IMAGES/"+ref+"/IMAGE_HISTORY.json")));
+ const direct=ref===row.direct,all=filesFor(ref),own=direct?all.filter(c=>captureMatches(c,row)):all,masters=direct?mastersFor(ref,row):[],getMaster=c=>masters.some(m=>m.filename===c.filename&&m.displayMode===c.displayMode);
+ const order=(a,b)=>Number(getMaster(b))-Number(getMaster(a))||str(b.captureDate||dateOf(b)).localeCompare(str(a.captureDate||dateOf(a)))||b.filename.localeCompare(a.filename,undefined,{numeric:true});
+ const grid=el("div","detail-gallery");for(const c of own.sort(order))grid.append(captureCard(ref,c,getMaster(c)));if(!own.length)grid.append(el("p","empty","No matching indexed capture."));
+ section.append(grid);if(direct&&all.length!==own.length){const note=el("p","sub",all.length-own.length+" capture(s) explicitly assigned to other registered classes in this folder are excluded.");section.append(note)}body.append(section);
+ }
+}
+function openDetail(row){state.selected=row;renderDetail(row);$("detail").showModal()}
+function renderRecent(){
+ const all=[];for(const ref of state.refs){const h=history(ref)?.data;if(!h)continue;for(const c of h.captures||[]){if(safeFile(c.filename)&&dateOf(c))all.push({ref,...c})}}
+ all.sort((a,b)=>dateOf(b).localeCompare(dateOf(a))||str(b.captureDate).localeCompare(str(a.captureDate))||a.filename.localeCompare(b.filename));
+ $("recent-count").textContent=all.length+" dated capture records"+(state.historyComplete?"":" · loading more…");
+ $("recent-gallery").replaceChildren(...all.slice(0,state.recentLimit).map(c=>{const master=c.registeredClass&&mastersFor(c.ref,{cls:c.registeredClass}).some(m=>m.filename===c.filename&&m.displayMode===c.displayMode);const n=captureCard(c.ref,c,master);n.classList.add("component");n.append(el("p","class-name",c.registeredClass||c.ref));n.append(link("Image history ↗",git("KLANG_IMAGES/"+c.ref)));return n}));
+ if(!all.length)$("recent-gallery").append(el("p","empty",state.historyComplete?"No recorded ingestion dates available.":"Loading capture histories…"));$("more-recent").hidden=all.length<=state.recentLimit;
+}
+function setTab(tab){state.tab=tab;$("components-view").hidden=tab!=="components"||!state.rows.length;$("recent-view").hidden=tab!=="recent";$("tab-components").setAttribute("aria-pressed",tab==="components");$("tab-recent").setAttribute("aria-pressed",tab==="recent");if(tab==="recent")renderRecent()}
+let refreshTimer;
+function queueRender(gen){clearTimeout(refreshTimer);refreshTimer=setTimeout(()=>{if(state.generation!==gen)return;renderMetrics();renderGallery();if(state.tab==="recent")renderRecent();if($("detail").open&&state.selected)renderDetail(state.selected)},250)}
+async function getJSON(path){const r=await fetch(url(path),{cache:"no-store",credentials:"omit",signal:AbortSignal.timeout(20000)});if(!r.ok){const e=new Error("HTTP "+r.status+" · "+path);e.status=r.status;throw e}return r.json()}
+async function loadHistories(gen){
+ const refs=state.refs.slice();let next=0;
+ async function worker(){while(next<refs.length&&gen===state.generation){const ref=refs[next++];let result;try{result={status:"ok",data:await getJSON("KLANG_IMAGES/"+ref+"/IMAGE_HISTORY.json")}}catch(e){result={status:e.status===404?"absent":"failed"}}if(gen!==state.generation)return;state.histories.set(ref,result);queueRender(gen)}}
+ await Promise.all(Array.from({length:6},worker));if(gen!==state.generation)return;state.historyComplete=true;queueRender(gen);
+}
+async function load(){
+ const gen=++state.generation;clearTimeout(refreshTimer);$("refresh").disabled=true;$("status").className="status";$("status").textContent="Loading current GitHub indexes…";
+ try{
+ const [registry,index,style]=await Promise.all([getJSON("KLANG_COMPONENT_REGISTRY.json"),getJSON("KLANG_COMPONENT_IMAGE_INDEX.json"),getJSON("KLANG_IMAGES/IMAGE_STYLE_INDEX.json")]);if(gen!==state.generation)return;
+ if(!Array.isArray(registry.components)||!index.components||!style.images)throw Error("Unexpected knowledge-base schema.");
+ state.styles=style.images;state.histories=new Map();state.historyComplete=false;state.limit=48;state.recentLimit=48;
+ state.rows=registry.components.map(c=>{const entry=index.components[c.class]||{};return {cls:c.class,name:c.name||c.class,type:c.type||"UNKNOWN",menu:c.menu,group:c.menuGroup,visual:c.visualClass,knowledge:c.knowledgeRef||c.class,direct:safeRef(entry.imageRef)?entry.imageRef:null,shared:(Array.isArray(entry.sharedImageRefs)?entry.sharedImageRefs:[]).filter(safeRef)}});
+ state.refs=[...new Set(state.rows.flatMap(r=>[r.direct,...r.shared]).filter(Boolean))];
+ const previous=$("type-filter").value;$("type-filter").replaceChildren(new Option("All types",""),...[...new Set(state.rows.map(r=>r.type))].map(t=>new Option(t,t)));$("type-filter").value=[...$("type-filter").options].some(o=>o.value===previous)?previous:"";
+ stats();renderGallery();setTab(state.tab);$("status").textContent="GitHub indexes loaded · "+new Date().toLocaleString()+" · "+state.rows.length+" registered classes";loadHistories(gen);
+ }catch(e){if(gen!==state.generation)return;$("status").className="status error";$("status").textContent="Could not load current GitHub data: "+e.message+(state.rows.length?". Previous loaded data retained.":". Check network access and try Refresh data.");}finally{if(gen===state.generation)$("refresh").disabled=false}
+}
+$("refresh").addEventListener("click",load);$("tab-components").addEventListener("click",()=>setTab("components"));$("tab-recent").addEventListener("click",()=>setTab("recent"));for(const id of ["search","type-filter","image-filter","sort"]){$(id).addEventListener(id==="search"?"input":"change",()=>{state.limit=48;renderGallery()})}
+$("reset").addEventListener("click",()=>{$("search").value="";$("type-filter").value="";$("image-filter").value="";$("sort").value="images";state.limit=48;renderGallery()});
+$("more").addEventListener("click",()=>{state.limit+=48;renderGallery()});$("more-recent").addEventListener("click",()=>{state.recentLimit+=48;renderRecent()});$("close-detail").addEventListener("click",()=>$("detail").close());$("detail").addEventListener("close",()=>{state.selected=null});
+load();
+</script>
+</body>
+</html>
