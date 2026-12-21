@@ -6,7 +6,7 @@
   "type": "EVENT",
   "library": null,
   "knowledgeRef": "WXCalculatorSineWave",
-  "superclass": null,
+  "superclass": "WXCalculatorBasic",
   "sourceFamily": null,
   "sourceFamilies": [],
   "knowledgeStatus": "PARTIAL",

@@ -1,17 +1,25 @@
 {
   "knowledgeRef": "WXUGangBangOneVoltADSRVCAMidiProcess",
-  "status": "PARTIAL",
+  "status": "EXTRACTED",
   "data": {
-    "scope": "First-pass user-facing Timeline view source and authentic DARK_MODE MASTER review, 2026-12-21. Registered model implementation not reviewed; interface/visual knowledge only and tentative purpose, not live runtime QA.",
-    "purpose": "Timeline envelope process combining pitch and ADSR/VCA control connections.",
+    "scope": "Source-derived user-facing model and view review, 2026-12-21; verified original model .h/.m pairs from comprehensive private snapshot 2026-12-21_01, with selected dependencies. Not runtime/hardware validation.",
+    "purpose": "Coordinate a triggered pitch control and a time-varying amplitude/control envelope for a hybrid modular voice.",
     "behaviourStatus": "PARTIAL",
     "behaviour": [
-      "The dedicated view extends ordinary ADSR and keeps pitch and VCA module connections separate.",
-      "Designed for combining pitched and envelope-controlled material in a hybrid setup; exact pitch-to-CV conversion, event timing and hardware mapping require the model."
+      "Trigger-driven start, active-state and every-N-trigger gating; duration stretch, optional custom duration and trigger extensions can alter the process scheduling.",
+      "Parametrix is triggered at process start; a scheduler tick generates the value stream. Output values are passed through component-specific shaping and routing.",
+      "The graph defines a multi-stage control envelope, not audio DSP. A trigger starts the calculator using the scheduled duration; the calculator advances across envelope stages and maps the value to the configured range.",
+      "With sustain enabled the calculator holds its current value at the sustain stage; trigger-off advances toward release (an early release can jump to the final stage from the current value). Completion mode and sustain are mutually exclusive in the model.",
+      "Process tick applies modifiers, glitches, signal extensions, range shifting and floor/ceiling handling before sending the control value. The process stops at scheduled end or when the envelope calculator finishes.",
+      "This variant sends the note-derived pitch at trigger start separately from the evolving ADSR stream. It does not synthesize audio or itself establish a physical voltage calibration."
     ],
     "limitations": [
-      "Registered model implementation was not found; calibration, pitch range, actual CV assignments and sustain/release behaviour are not verified."
+      "Pitch value connector is declared, but its exact per-trigger delivery is not established by the reviewed method; do not assume the same behavior as the module output. Verify duplicate forward-trigger calls, loop completion and CV calibration in running build."
     ],
-    "examplesStatus": "PENDING"
+    "examplesStatus": "PENDING",
+    "reviewedDependencies": [
+      "WXCalculatorADSR",
+      "WXCalculatorMultiSlopeADSR"
+    ]
   }
 }

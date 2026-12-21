@@ -1,11 +1,11 @@
 {
   "registration": "EXTRACTED",
-  "inheritance": "PENDING",
+  "inheritance": "EXTRACTED",
   "family": "PENDING",
   "interface": "PARTIAL",
   "properties": "PARTIAL",
   "behaviour": "PARTIAL",
-  "semantic": "PARTIAL",
+  "semantic": "EXTRACTED",
   "style": "PARTIAL",
   "images": "REFERENCED",
   "examples": "PENDING"

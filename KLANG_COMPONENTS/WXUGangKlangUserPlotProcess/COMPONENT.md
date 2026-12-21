@@ -1,8 +1,8 @@
-# WAVE TABLE PROCESS — first-pass component knowledge
+# WAVE TABLE PROCESS — component knowledge
 
-Timeline process for editable user-defined waveform/control-curve material.
+Play and transform drawn or stored control curves, including a sustained region for expressive gestures.
 
-First-pass user-facing Timeline view source and authentic DARK_MODE MASTER review, 2026-12-21. Registered model implementation not reviewed; interface/visual knowledge only and tentative purpose, not live runtime QA.
+Source-derived user-facing model and view review, 2026-12-21; verified original model .h/.m pairs from comprehensive private snapshot 2026-12-21_01, with selected dependencies. Not runtime/hardware validation.
 
 ## Initial state
 
@@ -11,6 +11,10 @@ First-pass user-facing Timeline view source and authentic DARK_MODE MASTER revie
 - Flat horizontal curve in MASTER
 - ×1 selected; shape tabs present; numeric parameter defaults not shown
 
+### Source-derived defaults
+
+- Constructor: sustain off, sustain rate 1, phase/ranges inherited; duration 100%, delay 0%, duration stretch 1; initial process plot count set to 256 then reconciled with mapper size.
+
 ## Controls and properties
 
 - Edit button; plot editor
@@ -18,8 +22,9 @@ First-pass user-facing Timeline view source and authentic DARK_MODE MASTER revie
 - Phase and Transpose sliders; Range 1 and Range 2
 - Sustain toggle and wavefold button
 - Duration stretch ×1–×8
+- Phase −1 to +1 (wraparound sample offset); sustain start/end 0–100, constrained in order; sustain rate 0.1–4; editable wavetable size, curve tabs and wavefold.
 
-See [common Timeline controls](../../KLANG_FAMILIES/TIMELINE_COMMON_INTERFACE.md) for shared features; specific component controls take precedence.
+[Common Timeline interface](../../KLANG_FAMILIES/TIMELINE_COMMON_INTERFACE.md).
 
 ## Inputs
 
@@ -28,15 +33,18 @@ See [common Timeline controls](../../KLANG_FAMILIES/TIMELINE_COMMON_INTERFACE.md
 
 ## Outputs
 
-- Timeline process connector areas; exact output stream count and hardware mapping require model review
+- One process-value output (nominal bipolar −1 to +1), one default module-event destination and forward trigger.
 
 ## Behaviour
 
-- The curve editor binds to the process's curve model; shape modes, phase, sustain-region controls and wavefold availability are exposed.
-- This supports designing a control trajectory for Timeline use; exact traversal and mapping behaviour require the registered process model.
+- Trigger-driven start, active-state and every-N-trigger gating; duration stretch, optional custom duration and trigger extensions can alter the process scheduling.
+- Parametrix is triggered at process start; a scheduler tick generates the value stream. Output values are passed through component-specific shaping and routing.
+- On trigger, a pending curve can be installed; the process reads the curve by index with a wrapped phase offset, remaps values into the configured range, then applies transpose, glitches, extensions, wavefold and limits.
+- Without sustain the curve advances over the scheduled interval. With sustain, the position travels back and forth between the selected start/end at sustain rate; identical boundaries hold a point. Trigger-off resumes forward motion toward the end, with an early-release limiter where applicable.
+- Material commands can transform or rearrange the table and apply or reset stored transformations. Pending material changes can take effect at the next trigger.
 
 ## Further validation
 
-- Registered model implementation was not found; exact sustain timing, phase units, wavefold algorithm and output routing remain unverified.
+- The trigger path resets computed delay and later reassigns duration; precise delay and duration-glitch effects need runtime QA. No verified patch or device mappings.
 
-Musical patch examples and runtime verification remain pending. Do not infer unsupported defaults, routing, connector meanings or other display modes.
+Verified musical patch examples remain pending.

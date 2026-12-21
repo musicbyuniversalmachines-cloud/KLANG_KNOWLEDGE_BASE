@@ -1,17 +1,22 @@
 {
   "knowledgeRef": "WXCalculatorSineWave",
-  "status": "PARTIAL",
+  "status": "EXTRACTED",
   "data": {
-    "scope": "First-pass user-facing Timeline view source and authentic DARK_MODE MASTER review, 2026-12-21. Registered model implementation not reviewed; interface/visual knowledge only and tentative purpose, not live runtime QA.",
-    "purpose": "Timeline sine-wave morpher for cyclic control material.",
+    "scope": "Source-derived user-facing model and view review, 2026-12-21; verified original model .h/.m pairs from comprehensive private snapshot 2026-12-21_01, with selected dependencies. Not runtime/hardware validation.",
+    "purpose": "Generate a smooth, degree-defined sine control curve across a Timeline morpher interval.",
     "behaviourStatus": "PARTIAL",
     "behaviour": [
-      "The registered Sine Wave is bound to the generic Timeline morpher view by owner confirmation.",
-      "The plot visualises the selected morpher; visible cycle/range controls concern the control signal over time."
+      "The calculator maps its position across Degree 1 to Degree 2, evaluates the sine and maps the result from −1 to +1 into Range 1 to Range 2. Degree endpoints therefore select a portion of a cycle or multiple cycles.",
+      "The base morpher schedules the calculation, then applies glitches, signal extensions, shifting, quantisation and optional 1V/oct mode before delivering values; Lo Fi Level can quantize the result when shaping is enabled.",
+      "Changing phase endpoints changes the traversed curve without the need to redraw material."
     ],
     "limitations": [
-      "Sine model implementation not found; exact formula, phase meaning of Degree 1/2, sample timing, Lo Fi Level behaviour and output configuration remain unverified."
+      "Duration, inherited cycle speed, quantisation behavior and physical mapping depend on configured mode; no live timing or patch verification."
     ],
-    "examplesStatus": "PENDING"
+    "examplesStatus": "PENDING",
+    "reviewedDependencies": [
+      "WXCalculatorBasic",
+      "WXMorphBase"
+    ]
   }
 }

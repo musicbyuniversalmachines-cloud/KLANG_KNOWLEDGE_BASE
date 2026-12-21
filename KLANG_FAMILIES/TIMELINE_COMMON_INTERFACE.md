@@ -12,4 +12,11 @@ User-facing shared interface knowledge reviewed 21 December 2026 against six reg
 
 ## Evidence boundary
 
-DARK_MODE MASTER captures establish observed initial presentation, not all property defaults. The six registered model implementations were not available for this first pass; do not claim runtime timing, modulation ranges, CV calibration, exact mathematical evolution or connector routing without source or hardware verification.
+DARK_MODE MASTER captures establish observed initial presentation, not all property defaults. All six registered model implementations were subsequently recovered from the comprehensive private source snapshot on 21 December 2026. Component records now distinguish actual model behaviour from visual observations. Runtime timing, CV calibration and verified patches still require testing.
+
+## Model-backed family distinctions
+
+- Five reviewed processes directly derive from WXUGangBangProcess; Sine derives from WXCalculatorBasic via the morpher family. Do not infer a common scheduler implementation from appearance alone.
+- ADSR and 1V/OCT + ADSR share a multi-slope envelope calculator; the latter separates pitch-at-trigger and VCA envelope routing.
+- Impulse and Turbulent Impulse share an impact-driven architecture but have distinct excitation models. Their cessation follows excitation completion rather than just duration.
+- Wavetable traverses a stored/drawn control curve, with a bounded back-and-forth sustain region; Sine evaluates a degree-defined mathematical curve. These are control signals, not internal audio synthesis.

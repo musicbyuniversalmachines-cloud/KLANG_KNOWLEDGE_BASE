@@ -6,7 +6,7 @@
   "type": "PROCESS",
   "library": "PROCESS",
   "knowledgeRef": "WXUGangBangOneVoltADSRVCAMidiProcess",
-  "superclass": null,
+  "superclass": "WXUGangBangProcess",
   "sourceFamily": null,
   "sourceFamilies": [],
   "knowledgeStatus": "PARTIAL",

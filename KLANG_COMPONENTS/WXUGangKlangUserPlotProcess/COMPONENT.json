@@ -6,7 +6,7 @@
   "type": "PROCESS",
   "library": "PLOTS",
   "knowledgeRef": "WXUGangKlangUserPlotProcess",
-  "superclass": null,
+  "superclass": "WXUGangBangProcess",
   "sourceFamily": null,
   "sourceFamilies": [],
   "knowledgeStatus": "PARTIAL",

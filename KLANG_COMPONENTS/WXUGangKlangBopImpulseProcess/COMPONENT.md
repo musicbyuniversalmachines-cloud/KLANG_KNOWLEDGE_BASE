@@ -1,8 +1,8 @@
-# TURBULENT IMPULSE — first-pass component knowledge
+# TURBULENT IMPULSE — component knowledge
 
-Timeline excitable control process with a turbulent/chaotic visualisation variant.
+Generate impact-driven control gestures whose character becomes more irregular with excitation activity.
 
-First-pass user-facing Timeline view source and authentic DARK_MODE MASTER review, 2026-12-21. Registered model implementation not reviewed; interface/visual knowledge only and tentative purpose, not live runtime QA.
+Source-derived user-facing model and view review, 2026-12-21; verified original model .h/.m pairs from comprehensive private snapshot 2026-12-21_01, with selected dependencies. Not runtime/hardware validation.
 
 ## Initial state
 
@@ -11,13 +11,18 @@ First-pass user-facing Timeline view source and authentic DARK_MODE MASTER revie
 - Plot area with crossed axes; third display selector highlighted
 - ×1 selected; exact numeric property defaults not displayed
 
+### Source-derived defaults
+
+- Process constructor: all five impulse parameters 0.25; rate 1, range −1 to +1, transpose 0; sustain off. Excitor’s own initial defaults differ.
+
 ## Controls and properties
 
 - Simulation/plot view selector (membrane, energy field, and Lorenz where supported)
 - Range 1, Range 2 and Range Transpose sliders
 - Duration stretch ×1–×8
+- Tension, Damping, Pressure, Radial and Turbulence each 0–1.
 
-See [common Timeline controls](../../KLANG_FAMILIES/TIMELINE_COMMON_INTERFACE.md) for shared features; specific component controls take precedence.
+[Common Timeline interface](../../KLANG_FAMILIES/TIMELINE_COMMON_INTERFACE.md).
 
 ## Inputs
 
@@ -26,15 +31,20 @@ See [common Timeline controls](../../KLANG_FAMILIES/TIMELINE_COMMON_INTERFACE.md
 
 ## Outputs
 
-- Timeline process connector areas; generated value stream count and CV/MIDI routing require model review
+- One generated value output (nominal bipolar −1 to +1), one default module-event destination and forward trigger.
 
 ## Behaviour
 
-- The dedicated view inherits the Impulse interface and supports a Lorenz-style display for compatible chaotic models, alongside membrane and energy-field views.
-- Named tension, damping, pressure, radial and turbulence parameters are available as controls; their exact dynamic equations and response remain unverified.
+- Trigger-driven start, active-state and every-N-trigger gating; duration stretch, optional custom duration and trigger extensions can alter the process scheduling.
+- Parametrix is triggered at process start; a scheduler tick generates the value stream. Output values are passed through component-specific shaping and routing.
+- Each accepted trigger adds an impact with position and scheduled duration. Impacts may accumulate rather than resetting the existing excitation.
+- The excitation model has faster edge and slower body responses. Tension increases response speed; damping increases decay rate; pressure weights impact strength. Energy decays toward zero when impacts cease.
+- The raw excitation is nonnegative, converted to bipolar, then shaped by range, glitches, signal extensions, transpose and limits. Completion is determined by the excitation model rather than simply ending at the incoming duration.
+- The chaotic excitor layers activity-dependent variation over the body/edge response. Turbulence controls the intensity of variation; activity accumulates on impacts and decays between them. Radial position selects the body/edge mixture and the apparent strike location is perturbed.
+- Unlike a fixed noise source, the variation diminishes when the excitation dies away. Lorenz display should not be taken as a direct signal-output description.
 
 ## Further validation
 
-- Registered model implementation was not found; excitation, evolution, reset and signal-output behaviour need model review. Visual mode is not proof of the mathematical output.
+- Exact dynamics depend on impact history, settings and scheduling; no live measurement or hardware patch verification.
 
-Musical patch examples and runtime verification remain pending. Do not infer unsupported defaults, routing, connector meanings or other display modes.
+Verified musical patch examples remain pending.

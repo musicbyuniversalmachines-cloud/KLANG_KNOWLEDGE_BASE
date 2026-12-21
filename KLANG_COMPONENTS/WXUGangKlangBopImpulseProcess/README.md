@@ -4,7 +4,7 @@ Registered class: `WXUGangKlangBopImpulseProcess`
 
 Visual class: `WXUTimeLineBopImpulseProcessView` (DECLARED_PROCESS_VIEW).
 
-Status: PLACEHOLDER — static registration extracted; detailed component behaviour not yet reviewed.
+Status: PARTIAL — model and view source reviewed; semantic purpose extracted; runtime/hardware and verified examples pending.
 
 ## Registration
 

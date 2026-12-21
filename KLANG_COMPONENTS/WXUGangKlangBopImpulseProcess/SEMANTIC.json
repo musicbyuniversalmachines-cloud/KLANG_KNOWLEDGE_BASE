@@ -1,17 +1,26 @@
 {
   "knowledgeRef": "WXUGangKlangBopImpulseProcess",
-  "status": "PARTIAL",
+  "status": "EXTRACTED",
   "data": {
-    "scope": "First-pass user-facing Timeline view source and authentic DARK_MODE MASTER review, 2026-12-21. Registered model implementation not reviewed; interface/visual knowledge only and tentative purpose, not live runtime QA.",
-    "purpose": "Timeline excitable control process with a turbulent/chaotic visualisation variant.",
+    "scope": "Source-derived user-facing model and view review, 2026-12-21; verified original model .h/.m pairs from comprehensive private snapshot 2026-12-21_01, with selected dependencies. Not runtime/hardware validation.",
+    "purpose": "Generate impact-driven control gestures whose character becomes more irregular with excitation activity.",
     "behaviourStatus": "PARTIAL",
     "behaviour": [
-      "The dedicated view inherits the Impulse interface and supports a Lorenz-style display for compatible chaotic models, alongside membrane and energy-field views.",
-      "Named tension, damping, pressure, radial and turbulence parameters are available as controls; their exact dynamic equations and response remain unverified."
+      "Trigger-driven start, active-state and every-N-trigger gating; duration stretch, optional custom duration and trigger extensions can alter the process scheduling.",
+      "Parametrix is triggered at process start; a scheduler tick generates the value stream. Output values are passed through component-specific shaping and routing.",
+      "Each accepted trigger adds an impact with position and scheduled duration. Impacts may accumulate rather than resetting the existing excitation.",
+      "The excitation model has faster edge and slower body responses. Tension increases response speed; damping increases decay rate; pressure weights impact strength. Energy decays toward zero when impacts cease.",
+      "The raw excitation is nonnegative, converted to bipolar, then shaped by range, glitches, signal extensions, transpose and limits. Completion is determined by the excitation model rather than simply ending at the incoming duration.",
+      "The chaotic excitor layers activity-dependent variation over the body/edge response. Turbulence controls the intensity of variation; activity accumulates on impacts and decays between them. Radial position selects the body/edge mixture and the apparent strike location is perturbed.",
+      "Unlike a fixed noise source, the variation diminishes when the excitation dies away. Lorenz display should not be taken as a direct signal-output description."
     ],
     "limitations": [
-      "Registered model implementation was not found; excitation, evolution, reset and signal-output behaviour need model review. Visual mode is not proof of the mathematical output."
+      "Exact dynamics depend on impact history, settings and scheduling; no live measurement or hardware patch verification."
     ],
-    "examplesStatus": "PENDING"
+    "examplesStatus": "PENDING",
+    "reviewedDependencies": [
+      "WXChaoticBobImpulseModel",
+      "WXImpulseModelBase"
+    ]
   }
 }

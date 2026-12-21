@@ -6,7 +6,7 @@
   "type": "PROCESS",
   "library": "ADSR",
   "knowledgeRef": "WXUGangBangADSRProcess",
-  "superclass": null,
+  "superclass": "WXUGangBangProcess",
   "sourceFamily": null,
   "sourceFamilies": [],
   "knowledgeStatus": "PARTIAL",

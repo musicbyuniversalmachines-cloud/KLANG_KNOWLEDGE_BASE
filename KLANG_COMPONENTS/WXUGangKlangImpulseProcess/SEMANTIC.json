@@ -1,17 +1,24 @@
 {
   "knowledgeRef": "WXUGangKlangImpulseProcess",
-  "status": "PARTIAL",
+  "status": "EXTRACTED",
   "data": {
-    "scope": "First-pass user-facing Timeline view source and authentic DARK_MODE MASTER review, 2026-12-21. Registered model implementation not reviewed; interface/visual knowledge only and tentative purpose, not live runtime QA.",
-    "purpose": "Timeline excitable control process with impulse-oriented visualisation.",
+    "scope": "Source-derived user-facing model and view review, 2026-12-21; verified original model .h/.m pairs from comprehensive private snapshot 2026-12-21_01, with selected dependencies. Not runtime/hardware validation.",
+    "purpose": "Generate decaying, excitable control gestures from impacts, useful for responsive parameter movement.",
     "behaviourStatus": "PARTIAL",
     "behaviour": [
-      "The view renders an impact/excitor model when available and supports different visual representations or scope mode.",
-      "The named inputs expose the control dimensions for impulse behaviour; actual excitation and decay law need source verification."
+      "Trigger-driven start, active-state and every-N-trigger gating; duration stretch, optional custom duration and trigger extensions can alter the process scheduling.",
+      "Parametrix is triggered at process start; a scheduler tick generates the value stream. Output values are passed through component-specific shaping and routing.",
+      "Each accepted trigger adds an impact with position and scheduled duration. Impacts may accumulate rather than resetting the existing excitation.",
+      "The excitation model has faster edge and slower body responses. Tension increases response speed; damping increases decay rate; pressure weights impact strength. Energy decays toward zero when impacts cease.",
+      "The raw excitation is nonnegative, converted to bipolar, then shaped by range, glitches, signal extensions, transpose and limits. Completion is determined by the excitation model rather than simply ending at the incoming duration."
     ],
     "limitations": [
-      "Registered model implementation was not found; do not infer exact simulation, trigger response or mapping from the displayed grid."
+      "The normalized output range is a declared interface, not a guarantee that accumulated raw excitation never exceeds unity. Visual display mode does not change the model; live timing and external mappings require QA."
     ],
-    "examplesStatus": "PENDING"
+    "examplesStatus": "PENDING",
+    "reviewedDependencies": [
+      "WXBopImpulseModel",
+      "WXImpulseModelBase"
+    ]
   }
 }

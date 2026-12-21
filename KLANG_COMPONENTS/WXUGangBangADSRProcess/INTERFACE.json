@@ -2,7 +2,7 @@
   "knowledgeRef": "WXUGangBangADSRProcess",
   "status": "PARTIAL",
   "data": {
-    "scope": "First-pass user-facing Timeline view source and authentic DARK_MODE MASTER review, 2026-12-21. Registered model implementation not reviewed; interface/visual knowledge only and tentative purpose, not live runtime QA.",
+    "scope": "Source-derived user-facing model and view review, 2026-12-21; verified original model .h/.m pairs from comprehensive private snapshot 2026-12-21_01, with selected dependencies. Not runtime/hardware validation.",
     "visibleTitle": "ADSR PROCESS",
     "displayName": "ADSR PROCESS",
     "commonInterfaceRef": "KLANG_FAMILIES/TIMELINE_COMMON_INTERFACE.md",
@@ -21,11 +21,17 @@
       "Duration stretch input when exposed"
     ],
     "outputs": [
-      "Process value and module-event connection areas; exact stream count, output ranges and routing require model review"
+      "One process-value output (nominal bipolar −1 to +1) and one default module-event destination; forward trigger at accepted start."
     ],
     "limitations": [
-      "Registered model implementation was not available from searched sources; stage semantics, exact defaults and actual output routing remain unverified."
+      "Exact stage times depend on envelope material, timing and placement; hardware scaling and live termination/retrigger behavior remain untested."
     ],
-    "evidence": "View source review, registered model-to-view binding and owner-declared as-added image; model not reviewed"
+    "evidence": "Model header and implementation, selected dependency review, previously verified view and DARK_MODE MASTER.",
+    "modelDefaults": [
+      "Constructor: sustain off, rate 1, range −1 to +1, range transpose 0; continuous and loop mode off. Saved envelope data may override the graph."
+    ],
+    "modelProperties": [
+      "Sustain On; rate/cycles, range controls and duration/fire-rate properties in Inspector."
+    ]
   }
 }
