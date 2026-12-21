@@ -1,5 +1,33 @@
 {
   "knowledgeRef": "WXUMiniCalculatorSurfaceView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "visibleTitle": "Generator",
+    "commonInterfaceRef": "KLANG_FAMILIES/SURFACE_COMMON_INTERFACE.md",
+    "controls": [
+      "Generator type selector",
+      "Waveform preview",
+      "Cycles inspector control",
+      "Calculator-specific parameters depend on selected type",
+      "Common sequence timing controls"
+    ],
+    "initialState": [
+      "Sine Wave selected in MASTER",
+      "Calculator selector begins at index 0"
+    ],
+    "inputs": [
+      "Sequence clock/start controls where enabled",
+      "Calculator-specific parameter inputs"
+    ],
+    "outputs": [
+      "One primary trigger",
+      "One generated value output (0–127 nominal)",
+      "Loop trigger function"
+    ],
+    "limitations": [
+      "Complete generator type list and per-type parameters require calculator model review."
+    ],
+    "evidence": "Source review and owner-declared as-added image (not live runtime validation)"
+  }
 }

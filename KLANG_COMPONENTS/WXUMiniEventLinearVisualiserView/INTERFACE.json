@@ -1,5 +1,30 @@
 {
   "knowledgeRef": "WXUMiniEventLinearVisualiserView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "visibleTitle": "Event Linear Score",
+    "commonInterfaceRef": "KLANG_FAMILIES/SURFACE_COMMON_INTERFACE.md",
+    "controls": [
+      "Pause/resume display",
+      "Sources list",
+      "Time ruler, plot and status strip",
+      "Inherited Timeline Duration and Inverse Duration controls"
+    ],
+    "initialState": [
+      "No sources; events 0000 in MASTER",
+      "Inherited visualisation window 8 seconds; timeline duration inspector range 1–32 seconds"
+    ],
+    "inputs": [
+      "Visualiser source connections by dragging compatible source connector onto panel",
+      "Visualisation-window controls"
+    ],
+    "outputs": [
+      "No primary trigger or numeric outputs; monitoring only"
+    ],
+    "limitations": [
+      "Source compatibility by specific component and exact event retention behaviour need further testing."
+    ],
+    "evidence": "Source review and owner-declared as-added image (not live runtime validation)"
+  }
 }

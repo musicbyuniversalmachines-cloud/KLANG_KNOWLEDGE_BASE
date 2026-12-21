@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUMiniMonophonicSequenceEditorView",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "purpose": "Step-wise pitched note pattern editor.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "Grid hits produce note events at the selected pitch; note-duration and tuplet handling are present.",
+      "Pitch is sent as a value separately from the note trigger."
+    ],
+    "limitations": [
+      "A second value-send attempt appears in the source although only one value output is declared; do not document a separate velocity output until runtime confirmed."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

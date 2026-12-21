@@ -1,5 +1,13 @@
 {
   "knowledgeRef": "WXUMiniEventProcessorView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "displayMode": "DARK_MODE",
+    "masterFilename": "05.png",
+    "masterImageRef": "KLANG_IMAGES/WXUMiniEventProcessorView/05.png",
+    "masterGitBlobSha": "9de78c5da413732814a5615bc547066d5977f7f0",
+    "observableLayout": "Compact processor chooser and Axis slider; optional input/output visualisers.",
+    "otherStyles": "PENDING"
+  }
 }

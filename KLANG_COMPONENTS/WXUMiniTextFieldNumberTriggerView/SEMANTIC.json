@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUMiniTextFieldNumberTriggerView",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "purpose": "Editable text list of numbers as a clocked value sequence.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "Each step advances the parsed number sequence, publishes the current value in direct and mapped forms and can use it for event pitch/velocity.",
+      "Mapped output uses list minimum/maximum; Mapped Zero uses zero to list maximum with bipolar mapping."
+    ],
+    "limitations": [
+      "Exact accepted numeric syntax beyond comma-separated values and edge cases such as all-identical values need parser review."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

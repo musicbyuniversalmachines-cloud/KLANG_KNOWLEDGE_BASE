@@ -1,5 +1,13 @@
 {
   "knowledgeRef": "WXUMiniMonophonicSequenceEditorView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "displayMode": "DARK_MODE",
+    "masterFilename": "05.png",
+    "masterImageRef": "KLANG_IMAGES/WXUMiniMonophonicSequenceEditorView/05.png",
+    "masterGitBlobSha": "2ea8db732a1e0837e24520db422d7d742dfb40d7",
+    "observableLayout": "Pitch rows labelled C2–B2; step columns and position strip.",
+    "otherStyles": "PENDING"
+  }
 }

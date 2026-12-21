@@ -1,5 +1,13 @@
 {
   "knowledgeRef": "WXUMiniCalculatorSurfaceView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "displayMode": "DARK_MODE",
+    "masterFilename": "07.png",
+    "masterImageRef": "KLANG_IMAGES/WXUMiniCalculatorSurfaceView/07.png",
+    "masterGitBlobSha": "f47694970829bcea0356a473c5ae1a831d2eea4d",
+    "observableLayout": "Single sine-wave plot with midpoint and grid.",
+    "otherStyles": "PENDING"
+  }
 }

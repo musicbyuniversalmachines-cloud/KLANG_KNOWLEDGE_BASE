@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUMiniTextFieldPatternTriggerView",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "purpose": "Text-driven multi-field rhythmic trigger sequencer.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "Each tick interprets active text fields to generate rhythmic events and update pitch, velocity and hit multiplication.",
+      "Reset mode can control looping; command-entry UI supports embedded text commands."
+    ],
+    "limitations": [
+      "Exact text-symbol grammar, commands and four output labels require sequence-model review; do not infer X/x meanings from typography alone."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

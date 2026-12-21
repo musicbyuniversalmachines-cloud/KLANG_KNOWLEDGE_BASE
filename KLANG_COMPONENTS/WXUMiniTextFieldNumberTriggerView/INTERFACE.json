@@ -1,5 +1,31 @@
 {
   "knowledgeRef": "WXUMiniTextFieldNumberTriggerView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "visibleTitle": "Number Sequencer",
+    "commonInterfaceRef": "KLANG_FAMILIES/SURFACE_COMMON_INTERFACE.md",
+    "controls": [
+      "Numeric text field",
+      "Font and Clear controls",
+      "Length/current range and output-value inspection",
+      "Common sequence timing controls"
+    ],
+    "initialState": [
+      "127,0,127,0"
+    ],
+    "inputs": [
+      "Sequence clock/start controls where enabled",
+      "Numeric list text"
+    ],
+    "outputs": [
+      "One primary trigger",
+      "Three value outputs: Direct, Mapped, Mapped Zero",
+      "Loop trigger function"
+    ],
+    "limitations": [
+      "Exact accepted numeric syntax beyond comma-separated values and edge cases such as all-identical values need parser review."
+    ],
+    "evidence": "Source review and owner-declared as-added image (not live runtime validation)"
+  }
 }

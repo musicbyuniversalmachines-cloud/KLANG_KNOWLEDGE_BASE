@@ -1,5 +1,13 @@
 {
   "knowledgeRef": "WXUMiniUserPlotTriggerSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "displayMode": "DARK_MODE",
+    "masterFilename": "07.png",
+    "masterImageRef": "KLANG_IMAGES/WXUMiniUserPlotTriggerSurface/07.png",
+    "masterGitBlobSha": "803e89d50e3126d6add943f96b9ee7bd6693e78d",
+    "observableLayout": "Waveform starts with broad oscillation and becomes faster/smaller; editable curve sample.",
+    "otherStyles": "PENDING"
+  }
 }

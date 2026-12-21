@@ -1,5 +1,13 @@
 {
   "knowledgeRef": "WXUMiniSliderTriggerSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "displayMode": "DARK_MODE",
+    "masterFilename": "06.png",
+    "masterImageRef": "KLANG_IMAGES/WXUMiniSliderTriggerSurface/06.png",
+    "masterGitBlobSha": "c26b8a052931bfa7b639709f18676f549ab948e8",
+    "observableLayout": "16-column by 16-level grid with four lowest rows filled in MASTER.",
+    "otherStyles": "PENDING"
+  }
 }

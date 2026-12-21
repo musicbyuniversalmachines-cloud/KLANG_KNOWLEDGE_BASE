@@ -1,5 +1,13 @@
 {
   "knowledgeRef": "WXUMiniTrackerSequencerView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "displayMode": "DARK_MODE",
+    "masterFilename": "01.png",
+    "masterImageRef": "KLANG_IMAGES/WXUMiniTrackerSequencerView/01.png",
+    "masterGitBlobSha": "75c642a151ccbf16ed9b599f3bf5e62237b4d5e2",
+    "observableLayout": "Numbered vertical rows; five numeric columns and current-value strip.",
+    "otherStyles": "PENDING"
+  }
 }

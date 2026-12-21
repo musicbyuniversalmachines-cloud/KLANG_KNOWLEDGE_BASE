@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUMiniDrumPatternView",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "purpose": "Multi-track step pattern for rhythmic triggering.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "A programmed hit emits its track trigger with hit velocity; blank cells are rests.",
+      "Pattern start/end can bound playback; Clear removes programmed hits."
+    ],
+    "limitations": [
+      "Exact palette levels, bank workflow and hardware renderer integration need further validation."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

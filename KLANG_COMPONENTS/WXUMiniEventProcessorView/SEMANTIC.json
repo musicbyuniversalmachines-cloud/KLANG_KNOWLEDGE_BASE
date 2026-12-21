@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUMiniEventProcessorView",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "purpose": "Transforms incoming KLANG trigger events before forwarding.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "Selected processor transforms incoming events and emits the result when active.",
+      "Available definitions: Pitch Inversion (Axis 60), Pitch Modulo (Modulo 12, Base 36), Interval Expansion (Axis 60, Factor 2), Velocity Scaling (Factor 0.5)."
+    ],
+    "limitations": [
+      "Live hardware and chained-event behaviour not tested."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

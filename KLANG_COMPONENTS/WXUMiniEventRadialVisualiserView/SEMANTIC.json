@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUMiniEventRadialVisualiserView",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "purpose": "Monitoring surface summarising recent event activity in radial form.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "Uses the shared event history to render a radial field and trend metrics.",
+      "Metrics are monitoring displays rather than numeric control outputs."
+    ],
+    "limitations": [
+      "Exact density units and averaging formula not yet reviewed; do not assign numerical definitions."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

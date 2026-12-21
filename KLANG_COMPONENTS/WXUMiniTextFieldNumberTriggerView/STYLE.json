@@ -1,5 +1,13 @@
 {
   "knowledgeRef": "WXUMiniTextFieldNumberTriggerView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "displayMode": "DARK_MODE",
+    "masterFilename": "04.png",
+    "masterImageRef": "KLANG_IMAGES/WXUMiniTextFieldNumberTriggerView/04.png",
+    "masterGitBlobSha": "dc44bca525d609bab287628c4663dc7e867891ab",
+    "observableLayout": "Text area showing comma-separated numbers with current timing controls.",
+    "otherStyles": "PENDING"
+  }
 }

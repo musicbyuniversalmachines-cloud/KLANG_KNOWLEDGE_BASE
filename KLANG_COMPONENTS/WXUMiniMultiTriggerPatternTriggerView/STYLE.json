@@ -1,5 +1,13 @@
 {
   "knowledgeRef": "WXUMiniMultiTriggerPatternTriggerView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "displayMode": "DARK_MODE",
+    "masterFilename": "05.png",
+    "masterImageRef": "KLANG_IMAGES/WXUMiniMultiTriggerPatternTriggerView/05.png",
+    "masterGitBlobSha": "94b491768218f5e5faf8f8b116de35f971e56dab",
+    "observableLayout": "Four horizontal rows; separate per-track channel, pitch, velocity and duration columns.",
+    "otherStyles": "PENDING"
+  }
 }

@@ -1,5 +1,13 @@
 {
   "knowledgeRef": "WXUMiniDrumPatternView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "displayMode": "DARK_MODE",
+    "masterFilename": "05.png",
+    "masterImageRef": "KLANG_IMAGES/WXUMiniDrumPatternView/05.png",
+    "masterGitBlobSha": "4329e3036ee73fcb3543ba3256d096a938d994e1",
+    "observableLayout": "Six rows of 16 cells, position strip, palette and Clear control.",
+    "otherStyles": "PENDING"
+  }
 }

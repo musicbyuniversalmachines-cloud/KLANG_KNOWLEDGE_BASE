@@ -1,5 +1,32 @@
 {
   "knowledgeRef": "WXUMiniEventProcessorView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "visibleTitle": "Processor",
+    "commonInterfaceRef": "KLANG_FAMILIES/SURFACE_COMMON_INTERFACE.md",
+    "controls": [
+      "Process selector",
+      "Process-specific controls; pitch inversion Axis slider/edit field",
+      "Small Presentation",
+      "Show Input Visualiser / Show Output Visualiser",
+      "Optional metadata inheritance"
+    ],
+    "initialState": [
+      "Pitch Inversion selected in MASTER",
+      "Axis 60 (0–127)"
+    ],
+    "inputs": [
+      "Incoming KLANG trigger event",
+      "Two normalized parameter modulation inputs; second unused for single-parameter processors"
+    ],
+    "outputs": [
+      "One processed trigger output",
+      "No separate numeric value outputs"
+    ],
+    "limitations": [
+      "Live hardware and chained-event behaviour not tested."
+    ],
+    "evidence": "Source review and owner-declared as-added image (not live runtime validation)"
+  }
 }

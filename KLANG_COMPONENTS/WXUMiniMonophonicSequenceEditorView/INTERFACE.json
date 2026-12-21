@@ -1,5 +1,37 @@
 {
   "knowledgeRef": "WXUMiniMonophonicSequenceEditorView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "visibleTitle": "Pitch Sequence",
+    "commonInterfaceRef": "KLANG_FAMILIES/SURFACE_COMMON_INTERFACE.md",
+    "controls": [
+      "Pitch-grid editing",
+      "Octave selector",
+      "Step count and octave span",
+      "Key/scale controls",
+      "Transpose, Center and Size inspector controls",
+      "Shift editing of note duration"
+    ],
+    "initialState": [
+      "16 steps",
+      "Octave 2",
+      "One octave / 12 pitch rows",
+      "One bank",
+      "No programmed notes in MASTER"
+    ],
+    "inputs": [
+      "Sequence clock/start controls where enabled",
+      "Pitch-grid input; key, scale and transpose settings"
+    ],
+    "outputs": [
+      "One primary note trigger",
+      "One declared pitch value output",
+      "Loop and sequence tick trigger functions"
+    ],
+    "limitations": [
+      "A second value-send attempt appears in the source although only one value output is declared; do not document a separate velocity output until runtime confirmed."
+    ],
+    "evidence": "Source review and owner-declared as-added image (not live runtime validation)"
+  }
 }

@@ -121,7 +121,7 @@
       "sourceFamilies": [
         "SURFACE_TRIGGER_TYPES"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniMultiTriggerPatternTriggerView",
       "sharedImageRefs": [],
       "registrations": [
@@ -147,7 +147,7 @@
       "sourceFamilies": [
         "SURFACE_GENERATOR_TYPES"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniDrumPatternView",
       "sharedImageRefs": [],
       "registrations": [
@@ -173,7 +173,7 @@
       "sourceFamilies": [
         "SURFACE_GENERATOR_TYPES"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniMonophonicSequenceEditorView",
       "sharedImageRefs": [],
       "registrations": [
@@ -199,7 +199,7 @@
       "sourceFamilies": [
         "SURFACE_GENERATOR_TYPES"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniCalculatorSurfaceView",
       "sharedImageRefs": [],
       "registrations": [
@@ -225,7 +225,7 @@
       "sourceFamilies": [
         "SURFACE_GENERATOR_TYPES"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniEquationSurface",
       "sharedImageRefs": [],
       "registrations": [
@@ -251,7 +251,7 @@
       "sourceFamilies": [
         "SURFACE_PLUGGINS"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniEventProcessorView",
       "sharedImageRefs": [],
       "registrations": [
@@ -321,7 +321,7 @@
       "sourceFamilies": [
         "SURFACE_EVENT_VISUALISATION"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniEventLinearVisualiserView",
       "sharedImageRefs": [],
       "registrations": [
@@ -359,7 +359,7 @@
         "SURFACE_CORE_GRAPHICS",
         "SURFACE_EVENT_VISUALISATION"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniEventVisualiserView",
       "sharedImageRefs": [],
       "registrations": [
@@ -396,7 +396,7 @@
       "sourceFamilies": [
         "SURFACE_EVENT_VISUALISATION"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniEventRadialVisualiserView",
       "sharedImageRefs": [],
       "registrations": [
@@ -433,7 +433,7 @@
       "sourceFamilies": [
         "SURFACE_GENERATOR_TYPES"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniUserPlotTriggerSurface",
       "sharedImageRefs": [],
       "registrations": [
@@ -459,7 +459,7 @@
       "sourceFamilies": [
         "SURFACE_GENERATOR_TYPES"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniADSRTriggerSurface",
       "sharedImageRefs": [],
       "registrations": [
@@ -485,7 +485,7 @@
       "sourceFamilies": [
         "SURFACE_GENERATOR_TYPES"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniSliderTriggerSurface",
       "sharedImageRefs": [],
       "registrations": [
@@ -511,7 +511,7 @@
       "sourceFamilies": [
         "SURFACE_GENERATOR_TYPES"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniTrackerSequencerView",
       "sharedImageRefs": [],
       "registrations": [
@@ -537,7 +537,7 @@
       "sourceFamilies": [
         "SURFACE_GENERATOR_TYPES"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniTextFieldNumberTriggerView",
       "sharedImageRefs": [],
       "registrations": [
@@ -563,7 +563,7 @@
       "sourceFamilies": [
         "SURFACE_GENERATOR_TYPES"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniTextFieldPatternTriggerView",
       "sharedImageRefs": [],
       "registrations": [
@@ -589,7 +589,7 @@
       "sourceFamilies": [
         "SURFACE_GENERATOR_TYPES"
       ],
-      "knowledgeStatus": "PLACEHOLDER",
+      "knowledgeStatus": "PARTIAL",
       "imageRef": "WXUMiniWoolView",
       "sharedImageRefs": [],
       "registrations": [

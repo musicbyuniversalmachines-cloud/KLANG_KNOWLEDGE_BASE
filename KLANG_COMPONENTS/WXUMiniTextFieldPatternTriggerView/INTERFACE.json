@@ -1,5 +1,35 @@
 {
   "knowledgeRef": "WXUMiniTextFieldPatternTriggerView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "visibleTitle": "Text Trigger",
+    "commonInterfaceRef": "KLANG_FAMILIES/SURFACE_COMMON_INTERFACE.md",
+    "controls": [
+      "Editable text fields",
+      "Font selector and command insertion",
+      "Number Fields / active fields",
+      "Reset Mode On and Can Loop In Reset Mode",
+      "Map output to +/- 1.0",
+      "Common sequence timing controls"
+    ],
+    "initialState": [
+      "First text field X-x-",
+      "One active field; four available in model",
+      "Bipolar output mapping off initially"
+    ],
+    "inputs": [
+      "Sequence clock/start and optional reset triggers",
+      "Text patterns and embedded commands"
+    ],
+    "outputs": [
+      "Primary triggers per configured track",
+      "Four declared value outputs (individual meanings not yet confirmed)",
+      "Loop and sequence tick trigger functions"
+    ],
+    "limitations": [
+      "Exact text-symbol grammar, commands and four output labels require sequence-model review; do not infer X/x meanings from typography alone."
+    ],
+    "evidence": "Source review and owner-declared as-added image (not live runtime validation)"
+  }
 }

@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUMiniEventLinearVisualiserView",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "purpose": "Monitoring surface that displays event activity in a time-versus-pitch score.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "Plots recent source events against time and pitch.",
+      "Sources list and status strip report connected sources and event history; paused display can be resumed."
+    ],
+    "limitations": [
+      "Source compatibility by specific component and exact event retention behaviour need further testing."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

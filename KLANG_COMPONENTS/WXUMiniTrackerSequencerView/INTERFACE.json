@@ -1,5 +1,37 @@
 {
   "knowledgeRef": "WXUMiniTrackerSequencerView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "visibleTitle": "Tracker",
+    "commonInterfaceRef": "KLANG_FAMILIES/SURFACE_COMMON_INTERFACE.md",
+    "controls": [
+      "Tracker row count",
+      "Five editable numeric columns",
+      "Snap to Start",
+      "Send Triggers and Values on Scroll",
+      "Maintain Gesture Motion",
+      "Reset position to start",
+      "Per-column transpose and optional pitch/volume mapping"
+    ],
+    "initialState": [
+      "32 rows visible in MASTER",
+      "View constructor initializes 16 rows; effective as-added row count not yet reconciled",
+      "Five blank columns; displayed values zero",
+      "Snap to Start on; scroll output and gesture continuation off"
+    ],
+    "inputs": [
+      "Clock/start and scroll/scratch interaction",
+      "Numeric row contents; independent byte transpose settings"
+    ],
+    "outputs": [
+      "One primary trigger",
+      "Five value outputs: Byte 1–5",
+      "Loop trigger function"
+    ],
+    "limitations": [
+      "Effective model initialization and blank-row semantics require tracker model review; screenshot and local constructor row counts differ."
+    ],
+    "evidence": "Source review and owner-declared as-added image (not live runtime validation)"
+  }
 }

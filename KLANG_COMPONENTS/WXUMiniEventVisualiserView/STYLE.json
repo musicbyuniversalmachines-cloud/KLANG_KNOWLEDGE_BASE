@@ -1,5 +1,13 @@
 {
   "knowledgeRef": "WXUMiniEventVisualiserView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "displayMode": "DARK_MODE",
+    "masterFilename": "01.png",
+    "masterImageRef": "KLANG_IMAGES/WXUMiniEventVisualiserView/01.png",
+    "masterGitBlobSha": "2ae75fbff9e85ff3a393146845ead9fd60729ac0",
+    "observableLayout": "Large dark field with time ruler at bottom.",
+    "otherStyles": "PENDING"
+  }
 }

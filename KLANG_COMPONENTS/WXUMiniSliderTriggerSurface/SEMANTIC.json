@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUMiniSliderTriggerSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "purpose": "Column-based numeric sequence editor.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "Designed to step through a numeric slider sequence.",
+      "Generated pitch/velocity routing is available, but correspondence between slider heights and dispatched values is awaiting QA."
+    ],
+    "limitations": [
+      "Output correspondence is not confirmed for the supplied development revision; do not present slider-following output as runtime-verified."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

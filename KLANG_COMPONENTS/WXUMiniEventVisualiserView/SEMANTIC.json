@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUMiniEventVisualiserView",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "purpose": "Monitoring surface visualising the activity of recent KLANG events.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "Displays recent source events in an energy-field representation with a time ruler.",
+      "Visualisation is event-based, not audio waveform or internal DSP analysis."
+    ],
+    "limitations": [
+      "Exact graphic encoding of pitch, velocity and density requires additional renderer review."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

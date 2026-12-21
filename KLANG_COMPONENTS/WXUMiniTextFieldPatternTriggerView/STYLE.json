@@ -1,5 +1,13 @@
 {
   "knowledgeRef": "WXUMiniTextFieldPatternTriggerView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "displayMode": "DARK_MODE",
+    "masterFilename": "04.png",
+    "masterImageRef": "KLANG_IMAGES/WXUMiniTextFieldPatternTriggerView/04.png",
+    "masterGitBlobSha": "ac777ce2e8822fb0c53d1a0f41afb7007348d26a",
+    "observableLayout": "One visible editable text field with X-x- and command/font controls.",
+    "otherStyles": "PENDING"
+  }
 }

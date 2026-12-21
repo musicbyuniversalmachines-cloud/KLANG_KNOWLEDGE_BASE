@@ -1,5 +1,34 @@
 {
   "knowledgeRef": "WXUMiniUserPlotTriggerSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "visibleTitle": "Slow Wave",
+    "commonInterfaceRef": "KLANG_FAMILIES/SURFACE_COMMON_INTERFACE.md",
+    "controls": [
+      "Edit button opens waveform editing",
+      "Step size and length fields",
+      "Waveform preview",
+      "Dynamic Position inspector control",
+      "Common sequence timing controls"
+    ],
+    "initialState": [
+      "Step size 1",
+      "Length 256 observed in MASTER",
+      "Dynamic position 0 in constructor"
+    ],
+    "inputs": [
+      "Sequence clock/start controls where enabled",
+      "Curve editing, step size, length and dynamic position inputs"
+    ],
+    "outputs": [
+      "One primary trigger",
+      "One value output (0–127 nominal)",
+      "Loop trigger function"
+    ],
+    "limitations": [
+      "Exact curve editor gestures, waveform presets and length constraints not exhaustively reviewed."
+    ],
+    "evidence": "Source review and owner-declared as-added image (not live runtime validation)"
+  }
 }

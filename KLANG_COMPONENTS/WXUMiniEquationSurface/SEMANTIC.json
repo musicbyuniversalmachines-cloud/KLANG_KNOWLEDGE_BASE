@@ -1,5 +1,18 @@
 {
   "knowledgeRef": "WXUMiniEquationSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "purpose": "Mathematical trajectory generator with multiple derived values.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "Each tick advances equation time by Time Δ and wraps at the equation period.",
+      "Selected equation outputs can map event pitch and velocity into their chosen ranges and scale duration; unmapped fields retain incoming/default event values."
+    ],
+    "limitations": [
+      "Other equations and derived functions not exhaustively enumerated.",
+      "XY Lissajous is a general variant, not the initial state."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

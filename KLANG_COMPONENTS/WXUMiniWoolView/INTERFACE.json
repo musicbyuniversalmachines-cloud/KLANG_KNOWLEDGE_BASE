@@ -1,5 +1,33 @@
 {
   "knowledgeRef": "WXUMiniWoolView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "visibleTitle": "Wool",
+    "commonInterfaceRef": "KLANG_FAMILIES/SURFACE_COMMON_INTERFACE.md",
+    "controls": [
+      "Interactive wool trace canvas",
+      "Auto Pulse",
+      "Repeat Chance and Repeat Level",
+      "Span Percent and centre X/Y parameters"
+    ],
+    "initialState": [
+      "Auto Pulse on",
+      "Span 100%",
+      "Centre X/Y 50%",
+      "Repeat Chance 10; Repeat Level 10"
+    ],
+    "inputs": [
+      "Gesture interaction",
+      "Pulse parameters; clock/start where enabled"
+    ],
+    "outputs": [
+      "One primary trigger",
+      "Seven values: Spread Average, Vector Average, X Spread, Y Spread, X Zonation, Y Zonation, Summation"
+    ],
+    "limitations": [
+      "Exact gesture modes and geometric measurement formulas not exhaustively reviewed."
+    ],
+    "evidence": "Source review and owner-declared as-added image (not live runtime validation)"
+  }
 }

@@ -1,5 +1,32 @@
 {
   "knowledgeRef": "WXUMiniSliderTriggerSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "visibleTitle": "Slider Trigger",
+    "commonInterfaceRef": "KLANG_FAMILIES/SURFACE_COMMON_INTERFACE.md",
+    "controls": [
+      "Grid of editable slider columns",
+      "Column count and vertical resolution fields",
+      "Common sequence timing controls"
+    ],
+    "initialState": [
+      "16 columns",
+      "16 levels",
+      "Starting model value 4 per column"
+    ],
+    "inputs": [
+      "Sequence clock/start controls where enabled",
+      "Slider-column values; column count 1–64; vertical resolution 8–32"
+    ],
+    "outputs": [
+      "One primary trigger",
+      "One nominal MIDI-range value output",
+      "Loop trigger function"
+    ],
+    "limitations": [
+      "Output correspondence is not confirmed for the supplied development revision; do not present slider-following output as runtime-verified."
+    ],
+    "evidence": "Source review and owner-declared as-added image (not live runtime validation)"
+  }
 }

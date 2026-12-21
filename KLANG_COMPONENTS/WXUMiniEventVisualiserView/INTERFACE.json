@@ -1,5 +1,29 @@
 {
   "knowledgeRef": "WXUMiniEventVisualiserView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "visibleTitle": "Event Energy Field",
+    "commonInterfaceRef": "KLANG_FAMILIES/SURFACE_COMMON_INTERFACE.md",
+    "controls": [
+      "Pause/resume display",
+      "Energy field and horizontal time ruler",
+      "Timeline Duration and Inverse Duration controls"
+    ],
+    "initialState": [
+      "Empty field without sources in MASTER",
+      "Visualisation window 8 seconds; duration inspector 1–32 seconds"
+    ],
+    "inputs": [
+      "Visualiser source connection by dragging compatible source connector onto panel",
+      "Visualisation-window controls"
+    ],
+    "outputs": [
+      "No primary trigger or numeric outputs; monitoring only"
+    ],
+    "limitations": [
+      "Exact graphic encoding of pitch, velocity and density requires additional renderer review."
+    ],
+    "evidence": "Source review and owner-declared as-added image (not live runtime validation)"
+  }
 }

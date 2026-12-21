@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUMiniWoolView",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "purpose": "Gestural graphic surface that produces control values from a moving trace.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "Trace geometry is analysed to produce seven mapped control streams.",
+      "Auto Pulse can animate the trace using span, centre and repetition settings."
+    ],
+    "limitations": [
+      "Exact gesture modes and geometric measurement formulas not exhaustively reviewed."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

@@ -12,7 +12,7 @@
     "SURFACE_CORE_GRAPHICS",
     "SURFACE_EVENT_VISUALISATION"
   ],
-  "knowledgeStatus": "PLACEHOLDER",
+  "knowledgeStatus": "PARTIAL",
   "imageRef": "WXUMiniEventVisualiserView",
   "sharedImageRefs": [],
   "registrations": [

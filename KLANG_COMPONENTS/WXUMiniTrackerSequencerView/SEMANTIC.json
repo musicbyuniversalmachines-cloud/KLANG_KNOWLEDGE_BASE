@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUMiniTrackerSequencerView",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "purpose": "Row-based five-column event/value sequencer.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "Triggerable rows dispatch event information and non-empty byte values, with per-column offsets.",
+      "Byte 1 can supply pitch and Byte 2 can supply velocity when enabled."
+    ],
+    "limitations": [
+      "Effective model initialization and blank-row semantics require tracker model review; screenshot and local constructor row counts differ."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

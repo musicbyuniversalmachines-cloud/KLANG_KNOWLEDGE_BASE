@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUMiniCalculatorSurfaceView",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "purpose": "Clocked mathematical value generator.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "Each tick samples the selected generator, applies configured signal/glitch processing and maps the result to a MIDI-range value.",
+      "Generated value can be used for event pitch or velocity through shared controls."
+    ],
+    "limitations": [
+      "Complete generator type list and per-type parameters require calculator model review."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

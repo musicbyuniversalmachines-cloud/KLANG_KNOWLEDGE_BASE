@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUMiniUserPlotTriggerSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "purpose": "User-defined curve/wavetable used as clocked control material.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "The sequence traverses the editable waveform and outputs a mapped sample on each step.",
+      "Generated value may be used for event pitch or velocity."
+    ],
+    "limitations": [
+      "Exact curve editor gestures, waveform presets and length constraints not exhaustively reviewed."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

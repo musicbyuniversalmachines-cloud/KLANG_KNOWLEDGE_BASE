@@ -1,5 +1,32 @@
 {
   "knowledgeRef": "WXUMiniADSRTriggerSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "visibleTitle": "Multi-Stage",
+    "commonInterfaceRef": "KLANG_FAMILIES/SURFACE_COMMON_INTERFACE.md",
+    "controls": [
+      "Multi-stage breakpoint graph",
+      "Step size",
+      "Envelope selection/editing controls",
+      "Common sequence timing controls"
+    ],
+    "initialState": [
+      "Step size 1",
+      "Initial envelope visible in MASTER"
+    ],
+    "inputs": [
+      "Sequence clock/start controls where enabled",
+      "Envelope points and step size"
+    ],
+    "outputs": [
+      "One primary trigger",
+      "One nominal MIDI-range value output",
+      "Loop trigger function"
+    ],
+    "limitations": [
+      "Output correspondence is not confirmed for the supplied development revision; do not present envelope-following output as runtime-verified."
+    ],
+    "evidence": "Source review and owner-declared as-added image (not live runtime validation)"
+  }
 }

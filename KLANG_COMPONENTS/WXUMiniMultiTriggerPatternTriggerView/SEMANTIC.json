@@ -1,5 +1,17 @@
 {
   "knowledgeRef": "WXUMiniMultiTriggerPatternTriggerView",
-  "status": "PENDING",
-  "data": null
+  "status": "EXTRACTED",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "purpose": "Multi-track rhythmic pattern generator.",
+    "behaviourStatus": "PARTIAL",
+    "behaviour": [
+      "Steps run across the pattern; enabled tracks with active hits emit trigger events.",
+      "Optional per-track settings override shared channel, pitch, velocity and duration."
+    ],
+    "limitations": [
+      "Exact hit-state vocabulary and maximum editable dimensions not exhaustively reviewed."
+    ],
+    "examplesStatus": "PENDING"
+  }
 }

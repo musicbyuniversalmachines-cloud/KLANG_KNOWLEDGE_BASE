@@ -1,5 +1,13 @@
 {
   "knowledgeRef": "WXUMiniADSRTriggerSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "displayMode": "DARK_MODE",
+    "masterFilename": "06.png",
+    "masterImageRef": "KLANG_IMAGES/WXUMiniADSRTriggerSurface/06.png",
+    "masterGitBlobSha": "ec72fcd83695fa58f9dc51cb07f8993ed426f238",
+    "observableLayout": "Editable envelope points forming a rise and multi-stage decay.",
+    "otherStyles": "PENDING"
+  }
 }

@@ -1,5 +1,13 @@
 {
   "knowledgeRef": "WXUMiniEquationSurface",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "displayMode": "DARK_MODE",
+    "masterFilename": "06.png",
+    "masterImageRef": "KLANG_IMAGES/WXUMiniEquationSurface/06.png",
+    "masterGitBlobSha": "6d1038952d6b083dcd6ecc82546aca9e8084fdc1",
+    "observableLayout": "Circular XY plot in MASTER; time control and two range controls.",
+    "otherStyles": "PENDING"
+  }
 }

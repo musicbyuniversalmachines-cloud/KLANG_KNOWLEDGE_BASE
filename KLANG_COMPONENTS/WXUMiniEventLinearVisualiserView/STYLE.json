@@ -1,5 +1,13 @@
 {
   "knowledgeRef": "WXUMiniEventLinearVisualiserView",
-  "status": "PENDING",
-  "data": null
+  "status": "PARTIAL",
+  "data": {
+    "scope": "First-pass user-facing source and authentic DARK_MODE MASTER review, 2026-12-21. Source-derived and screenshot-observed knowledge; not runtime QA or release certification.",
+    "displayMode": "DARK_MODE",
+    "masterFilename": "01.png",
+    "masterImageRef": "KLANG_IMAGES/WXUMiniEventLinearVisualiserView/01.png",
+    "masterGitBlobSha": "d203553a416edadd9c8370c23e5ad8e7c5a31565",
+    "observableLayout": "Sources at left, timeline and pitch plot, status strip at bottom.",
+    "otherStyles": "PENDING"
+  }
 }
