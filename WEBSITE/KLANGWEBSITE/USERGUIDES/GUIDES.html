@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>USER GUIDES — Robot Software / KLANG</title>
 <link rel="stylesheet" href="../CSS/website.css?v=9">
-<link rel="stylesheet" href="user-guides.css?v=6">
+<link rel="stylesheet" href="user-guides.css?v=7">
 </head>
 <body>
 <header>
@@ -19,13 +19,22 @@
 <main class="user-guides">
   <h1 class="page-heading">USER GUIDES.</h1>
   <p class="ug-status">EXPERIMENTAL — NOT YET PUBLISHED</p>
+  <form class="ug-search" role="search" aria-label="Search component guides" hidden>
+    <label for="ug-search-input">Search components</label>
+    <div class="ug-search-controls">
+      <input type="search" id="ug-search-input" autocomplete="off" placeholder="Name or musical function…">
+      <button type="button" id="ug-search-clear" disabled>Clear</button>
+    </div>
+    <p class="ug-search-results" id="ug-search-results" role="status" aria-live="polite"></p>
+  </form>
+  <p class="ug-no-results" id="ug-no-results" hidden>No matching components. Try another search.</p>
   <div class="ug-contents ug-index-navigation" aria-label="Jump to a component group">
     <a href="#surfaces">SURFACES</a>
     <a href="#processes">PROCESSES</a>
   </div>
   <section class="ug-index ug-guide-group" id="surfaces" aria-labelledby="surfaces-heading">
     <h2 id="surfaces-heading">SURFACES</h2>
-    <a class="ug-guide-row" href="page1.html">
+    <a class="ug-guide-row" href="page1.html" data-search="Pattern Sequencer MultiPattern">
       <div class="ug-guide-thumb"><img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/KLANG_IMAGES/WXUMiniMultiTriggerPatternTriggerView/02.png" width="429" height="267" alt="Pattern Sequencer component" decoding="async"></div>
       <div class="ug-guide-copy"><h3>Multi Pattern Trigger</h3><p>Create repeating trigger patterns, explore independent track loops and reuse pattern material.</p></div>
       <span aria-hidden="true">→</span>
@@ -61,5 +70,6 @@
   </section>
 </main>
 <footer>robot software. / KLANG</footer>
+<script src="user-guides.js?v=1" defer></script>
 </body>
 </html>
