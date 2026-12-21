@@ -26,3 +26,8 @@ The registry now includes static manager registrations across all declared types
 - [Dated source registration snapshot](KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json)
 
 Image history is append-only in per-visual-class IMAGE_HISTORY.json; numbered authentic PNGs are retained. Unverified interface, property, behavioural, semantic, style and example fields remain pending.
+
+
+## Dynamic synth CC templates and hardware profiles — 21 December 2026
+
+The registry includes a verified dynamic CC submenu template `WXUMidiGuideGenericSynthCCBlock` → `WXUTimeLineGenericSynthCCBlockView`, marked registrationKind DYNAMIC_TEMPLATE and registrationKey __CLASS. It is not part of the 216 static declarations in the immutable registration snapshot. Hardware profiles are not distinct class registrations. See [SUPPORTED_SYNTHS.json](KLANG_FAMILIES/SYNTH_CC_BLOCKS/SUPPORTED_SYNTHS.json) for profile-specific capture references, style and MASTER pointers. Shared visual-class history distinguishes captures by hardwareProfileId; do not count a generic class-level capture as evidence for every supported synth. Report static registration and dynamic template coverage separately. Other renderer variants are not established by these CC captures.

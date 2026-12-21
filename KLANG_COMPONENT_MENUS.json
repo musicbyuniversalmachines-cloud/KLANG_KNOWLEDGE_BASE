@@ -1799,6 +1799,20 @@
         "processView": "WXUTimeLineIntegraSynthCCBlockView",
         "knowledgeRef": "WXUIntegraSynthCCBlock",
         "visualClass": "WXUTimeLineIntegraSynthCCBlockView"
+      },
+      {
+        "class": "WXUMidiGuideGenericSynthCCBlock",
+        "name": "SUB_Midi_Synth_CC_Block",
+        "menu": "synthProcesses",
+        "menuGroup": "SYNTHS & CCs",
+        "type": "SYNTH",
+        "library": null,
+        "sourceMethod": "synthProcesses",
+        "processView": "WXUTimeLineGenericSynthCCBlockView",
+        "registrationKind": "DYNAMIC_TEMPLATE",
+        "registrationKey": "__CLASS",
+        "knowledgeRef": "WXUMidiGuideGenericSynthCCBlock",
+        "visualClass": "WXUTimeLineGenericSynthCCBlockView"
       }
     ],
     "moduleEventsArray": [

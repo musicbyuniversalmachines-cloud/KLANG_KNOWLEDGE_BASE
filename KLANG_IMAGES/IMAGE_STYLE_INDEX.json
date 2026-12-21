@@ -984,6 +984,30 @@
     "WXUTimeLineRolandTR08CCBlockView/01.png": {
       "displayMode": "DARK_MODE",
       "gitBlobSha": "3469a47121e28da4a66563890c83f4ae2d74e165"
+    },
+    "WXUTimeLineGenericSynthCCBlockView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "33bcd24d15a5a45129a1b318749cb388f8f7ee5d"
+    },
+    "WXUTimeLineGenericSynthCCBlockView/02.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "710dc8a90427ab5e97ea2c91c4966faba8904603"
+    },
+    "WXUTimeLineGenericSynthCCBlockView/03.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "58530fec42f56e323ac3e46117688473ba25b128"
+    },
+    "WXUTimeLineGenericSynthCCBlockView/04.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "f91b74d8efb53aa59f43ef8e19e679945e07eb9f"
+    },
+    "WXUTimeLineGenericSynthCCBlockView/05.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "28b8586a27b0ccb152d1baebdbf3db53a1bebb89"
+    },
+    "WXUTimeLineGenericSynthCCBlockView/06.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "a1ad294a1edfeb28448bcf631738e2f50536f24d"
     }
   }
 }

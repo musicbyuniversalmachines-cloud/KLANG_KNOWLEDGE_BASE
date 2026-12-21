@@ -77,6 +77,128 @@
         }
       ],
       "mastersByStyle": {}
+    },
+    "ERICA_SYNTHS_LXR_02": {
+      "manufacturer": "Erica Synths",
+      "model": "LXR-02",
+      "registeredClass": "WXUMidiGuideGenericSynthCCBlock",
+      "visualClass": "WXUTimeLineGenericSynthCCBlockView",
+      "knowledgeRef": "WXUMidiGuideGenericSynthCCBlock",
+      "imageRef": "WXUTimeLineGenericSynthCCBlockView",
+      "historyRef": "WXUTimeLineGenericSynthCCBlockView/IMAGE_HISTORY.json",
+      "bindingProvenance": "OWNER_CONFIRMED_GENERIC_CC_TEMPLATE",
+      "bindingConfirmedDate": "2026-12-21",
+      "captures": [
+        {
+          "imageRef": "WXUTimeLineGenericSynthCCBlockView/01.png",
+          "gitBlobSha": "33bcd24d15a5a45129a1b318749cb388f8f7ee5d",
+          "displayMode": "DARK_MODE",
+          "captureKind": "GENERAL"
+        }
+      ],
+      "mastersByStyle": {}
+    },
+    "DREADBOX_NYMPHES": {
+      "manufacturer": "Dreadbox",
+      "model": "Nymphes",
+      "registeredClass": "WXUMidiGuideGenericSynthCCBlock",
+      "visualClass": "WXUTimeLineGenericSynthCCBlockView",
+      "knowledgeRef": "WXUMidiGuideGenericSynthCCBlock",
+      "imageRef": "WXUTimeLineGenericSynthCCBlockView",
+      "historyRef": "WXUTimeLineGenericSynthCCBlockView/IMAGE_HISTORY.json",
+      "bindingProvenance": "OWNER_CONFIRMED_GENERIC_CC_TEMPLATE",
+      "bindingConfirmedDate": "2026-12-21",
+      "captures": [
+        {
+          "imageRef": "WXUTimeLineGenericSynthCCBlockView/02.png",
+          "gitBlobSha": "710dc8a90427ab5e97ea2c91c4966faba8904603",
+          "displayMode": "DARK_MODE",
+          "captureKind": "GENERAL"
+        }
+      ],
+      "mastersByStyle": {}
+    },
+    "DREADBOX_TYPHON": {
+      "manufacturer": "Dreadbox",
+      "model": "Typhon",
+      "registeredClass": "WXUMidiGuideGenericSynthCCBlock",
+      "visualClass": "WXUTimeLineGenericSynthCCBlockView",
+      "knowledgeRef": "WXUMidiGuideGenericSynthCCBlock",
+      "imageRef": "WXUTimeLineGenericSynthCCBlockView",
+      "historyRef": "WXUTimeLineGenericSynthCCBlockView/IMAGE_HISTORY.json",
+      "bindingProvenance": "OWNER_CONFIRMED_GENERIC_CC_TEMPLATE",
+      "bindingConfirmedDate": "2026-12-21",
+      "captures": [
+        {
+          "imageRef": "WXUTimeLineGenericSynthCCBlockView/03.png",
+          "gitBlobSha": "58530fec42f56e323ac3e46117688473ba25b128",
+          "displayMode": "DARK_MODE",
+          "captureKind": "GENERAL",
+          "qualityStatus": "NEEDS_CLEAN_CAPTURE",
+          "qualityNote": "Owner approved current capture; cursor partially obscures top-left border. Retain as GENERAL reference until clean capture is supplied."
+        }
+      ],
+      "mastersByStyle": {}
+    },
+    "KORG_VOLCA_KEYS": {
+      "manufacturer": "Korg",
+      "model": "Volca Keys",
+      "registeredClass": "WXUMidiGuideGenericSynthCCBlock",
+      "visualClass": "WXUTimeLineGenericSynthCCBlockView",
+      "knowledgeRef": "WXUMidiGuideGenericSynthCCBlock",
+      "imageRef": "WXUTimeLineGenericSynthCCBlockView",
+      "historyRef": "WXUTimeLineGenericSynthCCBlockView/IMAGE_HISTORY.json",
+      "bindingProvenance": "OWNER_CONFIRMED_GENERIC_CC_TEMPLATE",
+      "bindingConfirmedDate": "2026-12-21",
+      "captures": [
+        {
+          "imageRef": "WXUTimeLineGenericSynthCCBlockView/04.png",
+          "gitBlobSha": "f91b74d8efb53aa59f43ef8e19e679945e07eb9f",
+          "displayMode": "DARK_MODE",
+          "captureKind": "GENERAL"
+        }
+      ],
+      "mastersByStyle": {}
+    },
+    "KORG_VOLCA_NUBASS": {
+      "manufacturer": "Korg",
+      "model": "Volca NuBass",
+      "registeredClass": "WXUMidiGuideGenericSynthCCBlock",
+      "visualClass": "WXUTimeLineGenericSynthCCBlockView",
+      "knowledgeRef": "WXUMidiGuideGenericSynthCCBlock",
+      "imageRef": "WXUTimeLineGenericSynthCCBlockView",
+      "historyRef": "WXUTimeLineGenericSynthCCBlockView/IMAGE_HISTORY.json",
+      "bindingProvenance": "OWNER_CONFIRMED_GENERIC_CC_TEMPLATE",
+      "bindingConfirmedDate": "2026-12-21",
+      "captures": [
+        {
+          "imageRef": "WXUTimeLineGenericSynthCCBlockView/05.png",
+          "gitBlobSha": "28b8586a27b0ccb152d1baebdbf3db53a1bebb89",
+          "displayMode": "DARK_MODE",
+          "captureKind": "GENERAL"
+        }
+      ],
+      "mastersByStyle": {}
+    },
+    "BLACK_CORPORATION_DECKARDS_DREAM": {
+      "manufacturer": "Black Corporation",
+      "model": "Deckard's Dream",
+      "registeredClass": "WXUMidiGuideGenericSynthCCBlock",
+      "visualClass": "WXUTimeLineGenericSynthCCBlockView",
+      "knowledgeRef": "WXUMidiGuideGenericSynthCCBlock",
+      "imageRef": "WXUTimeLineGenericSynthCCBlockView",
+      "historyRef": "WXUTimeLineGenericSynthCCBlockView/IMAGE_HISTORY.json",
+      "bindingProvenance": "OWNER_CONFIRMED_GENERIC_CC_TEMPLATE",
+      "bindingConfirmedDate": "2026-12-21",
+      "captures": [
+        {
+          "imageRef": "WXUTimeLineGenericSynthCCBlockView/06.png",
+          "gitBlobSha": "a1ad294a1edfeb28448bcf631738e2f50536f24d",
+          "displayMode": "DARK_MODE",
+          "captureKind": "GENERAL"
+        }
+      ],
+      "mastersByStyle": {}
     }
   }
 }

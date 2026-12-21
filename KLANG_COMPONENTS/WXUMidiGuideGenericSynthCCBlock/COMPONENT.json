@@ -1,0 +1,38 @@
+{
+  "class": "WXUMidiGuideGenericSynthCCBlock",
+  "name": "Generic Synth CC Block",
+  "menu": "synthProcesses",
+  "menuGroup": "SYNTHS & CCs",
+  "type": "SYNTH",
+  "library": null,
+  "knowledgeRef": "WXUMidiGuideGenericSynthCCBlock",
+  "superclass": null,
+  "sourceFamily": null,
+  "sourceFamilies": [],
+  "knowledgeStatus": "PLACEHOLDER",
+  "imageRef": "WXUTimeLineGenericSynthCCBlockView",
+  "sharedImageRefs": [],
+  "registrations": [
+    {
+      "name": "SUB_Midi_Synth_CC_Block",
+      "menu": "synthProcesses",
+      "menuGroup": "SYNTHS & CCs",
+      "type": "SYNTH",
+      "library": null,
+      "sourceMethod": "synthProcesses",
+      "processView": "WXUTimeLineGenericSynthCCBlockView",
+      "registrationKind": "DYNAMIC_TEMPLATE",
+      "registrationKey": "__CLASS"
+    }
+  ],
+  "registrationKind": "DYNAMIC_TEMPLATE",
+  "registrationSnapshot": null,
+  "registrationEvidence": {
+    "source": "WXUMaterialsManager",
+    "sourceReceiptDate": "2026-12-21",
+    "scope": "Explicit __CLASS CC submenu template; not a static CLASS registration. Hardware profile mappings owner-confirmed 2026-12-21."
+  },
+  "visualClass": "WXUTimeLineGenericSynthCCBlockView",
+  "visualClassStatus": "DECLARED_PROCESS_VIEW",
+  "visualSuperclass": null
+}

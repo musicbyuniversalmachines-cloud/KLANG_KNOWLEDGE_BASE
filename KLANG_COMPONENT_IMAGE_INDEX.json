@@ -998,6 +998,10 @@
     "WXUCalculatorExpRelease": {
       "imageRef": null,
       "sharedImageRefs": []
+    },
+    "WXUMidiGuideGenericSynthCCBlock": {
+      "imageRef": "WXUTimeLineGenericSynthCCBlockView",
+      "sharedImageRefs": []
     }
   }
 }

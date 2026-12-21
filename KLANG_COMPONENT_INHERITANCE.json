@@ -998,6 +998,7 @@
   },
   "unresolvedRegisteredClasses": [
     "WXUGridKnobDisplay",
-    "WXUGridButtonDisplay"
+    "WXUGridButtonDisplay",
+    "WXUMidiGuideGenericSynthCCBlock"
   ]
 }
