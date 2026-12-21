@@ -99,14 +99,17 @@
 
 /* Standalone component gallery below the carousel. */
 .klang-component-gallery { margin-top:clamp(40px,6vw,90px); padding-top:clamp(20px,3vw,36px); border-top:1px solid var(--line); }
-.klang-component-gallery h2 { margin:0 0 clamp(24px,3vw,44px); color:var(--fg); font:800 clamp(32px,5vw,72px)/.98 Arial,Helvetica,sans-serif; letter-spacing:-.055em; }
-.klang-behaviour-grid { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:clamp(12px,1.7vw,26px); width:100%; }
+.klang-component-gallery h2 { margin:0 0 14px; color:var(--fg); font:800 clamp(32px,5vw,72px)/.98 Arial,Helvetica,sans-serif; letter-spacing:-.055em; }
+.klang-component-gallery-note { margin:0 0 clamp(24px,4vw,48px); color:var(--muted); font:400 clamp(14px,1.3vw,18px)/1.5 Arial,Helvetica,sans-serif; }
+.klang-behaviour-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); column-gap:clamp(14px,2vw,30px); row-gap:clamp(25px,3vw,44px); width:100%; }
 .klang-behaviour-tile { margin:0; min-width:0; }
 .klang-behaviour-image { background:#101010; border:1px solid #252525; border-radius:5px; overflow:hidden; aspect-ratio:320/220; }
 .klang-behaviour-image img { display:block; width:100%; height:100%; object-fit:contain; }
-.klang-behaviour-tile figcaption { margin:8px 0 0; color:#ddd; font:400 clamp(12px,1.1vw,15px)/1.35 Arial,Helvetica,sans-serif; overflow-wrap:anywhere; }
-@media(max-width:800px) { .klang-behaviour-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
-@media(max-width:420px) { .klang-behaviour-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+.klang-behaviour-tile figcaption { margin:12px 0 0; font-family:Arial,Helvetica,sans-serif; overflow-wrap:anywhere; }
+.klang-behaviour-name { display:block; color:var(--fg); font-size:clamp(16px,1.6vw,24px); line-height:1.2; }
+.klang-behaviour-description { display:block; color:var(--muted); font-size:clamp(12px,1.15vw,16px); margin-top:5px; line-height:1.45; }
+@media(max-width:1000px) { .klang-behaviour-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media(max-width:650px) { .klang-behaviour-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 
 /* Monumental editorial sections — matched to the Resources installation note. */
 .klang-editorial { background:#000; color:#eee; margin-top:clamp(48px,6vw,96px); padding:clamp(22px,3vw,48px) 0; text-align:left; }
@@ -601,78 +604,79 @@
   </section>
   <section class="klang-component-gallery" aria-labelledby="klang-component-gallery-title">
     <h2 id="klang-component-gallery-title">COMPONENTS.</h2>
+    <p class="klang-component-gallery-note">Work in progress — not all components are shown.</p>
     <div class="klang-behaviour-grid" aria-label="A selection of KLANG components">
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUMiniMultiTriggerPatternTriggerViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>Multi Pattern Trigger</figcaption>
+        <figcaption><span class="klang-behaviour-name">Multi Pattern Trigger</span><span class="klang-behaviour-description">Multi-track trigger sequencer.</span></figcaption>
       </figure>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUMiniDrumPatternViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>Drum Pattern Matrix</figcaption>
+        <figcaption><span class="klang-behaviour-name">Drum Pattern Matrix</span><span class="klang-behaviour-description">Multi-track rhythm and beat patterns.</span></figcaption>
       </figure>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUMiniMonophonicSequenceEditorViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>Mono Sequencer</figcaption>
+        <figcaption><span class="klang-behaviour-name">Mono Sequencer</span><span class="klang-behaviour-description">Monophonic pitch sequences.</span></figcaption>
       </figure>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUMiniWoolViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>Wool</figcaption>
+        <figcaption><span class="klang-behaviour-name">Wool</span><span class="klang-behaviour-description">Graphical generator Surface.</span></figcaption>
       </figure>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUMiniADSRTriggerSurfaceTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>Multi-Stage EG Surface</figcaption>
+        <figcaption><span class="klang-behaviour-name">Multi-Stage EG Surface</span><span class="klang-behaviour-description">Editable multi-stage envelopes.</span></figcaption>
       </figure>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUMiniUserPlotTriggerSurfaceTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>Slow Wave</figcaption>
+        <figcaption><span class="klang-behaviour-name">Slow Wave</span><span class="klang-behaviour-description">Slow-moving modulation curves.</span></figcaption>
       </figure>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUMiniBigBangButtonSurfaceTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>Big Bang Trigger</figcaption>
+        <figcaption><span class="klang-behaviour-name">Big Bang Trigger</span><span class="klang-behaviour-description">Manually trigger an event.</span></figcaption>
       </figure>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUMiniCountDownTriggerSurfaceTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>Countdown</figcaption>
+        <figcaption><span class="klang-behaviour-name">Countdown</span><span class="klang-behaviour-description">Count incoming triggers.</span></figcaption>
       </figure>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUMiniSimplePPQTriggerSurfaceTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>Simple Trigger</figcaption>
+        <figcaption><span class="klang-behaviour-name">Simple Trigger</span><span class="klang-behaviour-description">Repeating timed trigger events.</span></figcaption>
       </figure>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUMiniSliderTriggerSurfaceTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>Slider Trigger</figcaption>
+        <figcaption><span class="klang-behaviour-name">Slider Trigger</span><span class="klang-behaviour-description">Slider-based pattern generation.</span></figcaption>
       </figure>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUMiniVisualiserViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>Visualiser</figcaption>
+        <figcaption><span class="klang-behaviour-name">Visualiser</span><span class="klang-behaviour-description">Graphical display of changing values.</span></figcaption>
       </figure>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUMiniTextFieldPatternTriggerViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>Text Trigger</figcaption>
+        <figcaption><span class="klang-behaviour-name">Text Trigger</span><span class="klang-behaviour-description">Text-based trigger patterns.</span></figcaption>
       </figure>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineADSRProcessViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>ADSR Process</figcaption>
+        <figcaption><span class="klang-behaviour-name">ADSR Process</span><span class="klang-behaviour-description">Envelope-based modulation.</span></figcaption>
       </figure>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineImpulseProcessViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>Impulse</figcaption>
+        <figcaption><span class="klang-behaviour-name">Impulse</span><span class="klang-behaviour-description">Impulse-based modulation.</span></figcaption>
       </figure>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineBopImpulseProcessViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>Bop Impulse</figcaption>
+        <figcaption><span class="klang-behaviour-name">Bop Impulse</span><span class="klang-behaviour-description">A variation of impulse behaviour.</span></figcaption>
       </figure>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineOneVoltADSRProcessViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>1V/OCT ADSR</figcaption>
+        <figcaption><span class="klang-behaviour-name">1V/OCT ADSR</span><span class="klang-behaviour-description">Pitch and envelope control.</span></figcaption>
       </figure>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineProcessMorphBaseViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>Morpher</figcaption>
+        <figcaption><span class="klang-behaviour-name">Morpher</span><span class="klang-behaviour-description">Time-varying modulation.</span></figcaption>
       </figure>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineUserPlotProcessViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption>User Plot</figcaption>
+        <figcaption><span class="klang-behaviour-name">User Plot</span><span class="klang-behaviour-description">User-defined modulation curves.</span></figcaption>
       </figure>
     </div>
   </section>
