@@ -10,11 +10,11 @@
       "sharedImageRefs": []
     },
     "WXUMiniCountDownTriggerSurface": {
-      "imageRef": null,
+      "imageRef": "WXUMiniCountDownTriggerSurface",
       "sharedImageRefs": []
     },
     "WXUMiniBigBangButtonSurface": {
-      "imageRef": null,
+      "imageRef": "WXUMiniBigBangButtonSurface",
       "sharedImageRefs": []
     },
     "WXUMiniMultiTriggerPatternTriggerView": {

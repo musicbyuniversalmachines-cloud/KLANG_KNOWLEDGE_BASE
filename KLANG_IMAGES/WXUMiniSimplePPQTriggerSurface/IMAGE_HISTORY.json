@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUMiniSimplePPQTriggerSurface",
+  "latestCapture": "05.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "05.png",
+      "registeredClass": "WXUMiniSimplePPQTriggerSurface",
+      "visibleTitle": null,
+      "captureDate": "2026-12-21T12:23:03",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T12:42:46Z",
+      "sourceFilename": "Screenshot 2026-12-21 at 12.23.03.png",
+      "sourceDimensions": [
+        920,
+        1154
+      ],
+      "sourceSha256": "2126f7b2f29d91bc8545dfbbcf7398d06c47e8129ec099b033f11ab26e962761",
+      "cropRectangle": {
+        "x": 136,
+        "y": 265,
+        "width": 613,
+        "height": 93
+      },
+      "dimensions": [
+        613,
+        93
+      ],
+      "variant": "16 selected",
+      "sha256": "c0f983a3d2f45b8ed2c0798596f2c624996ec656aea8604695fd73bc989fbcbc",
+      "gitBlobSha": "cc28b6cedf7fd0818321ab0d8e05a5a97be304b3"
+    }
+  ]
+}

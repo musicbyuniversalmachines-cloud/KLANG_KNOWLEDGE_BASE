@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUMiniCountDownTriggerSurface",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUMiniCountDownTriggerSurface",
+      "visibleTitle": "COUNT",
+      "captureDate": "2026-12-21T12:23:03",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T12:42:46Z",
+      "sourceFilename": "Screenshot 2026-12-21 at 12.23.03.png",
+      "sourceDimensions": [
+        920,
+        1154
+      ],
+      "sourceSha256": "2126f7b2f29d91bc8545dfbbcf7398d06c47e8129ec099b033f11ab26e962761",
+      "cropRectangle": {
+        "x": 152,
+        "y": 430,
+        "width": 472,
+        "height": 341
+      },
+      "dimensions": [
+        472,
+        341
+      ],
+      "variant": "DOWN 16, UP 16; both counts 0; ×1 selected",
+      "sha256": "3f3cc0941e7abf86043879f557cf2076c1047cb81d6cb56763b34d969f08dcdd",
+      "gitBlobSha": "498b27e9966d494090492205dd0033b690f74f10"
+    }
+  ]
+}

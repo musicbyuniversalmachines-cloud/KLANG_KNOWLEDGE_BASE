@@ -70,7 +70,7 @@
         "SURFACE_TRIGGER_TYPES"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniCountDownTriggerSurface",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -96,7 +96,7 @@
         "SURFACE_TRIGGER_TYPES"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniBigBangButtonSurface",
       "sharedImageRefs": [],
       "registrations": [
         {
