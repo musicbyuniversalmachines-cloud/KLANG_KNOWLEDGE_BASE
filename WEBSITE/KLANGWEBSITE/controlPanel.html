@@ -9,6 +9,39 @@
 :root{color-scheme:dark;--bg:#090909;--panel:#151515;--tile:#1d1d1d;--ink:#e9e6e0;--muted:#a6a4a0;--line:#303030;--accent:#ed9149;--green:#8bc69a;--amber:#e5b26d;--red:#db8582}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Arial,Helvetica,sans-serif}button,input,select{font:inherit;color:inherit}button,select,input{background:#181818;border:1px solid #454545;border-radius:5px;padding:9px 12px}button,select{cursor:pointer}button:hover,button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}main{max-width:1500px;margin:auto;padding:28px 38px 64px}header{border-bottom:1px solid var(--line);padding-bottom:20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}h1{font-size:clamp(26px,4.8vw,54px);line-height:1.05;letter-spacing:-.055em;font-weight:400;margin:0}h2{font-size:17px;letter-spacing:.06em;font-weight:500;margin:0}h3{font-size:16px;font-weight:500;margin:0}p{margin:0}.sub{color:var(--muted);font-size:12px}.toolbar,.filters,.panel-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.panel-head{justify-content:space-between}.tabs{display:flex;gap:26px;border-bottom:1px solid var(--line);margin:22px 0}.tabs button{background:none;border:0;border-radius:0;padding:10px 0;border-bottom:2px solid transparent;font-size:13px;letter-spacing:.05em}.tabs button[aria-pressed=true]{border-bottom-color:var(--accent)}.status{margin:12px 0;color:var(--muted);font-size:13px;min-height:20px}.error{color:var(--red)}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.stat{text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px;min-width:0}.stat span{display:block;color:var(--muted);font-size:11px;letter-spacing:.07em}.num{font:400 clamp(29px,4vw,46px)/1.2 Arial,sans-serif;font-variant-numeric:tabular-nums;margin-top:5px}.direct{color:var(--green)}.shared{color:var(--amber)}.missing{color:var(--red)}.coverage-bar{height:8px;background:#272727;border-radius:4px;display:flex;overflow:hidden;margin:12px 0 24px}.coverage-bar span{height:100%}.coverage-bar .direct{background:var(--green)}.coverage-bar .shared{background:var(--amber)}.coverage-bar .missing{background:#a95e5c}.summary{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;margin-bottom:32px}.summary section{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px;min-width:0}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin-top:10px}td,th{text-align:right;padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap}th{font-size:11px;font-weight:400;color:var(--muted);text-transform:uppercase}td:first-child,th:first-child{text-align:left;padding-left:0}td button{padding:0;border:0;background:transparent;text-align:left}.metrics{display:grid;gap:12px;margin:16px 0 8px}.metric{display:flex;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--line)}.metric strong{font-variant-numeric:tabular-nums;font-weight:500}.filters{margin:15px 0}.filters input{flex:1;min-width:180px}.filters select{max-width:100%}.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.component{display:flex;flex-direction:column;gap:9px;min-width:0;background:var(--panel);border:1px solid var(--line);padding:12px;border-radius:9px;text-align:left;cursor:pointer}.component:hover{border-color:#777;color:inherit}.imagewell{background:#080808;border-radius:6px;display:grid;place-items:center;aspect-ratio:320/220;overflow:hidden;min-width:0}.imagewell img{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;padding:9px}.empty-image{color:#777;text-align:center;font-size:12px;padding:8px}.component h3{overflow-wrap:anywhere}.class-name{font:11px/1.3 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--muted);overflow-wrap:anywhere}.badges{display:flex;gap:5px;flex-wrap:wrap;align-items:center}.badge{font-size:10px;letter-spacing:.03em;border:1px solid #494949;color:var(--muted);padding:3px 6px;border-radius:4px;display:inline-block}.badge.direct,.badge.master{color:var(--green);border-color:#345b41}.badge.shared,.badge.general{color:var(--amber);border-color:#70552f}.badge.missing{color:var(--red);border-color:#754a48}.badge.dark{color:var(--accent);border-color:#754b33}.muted{color:var(--muted)}.pager{margin-top:16px;text-align:center}.recent .component{cursor:default}.recent a.imagewell{display:grid}.recent .imagewell img{padding:8px}dialog{width:min(1100px,calc(100% - 28px));max-height:90vh;border:1px solid #555;background:var(--panel);color:var(--ink);border-radius:10px;padding:0}dialog::backdrop{background:#000c}.detail-head{position:sticky;top:0;z-index:1;background:var(--panel);border-bottom:1px solid var(--line);padding:18px 22px;display:flex;gap:12px;justify-content:space-between;align-items:start}.detail-head h2{letter-spacing:0;font-size:23px;overflow-wrap:anywhere}#detail-body{padding:20px 22px}.detail-group{margin-bottom:26px}.detail-group>h3{margin-bottom:12px;overflow-wrap:anywhere}.detail-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.capture{min-width:0;border:1px solid var(--line);background:var(--tile);padding:10px;border-radius:6px}.capture h3{font-size:13px;overflow-wrap:anywhere;margin:8px 0}.capture p{overflow-wrap:anywhere}.capture .badges{margin-top:7px}.details-links{margin:8px 0 18px;display:flex;gap:15px;flex-wrap:wrap}.empty{padding:32px;text-align:center;color:var(--muted);border:1px dashed #444;border-radius:8px}.footer-note{border-top:1px solid var(--line);margin-top:35px;padding-top:14px}.hide,[hidden]{display:none!important}
 @media(max-width:1080px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.summary{grid-template-columns:1fr 1fr;gap:12px}}@media(max-width:760px){main{padding:19px 16px 40px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.summary{grid-template-columns:1fr}.gallery,.detail-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs{gap:16px}.stat{padding:12px}.detail-head,#detail-body{padding:14px}.filters select{flex:1;min-width:0}}@media(max-width:380px){.gallery,.detail-gallery{grid-template-columns:1fr}}
+
+/* Public semantic knowledge inspection. Separate image and SEMANTICS actions. */
+article.component { cursor:default; }
+.component-open { display:flex; flex-direction:column; gap:9px; width:100%; min-width:0; padding:0; border:0; background:none; text-align:left; color:inherit; }
+.component-open:hover { color:inherit; }
+.component-open .imagewell { width:100%; }
+.component-open:hover .imagewell { box-shadow:0 0 0 1px #888; }
+.component .sem-button { margin-left:auto; color:var(--accent); border:1px solid #754b33; background:#151515; font-size:10px; letter-spacing:.05em; padding:4px 8px; border-radius:4px; white-space:nowrap; }
+.component .sem-button:hover { border-color:var(--accent); background:#241911; }
+#sem-dialog { width:min(1050px,calc(100% - 28px)); }
+#sem-dialog .detail-head { align-items:start; }
+.sem-kicker { color:var(--muted); font-size:11px; letter-spacing:.05em; margin-bottom:8px; }
+#sem-dialog .sem-kicker { overflow-wrap:anywhere; }
+#sem-name { font-size:clamp(22px,3.1vw,34px); }
+.sem-tabs { display:flex; gap:24px; flex-wrap:wrap; padding:0 22px; border-bottom:1px solid var(--line); }
+.sem-tabs button { background:none; border:0; border-radius:0; padding:12px 0; border-bottom:2px solid transparent; color:var(--muted); text-transform:uppercase; font-size:12px; letter-spacing:.05em; }
+.sem-tabs button[aria-pressed=true] { border-bottom-color:var(--accent); color:var(--accent); }
+#sem-body { padding:20px 22px 26px; }
+#sem-load-status { padding:9px 22px; border-bottom:1px solid var(--line); color:var(--muted); font-size:11px; }
+.sem-section { margin:20px 0; }
+.sem-heading { color:var(--accent); letter-spacing:.045em; font-size:13px; margin-bottom:8px; }
+.sem-copy { white-space:pre-line; line-height:1.65; overflow-wrap:anywhere; }
+.sem-list { margin:0; padding-left:20px; line-height:1.7; }
+.sem-list li+li { margin-top:3px; }
+.sem-io { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+.sem-coverage { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+.sem-coverage-item { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:7px; padding:9px; border:1px solid var(--line); border-radius:5px; }
+.sem-coverage-item .sub { text-transform:capitalize; }
+.sem-file-tools { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:15px; }
+.sem-source { margin:0; background:#090909; color:var(--ink); padding:16px; border-radius:6px; white-space:pre-wrap; overflow-wrap:anywhere; font:12px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace; }
+.sem-notice { margin:16px 0; padding:14px; color:var(--muted); background:#1e1e1e; border-radius:5px; }
+@media(max-width:650px) { .sem-io { grid-template-columns:1fr; gap:0; } .sem-coverage { grid-template-columns:repeat(2,minmax(0,1fr)); } .sem-tabs { gap:16px; padding-inline:14px; } #sem-body { padding:14px; } #sem-load-status { padding-inline:14px; } }
+
 </style>
 </head>
 <body>
@@ -36,6 +69,11 @@
 <p class="sub footer-note">This page is intentionally unlinked and requests no private Drive data. It is not access-controlled. Images and metadata are read from the public KLANG knowledge base.</p>
 </main>
 <dialog id="detail" aria-labelledby="detail-title"><div class="detail-head"><div><h2 id="detail-title"></h2><p id="detail-class" class="class-name"></p></div><button id="close-detail" aria-label="Close component details">Close ×</button></div><div id="detail-body"></div></dialog>
+<dialog id="sem-dialog" aria-labelledby="sem-name">
+  <div class="detail-head"><div><p class="sem-kicker">KLANG / COMPONENT KNOWLEDGE ( in progress )</p><h2 id="sem-name"></h2><p id="sem-class" class="class-name"></p></div><button id="sem-close" aria-label="Close component knowledge">Close ×</button></div>
+  <div id="sem-tabs" class="sem-tabs" aria-label="Knowledge views"><button type="button" data-tab="overview" aria-pressed="true">Overview</button><button type="button" data-tab="interface" aria-pressed="false">Interface</button><button type="button" data-tab="md" aria-pressed="false">MD</button><button type="button" data-tab="json" aria-pressed="false">JSON</button></div>
+  <p id="sem-load-status" role="status" aria-live="polite"></p><div id="sem-body"></div>
+</dialog>
 <script>
 "use strict";
 const REPO="https://github.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE";
@@ -110,11 +148,12 @@ function filterRows(){
  return rows.sort((a,b)=>sort==="name"?a.name.localeCompare(b.name):sort==="recent"?latestDate(b).localeCompare(latestDate(a))||a.name.localeCompare(b.name):({direct:0,shared:1,missing:2}[groupStatus(a)]-({direct:0,shared:1,missing:2}[groupStatus(b)])||Number(!!darkMaster(b))-Number(!!darkMaster(a))||a.name.localeCompare(b.name)));
 }
 function componentCard(row){
- const p=preview(row),k=groupStatus(row),b=el("button","component");
- b.append(p?imageWell(p.ref,p.filename,row.name+(k==="shared"?" shared reference":"")):placeholder(k==="missing"?"No image reference":"No indexed preview"));
- b.append(el("h3","",row.name),el("span","class-name",row.cls));
+ const p=preview(row),k=groupStatus(row),b=el("article","component"),open=el("button","component-open");open.type="button";open.setAttribute("aria-label","View images for "+row.name);
+ open.append(p?imageWell(p.ref,p.filename,row.name+(k==="shared"?" shared reference":"")):placeholder(k==="missing"?"No image reference":"No indexed preview"));
+ open.append(el("h3","",row.name),el("span","class-name",row.cls));open.addEventListener("click",()=>openDetail(row));b.append(open);
  const badges=el("div","badges");badges.append(badge(row.type),badge(k==="direct"?"DIRECT REF.":k==="shared"?"SHARED ONLY":"NO REF.",k));if(p?.master)badges.append(badge("MASTER","master"));if(p?.displayMode)badges.append(badge(p.displayMode,p.displayMode==="DARK_MODE"?"dark":""));else if(p)badges.append(badge("STYLE UNKNOWN"));
- b.append(badges);if(p?.hardwareProfileId)b.append(el("p","sub",p.visibleTitle||p.hardwareProfileId));b.addEventListener("click",()=>openDetail(row));return b;
+ const sem=el("button","sem-button","SEMANTICS");sem.type="button";sem.setAttribute("aria-label","Semantic knowledge for "+row.name);sem.addEventListener("click",()=>openSem(row));badges.append(sem);
+ b.append(badges);if(p?.hardwareProfileId)b.append(el("p","sub",p.visibleTitle||p.hardwareProfileId));return b;
 }
 function renderGallery(){
  const rows=filterRows();$("result-count").textContent=rows.length+" / "+state.rows.length+" registered classes";$("gallery").replaceChildren(...rows.slice(0,state.limit).map(componentCard));if(!rows.length)$("gallery").append(el("div","empty","No components match these filters."));$("more").hidden=rows.length<=state.limit;
@@ -171,6 +210,108 @@ async function load(){
 $("refresh").addEventListener("click",load);$("tab-components").addEventListener("click",()=>setTab("components"));$("tab-recent").addEventListener("click",()=>setTab("recent"));for(const id of ["search","type-filter","image-filter","sort"]){$(id).addEventListener(id==="search"?"input":"change",()=>{state.limit=48;renderGallery()})}
 $("reset").addEventListener("click",()=>{$("search").value="";$("type-filter").value="";$("image-filter").value="";$("sort").value="images";state.limit=48;renderGallery()});
 $("more").addEventListener("click",()=>{state.limit+=48;renderGallery()});$("more-recent").addEventListener("click",()=>{state.recentLimit+=48;renderRecent()});$("close-detail").addEventListener("click",()=>$("detail").close());$("detail").addEventListener("close",()=>{state.selected=null});
+/* Component knowledge browser — read the current public component records only. */
+const SEM_FILES=["SEMANTIC.json","INTERFACE.json","COMPONENT.md","EXAMPLES.md","COMPONENT.json","STYLE.json","KNOWLEDGE_STATUS.json"];
+let semState={row:null,tab:"overview",records:new Map(),generation:0,mdFile:"COMPONENT.md",jsonFile:"SEMANTIC.json"};
+const semNames={overview:"Overview",interface:"Interface",md:"MD",json:"JSON"};
+function knowledgePath(row,file){return "KLANG_COMPONENTS/"+row.knowledge+"/"+file}
+async function readKnowledge(row,file) {
+ const path=knowledgePath(row,file);
+ try {
+  const r=await fetch(url(path),{cache:"no-store",credentials:"omit",signal:AbortSignal.timeout(20000)});
+  if(r.status===404)return {status:"absent"};
+  if(!r.ok)return {status:"failed",message:"HTTP "+r.status};
+  const value=file.endsWith(".json")?await r.json():await r.text();
+  if(file.endsWith(".json")&&(!value||typeof value!=="object"||Array.isArray(value)))return {status:"failed",message:"Unexpected record format"};
+  return {status:"ok",value};
+ }catch(e){return {status:"failed",message:e.message}}
+}
+function semStatus(record){
+ if(!record)return "LOADING";
+ if(record.status==="absent")return "NOT PRESENT";
+ if(record.status==="failed")return "UNAVAILABLE";
+ return typeof record.value?.status==="string"?record.value.status:"AVAILABLE";
+}
+function semBadge(value){return badge(value,value==="EXTRACTED"?"direct":value==="PARTIAL"||value==="PENDING"?"shared":value==="UNAVAILABLE"?"missing":"")}
+function semSection(title,content,target,emptyText){
+ const section=el("section","sem-section");section.append(el("h3","sem-heading",title));
+ if(Array.isArray(content)&&content.length){const list=el("ul","sem-list");for(const entry of content){const item=el("li");item.textContent=typeof entry==="string"?entry:JSON.stringify(entry);list.append(item)}section.append(list)}
+ else if(typeof content==="string"&&content.trim())section.append(el("p","sem-copy",content));
+ else if(content&&typeof content==="object")section.append(el("pre","sem-source",JSON.stringify(content,null,2)));
+ else section.append(el("p","sub",emptyText||"Not documented yet."));
+ target.append(section);return section;
+}
+function semNotice(record,file){
+ const n=el("p","sem-notice");
+ n.textContent=!record?"Loading "+file+"…":record.status==="absent"?file+" is not present in the public knowledge base.":record.status==="failed"?file+" could not be loaded: "+(record.message||"Unknown error"):file+" is present, but the knowledge is not documented yet.";
+ return n;
+}
+function semSourceLink(file){return link("View "+file+" ↗",url(knowledgePath(semState.row,file)))}
+function semOverview(target){
+ const rec=semState.records.get("SEMANTIC.json"),d=rec?.value?.data;
+ const tags=el("div","badges");tags.append(semBadge(semStatus(rec)));
+ if(d?.behaviourStatus)tags.append(badge("BEHAVIOUR: "+d.behaviourStatus,d.behaviourStatus==="PARTIAL"?"shared":""));
+ if(d?.examplesStatus)tags.append(badge("EXAMPLES: "+d.examplesStatus,d.examplesStatus==="PENDING"?"shared":""));
+ target.append(tags);
+ if(!d){target.append(semNotice(rec,"SEMANTIC.json"));return}
+ semSection("PURPOSE",d.purpose,target);
+ semSection("BEHAVIOUR",d.behaviour,target);
+ if(d.musicalApplications)semSection("MUSICAL APPLICATIONS",d.musicalApplications,target);
+ if(d.examples)semSection("EXAMPLES",d.examples,target);
+ semSection("KNOWLEDGE LIMITATIONS",d.limitations,target,"No limitations are recorded in this file.");
+ if(d.scope)semSection("EVIDENCE & SCOPE",d.scope,target);
+ target.append(semSourceLink("SEMANTIC.json"));
+ const status=semState.records.get("KNOWLEDGE_STATUS.json")?.value;
+ if(status){const section=el("section","sem-section");section.append(el("h3","sem-heading","KNOWLEDGE COVERAGE"));const grid=el("div","sem-coverage");for(const [key,val] of Object.entries(status)){if(typeof val!=="string")continue;const item=el("div","sem-coverage-item");item.append(el("span","sub",key.replaceAll("_"," ")),semBadge(val));grid.append(item)}section.append(grid);target.append(section)}
+}
+function semInterface(target){
+ const rec=semState.records.get("INTERFACE.json"),d=rec?.value?.data;target.append(semBadge(semStatus(rec)));
+ if(!d){target.append(semNotice(rec,"INTERFACE.json"));return}
+ const io=el("div","sem-io");semSection("INPUTS",d.inputs,io);semSection("OUTPUTS",d.outputs,io);target.append(io);
+ semSection("CONTROLS",d.controls,target);
+ semSection("INITIAL STATE",d.initialState,target);
+ if(d.limitations)semSection("KNOWLEDGE LIMITATIONS",d.limitations,target);
+ if(d.scope)semSection("EVIDENCE & SCOPE",d.scope,target);
+ if(d.evidence)semSection("EVIDENCE",d.evidence,target);
+ if(typeof d.commonInterfaceRef==="string"&&/^KLANG_FAMILIES\/[A-Za-z0-9_/-]+\.md$/.test(d.commonInterfaceRef))target.append(link("Shared component interface ↗",url(d.commonInterfaceRef)));
+ target.append(semSourceLink("INTERFACE.json"));
+}
+function semFileView(target,kind){
+ const isMD=kind==="md",files=isMD?["COMPONENT.md","EXAMPLES.md"]:SEM_FILES.filter(f=>f.endsWith(".json"));
+ const selected=isMD?semState.mdFile:semState.jsonFile;
+ const tools=el("div","sem-file-tools"),select=el("select");select.setAttribute("aria-label",isMD?"Select Markdown record":"Select JSON record");
+ for(const file of files){const opt=el("option","",file);opt.value=file;select.append(opt)}select.value=selected;select.addEventListener("change",()=>{if(isMD)semState.mdFile=select.value;else semState.jsonFile=select.value;renderSem()});
+ const r=semState.records.get(selected);tools.append(select,semBadge(semStatus(r)));if(r?.status==="ok")tools.append(semSourceLink(selected));target.append(tools);
+ if(r?.status!=="ok"){target.append(semNotice(r,selected));return}
+ const content=isMD?r.value:JSON.stringify(r.value,null,2);
+ // Render Markdown source literally, without executing or injecting markup.
+ target.append(el("pre","sem-source",content||"(Empty file)"));
+}
+function renderSem(){
+ const row=semState.row;if(!row)return;
+ $("sem-name").textContent=row.name;$("sem-class").textContent=row.cls;
+ for(const btn of $("sem-tabs").querySelectorAll("button"))btn.setAttribute("aria-pressed",String(btn.dataset.tab===semState.tab));
+ const target=$("sem-body");target.replaceChildren();
+ const loaded=[...semState.records.values()].filter(r=>r.status==="ok").length;
+ $("sem-load-status").textContent=semState.records.size<SEM_FILES.length?"Loading public knowledge records…":loaded+" of "+SEM_FILES.length+" records available";
+ if(semState.tab==="overview")semOverview(target);
+ else if(semState.tab==="interface")semInterface(target);
+ else semFileView(target,semState.tab);
+}
+async function openSem(row){
+ // Registration knowledgeRef is a single folder name; no external/private paths.
+ if(!/^[A-Za-z0-9_]+$/.test(row.knowledge))return;
+ const generation=semState.generation+1;semState={row,tab:"overview",records:new Map(),generation,mdFile:"COMPONENT.md",jsonFile:"SEMANTIC.json"};renderSem();$("sem-dialog").showModal();
+ await Promise.all(SEM_FILES.map(async file=>{
+  const record=await readKnowledge(row,file);
+  if(semState.generation!==generation||!$("sem-dialog").open)return;
+  semState.records.set(file,record);renderSem();
+ }));
+}
+$("sem-tabs").addEventListener("click",e=>{const tab=e.target.closest("button[data-tab]")?.dataset.tab;if(tab&&Object.hasOwn(semNames,tab)){semState.tab=tab;renderSem()}});
+$("sem-close").addEventListener("click",()=>$("sem-dialog").close());
+$("sem-dialog").addEventListener("close",()=>{semState.generation++;semState.row=null});
+
 load();
 </script>
 </body>
