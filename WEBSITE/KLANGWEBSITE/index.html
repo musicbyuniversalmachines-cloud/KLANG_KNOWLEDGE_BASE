@@ -49,6 +49,14 @@
 body > header { position:absolute; top:0; left:0; right:0; z-index:10; border:0; background:linear-gradient(to bottom,rgba(0,0,0,.48),transparent); }
 body > header nav a { color:#f1eee3; text-shadow:0 1px 5px #000; }
 body > header nav a:hover, body > header nav a:focus-visible, body > header nav a[aria-current="page"] { color:#f1eee3; }
+/* Discreet public control-panel entry; outside the normal menu. */
+.home-control-link { position:absolute; right:clamp(10px,2.4vw,38px); top:50%; transform:translateY(-50%); width:36px; height:36px; display:grid; place-items:center; color:#f1eee3; text-decoration:none; }
+.home-control-link::before { content:""; width:9px; height:9px; border:1.5px solid currentColor; border-radius:50%; box-shadow:0 1px 5px #000; }
+.home-control-link:hover,.home-control-link:focus-visible { color:#e98950; }
+.home-control-link:focus-visible { outline:1px solid currentColor; outline-offset:1px; }
+@media(min-width:961px) and (max-width:1515px) { body > header nav { padding-inline:54px; } }
+@media(max-width:960px) { .home-control-link { top:9px; transform:none; } }
+
 .home-hero { position:sticky; top:0; z-index:0; width:100%; height:100vh; height:100svh; overflow:hidden; background:#000; isolation:isolate; }
 @media(max-width:800px) { body > header nav { gap:8px; padding:12px 16px; } }
 .home-hero-size { display:none; }
@@ -467,7 +475,7 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 <a href="about.html">ABOUT</a>
 </div>
 </nav>
-
+<a class="home-control-link" href="controlPanel.html" aria-label="Public control panel" title="Public control panel"></a>
 </header>
 <div class="home-hero" id="home-hero">
   <img class="home-hero-size" src="IMAGE_HOME_TOP/main_01.png" alt="" aria-hidden="true">
