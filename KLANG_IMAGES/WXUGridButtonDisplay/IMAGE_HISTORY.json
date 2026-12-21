@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUGridButtonDisplay",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUGridButtonDisplay",
+      "visibleTitle": "Midi Button Controller",
+      "captureDate": "2026-12-21T20:33:37",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.33.37.png",
+      "sourceDimensions": [
+        2048,
+        626
+      ],
+      "sourceSha256": "feff9876d168773867b89e5d6a9a18e8f707c7c23413eb70af8f2bafc58f2bcb",
+      "cropRectangle": {
+        "x": 1360,
+        "y": 106,
+        "width": 573,
+        "height": 459
+      },
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:37:50Z",
+      "dimensions": [
+        573,
+        459
+      ],
+      "variant": "4x4 buttons; MIDI IN --",
+      "sha256": "49aeab1be89d8930ef856e1506b5fa27e8a252a978e452e349dc6ce9e695a4d3",
+      "gitBlobSha": "feae1a6c504369c4581f5c784f748df81c2ece23",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "captureKindConfirmedDate": "2026-12-21",
+      "captureGroup": "feff9876d168773867b89e5d6a9a18e8f707c7c23413eb70af8f2bafc58f2bcb"
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUGridButtonDisplay": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "feae1a6c504369c4581f5c784f748df81c2ece23",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T20:33:37",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T20:37:50Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUGridButtonDisplay",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "feae1a6c504369c4581f5c784f748df81c2ece23",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:37:50Z"
+    }
+  ]
+}

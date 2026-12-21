@@ -1,6 +1,6 @@
 {
-  "status": "NOT_FOUND",
-  "imageRef": null,
+  "status": "REFERENCED",
+  "imageRef": "WXUTimeLineOneVoltVCAView",
   "sharedImageRefs": [],
   "root": "../../KLANG_IMAGES/"
 }

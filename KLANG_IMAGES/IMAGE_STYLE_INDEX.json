@@ -1312,6 +1312,62 @@
     "WXUMini_Extension_Signal_Drift/01.png": {
       "displayMode": "DARK_MODE",
       "gitBlobSha": "9d9b76a557c505c33f8a5fae218d910a3acd5e7d"
+    },
+    "WXUSemiModularDFAMView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "0ab902a765b9d92d7680b826c74ad32fa414ce21"
+    },
+    "WXUSemiModularDFAMView/02.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "2ea5c88ced81e86db933d1a70bdc68aff4b2a160"
+    },
+    "WXUSemiModularBlackCorpVoiceBreakView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "3b68675903f87106583e37d9df52cf8b0a621888"
+    },
+    "WXUSemiModularMotherView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "8bae06cdb111f4b18ce73f93c913796b413ae36c"
+    },
+    "WXUSemiModularSubharmoniconView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "e74b1153c1699619d5aebb4872fd850305a3d161"
+    },
+    "WXUTimeLineModuleNoteOnEventView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "28357a3d9e3049ab585252f4a3aa35caa22d5e0a"
+    },
+    "WXUTimeLineModuleMicroToneNoteOnEventView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "8716ac82a016c66a24f6ae7af65d53783a02cb48"
+    },
+    "WXUTimeLineModuleSlewedNoteOnEventView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "3f7b1f3757cb5c2db5a568dcc8ea8907a9268fcc"
+    },
+    "WXUTimeLineOneVoltVCAView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "1a9801cd4b0c4a6128a3a42ea21669280446ac03"
+    },
+    "WXUTimeLineMixerProcessView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "ce7baa173b7b2a7193adc94deaf72f5917ca6eda"
+    },
+    "WXUTimeLineBPMProcessView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "3fefa034cc6a3e548d1f8ce6a7bd9f7eb758ab69"
+    },
+    "WXUGridKnobDisplay/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "d47e1e0ec2b4d202c5850d1826c03d4825d04af2"
+    },
+    "WXUGridButtonDisplay/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "feae1a6c504369c4581f5c784f748df81c2ece23"
+    },
+    "WXUTimeLineDELAYProcessView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "adbe0ca06cec328f9d64490ed0803b6a105b9955"
     }
   }
 }

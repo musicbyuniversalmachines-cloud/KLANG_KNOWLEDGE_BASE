@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineDELAYProcessView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUGangBangDELAY",
+      "visibleTitle": null,
+      "captureDate": "2026-12-21T20:34:03",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.34.03.png",
+      "sourceDimensions": [
+        472,
+        590
+      ],
+      "sourceSha256": "76ba0586196e09efb514873c31a4b259ae46ef9ce20775a33159970599da3b22",
+      "cropRectangle": {
+        "x": 139,
+        "y": 354,
+        "width": 213,
+        "height": 41
+      },
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:38:20Z",
+      "dimensions": [
+        213,
+        41
+      ],
+      "variant": "1000 displayed",
+      "sha256": "ba1cba085798e258f3820dfc03c973eccf1c56c859ae2bb9e27a70026b7d0102",
+      "gitBlobSha": "adbe0ca06cec328f9d64490ed0803b6a105b9955",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "captureKindConfirmedDate": "2026-12-21",
+      "captureGroup": "76ba0586196e09efb514873c31a4b259ae46ef9ce20775a33159970599da3b22"
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUGangBangDELAY": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "adbe0ca06cec328f9d64490ed0803b6a105b9955",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T20:34:03",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T20:38:20Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUGangBangDELAY",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "adbe0ca06cec328f9d64490ed0803b6a105b9955",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:38:20Z"
+    }
+  ]
+}

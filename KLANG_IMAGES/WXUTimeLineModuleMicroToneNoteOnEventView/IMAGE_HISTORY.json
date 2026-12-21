@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineModuleMicroToneNoteOnEventView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUKlangModuleMicroToneNoteOnEvent",
+      "visibleTitle": "MODULE MICRO FREQ",
+      "captureDate": "2026-12-21T20:34:29",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.34.29.png",
+      "sourceDimensions": [
+        844,
+        956
+      ],
+      "sourceSha256": "81bfaae39f2c2f91f4f83619b1e07f99de6ea64a1d04d3f4f875367156df5414",
+      "cropRectangle": {
+        "x": 414,
+        "y": 60,
+        "width": 298,
+        "height": 329
+      },
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:37:50Z",
+      "dimensions": [
+        298,
+        329
+      ],
+      "variant": "60; 0; 1; 0.00ms",
+      "sha256": "bcfefaebfb6083ef7b8edeb7e9080af9cfac15cf0d83487f7df4aca0bc4a25a3",
+      "gitBlobSha": "8716ac82a016c66a24f6ae7af65d53783a02cb48",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "captureKindConfirmedDate": "2026-12-21",
+      "captureGroup": "81bfaae39f2c2f91f4f83619b1e07f99de6ea64a1d04d3f4f875367156df5414"
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUKlangModuleMicroToneNoteOnEvent": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "8716ac82a016c66a24f6ae7af65d53783a02cb48",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T20:34:29",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T20:37:50Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUKlangModuleMicroToneNoteOnEvent",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "8716ac82a016c66a24f6ae7af65d53783a02cb48",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:37:50Z"
+    }
+  ]
+}

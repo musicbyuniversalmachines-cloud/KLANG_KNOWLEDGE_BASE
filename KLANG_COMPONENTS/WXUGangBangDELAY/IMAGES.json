@@ -1,6 +1,6 @@
 {
-  "status": "NOT_FOUND",
-  "imageRef": null,
+  "status": "REFERENCED",
+  "imageRef": "WXUTimeLineDELAYProcessView",
   "sharedImageRefs": [],
   "root": "../../KLANG_IMAGES/"
 }

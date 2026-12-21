@@ -704,11 +704,11 @@
       "sharedImageRefs": []
     },
     "WXUGridKnobDisplay": {
-      "imageRef": null,
+      "imageRef": "WXUGridKnobDisplay",
       "sharedImageRefs": []
     },
     "WXUGridButtonDisplay": {
-      "imageRef": null,
+      "imageRef": "WXUGridButtonDisplay",
       "sharedImageRefs": []
     },
     "WXMusicPianoPlayView": {
@@ -728,47 +728,47 @@
       "sharedImageRefs": []
     },
     "WXUKlangModuleNoteOnEvent": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineModuleNoteOnEventView",
       "sharedImageRefs": []
     },
     "WXUKlangModuleMicroToneNoteOnEvent": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineModuleMicroToneNoteOnEventView",
       "sharedImageRefs": []
     },
     "WXUKlangModuleSlewedNoteOnEvent": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineModuleSlewedNoteOnEventView",
       "sharedImageRefs": []
     },
     "WXUGangBangOneVoltVCAMidiProcess": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineOneVoltVCAView",
       "sharedImageRefs": []
     },
     "WXUGangBangSemiModularBlackCorpVoiceBreak": {
-      "imageRef": null,
+      "imageRef": "WXUSemiModularBlackCorpVoiceBreakView",
       "sharedImageRefs": []
     },
     "WXUGangBangSemiModularDFAM": {
-      "imageRef": null,
+      "imageRef": "WXUSemiModularDFAMView",
       "sharedImageRefs": []
     },
     "WXUGangBangSemiModularMother": {
-      "imageRef": null,
+      "imageRef": "WXUSemiModularMotherView",
       "sharedImageRefs": []
     },
     "WXUGangBangSemiModularSubharmonicon": {
-      "imageRef": null,
+      "imageRef": "WXUSemiModularSubharmoniconView",
       "sharedImageRefs": []
     },
     "WXUGangKlangMIXER": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineMixerProcessView",
       "sharedImageRefs": []
     },
     "WXUGangBangDELAY": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineDELAYProcessView",
       "sharedImageRefs": []
     },
     "WXUGangBangBPM": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineBPMProcessView",
       "sharedImageRefs": []
     },
     "WXUGangKlangUserPlotProcess": {

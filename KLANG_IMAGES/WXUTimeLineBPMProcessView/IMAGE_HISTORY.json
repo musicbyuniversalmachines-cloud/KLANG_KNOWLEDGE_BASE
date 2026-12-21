@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineBPMProcessView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUGangBangBPM",
+      "visibleTitle": "BPM",
+      "captureDate": "2026-12-21T20:34:03",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.34.03.png",
+      "sourceDimensions": [
+        472,
+        590
+      ],
+      "sourceSha256": "76ba0586196e09efb514873c31a4b259ae46ef9ce20775a33159970599da3b22",
+      "cropRectangle": {
+        "x": 141,
+        "y": 478,
+        "width": 180,
+        "height": 41
+      },
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:37:50Z",
+      "dimensions": [
+        180,
+        41
+      ],
+      "variant": "60 displayed",
+      "sha256": "7353cee2d7680633f86c0207ba027d2e4e69c45bcd876b9f8411adc94be8646a",
+      "gitBlobSha": "3fefa034cc6a3e548d1f8ce6a7bd9f7eb758ab69",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "captureKindConfirmedDate": "2026-12-21",
+      "captureGroup": "76ba0586196e09efb514873c31a4b259ae46ef9ce20775a33159970599da3b22"
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUGangBangBPM": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "3fefa034cc6a3e548d1f8ce6a7bd9f7eb758ab69",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T20:34:03",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T20:37:50Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUGangBangBPM",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "3fefa034cc6a3e548d1f8ce6a7bd9f7eb758ab69",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:37:50Z"
+    }
+  ]
+}

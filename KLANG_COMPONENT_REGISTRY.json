@@ -3894,7 +3894,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUGridKnobDisplay",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -3918,7 +3918,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUGridButtonDisplay",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -4054,7 +4054,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUTimeLineModuleNoteOnEventView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -4084,7 +4084,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUTimeLineModuleMicroToneNoteOnEventView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -4114,7 +4114,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUTimeLineModuleSlewedNoteOnEventView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -4144,7 +4144,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUTimeLineOneVoltVCAView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -4174,7 +4174,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUSemiModularBlackCorpVoiceBreakView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -4204,7 +4204,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUSemiModularDFAMView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -4234,7 +4234,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUSemiModularMotherView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -4264,7 +4264,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUSemiModularSubharmoniconView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -4294,7 +4294,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUTimeLineMixerProcessView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -4325,7 +4325,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUTimeLineDELAYProcessView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -4356,7 +4356,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUTimeLineBPMProcessView",
       "sharedImageRefs": [],
       "registrations": [
         {

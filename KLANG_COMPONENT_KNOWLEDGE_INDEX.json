@@ -1714,7 +1714,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUGridButtonDisplay": {
@@ -1726,7 +1726,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXMusicPianoPlayView": {
@@ -1786,7 +1786,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUKlangModuleMicroToneNoteOnEvent": {
@@ -1798,7 +1798,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUKlangModuleSlewedNoteOnEvent": {
@@ -1810,7 +1810,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUGangBangOneVoltVCAMidiProcess": {
@@ -1822,7 +1822,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUGangBangSemiModularBlackCorpVoiceBreak": {
@@ -1834,7 +1834,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUGangBangSemiModularDFAM": {
@@ -1846,7 +1846,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUGangBangSemiModularMother": {
@@ -1858,7 +1858,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUGangBangSemiModularSubharmonicon": {
@@ -1870,7 +1870,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUGangKlangMIXER": {
@@ -1882,7 +1882,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUGangBangDELAY": {
@@ -1894,7 +1894,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUGangBangBPM": {
@@ -1906,7 +1906,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUGangKlangUserPlotProcess": {
