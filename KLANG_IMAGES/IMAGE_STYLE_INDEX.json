@@ -1100,6 +1100,78 @@
     "WXUMiniWoolView/07.png": {
       "displayMode": "DARK_MODE",
       "gitBlobSha": "e722da7d394ef9a925b6661c61dcb7a8d753b297"
+    },
+    "WXUMini_TriggerExtension_Cluster/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "7a8da8dbaeb22c7df92ecb87a11895850377b5ab"
+    },
+    "WXUMini_TriggerExtension_ArpegChord/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "bfea128f3eeb028d7546857fb157972afc38c7af"
+    },
+    "WXUMini_TriggerExtension_Trill/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "f4ce80b729d1c77ad12579fad395a3726c1bb536"
+    },
+    "WXUMini_TriggerExtension_Chord/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "0d6a4f62744e0c4d02cf3b8d29e01f59c8c9c4d8"
+    },
+    "WXUMiniDrumPatternRachetMakerView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "816add34ca37b1cd9f4a10273631477b27a02e85"
+    },
+    "WXUMini_TriggerExtension_Mordent/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "47ae2ceae392d7fd4bd2a6cc288feca29b10c09f"
+    },
+    "WXUMini_TriggerExtension_Linear/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "231f117d1f1cffb667d26d364d3203c4648069d9"
+    },
+    "WXUMini_TriggerExtension_Turn/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "29da9969b595ef6b8887a74c12643f964306f6e3"
+    },
+    "WXUMini_TriggerExtension_Echo/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "51161e40852a4e436584176af652f666af42df3f"
+    },
+    "WXUMini_TriggerExtension_Fan/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "44422364b17ad71dd23fb4839001aae336d8b55e"
+    },
+    "WXUMini_TriggerExtension_Spiral/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "87e690cce449016b0332cd971839944f9a7779d6"
+    },
+    "WXUMini_TriggerExtension_Scatter/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "dff9ef3ae66e9ede4b95bfcfa2f8df97c51887b0"
+    },
+    "WXUMiniMaterialResourceView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "0749e8eac4362966fab94bf38b781879a8f7111e"
+    },
+    "WXUMiniAnnotationView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "09bfef38a4e4c406e9f73d02c60b16e339c2262a"
+    },
+    "WXUMiniSnapShotView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "8c0373c6a4589efea8bbecc090d332916e4c9269"
+    },
+    "WXUMiniVisualiserView/02.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "a22f23ccedf5331216fc50f736ca423cd05e6bdf"
+    },
+    "WXUMiniImageProcessingVisualiserView/05.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "b09de802d31a5780b85b21177b01d8f38c9d06b7"
+    },
+    "WXUMiniParametrixSnapShotsView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "c59673d0eb3ac1f1703f52b9a0462ff58379ed81"
     }
   }
 }

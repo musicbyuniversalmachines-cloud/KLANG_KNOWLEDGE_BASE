@@ -102,89 +102,89 @@
       "sharedImageRefs": []
     },
     "WXUMiniMaterialResourceView": {
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialResourceView",
       "sharedImageRefs": []
     },
     "WXUMiniSnapShotView": {
-      "imageRef": null,
+      "imageRef": "WXUMiniSnapShotView",
       "sharedImageRefs": []
     },
     "WXUMiniParametrixSnapShotsView": {
-      "imageRef": null,
+      "imageRef": "WXUMiniParametrixSnapShotsView",
       "sharedImageRefs": []
     },
     "WXUMiniAnnotationView": {
-      "imageRef": null,
+      "imageRef": "WXUMiniAnnotationView",
       "sharedImageRefs": []
     },
     "WXUMini_TriggerExtension_Cluster": {
-      "imageRef": null,
+      "imageRef": "WXUMini_TriggerExtension_Cluster",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_META_TRIGGERS"
       ]
     },
     "WXUMini_TriggerExtension_Chord": {
-      "imageRef": null,
+      "imageRef": "WXUMini_TriggerExtension_Chord",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_META_TRIGGERS"
       ]
     },
     "WXUMini_TriggerExtension_ArpegChord": {
-      "imageRef": null,
+      "imageRef": "WXUMini_TriggerExtension_ArpegChord",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_META_TRIGGERS"
       ]
     },
     "WXUMiniDrumPatternRachetMakerView": {
-      "imageRef": null,
+      "imageRef": "WXUMiniDrumPatternRachetMakerView",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_META_TRIGGERS"
       ]
     },
     "WXUMini_TriggerExtension_Trill": {
-      "imageRef": null,
+      "imageRef": "WXUMini_TriggerExtension_Trill",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_META_TRIGGERS"
       ]
     },
     "WXUMini_TriggerExtension_Mordent": {
-      "imageRef": null,
+      "imageRef": "WXUMini_TriggerExtension_Mordent",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_META_TRIGGERS"
       ]
     },
     "WXUMini_TriggerExtension_Turn": {
-      "imageRef": null,
+      "imageRef": "WXUMini_TriggerExtension_Turn",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_META_TRIGGERS"
       ]
     },
     "WXUMini_TriggerExtension_Linear": {
-      "imageRef": null,
+      "imageRef": "WXUMini_TriggerExtension_Linear",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_META_TRIGGERS"
       ]
     },
     "WXUMini_TriggerExtension_Echo": {
-      "imageRef": null,
+      "imageRef": "WXUMini_TriggerExtension_Echo",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_META_TRIGGERS"
       ]
     },
     "WXUMini_TriggerExtension_Fan": {
-      "imageRef": null,
+      "imageRef": "WXUMini_TriggerExtension_Fan",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_META_TRIGGERS"
       ]
     },
     "WXUMini_TriggerExtension_Spiral": {
-      "imageRef": null,
+      "imageRef": "WXUMini_TriggerExtension_Spiral",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_META_TRIGGERS"
       ]
     },
     "WXUMini_TriggerExtension_Scatter": {
-      "imageRef": null,
+      "imageRef": "WXUMini_TriggerExtension_Scatter",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_META_TRIGGERS"
       ]
