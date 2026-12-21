@@ -1,5 +1,5 @@
-/* Public component explorer: public GitHub image/registry sources only.
-   Existing curated gallery remains the offline fallback. */
+/* Public component explorer: registered identities and indexed website derivatives.
+   No private data. The curated static gallery remains the offline fallback. */
 (() => {
   "use strict";
   const root = document.getElementById("component-explorer");
@@ -13,10 +13,17 @@
   const dialog = root.querySelector("dialog");
   const detailName = dialog.querySelector("[data-explorer-title]");
   const detailCopy = dialog.querySelector("[data-explorer-description]");
+  const detailCategory = dialog.querySelector("[data-explorer-category]");
   const detailImages = dialog.querySelector("[data-explorer-images]");
+  const detailStatus = dialog.querySelector("[data-explorer-status]");
+  const detailViews = dialog.querySelector("[data-explorer-views]");
+  const viewSelect = dialog.querySelector("[data-explorer-view]");
+  const fitButton = dialog.querySelector("[data-explorer-fit]");
+  const fullButton = dialog.querySelector("[data-explorer-full]");
   const RAW = "https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/";
+  const SITE = "WEBSITE/KLANGWEBSITE/IMAGES_KLANG/";
   const endpoint = path => RAW + path.split("/").map(encodeURIComponent).join("/");
-  const fileOK = name => typeof name === "string" && /^[^/\\]+\.(png|jpe?g|webp)$/i.test(name);
+  const fileOK = name => typeof name === "string" && /^[A-Za-z0-9_ .-]+\.(png|jpe?g|webp)$/i.test(name);
   const refOK = name => typeof name === "string" && /^[A-Za-z0-9_]+$/.test(name);
   const node = (tag, cls, text) => {
     const n = document.createElement(tag);
@@ -35,44 +42,70 @@
     });
   }
   const categories = {SURFACE:"Surfaces", PROCESS:"Processes", EVENT:"Modulation", MORPHER:"Modulation", MODULE_EVENT:"Events", KLANG:"Events"};
-  const excluded = new Set(["WXUYamahaFB01CCBlock","WXUYamahaFB01FMBlock","WXUMiniSynthFB01SpectralGestureSurfaceView"]);
-  // Existing website descriptions are retained by matching the visual class;
-  // registry names are authoritative, including Simple Trigger / Simple Pulse.
+  const excluded = new Set(["WXUYamahaFB01CCBlock","WXUYamahaFB01FMBlock","WXUMiniSynthFB01SpectralGestureSurfaceView","WXUMidiGuideGenericSynthCCBlock","WXUMidiGuideGenericSynthPlayer","WXUGeneralMidiDrumPlayerProcess","WXUIntegraSynthCCBlock","WXUMU128PartSynthCCBlock","WXURolandTR08CCBlock","WXUVolcaDrumPartSynthCCBlock"]);
   const overrides = {
     WXUMiniSimpleTimerTriggerSurface: "Repeating timed trigger events.",
     WXUMiniSimplePPQTriggerSurface: "Clock-synchronised pulse triggers."
   };
-  let all = [], category = "All", limit = 16, active = null, detailGeneration = 0;
+  let all = [], category = "All", limit = 16, active = null, detailGeneration = 0, viewGeneration = 0;
+  let remoteManifest = false, captures = [], selectedView = "", mode = "fit";
   const histories = new Map();
-  async function get(path) {
-    const r = await fetch(endpoint(path), {credentials:"omit", signal:AbortSignal.timeout(15000)});
+  async function getURL(url) {
+    const r = await fetch(url, {credentials:"omit", signal:AbortSignal.timeout(15000)});
     if (!r.ok) throw Error("HTTP " + r.status);
     return r.json();
+  }
+  const get = path => getURL(endpoint(path));
+  async function manifest() {
+    try {
+      const data = await getURL("IMAGES_KLANG/MASTER_IMAGE_INDEX.json");
+      if (!Array.isArray(data.records) || data.schemaVersion !== 1) throw Error("Invalid image index");
+      return data;
+    } catch {
+      remoteManifest = true;
+      const data = await get(SITE+"MASTER_IMAGE_INDEX.json");
+      if (!Array.isArray(data.records) || data.schemaVersion !== 1) throw Error("Invalid image index");
+      return data;
+    }
   }
   const imagePath = (ref, filename) => endpoint("KLANG_IMAGES/" + ref + "/" + filename);
   function history(ref) {
     if (!histories.has(ref)) histories.set(ref, get("KLANG_IMAGES/" + ref + "/IMAGE_HISTORY.json").catch(() => null));
     return histories.get(ref);
   }
-  function matches(c, row) { return !c.registeredClass || c.registeredClass === row.cls; }
   function usable(c, row) {
-    return matches(c,row) && fileOK(c.filename) && c.displayMode === "DARK_MODE" &&
+    return c.registeredClass === row.cls && !c.hardwareProfileId && fileOK(c.filename) && c.displayMode === "DARK_MODE" &&
       c.qualityStatus !== "NEEDS_CLEAN_CAPTURE" && !/^(FULL|INSPECTOR|MENU)/i.test(c.filename);
   }
-  function makeImage(src, alt, fallbackSrc) {
+  function validVariant(v, kind) {
+    return v && fileOK(v.filename) && v.filename.endsWith(kind+".png") &&
+      /^[a-f0-9]{40}$/.test(v.gitBlobSha) && Number.isInteger(v.width) && v.width>0 &&
+      Number.isInteger(v.height) && v.height>0;
+  }
+  function variantSources(v) {
+    const version = "?v="+v.gitBlobSha.slice(0,12);
+    const remote = endpoint(SITE+v.filename)+version;
+    return remoteManifest ? [remote] : ["IMAGES_KLANG/"+encodeURIComponent(v.filename)+version,remote];
+  }
+  function makeImage(sources, alt, onload, onerror) {
     const image = node("img");
-    image.src = src; image.alt = alt; image.loading = "lazy"; image.decoding = "async";
+    const urls = [...new Set(sources.filter(Boolean))];
+    let i = 0;
+    image.alt = alt; image.loading = "lazy"; image.decoding = "async";
+    image.addEventListener("load",()=>onload?.(image));
     image.addEventListener("error", () => {
-      if (fallbackSrc && image.getAttribute("src") !== fallbackSrc) {
-        image.src = fallbackSrc; return;
-      }
+      if (++i < urls.length) { image.src=urls[i]; return; }
       image.replaceWith(node("span","klang-explorer-unavailable","Image unavailable"));
+      onerror?.();
     });
+    if (urls.length) image.src=urls[0];
     return image;
   }
   function imageBox(row) {
     const box = node("div","klang-behaviour-image");
-    box.append(makeImage(row.src,"",row.fallback?.src));
+    const img = makeImage(row.sources,"");
+    img.width=320;img.height=220;
+    box.append(img);
     return box;
   }
   function card(row) {
@@ -101,69 +134,86 @@
       b.addEventListener("click",()=>{category=name;limit=16;for(const peer of filters.children)peer.setAttribute("aria-pressed",String(peer===b));render();});return b;
     }));
   }
-  function detailImage(src, row, label, fallbackSrc) {
-    const figure = node("figure","klang-explorer-detail-figure");
-    const img = makeImage(src,row.name,fallbackSrc);img.loading="eager";
-    figure.append(img);if(label)figure.append(node("figcaption","",label));return figure;
+  function renderDetail() {
+    const row=active;
+    if(!row) return;
+    const ticket=++viewGeneration;
+    const original=selectedView && captures.find(c=>c.filename===selectedView);
+    const v=row.master?.variants[mode==="full"?"FULL":"MEDIUM"];
+    // Alternative captures have no derived manifest files: request only the selected one.
+    let sources=original?[imagePath(row.ref,original.filename)]:v?variantSources(v):row.sources;
+    // FIT falls back to THUMB; FULL can request the raw same MASTER only on explicit selection.
+    if(v && !original) sources.push(...(mode==="full" ? [imagePath(row.ref,row.master.sourcePath.split("/").pop())] : row.sources));
+    fitButton.setAttribute("aria-pressed",String(mode==="fit"));
+    fullButton.setAttribute("aria-pressed",String(mode==="full"));
+    fullButton.disabled=!v&&!original;
+    detailImages.classList.toggle("is-native",mode==="full");
+    detailStatus.textContent="Loading image…";
+    const img=makeImage(sources,row.name,
+      image=>{if(ticket===viewGeneration&&active===row)detailStatus.textContent=image.naturalWidth+" × "+image.naturalHeight+" px"+(mode==="full"?" · original size":"");},
+      ()=>{if(ticket===viewGeneration&&active===row)detailStatus.textContent="Image unavailable";});
+    img.loading="eager";
+    detailImages.replaceChildren(img);
+    detailImages.scrollTop=0;detailImages.scrollLeft=0;
   }
   async function openDetail(row) {
     active = row;
     const gen = ++detailGeneration;
+    captures=[];selectedView="";mode="fit";
     detailName.textContent = row.name;
-    detailCopy.textContent = row.description || (row.group && row.group !== "PROCESSES" ? row.group : row.category);
-    detailImages.replaceChildren(detailImage(row.src,row,"",row.fallback?.src));
+    detailCategory.textContent=row.category;
+    detailCopy.textContent = row.description || (row.group && row.group !== "PROCESSES" ? row.group : "");
+    detailViews.hidden=true;viewSelect.replaceChildren(new Option("Primary view",""));
     dialog.showModal();
+    renderDetail();
     const h = await history(row.ref);
     if (gen !== detailGeneration || active !== row || !dialog.open || !h) return;
-    const captures = (h.captures || []).filter(c=>usable(c,row));
-    const master = h.mastersByComponentAndStyle?.[row.cls]?.DARK_MODE;
-    const preferred = captures.find(c=>c.filename===master?.filename);
-    const ordered = [preferred,...captures.filter(c=>c!==preferred)].filter(Boolean);
-    const shown = new Set();
-    const variants = ordered.filter(c=>!shown.has(c.filename)&&shown.add(c.filename));
-    if (variants.length) {
-      detailImages.replaceChildren(...variants.map(c=>detailImage(imagePath(row.ref,c.filename),row,
-        variants.length > 1 ? (["Circle","XY Lissajous"].includes(c.variant) ? c.variant : "View " + (variants.indexOf(c)+1)) : "",row.fallback?.src)));
+    const primary=row.master?.sourcePath.split("/").pop();
+    captures=(h.captures||[]).filter(c=>usable(c,row)&&c.filename!==primary);
+    const seen = new Set();
+    captures=captures.filter(c=>!seen.has(c.filename)&&seen.add(c.filename));
+    if(captures.length){
+      for(const [i,c] of captures.entries())viewSelect.append(new Option(["Circle","XY Lissajous"].includes(c.variant)?c.variant:"View "+(i+2),c.filename));
+      detailViews.hidden=false;
     }
   }
+  viewSelect.addEventListener("change",()=>{selectedView=viewSelect.value;mode="fit";renderDetail()});
+  fitButton.addEventListener("click",()=>{if(mode!=="fit"){mode="fit";renderDetail()}});
+  fullButton.addEventListener("click",()=>{if(mode!=="full"&&!fullButton.disabled){mode="full";renderDetail()}});
   search.addEventListener("input",()=>{limit=16;render()});
   more.addEventListener("click",()=>{limit+=16;render()});
-  dialog.querySelector("button").addEventListener("click",()=>dialog.close());
-  dialog.addEventListener("close",()=>{active=null;++detailGeneration});
+  dialog.querySelector("[data-explorer-close]").addEventListener("click",()=>dialog.close());
+  dialog.addEventListener("close",()=>{active=null;++detailGeneration;++viewGeneration;detailImages.replaceChildren()});
   async function init() {
     try {
-      const [registry,index,styles]=await Promise.all([get("KLANG_COMPONENT_REGISTRY.json"),get("KLANG_COMPONENT_IMAGE_INDEX.json"),get("KLANG_IMAGES/IMAGE_STYLE_INDEX.json")]);
-      const byRef=new Map();
-      for(const [path,meta] of Object.entries(styles.images)){
-        const slash=path.indexOf("/"),ref=path.slice(0,slash),filename=path.slice(slash+1);
-        if(meta.displayMode!=="DARK_MODE"||!fileOK(filename)||/^(FULL|INSPECTOR|MENU)/i.test(filename))continue;
-        if(!byRef.has(ref))byRef.set(ref,[]);
-        byRef.get(ref).push(filename);
+      const [registry,index,assets]=await Promise.all([get("KLANG_COMPONENT_REGISTRY.json"),get("KLANG_COMPONENT_IMAGE_INDEX.json"),manifest()]);
+      const masters=new Map();
+      for(const m of assets.records){
+        if(m.displayMode!=="DARK_MODE"||m.hardwareProfileId||!refOK(m.registeredClass)||!refOK(m.visualClass)||
+           !["THUMB","MEDIUM","FULL"].every(k=>validVariant(m.variants?.[k],k))||
+           typeof m.sourcePath!=="string"||!m.sourcePath.startsWith("KLANG_IMAGES/"+m.visualClass+"/")||
+           !fileOK(m.sourcePath.split("/").pop()))continue;
+        masters.set(m.registeredClass,m);
       }
       const rows=[];
       for(const c of registry.components){
         const ref=index.components[c.class]?.imageRef, cat=categories[c.type];
-        // Hardware-specific synths and drum renderers retain their own existing sections.
-        // No placeholders, shared-family guesses or development-only CLASSIC cards.
         if(!cat||excluded.has(c.class)||!refOK(ref))continue;
-        const local=existing.get(ref),images=byRef.get(ref)||[];
-        if(!images.length&&!local)continue;
-        const sorted=images.slice().sort((a,b)=>b.localeCompare(a,undefined,{numeric:true}));
-        rows.push({cls:c.class,name:c.name,category:cat,group:c.menuGroup,ref,fallback:local,
-          description:overrides[c.class]||local?.description||"",
-          src:sorted.length?imagePath(ref,sorted[0]):local.src, files:sorted});
+        const m=masters.get(c.class),master=m?.visualClass===ref?m:null;
+        // Shared visual classes are resolved by registered identity, not by latest capture.
+        const local=existing.get(ref);
+        const knownLocal=local && (ref!=="WXUTimeLineProcessMorphBaseView" || c.class==="WXCalculatorSineWave") ? local : null;
+        if(!master&&!knownLocal)continue;
+        const sources=master?variantSources(master.variants.THUMB):[knownLocal.src];
+        if(knownLocal)sources.push(knownLocal.src);
+        rows.push({cls:c.class,name:c.name,category:cat,group:c.menuGroup,ref,master,
+          description:overrides[c.class]||knownLocal?.description||"",sources});
       }
-      // Resolve multiple candidates to owner-designated master when recorded.
-      await Promise.all(rows.filter(row=>row.files.length>1).map(async row=>{
-        const h=await history(row.ref),master=h?.mastersByComponentAndStyle?.[row.cls]?.DARK_MODE;
-        if(master&&row.files.includes(master.filename))row.src=imagePath(row.ref,master.filename);
-      }));
-      if(!rows.length)throw Error("No public component captures");
+      if(!rows.length)throw Error("No public component thumbnails");
       all=rows.sort((a,b)=>["Surfaces","Processes","Modulation","Events"].indexOf(a.category)-["Surfaces","Processes","Modulation","Events"].indexOf(b.category)||a.name.localeCompare(b.name));
       renderFilters();render();root.hidden=false;fallback.hidden=true;
     }catch(error){console.warn("Component explorer using existing gallery:",error);}
   }
-  // Defer external fetches until visitors approach the gallery.
   if("IntersectionObserver" in window){
     const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){observer.disconnect();init()}},{rootMargin:"650px"});
     observer.observe(fallback);
