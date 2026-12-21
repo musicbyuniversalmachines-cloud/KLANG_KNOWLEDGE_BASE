@@ -3,7 +3,7 @@
   "generatedDate": "2026-12-21",
   "sourceCommit": "cea1ae02ed3aa81a3a028b99cc23eefcad5b0627",
   "sourceOfTruth": "KLANG_IMAGES/*/IMAGE_HISTORY.json mastersByComponentAndStyle / mastersByHardwareProfileAndStyle, DARK_MODE only",
-  "scope": "Verified current MASTER captures; legacy/general-only website assets are intentionally not listed or replaced.",
+  "scope": "Verified current MASTER captures; legacy/general-only website assets are intentionally not listed or replaced. Initial snapshot plus selected incremental refresh; not exhaustive of later MASTER additions.",
   "variants": {
     "THUMB": {
       "canvas": [
@@ -31,7 +31,7 @@
       "exactOriginal": true
     }
   },
-  "count": 96,
+  "count": 99,
   "records": [
     {
       "registeredClass": "WXCalculatorCosineWave",
@@ -2912,6 +2912,100 @@
           "bytes": 33432
         }
       }
+    },
+    {
+      "registeredClass": "WXUMU128EffectSendBlock",
+      "visualClass": "WXUTimeLineMU128EffectSendView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineMU128EffectSendView/01.png",
+      "sourceGitBlobSha": "f550e11f0196d360d496ea179285e70e44c228ec",
+      "displayMode": "DARK_MODE",
+      "hardwareProfileId": "YAMAHA_MU128",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUTimeLineMU128EffectSendViewTHUMB.png",
+          "gitBlobSha": "a9b64d57072180985ffd5be992732ef943d610ea",
+          "width": 320,
+          "height": 220,
+          "bytes": 26747
+        },
+        "MEDIUM": {
+          "filename": "WXUTimeLineMU128EffectSendViewMEDIUM.png",
+          "gitBlobSha": "f550e11f0196d360d496ea179285e70e44c228ec",
+          "width": 381,
+          "height": 393,
+          "bytes": 29947
+        },
+        "FULL": {
+          "filename": "WXUTimeLineMU128EffectSendViewFULL.png",
+          "gitBlobSha": "f550e11f0196d360d496ea179285e70e44c228ec",
+          "width": 381,
+          "height": 393,
+          "bytes": 29947
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMU128EqSendBlock",
+      "visualClass": "WXUTimeLineMU128EqSendView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineMU128EqSendView/01.png",
+      "sourceGitBlobSha": "51244e24f67c1bc32e1716a57e3242362b1aa45d",
+      "displayMode": "DARK_MODE",
+      "hardwareProfileId": "YAMAHA_MU128",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUTimeLineMU128EqSendViewTHUMB.png",
+          "gitBlobSha": "b56b0acd2ef51622e07fe508dd2762a7ca23e960",
+          "width": 320,
+          "height": 220,
+          "bytes": 26513
+        },
+        "MEDIUM": {
+          "filename": "WXUTimeLineMU128EqSendViewMEDIUM.png",
+          "gitBlobSha": "51244e24f67c1bc32e1716a57e3242362b1aa45d",
+          "width": 344,
+          "height": 253,
+          "bytes": 17849
+        },
+        "FULL": {
+          "filename": "WXUTimeLineMU128EqSendViewFULL.png",
+          "gitBlobSha": "51244e24f67c1bc32e1716a57e3242362b1aa45d",
+          "width": 344,
+          "height": 253,
+          "bytes": 17849
+        }
+      }
+    },
+    {
+      "registeredClass": "WXUMU128PartSynthVOICEBlock",
+      "visualClass": "WXUTimeLineKlangMU128VoiceView",
+      "sourcePath": "KLANG_IMAGES/WXUTimeLineKlangMU128VoiceView/01.png",
+      "sourceGitBlobSha": "5957d28839f205acb14fc8fd2b264708163eb13b",
+      "displayMode": "DARK_MODE",
+      "hardwareProfileId": "YAMAHA_MU128",
+      "variants": {
+        "THUMB": {
+          "filename": "WXUTimeLineKlangMU128VoiceViewTHUMB.png",
+          "gitBlobSha": "c7ed2e91312d3d3fc95432017166dd3635ccfabe",
+          "width": 320,
+          "height": 220,
+          "bytes": 36275
+        },
+        "MEDIUM": {
+          "filename": "WXUTimeLineKlangMU128VoiceViewMEDIUM.png",
+          "gitBlobSha": "5957d28839f205acb14fc8fd2b264708163eb13b",
+          "width": 345,
+          "height": 269,
+          "bytes": 27625
+        },
+        "FULL": {
+          "filename": "WXUTimeLineKlangMU128VoiceViewFULL.png",
+          "gitBlobSha": "5957d28839f205acb14fc8fd2b264708163eb13b",
+          "width": 345,
+          "height": 269,
+          "bytes": 27625
+        }
+      }
     }
-  ]
+  ],
+  "lastIncrementalSourceCommit": "2ed119267a896e849d448dd8cb0af8ccb8f99002"
 }

@@ -21,6 +21,9 @@
   const viewSelect = dialog.querySelector("[data-explorer-view]");
   const fitButton = dialog.querySelector("[data-explorer-fit]");
   const fullButton = dialog.querySelector("[data-explorer-full]");
+  const paneControls = dialog.querySelector("[data-explorer-panes]");
+  const componentButton = dialog.querySelector("[data-explorer-component]");
+  const inspectorButton = dialog.querySelector("[data-explorer-inspector]");
   const RAW = "https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/";
   const SITE = "WEBSITE/KLANGWEBSITE/IMAGES_KLANG/";
   const endpoint = path => RAW + path.split("/").map(encodeURIComponent).join("/");
@@ -49,7 +52,7 @@
     WXUMiniSimplePPQTriggerSurface: "Clock-synchronised pulse triggers."
   };
   let all = [], category = "All", limit = 16, active = null, detailGeneration = 0, viewGeneration = 0;
-  let remoteManifest = false, captures = [], selectedView = "", mode = "fit";
+  let remoteManifest = false, captures = [], inspectors = [], selectedView = "", mode = "fit", pane = "component";
   const histories = new Map();
   async function getURL(url) {
     const r = await fetch(url, {credentials:"omit", signal:AbortSignal.timeout(15000)});
@@ -79,6 +82,48 @@
   function history(ref) {
     if (!histories.has(ref)) histories.set(ref, get("KLANG_IMAGES/" + ref + "/IMAGE_HISTORY.json").catch(() => null));
     return histories.get(ref);
+  }
+  // Task 2 keeps Inspector captures separate from canvas image history.
+  // Fetch current public metadata on open; do not infer a view from filenames.
+  async function inspectorHistory(ref) {
+    try {
+      const r=await fetch(endpoint("KLANG_IMAGES/"+ref+"/INSPECTOR/INSPECTOR_HISTORY.json"),
+        {credentials:"omit",cache:"no-store",signal:AbortSignal.timeout(15000)});
+      if(!r.ok)return null;
+      return await r.json();
+    } catch { return null; }
+  }
+  function inspectorMatches(c,row) {
+    return c.captureKind==="INSPECTOR" && c.registeredClass===row.cls && c.visualClass===row.ref &&
+      (row.hardwareProfileId?c.hardwareProfileId===row.hardwareProfileId:!c.hardwareProfileId) &&
+      (!row.hardwareModule||!c.moduleType||c.moduleType===row.hardwareModule) &&
+      fileOK(c.filename) && /^[a-f0-9]{40}$/.test(c.gitBlobSha||"");
+  }
+  function inspectorCaptures(h,row) {
+    if(h?.schemaVersion!==1||h.captureCategory!=="INSPECTOR"||h.visualClass!==row.ref||
+       h.registeredClass!==row.cls||!Array.isArray(h.captures))return [];
+    const seen=new Set();
+    return h.captures.filter(c=>inspectorMatches(c,row)&&!seen.has(c.filename)&&seen.add(c.filename))
+      .sort((a,b)=>(Number.isFinite(a.scrollOrder)?a.scrollOrder:Infinity)-(Number.isFinite(b.scrollOrder)?b.scrollOrder:Infinity)||a.filename.localeCompare(b.filename,undefined,{numeric:true}));
+  }
+  function updatePaneControls() {
+    paneControls.hidden=inspectors.length===0;
+    componentButton.setAttribute("aria-pressed",String(pane==="component"));
+    inspectorButton.setAttribute("aria-pressed",String(pane==="inspector"));
+    viewSelect.replaceChildren();
+    if(pane==="inspector"){
+      for(const [i,c] of inspectors.entries()){
+        const label=c.scrollPosition==="UPPER"?"Upper view":c.scrollPosition==="LOWER"?"Lower view":"Inspector view "+(i+1);
+        viewSelect.append(new Option(label,c.filename));
+      }
+      selectedView=inspectors.some(c=>c.filename===selectedView)?selectedView:inspectors[0]?.filename||"";
+      detailViews.hidden=inspectors.length<2;
+    }else{
+      viewSelect.append(new Option("Primary view",""));
+      for(const [i,c] of captures.entries())viewSelect.append(new Option(["Circle","XY Lissajous"].includes(c.variant)?c.variant:"View "+(i+2),c.filename));
+      detailViews.hidden=captures.length===0;
+    }
+    viewSelect.value=selectedView;
   }
   function usable(c, row) {
     return c.registeredClass === row.cls && (row.hardwareProfileId ? c.hardwareProfileId === row.hardwareProfileId : !c.hardwareProfileId) && fileOK(c.filename) && c.displayMode === "DARK_MODE" &&
@@ -145,22 +190,24 @@
     const row=active;
     if(!row) return;
     const ticket=++viewGeneration;
-    const original=selectedView && captures.find(c=>c.filename===selectedView);
-    const v=row.master?.variants[mode==="full"?"FULL":"MEDIUM"];
+    const inspector=pane==="inspector"?inspectors.find(c=>c.filename===selectedView)||inspectors[0]:null;
+    const original=pane==="component"&&selectedView&&captures.find(c=>c.filename===selectedView);
+    const v=pane==="component"?(row.master?.variants[mode==="full"?"FULL":"MEDIUM"]||(mode==="fit"?row.medium:null)):null;
     // Alternative captures have no derived manifest files: request only the selected one.
     // Original-sized images (including chosen alternate captures) use the
     // HOST MIRROR first. FIT retains the optimized MEDIUM pipeline.
-    let sources=original?originalSources(row.ref,original.filename,original.gitBlobSha):
+    let sources=inspector?originalSources(row.ref+"/INSPECTOR",inspector.filename,inspector.gitBlobSha):
+      original?originalSources(row.ref,original.filename,original.gitBlobSha):
       v&&mode==="full"?[...originalSources(row.ref,row.master.sourcePath.split("/").pop(),row.master.sourceGitBlobSha),...variantSources(v)]:
-      v?[...variantSources(v),...row.sources]:
+      v?[...variantSources(v),...(row.primary?originalSources(row.ref,row.primary.filename,row.primary.gitBlobSha):[]),...row.sources]:
       row.primary?[...originalSources(row.ref,row.primary.filename,row.primary.gitBlobSha),...(mode==="fit"?row.sources:[])]:row.sources;
     fitButton.setAttribute("aria-pressed",String(mode==="fit"));
     fullButton.setAttribute("aria-pressed",String(mode==="full"));
-    fullButton.disabled=!v&&!original&&!row.primary;
+    fullButton.disabled=!inspector&&!v&&!original&&!row.primary;
     detailImages.classList.toggle("is-native",mode==="full");
     detailStatus.textContent="Loading image…";
-    const img=makeImage(sources,row.name,
-      image=>{if(ticket===viewGeneration&&active===row)detailStatus.textContent=image.naturalWidth+" × "+image.naturalHeight+" px"+(mode==="full"?" · original size":"");},
+    const img=makeImage(sources,row.name+(inspector?" — Inspector":""),
+      image=>{if(ticket===viewGeneration&&active===row)detailStatus.textContent=image.naturalWidth+" × "+image.naturalHeight+" px"+(mode==="full"?" · original size":"")+(inspector?.coverage?.startsWith("PARTIAL")?" · partial Inspector capture":"");},
       ()=>{if(ticket===viewGeneration&&active===row)detailStatus.textContent="Image unavailable";});
     img.loading="eager";
     detailImages.replaceChildren(img);
@@ -169,33 +216,37 @@
   async function openDetail(row) {
     active = row;
     const gen = ++detailGeneration;
-    captures=[];selectedView="";mode="fit";
+    captures=[];inspectors=[];selectedView="";mode="fit";pane="component";
     detailName.textContent = row.name;
     detailCategory.textContent=row.category;
     detailCopy.textContent = row.description || (row.group && row.group !== "PROCESSES" ? row.group : "");
-    detailViews.hidden=true;viewSelect.replaceChildren(new Option("Primary view",""));
+    updatePaneControls();
     dialog.showModal();
     renderDetail();
+    // Separate asynchronous lookups: an absent normal history must not suppress a registered Inspector.
+    const ihPending=inspectorHistory(row.ref).then(ih=>{
+      if(gen!==detailGeneration||active!==row||!dialog.open)return;
+      inspectors=inspectorCaptures(ih,row);
+      updatePaneControls();
+    });
     const h = await history(row.ref);
     if (gen !== detailGeneration || active !== row || !dialog.open || !h) return;
     // Current hardware MASTERs may supersede a reviewed primary capture,
     // but only when the registered class and exact hardware profile agree.
     if(row.primary){
-      const promoted=row.hardwareProfileId?h.mastersByHardwareProfileAndStyle?.[row.hardwareProfileId]?.DARK_MODE:
+      const promoted=row.hardwareProfileId?(h.mastersByHardwareProfileAndStyle?.[row.hardwareProfileId]?.DARK_MODE||h.mastersByComponentAndStyle?.[row.cls]?.DARK_MODE):
         h.mastersByComponentAndStyle?.[row.cls]?.DARK_MODE;
       const exact=(h.captures||[]).find(c=>usable(c,row)&&c.filename===promoted?.filename&&c.gitBlobSha===promoted?.gitBlobSha);
-      if(exact&&exact.filename!==row.primary.filename){
-        row.primary={filename:exact.filename,gitBlobSha:exact.gitBlobSha};renderDetail();
+      if(exact&&(exact.filename!==row.primary.filename||exact.gitBlobSha!==row.primary.gitBlobSha)){
+        row.primary={filename:exact.filename,gitBlobSha:exact.gitBlobSha};row.medium=null;renderDetail();
       }
     }
     const primary=row.primary?.filename||row.master?.sourcePath.split("/").pop();
     captures=(h.captures||[]).filter(c=>usable(c,row)&&c.filename!==primary);
     const seen = new Set();
     captures=captures.filter(c=>!seen.has(c.filename)&&seen.add(c.filename));
-    if(captures.length){
-      for(const [i,c] of captures.entries())viewSelect.append(new Option(["Circle","XY Lissajous"].includes(c.variant)?c.variant:"View "+(i+2),c.filename));
-      detailViews.hidden=false;
-    }
+    if(pane==="component")updatePaneControls();
+    await ihPending;
   }
   // The pictured hardware cards use the same dialog, not a separate viewer.
   // Their exact profile/module/class/ref/capture bindings were derived from
@@ -204,17 +255,20 @@
     const d=tile.dataset, image=tile.querySelector("img");
     if(!refOK(d.hardwareProfile)||!refOK(d.hardwareClass)||!refOK(d.hardwareRef)||
        !fileOK(d.hardwareFile)||!/^[a-f0-9]{40}$/.test(d.hardwareSha||"")||
-       !["CC_BLOCK","DRUM_PLAYER","GENERAL"].includes(d.hardwareModule))continue;
+       !["CC_BLOCK","DRUM_PLAYER","GENERAL","SYSEX_FX","SYSEX_EQ","SYSEX_VOICE"].includes(d.hardwareModule))continue;
     tile.addEventListener("click",()=>openDetail({
-      cls:d.hardwareClass,ref:d.hardwareRef,
+      cls:d.hardwareClass,ref:d.hardwareRef,hardwareModule:d.hardwareModule,
       hardwareProfileId:d.hardwareModule==="GENERAL"?null:d.hardwareProfile,
-      category:d.hardwareModule==="CC_BLOCK"?"Supported Synths":"Drum Renderers",
+      category:d.hardwareModule.startsWith("SYSEX_")?"Supported Synths — SysEx Control":d.hardwareModule==="CC_BLOCK"?"Supported Synths — CC Control":"Drum Renderers",
       name:tile.querySelector(".klang-behaviour-name")?.textContent||"",
       description:tile.querySelector(".klang-behaviour-description")?.textContent||"",
       primary:{filename:d.hardwareFile,gitBlobSha:d.hardwareSha},
+      medium:fileOK(d.hardwareMedium)&&d.hardwareMedium.endsWith("MEDIUM.png")?{filename:d.hardwareMedium,gitBlobSha:d.hardwareSha}:null,
       sources:[image?.getAttribute("src")].filter(Boolean)
     }));
   }
+  componentButton.addEventListener("click",()=>{if(pane!=="component"){pane="component";selectedView="";mode="fit";updatePaneControls();renderDetail()}});
+  inspectorButton.addEventListener("click",()=>{if(active&&inspectors.length&&pane!=="inspector"){pane="inspector";selectedView="";mode="fit";updatePaneControls();renderDetail()}});
   viewSelect.addEventListener("change",()=>{selectedView=viewSelect.value;mode="fit";renderDetail()});
   fitButton.addEventListener("click",()=>{if(mode!=="fit"){mode="fit";renderDetail()}});
   fullButton.addEventListener("click",()=>{if(mode!=="full"&&!fullButton.disabled){mode="full";renderDetail()}});
