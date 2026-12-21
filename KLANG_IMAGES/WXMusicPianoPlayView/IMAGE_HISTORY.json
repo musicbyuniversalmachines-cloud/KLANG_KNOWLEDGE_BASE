@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXMusicPianoPlayView",
+  "latestCapture": "04.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "04.png",
+      "registeredClass": "WXMusicPianoPlayView",
+      "visibleTitle": "MIDI Keyboard In (Mono)",
+      "captureDate": "2026-12-21T20:30:18",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.30.18.png",
+      "sourceDimensions": [
+        1420,
+        1168
+      ],
+      "sourceSha256": "ad53e0035e3eb075730d15d2347bd52e0913911a44197c573c7c104a89c3ff60",
+      "cropRectangle": {
+        "x": 136,
+        "y": 115,
+        "width": 1108,
+        "height": 352
+      },
+      "sha256": "9aee7fba34f0515ba1cfc993d95f25fcabee5c743cd9a42f0fdba5dac102c92a",
+      "gitBlobSha": "675395760a62cc0d3e0212782ab37a9865298629",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z",
+      "captureGroup": "ad53e0035e3eb075730d15d2347bd52e0913911a44197c573c7c104a89c3ff60",
+      "dimensions": [
+        1108,
+        352
+      ],
+      "variant": "MIDI In - None; 4 displayed; 0ms; ×1",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": "04.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXMusicPianoPlayView": {
+      "DARK_MODE": {
+        "filename": "04.png",
+        "gitBlobSha": "675395760a62cc0d3e0212782ab37a9865298629",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T20:30:18",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T20:34:07Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXMusicPianoPlayView",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "04.png",
+      "gitBlobSha": "675395760a62cc0d3e0212782ab37a9865298629",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z"
+    }
+  ]
+}

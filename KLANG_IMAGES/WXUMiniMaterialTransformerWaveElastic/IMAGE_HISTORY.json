@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUMiniMaterialTransformerWaveElastic",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUMiniMaterialTransformerWaveElastic",
+      "visibleTitle": "Elastic",
+      "captureDate": "2026-12-21T20:28:52",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.28.52.png",
+      "sourceDimensions": [
+        1708,
+        1070
+      ],
+      "sourceSha256": "f491177a773c42d006179bf4b183b87fbd56157fbf9b03217f0debbbc23a963d",
+      "cropRectangle": {
+        "x": 214,
+        "y": 771,
+        "width": 249,
+        "height": 152
+      },
+      "sha256": "5b4ef75e4e1923950973ff28739961937e2f032c114937d9011dcffbbc14f293",
+      "gitBlobSha": "35c16baf4aaee454612bf959f921c6c61dcf15c6",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z",
+      "captureGroup": "f491177a773c42d006179bf4b183b87fbd56157fbf9b03217f0debbbc23a963d",
+      "dimensions": [
+        249,
+        152
+      ],
+      "variant": "0.00",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUMiniMaterialTransformerWaveElastic": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "35c16baf4aaee454612bf959f921c6c61dcf15c6",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T20:28:52",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T20:34:07Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUMiniMaterialTransformerWaveElastic",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "35c16baf4aaee454612bf959f921c6c61dcf15c6",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z"
+    }
+  ]
+}

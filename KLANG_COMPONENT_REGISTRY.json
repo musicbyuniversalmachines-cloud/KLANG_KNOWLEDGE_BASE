@@ -1632,7 +1632,7 @@
         "SURFACE_EXTENSIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_Signal_Noise",
       "sharedImageRefs": [
         "WXUMini_Extension_Signal_Base"
       ],
@@ -1660,7 +1660,7 @@
         "SURFACE_EXTENSIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_Signal_Vibrato",
       "sharedImageRefs": [
         "WXUMini_Extension_Signal_Base"
       ],
@@ -1688,7 +1688,7 @@
         "SURFACE_EXTENSIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_Signal_Modulate",
       "sharedImageRefs": [
         "WXUMini_Extension_Signal_Base"
       ],
@@ -1716,7 +1716,7 @@
         "SURFACE_EXTENSIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_Signal_Drift",
       "sharedImageRefs": [
         "WXUMini_Extension_Signal_Base"
       ],
@@ -1744,7 +1744,7 @@
         "SURFACE_EXTENSIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_Signal_Flutter",
       "sharedImageRefs": [
         "WXUMini_Extension_Signal_Base"
       ],
@@ -1772,7 +1772,7 @@
         "SURFACE_EXTENSIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_Signal_Momentum",
       "sharedImageRefs": [
         "WXUMini_Extension_Signal_Base"
       ],
@@ -2612,7 +2612,7 @@
         "SURFACE_EXTENSIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_TriggerSurpressor",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_GLITCHERS"
       ],
@@ -2640,7 +2640,7 @@
         "SURFACE_EXTENSIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_DurationHacker",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_GLITCHERS"
       ],
@@ -2668,7 +2668,7 @@
         "SURFACE_EXTENSIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_Timepoint_Glitcher",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_GLITCHERS"
       ],
@@ -2696,7 +2696,7 @@
         "SURFACE_EXTENSIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_RangeHacker",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_GLITCHERS"
       ],
@@ -2724,7 +2724,7 @@
         "SURFACE_EXTENSIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_VelocityHacker",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_GLITCHERS"
       ],
@@ -2752,7 +2752,7 @@
         "SURFACE_MATERIAL_MODIFIERS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniWavetableSkewSurface",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -2778,7 +2778,7 @@
         "SURFACE_MATERIAL_MODIFIERS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialMutateWaveShuffler",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -2804,7 +2804,7 @@
         "SURFACE_MATERIAL_MODIFIERS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialMutateWaveStutter",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -2830,7 +2830,7 @@
         "SURFACE_MATERIAL_MODIFIERS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialMutateWaveReverseChunk",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -2856,7 +2856,7 @@
         "SURFACE_MATERIAL_MODIFIERS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialMutateWaveMirrorChunk",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -2882,7 +2882,7 @@
         "SURFACE_MATERIAL_MODIFIERS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialMutateWaveChunk",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -2908,7 +2908,7 @@
         "SURFACE_MATERIAL_MODIFIERS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialTransformerWavePercussive",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -2934,7 +2934,7 @@
         "SURFACE_MATERIAL_MODIFIERS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialTransformerWaveOrganic",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -2960,7 +2960,7 @@
         "SURFACE_MATERIAL_MODIFIERS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialTransformerWaveElastic",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -3116,7 +3116,7 @@
         "SURFACE_MATERIAL_MODIFIERS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialTransformerWaveQuantizer",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -3142,7 +3142,7 @@
         "SURFACE_MATERIAL_MODIFIERS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialTransformerWaveRanger",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -3610,7 +3610,7 @@
         "SURFACE_CONTROLLER_ADDITIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniBigOnOffButtonSurface",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -3636,7 +3636,7 @@
         "SURFACE_CONTROLLER_ADDITIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniBigOnOffSwitcherButtonSurface",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -3662,7 +3662,7 @@
         "SURFACE_CONTROLLER_ADDITIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniSINGLESliderWithMappersView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -3688,7 +3688,7 @@
         "SURFACE_CONTROLLER_ADDITIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniSliderWithMappersView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -3714,7 +3714,7 @@
         "SURFACE_CONTROLLER_ADDITIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniButtonAssignView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -3740,7 +3740,7 @@
         "SURFACE_CONTROLLER_ADDITIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniFineRangeControlSurface",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -3766,7 +3766,7 @@
         "SURFACE_CONTROLLER_ADDITIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniSliderConnectorView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -3792,7 +3792,7 @@
         "SURFACE_CONTROLLER_ADDITIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniDialConnectorView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -3818,7 +3818,7 @@
         "SURFACE_SEMANTIC_TRANSFORMERS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniPropertyActivationSurface",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -3844,7 +3844,7 @@
         "SURFACE_CONTROLLER_ADDITIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniParametrixControlConnectorView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -3870,7 +3870,7 @@
         "SURFACE_CONTROLLER_ADDITIONS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniParametrixActiveConnectorView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -3970,7 +3970,7 @@
         "SURFACE_MIDI_CONTROLLERS"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniChordPianoView",
       "sharedImageRefs": [],
       "registrations": [
         {

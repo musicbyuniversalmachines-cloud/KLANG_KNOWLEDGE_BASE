@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUMiniDialConnectorView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUMiniDialConnectorView",
+      "visibleTitle": "Dials",
+      "captureDate": "2026-12-21T20:30:03",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.30.03.png",
+      "sourceDimensions": [
+        2048,
+        1008
+      ],
+      "sourceSha256": "eeacb7e1a8463e94fba4013f2a0b34af6a9344996b423b90acb2c1a4aa4dff94",
+      "cropRectangle": {
+        "x": 100,
+        "y": 554,
+        "width": 416,
+        "height": 105
+      },
+      "sha256": "9480646839ad958873ce29b8f214234d3483691e18a7171cd33c7a848f9cbab5",
+      "gitBlobSha": "8e27c57151ded5803782497d07898f6377f66d2a",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z",
+      "captureGroup": "eeacb7e1a8463e94fba4013f2a0b34af6a9344996b423b90acb2c1a4aa4dff94",
+      "dimensions": [
+        416,
+        105
+      ],
+      "variant": "Not connected",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUMiniDialConnectorView": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "8e27c57151ded5803782497d07898f6377f66d2a",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T20:30:03",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T20:34:07Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUMiniDialConnectorView",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "8e27c57151ded5803782497d07898f6377f66d2a",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z"
+    }
+  ]
+}

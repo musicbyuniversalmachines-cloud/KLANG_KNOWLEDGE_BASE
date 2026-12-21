@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUMini_Extension_Signal_Flutter",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUMini_Extension_Signal_Flutter",
+      "visibleTitle": "Flutter",
+      "captureDate": "2026-12-21T20:27:21",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.27.21.png",
+      "sourceDimensions": [
+        1360,
+        698
+      ],
+      "sourceSha256": "dc89f7a8818bc1c0763ce671202f5b504fac721e620b98cfbe8a54404d3d8cb6",
+      "cropRectangle": {
+        "x": 970,
+        "y": 125,
+        "width": 249,
+        "height": 105
+      },
+      "sha256": "b9f4a3cacd471a507f48bea7331ea27a006807a05c72cbf6481daec64dd288e0",
+      "gitBlobSha": "873ea3044bfc4a34a2c4219821787716d619fbda",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z",
+      "captureGroup": "dc89f7a8818bc1c0763ce671202f5b504fac721e620b98cfbe8a54404d3d8cb6",
+      "dimensions": [
+        249,
+        105
+      ],
+      "variant": "0.50",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUMini_Extension_Signal_Flutter": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "873ea3044bfc4a34a2c4219821787716d619fbda",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T20:27:21",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T20:34:07Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUMini_Extension_Signal_Flutter",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "873ea3044bfc4a34a2c4219821787716d619fbda",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z"
+    }
+  ]
+}

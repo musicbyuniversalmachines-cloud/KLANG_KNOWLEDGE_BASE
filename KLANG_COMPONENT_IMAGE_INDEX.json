@@ -288,37 +288,37 @@
       ]
     },
     "WXUMini_Extension_Signal_Noise": {
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_Signal_Noise",
       "sharedImageRefs": [
         "WXUMini_Extension_Signal_Base"
       ]
     },
     "WXUMini_Extension_Signal_Vibrato": {
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_Signal_Vibrato",
       "sharedImageRefs": [
         "WXUMini_Extension_Signal_Base"
       ]
     },
     "WXUMini_Extension_Signal_Modulate": {
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_Signal_Modulate",
       "sharedImageRefs": [
         "WXUMini_Extension_Signal_Base"
       ]
     },
     "WXUMini_Extension_Signal_Drift": {
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_Signal_Drift",
       "sharedImageRefs": [
         "WXUMini_Extension_Signal_Base"
       ]
     },
     "WXUMini_Extension_Signal_Flutter": {
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_Signal_Flutter",
       "sharedImageRefs": [
         "WXUMini_Extension_Signal_Base"
       ]
     },
     "WXUMini_Extension_Signal_Momentum": {
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_Signal_Momentum",
       "sharedImageRefs": [
         "WXUMini_Extension_Signal_Base"
       ]
@@ -498,69 +498,69 @@
       ]
     },
     "WXUMini_Extension_TriggerSurpressor": {
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_TriggerSurpressor",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_GLITCHERS"
       ]
     },
     "WXUMini_Extension_DurationHacker": {
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_DurationHacker",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_GLITCHERS"
       ]
     },
     "WXUMini_Extension_Timepoint_Glitcher": {
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_Timepoint_Glitcher",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_GLITCHERS"
       ]
     },
     "WXUMini_Extension_RangeHacker": {
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_RangeHacker",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_GLITCHERS"
       ]
     },
     "WXUMini_Extension_VelocityHacker": {
-      "imageRef": null,
+      "imageRef": "WXUMini_Extension_VelocityHacker",
       "sharedImageRefs": [
         "WXUMini_Extension_HackBasic_GLITCHERS"
       ]
     },
     "WXUMiniWavetableSkewSurface": {
-      "imageRef": null,
+      "imageRef": "WXUMiniWavetableSkewSurface",
       "sharedImageRefs": []
     },
     "WXUMiniMaterialMutateWaveShuffler": {
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialMutateWaveShuffler",
       "sharedImageRefs": []
     },
     "WXUMiniMaterialMutateWaveStutter": {
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialMutateWaveStutter",
       "sharedImageRefs": []
     },
     "WXUMiniMaterialMutateWaveReverseChunk": {
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialMutateWaveReverseChunk",
       "sharedImageRefs": []
     },
     "WXUMiniMaterialMutateWaveMirrorChunk": {
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialMutateWaveMirrorChunk",
       "sharedImageRefs": []
     },
     "WXUMiniMaterialMutateWaveChunk": {
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialMutateWaveChunk",
       "sharedImageRefs": []
     },
     "WXUMiniMaterialTransformerWavePercussive": {
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialTransformerWavePercussive",
       "sharedImageRefs": []
     },
     "WXUMiniMaterialTransformerWaveOrganic": {
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialTransformerWaveOrganic",
       "sharedImageRefs": []
     },
     "WXUMiniMaterialTransformerWaveElastic": {
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialTransformerWaveElastic",
       "sharedImageRefs": []
     },
     "WXUMiniMaterialTransformerWaveSnappy": {
@@ -584,11 +584,11 @@
       "sharedImageRefs": []
     },
     "WXUMiniMaterialTransformerWaveQuantizer": {
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialTransformerWaveQuantizer",
       "sharedImageRefs": []
     },
     "WXUMiniMaterialTransformerWaveRanger": {
-      "imageRef": null,
+      "imageRef": "WXUMiniMaterialTransformerWaveRanger",
       "sharedImageRefs": []
     },
     "WXUMiniWaveMixerView": {
@@ -660,47 +660,47 @@
       "sharedImageRefs": []
     },
     "WXUMiniBigOnOffButtonSurface": {
-      "imageRef": null,
+      "imageRef": "WXUMiniBigOnOffButtonSurface",
       "sharedImageRefs": []
     },
     "WXUMiniBigOnOffSwitcherButtonSurface": {
-      "imageRef": null,
+      "imageRef": "WXUMiniBigOnOffSwitcherButtonSurface",
       "sharedImageRefs": []
     },
     "WXUMiniSINGLESliderWithMappersView": {
-      "imageRef": null,
+      "imageRef": "WXUMiniSINGLESliderWithMappersView",
       "sharedImageRefs": []
     },
     "WXUMiniSliderWithMappersView": {
-      "imageRef": null,
+      "imageRef": "WXUMiniSliderWithMappersView",
       "sharedImageRefs": []
     },
     "WXUMiniButtonAssignView": {
-      "imageRef": null,
+      "imageRef": "WXUMiniButtonAssignView",
       "sharedImageRefs": []
     },
     "WXUMiniFineRangeControlSurface": {
-      "imageRef": null,
+      "imageRef": "WXUMiniFineRangeControlSurface",
       "sharedImageRefs": []
     },
     "WXUMiniSliderConnectorView": {
-      "imageRef": null,
+      "imageRef": "WXUMiniSliderConnectorView",
       "sharedImageRefs": []
     },
     "WXUMiniDialConnectorView": {
-      "imageRef": null,
+      "imageRef": "WXUMiniDialConnectorView",
       "sharedImageRefs": []
     },
     "WXUMiniPropertyActivationSurface": {
-      "imageRef": null,
+      "imageRef": "WXUMiniPropertyActivationSurface",
       "sharedImageRefs": []
     },
     "WXUMiniParametrixControlConnectorView": {
-      "imageRef": null,
+      "imageRef": "WXUMiniParametrixControlConnectorView",
       "sharedImageRefs": []
     },
     "WXUMiniParametrixActiveConnectorView": {
-      "imageRef": null,
+      "imageRef": "WXUMiniParametrixActiveConnectorView",
       "sharedImageRefs": []
     },
     "WXUGridKnobDisplay": {
@@ -716,7 +716,7 @@
       "sharedImageRefs": []
     },
     "WXUMiniChordPianoView": {
-      "imageRef": null,
+      "imageRef": "WXUMiniChordPianoView",
       "sharedImageRefs": []
     },
     "WXUKlangTimeMorpherBasic": {

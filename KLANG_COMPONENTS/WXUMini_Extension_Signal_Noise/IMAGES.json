@@ -1,6 +1,6 @@
 {
   "status": "REFERENCED",
-  "imageRef": null,
+  "imageRef": "WXUMini_Extension_Signal_Noise",
   "sharedImageRefs": [
     "WXUMini_Extension_Signal_Base"
   ],

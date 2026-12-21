@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUMiniBigOnOffSwitcherButtonSurface",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUMiniBigOnOffSwitcherButtonSurface",
+      "visibleTitle": "Switcher",
+      "captureDate": "2026-12-21T20:30:03",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.30.03.png",
+      "sourceDimensions": [
+        2048,
+        1008
+      ],
+      "sourceSha256": "eeacb7e1a8463e94fba4013f2a0b34af6a9344996b423b90acb2c1a4aa4dff94",
+      "cropRectangle": {
+        "x": 914,
+        "y": 186,
+        "width": 176,
+        "height": 189
+      },
+      "sha256": "c0f038837a26090ea07f8953a1e579b0e215c2d14a79c432c249300410f2a45f",
+      "gitBlobSha": "c1031af4d2d5c9e4a0818306d5005d36d13d4ea7",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z",
+      "captureGroup": "eeacb7e1a8463e94fba4013f2a0b34af6a9344996b423b90acb2c1a4aa4dff94",
+      "dimensions": [
+        176,
+        189
+      ],
+      "variant": "dash displayed",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUMiniBigOnOffSwitcherButtonSurface": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "c1031af4d2d5c9e4a0818306d5005d36d13d4ea7",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T20:30:03",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T20:34:07Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUMiniBigOnOffSwitcherButtonSurface",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "c1031af4d2d5c9e4a0818306d5005d36d13d4ea7",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:34:07Z"
+    }
+  ]
+}

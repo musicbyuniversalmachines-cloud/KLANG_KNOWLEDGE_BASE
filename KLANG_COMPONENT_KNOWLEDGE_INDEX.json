@@ -1186,7 +1186,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniMaterialMutateWaveShuffler": {
@@ -1198,7 +1198,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniMaterialMutateWaveStutter": {
@@ -1210,7 +1210,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniMaterialMutateWaveReverseChunk": {
@@ -1222,7 +1222,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniMaterialMutateWaveMirrorChunk": {
@@ -1234,7 +1234,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniMaterialMutateWaveChunk": {
@@ -1246,7 +1246,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniMaterialTransformerWavePercussive": {
@@ -1258,7 +1258,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniMaterialTransformerWaveOrganic": {
@@ -1270,7 +1270,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniMaterialTransformerWaveElastic": {
@@ -1282,7 +1282,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniMaterialTransformerWaveSnappy": {
@@ -1354,7 +1354,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniMaterialTransformerWaveRanger": {
@@ -1366,7 +1366,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniWaveMixerView": {
@@ -1582,7 +1582,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniBigOnOffSwitcherButtonSurface": {
@@ -1594,7 +1594,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniSINGLESliderWithMappersView": {
@@ -1606,7 +1606,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniSliderWithMappersView": {
@@ -1618,7 +1618,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniButtonAssignView": {
@@ -1630,7 +1630,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniFineRangeControlSurface": {
@@ -1642,7 +1642,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniSliderConnectorView": {
@@ -1654,7 +1654,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniDialConnectorView": {
@@ -1666,7 +1666,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniPropertyActivationSurface": {
@@ -1678,7 +1678,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniParametrixControlConnectorView": {
@@ -1690,7 +1690,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMiniParametrixActiveConnectorView": {
@@ -1702,7 +1702,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUGridKnobDisplay": {
@@ -1750,7 +1750,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUKlangTimeMorpherBasic": {

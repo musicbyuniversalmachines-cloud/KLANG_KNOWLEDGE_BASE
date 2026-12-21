@@ -1172,6 +1172,146 @@
     "WXUMiniParametrixSnapShotsView/01.png": {
       "displayMode": "DARK_MODE",
       "gitBlobSha": "c59673d0eb3ac1f1703f52b9a0462ff58379ed81"
+    },
+    "WXMusicPianoPlayView/04.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "675395760a62cc0d3e0212782ab37a9865298629"
+    },
+    "WXUMiniChordPianoView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "0765746125e3b1883e9f218c37e39dede5769c6c"
+    },
+    "WXUMiniFineRangeControlSurface/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "7f6e5caf3d0bd277525629b895ee7cada1cfe8c7"
+    },
+    "WXUMiniBigOnOffButtonSurface/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "375da819509ca25dca6adce6928ceeabfb36dcea"
+    },
+    "WXUMiniBigOnOffSwitcherButtonSurface/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "c1031af4d2d5c9e4a0818306d5005d36d13d4ea7"
+    },
+    "WXUMiniSINGLESliderWithMappersView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "b9d382789728f1068827b2f5bc883f538532366e"
+    },
+    "WXUMiniPropertyActivationSurface/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "e9792f316b2ad10fd87fb7bf692676ba0a043be6"
+    },
+    "WXUMiniSliderConnectorView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "7ded7ab2c90294de49a499e6aee10799456ad7c6"
+    },
+    "WXUMiniSliderWithMappersView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "bcf0d0bcf43762e097b2e7d52212f07e7b18748b"
+    },
+    "WXUMiniParametrixControlConnectorView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "681699031dc9a24e14f219a46da670581ce19ef6"
+    },
+    "WXUMiniDialConnectorView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "8e27c57151ded5803782497d07898f6377f66d2a"
+    },
+    "WXUMiniButtonAssignView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "722166b440562290a581bea0d67700a4e2a5854f"
+    },
+    "WXUMiniParametrixActiveConnectorView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "ac36400c81ff19c552b767d52058ea4c159706f5"
+    },
+    "WXUMini_Extension_TriggerSurpressor/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "7c86ab2bc5ead7f86b731faf64671baf2e5c04b1"
+    },
+    "WXUMini_Extension_DurationHacker/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "b21e8ba3365d400d3259a4adbe160064adb7cf6d"
+    },
+    "WXUMini_Extension_Timepoint_Glitcher/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "67de37c7a085261840c0a630e4623d05f2414ea9"
+    },
+    "WXUMini_Extension_RangeHacker/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "3a5e760cc98f65879d9cc35228c3537a8ad79ae1"
+    },
+    "WXUMini_Extension_VelocityHacker/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "fcb150564e7dfbbde82324a353d4fe2c937df648"
+    },
+    "WXUMiniMaterialTransformerWaveQuantizer/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "33caa937b4c95a625912aad0e0cd4eeab64487cc"
+    },
+    "WXUMiniMaterialTransformerWaveRanger/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "79f5c40b6b17d9bbdff58e21d353d8e5dab86b32"
+    },
+    "WXUMiniMaterialTransformerWavePercussive/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "94ec1e3a2b4115b942b3560892e279af956eed56"
+    },
+    "WXUMiniWavetableSkewSurface/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "eee3110fbf3da9d0b4dfe9d2d6ab60bc81c1f235"
+    },
+    "WXUMiniMaterialMutateWaveStutter/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "7b80118318e6fc1afecb2c7ad364eeb8bba87be3"
+    },
+    "WXUMiniMaterialMutateWaveMirrorChunk/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "ed0f50e457a2efb360764bffd3af309edfcf2ed9"
+    },
+    "WXUMiniMaterialTransformerWaveOrganic/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "58543e6701d66cc2907a40e6583da4a016add1de"
+    },
+    "WXUMiniMaterialMutateWaveShuffler/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "8028dc5613b52b917d7de56c85603cc1723ac44f"
+    },
+    "WXUMiniMaterialMutateWaveChunk/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "10fbd1fcffe8e1b8771b2967334f7a82a2010924"
+    },
+    "WXUMiniMaterialMutateWaveReverseChunk/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "5799ead94bbca9b5d9346cb7261afd82ac200732"
+    },
+    "WXUMiniMaterialTransformerWaveElastic/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "35c16baf4aaee454612bf959f921c6c61dcf15c6"
+    },
+    "WXUMini_Extension_Signal_Noise/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "4d2ae08ed8a1e63840daf58719b7947238f2215e"
+    },
+    "WXUMini_Extension_Signal_Modulate/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "7e92fdf02d941cfc109ae690a0348ac8eac9b049"
+    },
+    "WXUMini_Extension_Signal_Flutter/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "873ea3044bfc4a34a2c4219821787716d619fbda"
+    },
+    "WXUMini_Extension_Signal_Vibrato/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "eeee851915694a5b5ab1d1a1c2f2728b7ecf1748"
+    },
+    "WXUMini_Extension_Signal_Momentum/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "117d7c27a7545ee288319c501e81edca167a22f5"
+    },
+    "WXUMini_Extension_Signal_Drift/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "9d9b76a557c505c33f8a5fae218d910a3acd5e7d"
     }
   }
 }

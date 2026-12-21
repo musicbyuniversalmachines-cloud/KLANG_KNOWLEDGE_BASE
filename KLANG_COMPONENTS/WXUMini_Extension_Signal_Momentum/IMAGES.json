@@ -1,6 +1,6 @@
 {
   "status": "REFERENCED",
-  "imageRef": null,
+  "imageRef": "WXUMini_Extension_Signal_Momentum",
   "sharedImageRefs": [
     "WXUMini_Extension_Signal_Base"
   ],
