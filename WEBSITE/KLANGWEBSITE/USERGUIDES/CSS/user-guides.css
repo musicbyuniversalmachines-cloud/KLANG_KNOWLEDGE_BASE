@@ -1,0 +1,20 @@
+/* Experimental user guides. Shared site styling is inherited from ../../CSS/website.css. */
+.user-guides { --ug-accent:#df6b37; }
+.user-guides .page-heading { color:var(--fg); overflow-wrap:anywhere; }
+.ug-status { color:var(--ug-accent); font-size:12px; letter-spacing:.08em; margin:0 0 42px; }
+.ug-back { display:inline-block; color:var(--muted); text-decoration:none; font-size:12px; letter-spacing:.06em; margin-bottom:24px; }
+.ug-back:hover,.ug-back:focus-visible { color:var(--fg); }
+.ug-index h2 { font-size:14px; letter-spacing:.08em; font-weight:400; margin:0 0 16px; color:var(--muted); }
+.ug-guide-row { display:flex; align-items:center; justify-content:space-between; gap:24px; border-block:1px solid var(--line); padding:30px 0; color:var(--fg); text-decoration:none; }
+.ug-guide-row h3 { font-size:clamp(26px,4vw,52px); font-weight:400; letter-spacing:-.04em; margin:0 0 10px; }
+.ug-guide-row p { color:var(--muted); margin:0; line-height:1.5; }
+.ug-guide-row span { color:var(--ug-accent); font-size:32px; }
+.ug-guide-row:hover h3,.ug-guide-row:focus-visible h3 { color:var(--ug-accent); }
+.ug-section { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:clamp(24px,5vw,80px); border-top:1px solid var(--line); padding:32px 0 48px; }
+.ug-section h2 { font-size:clamp(24px,3vw,38px); font-weight:400; letter-spacing:-.035em; margin:0; }
+.ug-section p { max-width:75ch; color:#ccc; margin:0 0 16px; line-height:1.65; }
+.ug-image-placeholder { margin:24px 0 0; }
+.ug-image-placeholder div { min-height:180px; display:grid; place-items:center; border:1px dashed #555; padding:20px; text-align:center; font:12px/1.5 monospace; color:#aaa; }
+.ug-image-placeholder figcaption { font-size:12px; line-height:1.5; color:var(--muted); margin-top:10px; }
+@media(max-width:650px) { .ug-section { grid-template-columns:1fr; gap:16px; padding:24px 0 32px; } .ug-status { margin-bottom:28px; } }
+@media print { header,footer,.ug-back { display:none; } body { color:#111; background:#fff; } .user-guides .page-heading,.ug-section p,.ug-image-placeholder figcaption { color:#111; } .ug-section { break-inside:avoid; border-color:#999; } }
