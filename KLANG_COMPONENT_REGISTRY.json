@@ -3994,7 +3994,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUTimeLineKlangMetalView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -4008,9 +4008,10 @@
         }
       ],
       "registrationSnapshot": "KLANG_REGISTRATION_SNAPSHOTS/WXUMaterialsManager/2026-12-21_01.json",
-      "visualClass": null,
-      "visualClassStatus": "PENDING",
-      "visualSuperclass": null
+      "visualClass": "WXUTimeLineKlangMetalView",
+      "visualClassStatus": "SOURCE_VERIFIED",
+      "visualSuperclass": "WXUTImeLineElementCompositeBasicView",
+      "visualSourceFamily": "TIME_LINE_KLANG_VIEWS"
     },
     {
       "class": "WXUMiniSynthFB01SpectralGestureSurfaceView",

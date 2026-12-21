@@ -720,7 +720,7 @@
       "sharedImageRefs": []
     },
     "WXUKlangTimeMorpherBasic": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineKlangMetalView",
       "sharedImageRefs": []
     },
     "WXUMiniSynthFB01SpectralGestureSurfaceView": {

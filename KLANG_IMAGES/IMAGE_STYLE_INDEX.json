@@ -1384,6 +1384,10 @@
     "WXUTimeLineProcessMorphBaseView/05.png": {
       "displayMode": "DARK_MODE",
       "gitBlobSha": "bb68e324a0f19681fe120740c3ad020af7c204c5"
+    },
+    "WXUTimeLineKlangMetalView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "6f9d32e856a4522e04b141b86a0a02e2742c9abe"
     }
   }
 }

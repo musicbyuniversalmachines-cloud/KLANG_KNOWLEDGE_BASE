@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineKlangMetalView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUKlangTimeMorpherBasic",
+      "visibleTitle": "KLANG",
+      "captureDate": "2026-12-21T20:38:48",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 20.38.48.png",
+      "sourceDimensions": [
+        1040,
+        966
+      ],
+      "sourceSha256": "7c894549583fcac8a896b737c702debbd2dd305cd4b69c2b560e3be8e697fdec",
+      "cropRectangle": {
+        "x": 100,
+        "y": 148,
+        "width": 802,
+        "height": 645
+      },
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:47:10Z",
+      "dimensions": [
+        802,
+        645
+      ],
+      "variant": "empty container; ×1; 100% = 1s; Klang Structure + Morpher + Track",
+      "sha256": "f3077a169b7ff5f9121266c42260fafe975339500102e0288c64af95d35a3480",
+      "gitBlobSha": "6f9d32e856a4522e04b141b86a0a02e2742c9abe",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "captureKindConfirmedDate": "2026-12-21",
+      "captureGroup": "7c894549583fcac8a896b737c702debbd2dd305cd4b69c2b560e3be8e697fdec"
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUKlangTimeMorpherBasic": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "6f9d32e856a4522e04b141b86a0a02e2742c9abe",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T20:38:48",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T20:47:10Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUKlangTimeMorpherBasic",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "6f9d32e856a4522e04b141b86a0a02e2742c9abe",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T20:47:10Z"
+    }
+  ]
+}
