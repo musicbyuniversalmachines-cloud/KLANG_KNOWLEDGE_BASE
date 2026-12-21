@@ -101,6 +101,10 @@
 .klang-component-gallery { margin-top:clamp(40px,6vw,90px); padding-top:clamp(20px,3vw,36px); border-top:1px solid var(--line); }
 .klang-component-gallery h2 { margin:0 0 14px; color:var(--fg); font:800 clamp(32px,5vw,72px)/.98 Arial,Helvetica,sans-serif; letter-spacing:-.055em; }
 .klang-component-gallery-note { margin:0 0 clamp(24px,4vw,48px); color:var(--muted); font:400 clamp(14px,1.3vw,18px)/1.5 Arial,Helvetica,sans-serif; }
+.klang-modifiers-subtitle { color:#e98950; font:700 15px/1.2 Arial,Helvetica,sans-serif; letter-spacing:.035em; margin:20px 0 12px; }
+.klang-modifiers-note { max-width:1100px; margin-bottom:24px; }
+.klang-modifiers-animation { margin:0; background:#000; overflow:hidden; }
+.klang-modifiers-animation img { display:block; width:100%; height:auto; }
 .klang-behaviour-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); column-gap:clamp(18px,2.3vw,34px); row-gap:clamp(28px,3.3vw,48px); width:100%; }
 .klang-behaviour-tile { margin:0; min-width:0; }
 .klang-behaviour-image { --thumb-inset:clamp(5px,.65vw,10px); position:relative; background:#171717; border:0; border-radius:12px; overflow:hidden; aspect-ratio:320/220; }
@@ -776,6 +780,14 @@
         <figcaption><span class="klang-behaviour-name">User Plot</span><span class="klang-behaviour-description">User-defined modulation curves.</span></figcaption>
       </figure>
     </div>
+  </section>
+  <section class="klang-component-gallery" id="klang-modifiers" aria-labelledby="klang-modifiers-title">
+    <h2 id="klang-modifiers-title">WHEN IS A COMPONENT NOT A COMPONENT?</h2>
+    <div class="klang-modifiers-subtitle">MODIFIERS.</div>
+    <p class="klang-component-gallery-note klang-modifiers-note">In KLANG, modifiers can be attached to existing components to extend, transform and disrupt the way they operate. Add new behaviours to a Pattern Sequencer or MIDI Renderer, changing its musical possibilities without replacing the component itself.</p>
+    <figure class="klang-modifiers-animation">
+      <img src="IMAGES_KLANG/KLANG_patch_sequence.gif" width="1523" height="901" alt="A Pattern Sequencer connected to a Synth MIDI Renderer, progressively augmented with duration, note, range, trigger and timepoint modifiers." loading="lazy" decoding="async">
+    </figure>
   </section>
   <section class="klang-component-gallery" id="supported-instruments" aria-labelledby="klang-supported-instruments-title">
     <h2 id="klang-supported-instruments-title">SUPPORTED SYNTHS — CC CONTROL.</h2>
