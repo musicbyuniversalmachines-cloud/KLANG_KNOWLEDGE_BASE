@@ -179,6 +179,12 @@
 .klang-drum-intro .klang-beat-renderer { width:calc((100% - clamp(18px,2.3vw,34px)) / 2); }
 .klang-drum-demo { min-width:0; align-self:start; }
 .klang-drum-demo iframe { display:block; width:100%; aspect-ratio:16/9; border:0; border-radius:12px; background:#171717; }
+.klang-drum-demo-controls { display:flex; justify-content:center; align-items:center; gap:4px; padding:8px 0 0; }
+.klang-drum-demo-controls button { display:grid; place-items:center; width:28px; height:28px; padding:0; border:0; background:transparent; cursor:pointer; }
+.klang-drum-demo-controls button::before { content:""; display:block; width:10px; height:10px; border:1px solid #777; border-radius:50%; background:transparent; }
+.klang-drum-demo-controls button:hover::before { border-color:#e98950; }
+.klang-drum-demo-controls button[aria-current="true"]::before { background:#e98950; border-color:#e98950; }
+.klang-drum-demo-controls button:focus-visible { outline:1px solid #e98950; outline-offset:1px; }
 @media(max-width:1000px) { .klang-drum-intro .klang-beat-renderer { width:100%; max-width:340px; } }
 @media(max-width:650px) { .klang-drum-intro { grid-template-columns:minmax(0,1fr); } }
 
@@ -899,7 +905,13 @@
           </button>
         </div>
         <div class="klang-drum-demo">
-        <iframe src="https://www.youtube-nocookie.com/embed/_TnGlIuYeWo" title="KLANG drum renderer demonstration" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe src="https://www.youtube-nocookie.com/embed/_TnGlIuYeWo" title="KLANG drum renderer demonstration 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <div class="klang-drum-demo-controls" role="group" aria-label="Select drum renderer demonstration">
+            <button type="button" data-video-id="_TnGlIuYeWo" aria-label="Video 1" aria-current="true"></button>
+            <button type="button" data-video-id="kpHItcgxhiU" aria-label="Video 2" aria-current="false"></button>
+            <button type="button" data-video-id="Ivk12jx47YM" aria-label="Video 3" aria-current="false"></button>
+            <button type="button" data-video-id="QHoTPjQWjY4" aria-label="Video 4" aria-current="false"></button>
+          </div>
         </div>
       </div>
       <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="KORG_VOLCA_DRUM" data-hardware-module="DRUM_PLAYER" data-hardware-class="WXUMidiGuideGenericSynthPlayer" data-hardware-ref="WXUTimeLineKlangSynthDrumPlayerView" data-hardware-file="03.png" data-hardware-sha="ff9c82837479f401b2f2b65600ebd1374c61d73a" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
@@ -2506,6 +2518,21 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot, {once:true});
   else boot();
+})();
+</script>
+<script>
+(() => {
+  const player = document.querySelector("#drum-renderers .klang-drum-demo iframe");
+  const controls = document.querySelectorAll("#drum-renderers .klang-drum-demo-controls button");
+  if (!player || !controls.length) return;
+  controls.forEach((button, index) => {
+    button.addEventListener("click", () => {
+      if (button.getAttribute("aria-current") === "true") return;
+      controls.forEach(control => control.setAttribute("aria-current", String(control === button)));
+      player.src = "https://www.youtube-nocookie.com/embed/" + button.dataset.videoId;
+      player.title = "KLANG drum renderer demonstration " + (index + 1);
+    });
+  });
 })();
 </script>
 <script src="JS/component-explorer.js?v=5" defer></script>
