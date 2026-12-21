@@ -111,6 +111,12 @@
 @media(max-width:1000px) { .klang-behaviour-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
 @media(max-width:650px) { .klang-behaviour-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 
+/* Compact instrument name catalogue alongside the thumbnail gallery. */
+.klang-synth-list { grid-column:span 2; min-width:0; align-self:start; }
+.klang-synth-list h3 { margin:0 0 12px; color:var(--fg); font:400 clamp(16px,1.6vw,24px)/1.2 Arial,Helvetica,sans-serif; }
+.klang-synth-list p { margin:0; color:var(--muted); font:400 clamp(14px,1.35vw,20px)/1.5 Arial,Helvetica,sans-serif; overflow-wrap:break-word; }
+@media(max-width:1000px) { .klang-synth-list { grid-column:1/-1; } }
+
 /* Supported instruments use the same gallery tiles and responsive layout. */
 .klang-instrument-group + .klang-instrument-group { margin-top:clamp(36px,5vw,64px); }
 .klang-instrument-group h3 { margin:0 0 20px; font:400 clamp(18px,2vw,28px)/1.2 Arial,Helvetica,sans-serif; color:var(--fg); letter-spacing:.035em; }
@@ -713,6 +719,10 @@
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_BLACK_CORPORATION_DECKARDS_DREAMTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
         <figcaption><span class="klang-behaviour-name">Black Corporation Deckard's Dream</span><span class="klang-behaviour-description">Synth parameter CC control.</span></figcaption>
       </figure>
+      <div class="klang-synth-list">
+        <h3>More instrument profiles</h3>
+        <p>Arturia MicroFreak, ASM Hydrasynth, Audiothingies MicroMonsta 2, Behringer DeepMind 12, Black Corporation Deckard’s Dream MK2, Dave Smith Instruments Prophet 12, Dave Smith Instruments Prophet Rev2, IK Multimedia UNO Synth, Korg minilogue xd, Korg monologue, Korg prologue, Moog Minitaur, Moog Sirin, Nord Lead Rack, Nord Lead Rack 2X, Novation Bass Station II, Novation Summit and Peak, Pioneer DJ TORAIZ AS-1, Sequential Prophet-6, Sequential Take 5, Studio Electronics ATC-1, Studio Electronics SE-1X, Twisted Electrons MEGAfm, Twisted Electrons TherapSID, Waldorf Blofeld, Waldorf Rocket, Waldorf Streichfett, Yamaha reface CS.</p>
+      </div>
     </div>
   </section>
   <section class="klang-component-gallery" id="classic-support" aria-labelledby="classic-support-title">
