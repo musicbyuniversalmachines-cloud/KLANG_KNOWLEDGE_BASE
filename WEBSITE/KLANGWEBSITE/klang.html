@@ -105,6 +105,14 @@
 .klang-modifiers-note { max-width:1100px; margin-bottom:24px; }
 .klang-modifiers-animation { margin:0; background:#000; overflow:hidden; }
 .klang-modifiers-animation img { display:block; width:100%; height:auto; }
+.klang-modifiers-thumbs { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:clamp(6px,1vw,16px); width:min(55%,760px); margin:0; padding:clamp(12px,1.5vw,22px) 0 0 6%; box-sizing:content-box; }
+.klang-modifiers-thumbs[hidden] { display:none; }
+.klang-modifiers-thumb { min-width:0; padding:0; background:#000; border:1px solid #333; border-radius:5px; overflow:hidden; cursor:pointer; }
+.klang-modifiers-thumb img { aspect-ratio:1523/901; object-fit:contain; }
+.klang-modifiers-thumb:hover { border-color:#888; }
+.klang-modifiers-thumb[aria-pressed="true"] { border-color:#e98950; box-shadow:0 0 0 2px #e98950; }
+.klang-modifiers-thumb:focus-visible { outline:2px solid #fff; outline-offset:3px; }
+@media(max-width:700px) { .klang-modifiers-thumbs { width:88%; } }
 .klang-behaviour-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); column-gap:clamp(18px,2.3vw,34px); row-gap:clamp(28px,3.3vw,48px); width:100%; }
 .klang-behaviour-tile { margin:0; min-width:0; }
 .klang-behaviour-image { --thumb-inset:clamp(5px,.65vw,10px); position:relative; background:#171717; border:0; border-radius:12px; overflow:hidden; aspect-ratio:320/220; }
@@ -785,9 +793,49 @@
     <h2 id="klang-modifiers-title">WHEN IS A COMPONENT NOT A COMPONENT?</h2>
     <div class="klang-modifiers-subtitle">MODIFIERS.</div>
     <p class="klang-component-gallery-note klang-modifiers-note">In KLANG, modifiers can be attached to existing components to extend, transform and disrupt the way they operate. Add new behaviours to a Pattern Sequencer or MIDI Renderer, changing its musical possibilities without replacing the component itself.</p>
-    <figure class="klang-modifiers-animation">
-      <img src="IMAGES_KLANG/KLANG_patch_sequence.gif" width="1523" height="901" alt="A Pattern Sequencer connected to a Synth MIDI Renderer, progressively augmented with duration, note, range, trigger and timepoint modifiers." loading="lazy" decoding="async">
+    <figure class="klang-modifiers-animation" data-modifier-sequence>
+      <div class="klang-modifiers-thumbs" role="group" aria-label="Select a patch stage; select it again to resume animation" hidden>
+        <button type="button" class="klang-modifiers-thumb" aria-label="Patch stage 1" aria-pressed="false"><img src="IMAGES_KLANG/KLANG_patch_sequence/KLANG_patch_01.png" alt="" width="1523" height="901"></button>
+        <button type="button" class="klang-modifiers-thumb" aria-label="Patch stage 2" aria-pressed="false"><img src="IMAGES_KLANG/KLANG_patch_sequence/KLANG_patch_02.png" alt="" width="1523" height="901"></button>
+        <button type="button" class="klang-modifiers-thumb" aria-label="Patch stage 3" aria-pressed="false"><img src="IMAGES_KLANG/KLANG_patch_sequence/KLANG_patch_03.png" alt="" width="1523" height="901"></button>
+        <button type="button" class="klang-modifiers-thumb" aria-label="Patch stage 4" aria-pressed="false"><img src="IMAGES_KLANG/KLANG_patch_sequence/KLANG_patch_04.png" alt="" width="1523" height="901"></button>
+        <button type="button" class="klang-modifiers-thumb" aria-label="Patch stage 5" aria-pressed="false"><img src="IMAGES_KLANG/KLANG_patch_sequence/KLANG_patch_05.png" alt="" width="1523" height="901"></button>
+      </div>
+      <img data-modifier-display src="IMAGES_KLANG/KLANG_patch_sequence.gif" width="1523" height="901" alt="A Pattern Sequencer connected to a Synth MIDI Renderer, progressively augmented with duration, note, range, trigger and timepoint modifiers." loading="lazy" decoding="async">
     </figure>
+    <script>
+    (() => {
+      const figure=document.querySelector("[data-modifier-sequence]");
+      if (!figure) return;
+      const display=figure.querySelector("[data-modifier-display]");
+      const thumbs=figure.querySelector(".klang-modifiers-thumbs");
+      const buttons=Array.from(thumbs.querySelectorAll("button"));
+      const images=buttons.map(button=>button.querySelector("img"));
+      const FRAME_INTERVAL=250;
+      let selected=-1, frame=0, timer=null;
+      const show=index=>{ display.src=images[index].src; frame=index; };
+      const stop=()=>{ if(timer!==null) { clearInterval(timer); timer=null; } };
+      const ring=()=>buttons.forEach((button,index)=>button.setAttribute("aria-pressed",String(index===selected)));
+      const start=()=>{
+        stop();
+        selected=-1;
+        ring();
+        show(frame);
+        timer=setInterval(()=>show((frame+1)%images.length),FRAME_INTERVAL);
+      };
+      Promise.all(images.map(img=>img.decode())).then(()=>{
+        thumbs.hidden=false;
+        buttons.forEach((button,index)=>button.addEventListener("click",()=>{
+          if(selected===index) { start(); return; }
+          stop();
+          selected=index;
+          show(index);
+          ring();
+        }));
+        start();
+      }).catch(()=>{ /* Retain the original GIF if the host PNGs cannot be loaded. */ });
+    })();
+    </script>
   </section>
   <section class="klang-component-gallery" id="supported-instruments" aria-labelledby="klang-supported-instruments-title">
     <h2 id="klang-supported-instruments-title">SUPPORTED SYNTHS — CC CONTROL.</h2>
