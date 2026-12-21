@@ -1,0 +1,80 @@
+/* Experimental user guides. Shared site styling is inherited from ../CSS/website.css. */
+.user-guides { --ug-accent:#df6b37; }
+.user-guides .page-heading { color:var(--fg); overflow-wrap:anywhere; }
+.ug-status { color:var(--ug-accent); font-size:12px; letter-spacing:.08em; margin:0 0 42px; }
+.ug-back { display:inline-block; color:var(--muted); text-decoration:none; font-size:12px; letter-spacing:.06em; margin-bottom:24px; }
+.ug-back:hover,.ug-back:focus-visible { color:var(--fg); }
+.ug-index h2 { font-size:14px; letter-spacing:.08em; font-weight:400; margin:0 0 16px; color:var(--muted); }
+.ug-guide-row { display:flex; align-items:center; justify-content:space-between; gap:24px; border-block:1px solid var(--line); padding:30px 0; color:var(--fg); text-decoration:none; }
+.ug-guide-row h3 { font-size:clamp(26px,4vw,52px); font-weight:400; letter-spacing:-.04em; margin:0 0 10px; }
+.ug-guide-row p { color:var(--muted); margin:0; line-height:1.5; }
+.ug-guide-row span { color:var(--ug-accent); font-size:32px; }
+.ug-guide-row:hover h3,.ug-guide-row:focus-visible h3 { color:var(--ug-accent); }
+.ug-section { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:clamp(24px,5vw,80px); border-top:1px solid var(--line); padding:32px 0 48px; }
+.ug-section h2 { font-size:clamp(24px,3vw,38px); font-weight:400; letter-spacing:-.035em; margin:0; }
+.ug-section p { max-width:75ch; color:#ccc; margin:0 0 16px; line-height:1.65; }
+.ug-image-placeholder { margin:24px 0 0; }
+.ug-image-placeholder div { min-height:180px; display:grid; place-items:center; border:1px dashed #555; padding:20px; text-align:center; font:12px/1.5 monospace; color:#aaa; }
+.ug-image-placeholder figcaption { font-size:12px; line-height:1.5; color:var(--muted); margin-top:10px; }
+@media(max-width:650px) { .ug-section { grid-template-columns:1fr; gap:16px; padding:24px 0 32px; } .ug-status { margin-bottom:28px; } }
+@media print { header,footer,.ug-back { display:none; } body { color:#111; background:#fff; } .user-guides .page-heading,.ug-section p,.ug-image-placeholder figcaption { color:#111; } .ug-section { break-inside:avoid; border-color:#999; } }
+
+/* Illustrated component guide layout */
+.ug-category { margin:0 0 10px; color:var(--muted); font-size:12px; letter-spacing:.1em; }
+.ug-lead { max-width:85ch; }
+.ug-lead p { color:#ccc; line-height:1.65; }
+.ug-lead .ug-summary { color:var(--fg); font-size:clamp(22px,3vw,36px); line-height:1.3; letter-spacing:-.025em; }
+.ug-figure { margin:24px 0 28px; }
+.ug-figure a { display:inline-block; max-width:100%; vertical-align:top; }
+.ug-figure img { max-width:100%; width:auto; height:auto; display:block; }
+.ug-hero-figure { padding:clamp(18px,3vw,40px); border:1px solid var(--line); background:#101010; }
+.ug-hero-figure a { width:min(100%,820px); }
+.ug-hero-figure img { width:100%; }
+.ug-figure a:focus-visible { outline:2px solid var(--ug-accent); outline-offset:4px; }
+.ug-figure figcaption { color:var(--muted); font-size:13px; line-height:1.5; margin-top:12px; max-width:80ch; }
+.ug-contents { display:flex; flex-wrap:wrap; gap:12px 22px; padding:16px 0 20px; }
+.ug-contents a,.ug-article a { color:#e99570; text-underline-offset:3px; }
+.ug-contents a { font-size:13px; }
+.ug-section { scroll-margin-top:24px; }
+.ug-steps { color:#ccc; padding-left:1.5em; margin:0 0 24px; line-height:1.65; }
+.ug-steps li { padding-left:.25em; margin:0 0 10px; }
+.ug-controls { margin:20px 0 28px; max-width:75ch; }
+.ug-controls > div { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:14px 22px; padding:14px 0; border-top:1px solid var(--line); }
+.ug-controls dt { color:var(--fg); font-weight:600; }
+.ug-controls dd { color:#ccc; margin:0; line-height:1.5; }
+.ug-note { color:var(--muted); border-top:1px solid var(--line); font-size:14px; line-height:1.6; padding:20px 0 30px; max-width:85ch; }
+@media(max-width:500px) { .ug-controls > div { grid-template-columns:1fr; gap:6px; } .ug-contents { gap:10px 16px; } }
+@media print { .ug-contents { display:none; } .ug-hero-figure { background:#fff; } .ug-lead p,.ug-lead .ug-summary,.ug-controls dt,.ug-controls dd,.ug-steps,.ug-note,.ug-figure figcaption { color:#111; } }
+
+/* Component thumbnail on guide index rows. */
+.ug-guide-thumb { flex:0 0 clamp(112px,13vw,176px); aspect-ratio:1.55; display:grid; place-items:center; background:#101010; border:1px solid var(--line); border-radius:5px; padding:7px; overflow:hidden; }
+.ug-guide-thumb img { display:block; width:100%; height:100%; object-fit:contain; }
+.ug-guide-copy { flex:1; min-width:0; }
+.ug-guide-row > span { flex:0 0 auto; }
+@media(max-width:600px) {
+  .ug-guide-row { gap:12px; padding:20px 0; }
+  .ug-guide-thumb { flex-basis:94px; padding:4px; }
+  .ug-guide-row h3 { font-size:clamp(20px,5vw,30px); }
+  .ug-guide-row p { font-size:13px; }
+  .ug-guide-row > span { font-size:24px; }
+}
+@media(max-width:350px) {
+  .ug-guide-thumb { flex-basis:72px; }
+  .ug-guide-row { gap:8px; }
+}
+
+/* Adjacent guide entries and useful status for unwritten guides. */
+.ug-index .ug-guide-row + .ug-guide-row { border-top:0; }
+.ug-guide-thumb { grid-template: minmax(0,1fr) / minmax(0,1fr); }
+.ug-guide-thumb img { min-width:0; min-height:0; }
+.ug-guide-row--pending:hover h3 { color:var(--fg); }
+.ug-guide-row > .ug-guide-pending { color:var(--muted); font-size:12px; line-height:1.4; text-align:right; }
+@media(max-width:600px) { .ug-guide-row > .ug-guide-pending { font-size:10px; max-width:58px; } }
+
+/* Component groups, with a compact jump index above the first group. */
+.ug-index-navigation { padding:0 0 32px; gap:12px 26px; }
+.ug-index-navigation a { color:var(--muted); text-decoration:none; letter-spacing:.08em; border-bottom:1px solid var(--line); padding:0 0 8px; }
+.ug-index-navigation a:hover,.ug-index-navigation a:focus-visible { color:var(--ug-accent); border-bottom-color:var(--ug-accent); }
+.ug-guide-group { scroll-margin-top:24px; }
+.ug-guide-group + .ug-guide-group { margin-top:clamp(40px,6vw,80px); }
+.ug-guide-group h2 { color:var(--ug-accent); font-size:clamp(18px,2.1vw,28px); font-weight:400; letter-spacing:.065em; margin:0 0 16px; }
