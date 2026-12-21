@@ -322,7 +322,7 @@
         "SURFACE_EVENT_VISUALISATION"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniEventLinearVisualiserView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -360,7 +360,7 @@
         "SURFACE_EVENT_VISUALISATION"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniEventVisualiserView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -397,7 +397,7 @@
         "SURFACE_EVENT_VISUALISATION"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniEventRadialVisualiserView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -512,7 +512,7 @@
         "SURFACE_GENERATOR_TYPES"
       ],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUMiniTrackerSequencerView",
       "sharedImageRefs": [],
       "registrations": [
         {

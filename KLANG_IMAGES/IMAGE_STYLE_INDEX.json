@@ -3,7 +3,7 @@
   "imageRoot": "KLANG_IMAGES",
   "classificationDate": "2026-12-21",
   "provenance": "OWNER_DECLARED",
-  "scope": "Owner confirmed the ten dated new component captures from 21 December 2026 are DARK_MODE and the preceding archive images are LEGACY_DARK_MODE. No capture dates, empty-state provenance, or visual verification inferred for earlier images. Display mode is independent of capture kind. Future images require separate classification; do not infer style from ingestion date.",
+  "scope": "Owner confirmed the ten dated new component captures from 21 December 2026 are DARK_MODE and the preceding archive images are LEGACY_DARK_MODE. No capture dates, empty-state provenance, or visual verification inferred for earlier images. Display mode is independent of capture kind. Future images require separate classification; do not infer style from ingestion date. Additional 21 December 2026 owner-declared DARK_MODE captures are classified individually; Circle is the Equation initial state and XY Lissajous is GENERAL.",
   "displayModes": {
     "DARK_MODE": "Dark Mode",
     "LEGACY_DARK_MODE": "Legacy Dark Mode"
@@ -1032,6 +1032,74 @@
     "WXUTimeLineKlangSynthDrumPlayerView/04.png": {
       "displayMode": "DARK_MODE",
       "gitBlobSha": "4a09a8156454f08c6f5a30f5a5ab590064054669"
+    },
+    "WXUMiniMultiTriggerPatternTriggerView/05.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "94b491768218f5e5faf8f8b116de35f971e56dab"
+    },
+    "WXUMiniDrumPatternView/05.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "4329e3036ee73fcb3543ba3256d096a938d994e1"
+    },
+    "WXUMiniMonophonicSequenceEditorView/05.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "2ea8db732a1e0837e24520db422d7d742dfb40d7"
+    },
+    "WXUMiniCalculatorSurfaceView/07.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "f47694970829bcea0356a473c5ae1a831d2eea4d"
+    },
+    "WXUMiniEquationSurface/06.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "6d1038952d6b083dcd6ecc82546aca9e8084fdc1"
+    },
+    "WXUMiniEquationSurface/07.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "5c415e57f86e16a37848254be29ce560670cdddd"
+    },
+    "WXUMiniEventProcessorView/05.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "9de78c5da413732814a5615bc547066d5977f7f0"
+    },
+    "WXUMiniEventLinearVisualiserView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "d203553a416edadd9c8370c23e5ad8e7c5a31565"
+    },
+    "WXUMiniEventVisualiserView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "2ae75fbff9e85ff3a393146845ead9fd60729ac0"
+    },
+    "WXUMiniEventRadialVisualiserView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "09d26d4dc278f643bdc859d16de72e42c22ffd11"
+    },
+    "WXUMiniUserPlotTriggerSurface/07.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "803e89d50e3126d6add943f96b9ee7bd6693e78d"
+    },
+    "WXUMiniADSRTriggerSurface/06.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "ec72fcd83695fa58f9dc51cb07f8993ed426f238"
+    },
+    "WXUMiniSliderTriggerSurface/06.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "c26b8a052931bfa7b639709f18676f549ab948e8"
+    },
+    "WXUMiniTrackerSequencerView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "75c642a151ccbf16ed9b599f3bf5e62237b4d5e2"
+    },
+    "WXUMiniTextFieldNumberTriggerView/04.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "dc44bca525d609bab287628c4663dc7e867891ab"
+    },
+    "WXUMiniTextFieldPatternTriggerView/04.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "ac777ce2e8822fb0c53d1a0f41afb7007348d26a"
+    },
+    "WXUMiniWoolView/07.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "e722da7d394ef9a925b6661c61dcb7a8d753b297"
     }
   }
 }

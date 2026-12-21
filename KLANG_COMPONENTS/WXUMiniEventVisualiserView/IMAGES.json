@@ -1,6 +1,6 @@
 {
-  "status": "NOT_FOUND",
-  "imageRef": null,
+  "status": "REFERENCED",
+  "imageRef": "WXUMiniEventVisualiserView",
   "sharedImageRefs": [],
   "root": "../../KLANG_IMAGES/"
 }

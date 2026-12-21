@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUMiniUserPlotTriggerSurface",
+  "latestCapture": "07.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "07.png",
+      "registeredClass": "WXUMiniUserPlotTriggerSurface",
+      "visibleTitle": "Slow Wave",
+      "captureDate": "2026-12-21T18:32:19",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "sourceFilename": "Screenshot 2026-12-21 at 18.32.19.png",
+      "sourceDimensions": [
+        1814,
+        1272
+      ],
+      "sourceSha256": "f8e461439dc6c0605c7e9386cb8227ce3fe7d37fcafca1f7b3b84532eb1cae3f",
+      "cropRectangle": {
+        "x": 78,
+        "y": 744,
+        "width": 473,
+        "height": 430
+      },
+      "ingestionDate": "2026-12-21",
+      "ingestionTime": "2026-12-21T18:40:04Z",
+      "dimensions": [
+        473,
+        430
+      ],
+      "variant": "Initial waveform; 1 / 256",
+      "sha256": "9f5dfbfe5536c52074b6fa9907044813fc11a10eff0a3c381e73d2bf86d82bc5",
+      "gitBlobSha": "803e89d50e3126d6add943f96b9ee7bd6693e78d",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "captureKindConfirmedDate": "2026-12-21",
+      "asAddedObservations": [
+        {
+          "captureDate": "2026-12-21T18:32:40",
+          "captureDateEvidence": "source filename (local time; timezone not encoded)",
+          "sourceFilename": "Screenshot 2026-12-21 at 18.32.40.png",
+          "sourceDimensions": [
+            1872,
+            1308
+          ],
+          "sourceSha256": "d719db72999fefeccc890436f8edf095343254acbc776edc652d7496faff4b05",
+          "cropRectangle": {
+            "x": 120,
+            "y": 744,
+            "width": 473,
+            "height": 430
+          },
+          "sha256": "9f5dfbfe5536c52074b6fa9907044813fc11a10eff0a3c381e73d2bf86d82bc5",
+          "gitBlobSha": "803e89d50e3126d6add943f96b9ee7bd6693e78d",
+          "displayMode": "DARK_MODE",
+          "displayModeProvenance": "OWNER_DECLARED",
+          "captureKind": "AS_ADDED",
+          "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+          "ingestionDate": "2026-12-21",
+          "ingestionTime": "2026-12-21T18:40:04Z"
+        }
+      ]
+    }
+  ],
+  "latestAsAddedCapture": "07.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUMiniUserPlotTriggerSurface": {
+      "DARK_MODE": {
+        "filename": "07.png",
+        "gitBlobSha": "803e89d50e3126d6add943f96b9ee7bd6693e78d",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T18:32:19",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T18:40:04Z",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUMiniUserPlotTriggerSurface",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "07.png",
+      "gitBlobSha": "803e89d50e3126d6add943f96b9ee7bd6693e78d",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21"
+    }
+  ]
+}

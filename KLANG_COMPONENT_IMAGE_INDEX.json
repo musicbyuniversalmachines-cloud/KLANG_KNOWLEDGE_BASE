@@ -46,15 +46,15 @@
       "sharedImageRefs": []
     },
     "WXUMiniEventLinearVisualiserView": {
-      "imageRef": null,
+      "imageRef": "WXUMiniEventLinearVisualiserView",
       "sharedImageRefs": []
     },
     "WXUMiniEventVisualiserView": {
-      "imageRef": null,
+      "imageRef": "WXUMiniEventVisualiserView",
       "sharedImageRefs": []
     },
     "WXUMiniEventRadialVisualiserView": {
-      "imageRef": null,
+      "imageRef": "WXUMiniEventRadialVisualiserView",
       "sharedImageRefs": []
     },
     "WXUMiniUserPlotTriggerSurface": {
@@ -70,7 +70,7 @@
       "sharedImageRefs": []
     },
     "WXUMiniTrackerSequencerView": {
-      "imageRef": null,
+      "imageRef": "WXUMiniTrackerSequencerView",
       "sharedImageRefs": []
     },
     "WXUMiniTextFieldNumberTriggerView": {
