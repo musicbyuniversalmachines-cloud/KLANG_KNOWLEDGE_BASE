@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineKlangGeneralMidiDrumPlayerView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUGeneralMidiDrumPlayerProcess",
+      "moduleType": "MIDI_BEAT_RENDERER",
+      "visibleTitle": "MIDI BEAT RENDERER",
+      "captureDate": "2026-12-21T18:05:00",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 18.05.00.png",
+      "sourceDimensions": [
+        2048,
+        1317
+      ],
+      "cropRectangle": {
+        "x": 57,
+        "y": 244,
+        "width": 497,
+        "height": 370
+      },
+      "dimensions": [
+        497,
+        370
+      ],
+      "variant": "GM drum names; MU128 selected",
+      "sha256": "5b7633e74f85572c7d874c075ced3297d04a79e4ca65891a79607b0a28e8b1b2",
+      "gitBlobSha": "0e57e8902976f30670f889a69dab853282c73b7d",
+      "captureGroup": "921414a402c2efc31867a91aed43b46350824a92bfa86eff5f627d61f55b8019",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "GENERAL",
+      "captureKindProvenance": "OWNER_SELECTED_GENERAL",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": null,
+  "latestAsAddedBasis": null,
+  "mastersByComponentAndStyle": {},
+  "masterPromotionHistory": []
+}

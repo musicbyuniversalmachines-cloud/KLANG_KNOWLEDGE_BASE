@@ -2002,7 +2002,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUKlangSynthMonoSeqEvent": {

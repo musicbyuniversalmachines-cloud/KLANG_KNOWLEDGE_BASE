@@ -1012,6 +1012,10 @@
     "WXUTimeLineYamahaFB01CCBlockView/01.png": {
       "displayMode": "DARK_MODE",
       "gitBlobSha": "7682332d5c7f04eff71e1158bf89efaf90852b78"
+    },
+    "WXUTimeLineKlangGeneralMidiDrumPlayerView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "0e57e8902976f30670f889a69dab853282c73b7d"
     }
   }
 }

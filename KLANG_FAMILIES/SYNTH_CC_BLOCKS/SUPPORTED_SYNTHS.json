@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "collectionId": "SYNTH_CC_BLOCKS",
   "name": "Supported Synth CC Blocks",
-  "scope": "Incremental catalog of verified hardware-specific CC Block profiles; not an exhaustive inventory of supported hardware. Hardware identity is independent of registered class, visual class, capture state and display style.",
+  "scope": "Incremental catalog of verified hardware-specific CC Block and Drum Player profiles and related general MIDI modules; not an exhaustive inventory of supported hardware. Hardware identity is independent of registered class, visual class, capture state and display style.",
   "imageRoot": "KLANG_IMAGES/",
   "knowledgeRoot": "KLANG_COMPONENTS/",
   "supportedSynths": {
@@ -219,6 +219,32 @@
           "gitBlobSha": "7682332d5c7f04eff71e1158bf89efaf90852b78",
           "displayMode": "DARK_MODE",
           "captureKind": "GENERAL"
+        }
+      ],
+      "mastersByStyle": {}
+    }
+  },
+  "moduleConvention": {
+    "existingProfileFields": "Existing top-level profile registeredClass, visualClass, imageRef, historyRef, captures and mastersByStyle describe its CC Block; keep them intact for existing consumers.",
+    "hardwareModules": "Additional module types use profile.modules keyed by module type (e.g. DRUM_PLAYER), with independent class, image, history, capture and MASTER references. A hardware profile may have only Drum Player evidence; do not invent CC Block evidence.",
+    "generalModules": "General-purpose components not specific to one hardware model are listed separately. A selected synth in a screenshot is an observed configuration, not a dedicated hardware profile."
+  },
+  "generalModules": {
+    "MIDI_BEAT_RENDERER": {
+      "name": "MIDI Beat Renderer",
+      "moduleType": "MIDI_BEAT_RENDERER",
+      "registeredClass": "WXUGeneralMidiDrumPlayerProcess",
+      "visualClass": "WXUTimeLineKlangGeneralMidiDrumPlayerView",
+      "knowledgeRef": "WXUGeneralMidiDrumPlayerProcess",
+      "imageRef": "WXUTimeLineKlangGeneralMidiDrumPlayerView",
+      "historyRef": "WXUTimeLineKlangGeneralMidiDrumPlayerView/IMAGE_HISTORY.json",
+      "captures": [
+        {
+          "imageRef": "WXUTimeLineKlangGeneralMidiDrumPlayerView/01.png",
+          "gitBlobSha": "0e57e8902976f30670f889a69dab853282c73b7d",
+          "displayMode": "DARK_MODE",
+          "captureKind": "GENERAL",
+          "observedConfiguration": "MU128 selected"
         }
       ],
       "mastersByStyle": {}
