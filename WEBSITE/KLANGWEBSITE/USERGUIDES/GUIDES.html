@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>USER GUIDES — Robot Software / KLANG</title>
 <link rel="stylesheet" href="../CSS/website.css?v=9">
-<link rel="stylesheet" href="CSS/user-guides.css?v=4">
+<link rel="stylesheet" href="CSS/user-guides.css?v=5">
 </head>
 <body>
 <header>
@@ -19,8 +19,12 @@
 <main class="user-guides">
   <h1 class="page-heading">USER GUIDES.</h1>
   <p class="ug-status">EXPERIMENTAL — NOT YET PUBLISHED</p>
-  <section class="ug-index" aria-label="Component guides">
-    <h2>COMPONENTS</h2>
+  <div class="ug-contents ug-index-navigation" aria-label="Jump to a component group">
+    <a href="#surfaces">SURFACES</a>
+    <a href="#processes">PROCESSES</a>
+  </div>
+  <section class="ug-index ug-guide-group" id="surfaces" aria-labelledby="surfaces-heading">
+    <h2 id="surfaces-heading">SURFACES</h2>
     <a class="ug-guide-row" href="page1.html">
       <div class="ug-guide-thumb"><img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/KLANG_IMAGES/WXUMiniMultiTriggerPatternTriggerView/02.png" width="429" height="267" alt="Pattern Sequencer component" decoding="async"></div>
       <div class="ug-guide-copy"><h3>Multi Pattern Trigger</h3><p>Create repeating trigger patterns, explore independent track loops and reuse pattern material.</p></div>
@@ -41,6 +45,9 @@
       <div class="ug-guide-copy"><h3>Wool</h3><p>Explore a graphical generator Surface.</p></div>
       <span class="ug-guide-pending">Guide pending</span>
     </div>
+  </section>
+  <section class="ug-index ug-guide-group" id="processes" aria-labelledby="processes-heading">
+    <h2 id="processes-heading">PROCESSES</h2>
     <div class="ug-guide-row ug-guide-row--pending">
       <div class="ug-guide-thumb"><img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/KLANG_IMAGES/WXUTimeLineADSRProcessView/01.png" alt="ADSR Process envelope graph" loading="lazy" decoding="async"></div>
       <div class="ug-guide-copy"><h3>ADSR Process</h3><p>Create and shape envelope-based modulation.</p></div>
