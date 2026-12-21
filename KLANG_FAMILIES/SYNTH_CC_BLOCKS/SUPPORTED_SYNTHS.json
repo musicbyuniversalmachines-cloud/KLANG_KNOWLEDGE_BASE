@@ -199,6 +199,29 @@
         }
       ],
       "mastersByStyle": {}
+    },
+    "YAMAHA_FB_01": {
+      "manufacturer": "Yamaha",
+      "model": "FB-01",
+      "series": "CLASSIC",
+      "seriesProvenance": "OWNER_CONFIRMED_FIRST_CLASSIC",
+      "seriesConfirmedDate": "2026-12-21",
+      "registeredClass": "WXUYamahaFB01CCBlock",
+      "visualClass": "WXUTimeLineYamahaFB01CCBlockView",
+      "knowledgeRef": "WXUYamahaFB01CCBlock",
+      "imageRef": "WXUTimeLineYamahaFB01CCBlockView",
+      "historyRef": "WXUTimeLineYamahaFB01CCBlockView/IMAGE_HISTORY.json",
+      "bindingProvenance": "OWNER_CONFIRMED_CC_BLOCK_DESPITE_VISIBLE_FM_TITLE",
+      "bindingConfirmedDate": "2026-12-21",
+      "captures": [
+        {
+          "imageRef": "WXUTimeLineYamahaFB01CCBlockView/01.png",
+          "gitBlobSha": "7682332d5c7f04eff71e1158bf89efaf90852b78",
+          "displayMode": "DARK_MODE",
+          "captureKind": "GENERAL"
+        }
+      ],
+      "mastersByStyle": {}
     }
   }
 }

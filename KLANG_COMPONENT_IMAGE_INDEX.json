@@ -844,7 +844,7 @@
       "sharedImageRefs": []
     },
     "WXUYamahaFB01CCBlock": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineYamahaFB01CCBlockView",
       "sharedImageRefs": []
     },
     "WXUYamahaFB01FMBlock": {
