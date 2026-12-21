@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>MULTIPATTERN — Robot Software / KLANG</title>
 <link rel="stylesheet" href="../CSS/website.css?v=9">
-<link rel="stylesheet" href="CSS/user-guides.css?v=1">
+<link rel="stylesheet" href="CSS/user-guides.css?v=2">
 </head>
 <body>
 <header>
@@ -18,24 +18,100 @@
 </header>
 <main class="user-guides">
   <a class="ug-back" href="GUIDES.html">← USER GUIDES</a>
-  <h1 class="page-heading">MultiPattern.</h1>
-  <p class="ug-status">EXPERIMENTAL GUIDE — CONTENT PLACEHOLDERS</p>
+  <p class="ug-category">SURFACES / PATTERNS</p>
+  <h1 class="page-heading">Multi Pattern Trigger.</h1>
+  <p class="ug-status">EXPERIMENTAL GUIDE · 21 DECEMBER 2026</p>
+  <div class="ug-lead">
+    <p class="ug-summary">Create repeating rhythms, melodic patterns and overlapping musical structures with multiple independent tracks.</p>
+    <p>Multi Pattern Trigger appears on the canvas as <strong>Pattern Sequencer</strong>. It is a Surface: rather than producing sound itself, it generates timed KLANG trigger events that other parts of your music machine can use.</p>
+  </div>
+  <figure class="ug-figure ug-hero-figure"><a href="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/KLANG_IMAGES/WXUMiniMultiTriggerPatternTriggerView/01.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/KLANG_IMAGES/WXUMiniMultiTriggerPatternTriggerView/01.png" alt="Pattern Sequencer with a sixteen-step grid, four tracks and individual row settings" fetchpriority="high" decoding="async"></a><figcaption>A 16-step, four-track Pattern Sequencer. Archived interface capture; the exact KLANG release is not verified.</figcaption></figure>
+  <div class="ug-contents" aria-label="On this page">
+    <a href="#start">Getting started</a><a href="#grid">The grid</a><a href="#timing">Timing</a><a href="#loops">Track loops</a><a href="#events">Trigger events</a><a href="#material">Material</a><a href="#experiment">Try it</a>
+  </div>
   <article class="ug-article">
-    <section class="ug-section">
-      <h2>Overview</h2>
-      <div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo vel lectus facilisis interdum.</p>
-      <figure class="ug-image-placeholder"><div>COMPONENT IMAGE</div><figcaption>Current component screenshot to be added from the visual knowledge base.</figcaption></figure></div>
+    <section class="ug-section" id="start">
+      <h2>Getting started</h2>
+      <div>
+        <ol class="ug-steps">
+          <li>Choose <strong>Multi Pattern Trigger</strong> from Surface → Patterns.</li>
+          <li>Set the number of steps and tracks using the two number fields above the grid.</li>
+          <li>Activate a few cells in a row to create a pattern of events.</li>
+          <li>With the Surface active and KLANG's transport running, the sequence advances according to the selected timing.</li>
+        </ol>
+        <p>Watch the pattern first. To hear a sound, a suitable receiving component and MIDI instrument must be configured in your machine.</p>
+        <figure class="ug-figure "><a href="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/KLANG_IMAGES/WXUMiniMultiTriggerPatternTriggerView/02.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/KLANG_IMAGES/WXUMiniMultiTriggerPatternTriggerView/02.png" alt="Pattern Sequencer set to eight steps and four tracks with four highlighted cells on the first row" loading="lazy" decoding="async"></a><figcaption>A simple eight-step grid with activity concentrated on the first row.</figcaption></figure>
+      </div>
     </section>
-    <section class="ug-section">
-      <h2>Controls</h2>
-      <div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><p>Donec quis nulla a arcu pharetra suscipit.</p></div>
+    <section class="ug-section" id="grid">
+      <h2>Understanding the grid</h2>
+      <div>
+        <p>Each horizontal row is a track. Each column represents a step in the pattern. Active cells indicate the positions at which the track may generate a trigger event as it plays.</p>
+        <dl class="ug-controls">
+          <div><dt>Steps</dt><dd>The number of columns available in the pattern.</dd></div>
+          <div><dt>Tracks</dt><dd>The number of independent rows available for arranging events.</dd></div>
+          <div><dt>Track settings</dt><dd>Numbers alongside each row show its pattern-related settings. The pitch and velocity values let you distinguish the musical information associated with different tracks.</dd></div>
+          <div><dt>Use Track Pitches</dt><dd>When enabled, each row uses its assigned pitch. When disabled, the Surface's overall pitch is used instead.</dd></div>
+        </dl>
+      </div>
     </section>
-    <section class="ug-section">
-      <h2>Example machine</h2>
-      <div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-      <figure class="ug-image-placeholder"><div>EXAMPLE MACHINE IMAGE</div><figcaption>Illustrated example to be added.</figcaption></figure></div>
+    <section class="ug-section" id="timing">
+      <h2>Timing and speed</h2>
+      <div>
+        <p>The sequencer follows KLANG's master BPM, but its step timing is set on the Surface. PPQ describes the subdivision of musical time into pulses per quarter note. The timing selection and multiplier controls let a Surface run at a different rhythmic rate from other Surfaces in the same machine.</p>
+        <p>Try changing the timing selection while keeping the pattern itself unchanged. The same arrangement of active cells will then unfold at a different rate. Exact timing and multiplier behaviour can depend on the version and settings in use.</p>
+        <dl class="ug-controls">
+          <div><dt>BPM</dt><dd>The shared musical tempo of the machine.</dd></div>
+          <div><dt>PPQ / step timing</dt><dd>The subdivision used to pace the sequence.</dd></div>
+          <div><dt>×1, ×2 …</dt><dd>The numbered timing multiplier controls.</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="ug-section" id="loops">
+      <h2>Independent track loops</h2>
+      <div>
+        <p>Each track can repeat over its own part of the grid. Set the loop boundaries to make tracks run through different numbers of steps without changing the overall grid size.</p>
+        <dl class="ug-controls">
+          <div><dt>Option-click a step</dt><dd>Define the start position of that track's loop.</dd></div>
+          <div><dt>Command-click a step</dt><dd>Define its end position.</dd></div>
+          <div><dt>White markers</dt><dd>Show boundaries that differ from the default full-row range.</dd></div>
+        </dl>
+        <figure class="ug-figure "><a href="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/KLANG_IMAGES/WXUMiniMultiTriggerPatternTriggerView/03.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/KLANG_IMAGES/WXUMiniMultiTriggerPatternTriggerView/03.png" alt="Eight-step, nine-track Pattern Sequencer showing white loop range markers at different positions across the rows" loading="lazy" decoding="async"></a><figcaption>Individual start and end markers allow rows to use different loop ranges.</figcaption></figure>
+        <p>This opens up polymetric sequencing: although rows share the timing of the Surface, shorter and longer loops come back into alignment at different moments. Repeating patterns can produce changing combinations of events without continuously editing the grid.</p>
+      </div>
+    </section>
+    <section class="ug-section" id="events">
+      <h2>What leaves the sequencer?</h2>
+      <div>
+        <p>A KLANG trigger is a timed musical event, not audio. A hit in the pattern can carry musical information such as pitch, velocity and duration, together with its track or sequence context.</p>
+        <p>A receiving process determines how to use that event. For example, musical events can be interpreted by MIDI rendering processes. The trigger pattern and the sound-producing instrument remain separate, allowing the pattern to become part of a larger machine.</p>
+        <p>For the basic concepts of Surface outputs and triggers, see the <a href="https://klang.readme.io/docs/surfaces">Surfaces guide</a>.</p>
+      </div>
+    </section>
+    <section class="ug-section" id="material">
+      <h2>Patterns are reusable material</h2>
+      <div>
+        <p>The pattern is not permanently tied to this sequencer. KLANG lets you collect musical material and reuse it in other compatible components.</p>
+        <dl class="ug-controls">
+          <div><dt>+ (bottom right)</dt><dd>Adds the current pattern material to the Materials Library. It is not an add-track button.</dd></div>
+          <div><dt>Adjacent drag control</dt><dd>Lets you drag the pattern material to a compatible destination.</dd></div>
+        </dl>
+        <p>Storing material is different from capturing a whole Surface snapshot: the pattern can be reused without necessarily recalling every setting of the sequencer.</p>
+        <p><a href="https://klang.readme.io/docs/materials">Explore the Materials Panel</a> · <a href="https://klang.readme.io/docs/material-store">Material Store</a></p>
+      </div>
+    </section>
+    <section class="ug-section" id="experiment">
+      <h2>Try a musical experiment</h2>
+      <div>
+        <p>Start with eight steps and a few tracks. Use different arrangements of active cells, then shorten one row's loop and listen to how these recurring structures overlap in your configured machine.</p>
+        <figure class="ug-figure "><a href="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/KLANG_IMAGES/WXUMiniMultiTriggerPatternTriggerView/04.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/musicbyuniversalmachines-cloud/KLANG_KNOWLEDGE_BASE/main/KLANG_IMAGES/WXUMiniMultiTriggerPatternTriggerView/04.png" alt="Pattern Sequencer showing an eight-step, five-track grid with two highlighted cells on the first row" loading="lazy" decoding="async"></a><figcaption>A sparse starting pattern for experimenting with additional tracks and loop lengths.</figcaption></figure>
+        <p>For a melodic variation, give two tracks different pitches and enable Use Track Pitches. With different loop lengths, the combination of notes changes as the rows move against one another.</p>
+        <p>This is a pattern-building exercise, not a complete tested hardware patch. See the <a href="https://klang.readme.io/docs/multi-pattern-trigger">original Multi Pattern Trigger guide</a> for the documented evolving-instrument example.</p>
+      </div>
     </section>
   </article>
+  <aside class="ug-note"><strong>About this guide:</strong> This is an experimental HTML guide. The illustrations are archived KLANG captures, not a verified current Dark Mode master. Detailed connector mapping and a complete tested machine example will be added as that knowledge is verified.</aside>
+  <a class="ug-back" href="GUIDES.html">← ALL USER GUIDES</a>
 </main>
 <footer>robot software. / KLANG</footer>
 </body>
