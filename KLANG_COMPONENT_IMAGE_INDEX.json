@@ -816,7 +816,7 @@
       "sharedImageRefs": []
     },
     "WXUVolcaDrumPartSynthCCBlock": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineVolcaDrumCCBlockView",
       "sharedImageRefs": []
     },
     "WXUVolcaDrumSynthProcess": {
@@ -828,7 +828,7 @@
       "sharedImageRefs": []
     },
     "WXUMU128PartSynthCCBlock": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineMU128CCBlockView",
       "sharedImageRefs": []
     },
     "WXUMU128EffectSendBlock": {
@@ -856,7 +856,7 @@
       "sharedImageRefs": []
     },
     "WXURolandTR08CCBlock": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineRolandTR08CCBlockView",
       "sharedImageRefs": []
     },
     "WXURolandTR08SynthProcess": {
@@ -868,7 +868,7 @@
       "sharedImageRefs": []
     },
     "WXUIntegraSynthCCBlock": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineIntegraSynthCCBlockView",
       "sharedImageRefs": []
     },
     "WXFH214BitEvent": {

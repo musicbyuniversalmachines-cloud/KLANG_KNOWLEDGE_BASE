@@ -2050,7 +2050,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUVolcaDrumSynthProcess": {
@@ -2086,7 +2086,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMU128EffectSendBlock": {
@@ -2170,7 +2170,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXURolandTR08SynthProcess": {
@@ -2206,7 +2206,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXFH214BitEvent": {

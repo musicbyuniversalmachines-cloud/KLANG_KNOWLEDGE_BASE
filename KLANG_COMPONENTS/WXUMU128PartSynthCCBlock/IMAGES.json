@@ -1,6 +1,6 @@
 {
-  "status": "NOT_FOUND",
-  "imageRef": null,
+  "status": "REFERENCED",
+  "imageRef": "WXUTimeLineMU128CCBlockView",
   "sharedImageRefs": [],
   "root": "../../KLANG_IMAGES/"
 }

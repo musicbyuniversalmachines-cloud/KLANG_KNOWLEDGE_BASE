@@ -968,6 +968,22 @@
     "WXUTimeLineUserPlotProcessView/01.png": {
       "displayMode": "DARK_MODE",
       "gitBlobSha": "f9f9e20fe147197b19de68b583683385290f99a8"
+    },
+    "WXUTimeLineVolcaDrumCCBlockView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "b736d2bc9c62d5ed8c1ef9286855b438f3b9b0e9"
+    },
+    "WXUTimeLineMU128CCBlockView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "397a4636c05e9a7a6cd89263d6e63cd125018542"
+    },
+    "WXUTimeLineIntegraSynthCCBlockView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "730c2b618cc3d2d165d3820f9b1d6dd44b66ff10"
+    },
+    "WXUTimeLineRolandTR08CCBlockView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "3469a47121e28da4a66563890c83f4ae2d74e165"
     }
   }
 }

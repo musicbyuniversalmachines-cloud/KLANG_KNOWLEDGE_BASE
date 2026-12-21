@@ -1,6 +1,6 @@
 {
-  "status": "NOT_FOUND",
-  "imageRef": null,
+  "status": "REFERENCED",
+  "imageRef": "WXUTimeLineRolandTR08CCBlockView",
   "sharedImageRefs": [],
   "root": "../../KLANG_IMAGES/"
 }
