@@ -112,7 +112,7 @@
 @media(max-width:650px) { .klang-behaviour-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 
 /* Public Component Explorer: scoped to the existing component gallery. */
-#component-explorer[hidden],#component-explorer-fallback[hidden],#component-explorer [hidden] { display:none!important; }
+#component-explorer[hidden],#component-explorer-fallback[hidden],#component-explorer [hidden],#klang-explorer-dialog [hidden] { display:none!important; }
 .klang-explorer-toolbar { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:18px; border-bottom:1px solid #333; margin:0 0 14px; padding-bottom:12px; }
 .klang-explorer-filters { display:flex; flex-wrap:wrap; gap:8px 24px; }
 .klang-explorer-filters button { background:transparent; color:#aaa; border:0; border-bottom:2px solid transparent; padding:11px 0; font:400 12px Arial,Helvetica,sans-serif; letter-spacing:.06em; text-transform:uppercase; cursor:pointer; }
@@ -121,15 +121,15 @@
 .klang-explorer-toolbar input { background:#141414; border:1px solid #444; border-radius:5px; color:#eee; padding:11px 14px; font:400 14px Arial,Helvetica,sans-serif; min-width:min(100%,240px); }
 .klang-explorer-count { margin:0 0 18px; color:#aaa; font:400 12px Arial,Helvetica,sans-serif; }
 .klang-explorer-card { text-align:left; padding:0; background:transparent; border:0; color:inherit; width:100%; cursor:pointer; font:inherit; align-self:start; }
-.klang-explorer-card .klang-behaviour-image { transition:background .18s ease,outline-color .18s ease; outline:1px solid transparent; outline-offset:-1px; }
+.klang-explorer-card .klang-behaviour-image { display:block; transition:background .18s ease,outline-color .18s ease; outline:1px solid transparent; outline-offset:-1px; }
 .klang-explorer-card:hover .klang-behaviour-image { background:#202020; outline-color:#888; }
-.klang-explorer-caption { margin-top:12px; overflow-wrap:anywhere; }
+.klang-explorer-caption { display:block; margin-top:12px; overflow-wrap:anywhere; }
 .klang-explorer-unavailable { position:absolute; inset:0; display:grid; place-items:center; color:#aaa; font-size:12px; }
 .klang-explorer-empty { grid-column:1/-1; color:#aaa; padding:20px 0; }
 .klang-explorer-more { display:flex; justify-content:center; margin:28px 0 0; }
 .klang-explorer-more button,.klang-explorer-detail-head button { padding:11px 17px; background:transparent; border:1px solid #666; color:#eee; cursor:pointer; font:400 12px Arial,Helvetica,sans-serif; letter-spacing:.06em; }
 .klang-explorer-more button:hover,.klang-explorer-detail-head button:hover { background:#eee; color:#080808; }
-#component-explorer button:focus-visible,#component-explorer input:focus-visible { outline:2px solid #e98950; outline-offset:4px; }
+#component-explorer button:focus-visible,#component-explorer input:focus-visible,.klang-explorer-card:focus-visible,#klang-explorer-dialog button:focus-visible,#klang-explorer-dialog select:focus-visible { outline:2px solid #e98950; outline-offset:4px; }
 .klang-explorer-dialog { width:min(1120px,calc(100% - 32px)); max-height:90vh; padding:0; background:#121212; color:#eee; border:1px solid #4b4b4b; border-radius:12px; }
 .klang-explorer-dialog::backdrop { background:rgba(0,0,0,.82); }
 .klang-explorer-detail-head { position:sticky; z-index:1; top:0; display:flex; justify-content:space-between; align-items:start; gap:18px; padding:24px 28px 20px; background:#121212; border-bottom:1px solid #333; }
@@ -677,7 +677,8 @@
       <p class="klang-explorer-count" data-explorer-count aria-live="polite"></p>
       <div class="klang-behaviour-grid" data-explorer-grid aria-label="KLANG component explorer"></div>
       <div class="klang-explorer-more"><button type="button" data-explorer-more hidden>SHOW MORE</button></div>
-      <dialog class="klang-explorer-dialog" aria-labelledby="klang-explorer-detail-title">
+      </div>
+      <dialog id="klang-explorer-dialog" class="klang-explorer-dialog" aria-labelledby="klang-explorer-detail-title">
         <div class="klang-explorer-detail-head">
           <div><span data-explorer-category class="klang-explorer-detail-category"></span><h3 id="klang-explorer-detail-title" data-explorer-title></h3><p data-explorer-description></p></div>
           <button type="button" data-explorer-close aria-label="Close component view">CLOSE ×</button>
@@ -694,7 +695,6 @@
           <p class="klang-explorer-detail-status" data-explorer-status aria-live="polite"></p>
         </div>
       </dialog>
-    </div>
     <div id="component-explorer-fallback" class="klang-behaviour-grid" aria-label="A selection of KLANG components">
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUMiniMultiTriggerPatternTriggerViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
@@ -774,46 +774,46 @@
     <h2 id="klang-supported-instruments-title">SUPPORTED SYNTHS.</h2>
     <p class="klang-component-gallery-note">Instrument-specific MIDI CC controllers. Work in progress — not all supported instruments are shown.</p>
     <div class="klang-behaviour-grid" aria-label="Supported synth CC blocks">
-      <figure class="klang-behaviour-tile">
-        <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_ERICA_SYNTHS_LXR_02THUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption><span class="klang-behaviour-name">Erica Synths LXR-02</span><span class="klang-behaviour-description">Six-part MIDI CC control.</span></figcaption>
-      </figure>
-      <figure class="klang-behaviour-tile">
-        <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_DREADBOX_NYMPHESTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption><span class="klang-behaviour-name">Dreadbox Nymphes</span><span class="klang-behaviour-description">Synth parameter CC control.</span></figcaption>
-      </figure>
-      <figure class="klang-behaviour-tile">
-        <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_DREADBOX_TYPHONTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption><span class="klang-behaviour-name">Dreadbox Typhon</span><span class="klang-behaviour-description">MIDI CC control — firmware 4.2+.</span></figcaption>
-      </figure>
-      <figure class="klang-behaviour-tile">
-        <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_KORG_VOLCA_KEYSTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption><span class="klang-behaviour-name">Korg Volca Keys</span><span class="klang-behaviour-description">Voice, envelope and delay controls.</span></figcaption>
-      </figure>
-      <figure class="klang-behaviour-tile">
-        <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_KORG_VOLCA_NUBASSTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption><span class="klang-behaviour-name">Korg Volca NuBass</span><span class="klang-behaviour-description">Filter, LFO and accent control.</span></figcaption>
-      </figure>
-      <figure class="klang-behaviour-tile">
-        <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_BLACK_CORPORATION_DECKARDS_DREAMTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption><span class="klang-behaviour-name">Black Corporation Deckard's Dream</span><span class="klang-behaviour-description">Synth parameter CC control.</span></figcaption>
-      </figure>
-      <figure class="klang-behaviour-tile">
-        <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineMU128CCBlockViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption><span class="klang-behaviour-name">Yamaha MU128</span><span class="klang-behaviour-description">16-part XG synth parameter and effects control.</span></figcaption>
-      </figure>
-      <figure class="klang-behaviour-tile">
-        <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineIntegraSynthCCBlockViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption><span class="klang-behaviour-name">Roland Integra-7</span><span class="klang-behaviour-description">16-part MIDI CC control.</span></figcaption>
-      </figure>
-      <figure class="klang-behaviour-tile">
-        <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineRolandTR08CCBlockViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption><span class="klang-behaviour-name">Roland TR-08</span><span class="klang-behaviour-description">Drum voice parameter CC control.</span></figcaption>
-      </figure>
-      <figure class="klang-behaviour-tile">
-        <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineVolcaDrumCCBlockViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption><span class="klang-behaviour-name">Korg Volca Drum</span><span class="klang-behaviour-description">Six-part drum synth parameter CC control.</span></figcaption>
-      </figure>
+      <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="ERICA_SYNTHS_LXR_02" data-hardware-module="CC_BLOCK" data-hardware-class="WXUMidiGuideGenericSynthCCBlock" data-hardware-ref="WXUTimeLineGenericSynthCCBlockView" data-hardware-file="01.png" data-hardware-sha="33bcd24d15a5a45129a1b318749cb388f8f7ee5d" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
+        <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_ERICA_SYNTHS_LXR_02THUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
+        <span class="klang-explorer-caption"><span class="klang-behaviour-name">Erica Synths LXR-02</span><span class="klang-behaviour-description">Six-part MIDI CC control.</span></span>
+      </button>
+      <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="DREADBOX_NYMPHES" data-hardware-module="CC_BLOCK" data-hardware-class="WXUMidiGuideGenericSynthCCBlock" data-hardware-ref="WXUTimeLineGenericSynthCCBlockView" data-hardware-file="02.png" data-hardware-sha="710dc8a90427ab5e97ea2c91c4966faba8904603" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
+        <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_DREADBOX_NYMPHESTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
+        <span class="klang-explorer-caption"><span class="klang-behaviour-name">Dreadbox Nymphes</span><span class="klang-behaviour-description">Synth parameter CC control.</span></span>
+      </button>
+      <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="DREADBOX_TYPHON" data-hardware-module="CC_BLOCK" data-hardware-class="WXUMidiGuideGenericSynthCCBlock" data-hardware-ref="WXUTimeLineGenericSynthCCBlockView" data-hardware-file="03.png" data-hardware-sha="58530fec42f56e323ac3e46117688473ba25b128" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
+        <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_DREADBOX_TYPHONTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
+        <span class="klang-explorer-caption"><span class="klang-behaviour-name">Dreadbox Typhon</span><span class="klang-behaviour-description">MIDI CC control — firmware 4.2+.</span></span>
+      </button>
+      <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="KORG_VOLCA_KEYS" data-hardware-module="CC_BLOCK" data-hardware-class="WXUMidiGuideGenericSynthCCBlock" data-hardware-ref="WXUTimeLineGenericSynthCCBlockView" data-hardware-file="04.png" data-hardware-sha="f91b74d8efb53aa59f43ef8e19e679945e07eb9f" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
+        <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_KORG_VOLCA_KEYSTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
+        <span class="klang-explorer-caption"><span class="klang-behaviour-name">Korg Volca Keys</span><span class="klang-behaviour-description">Voice, envelope and delay controls.</span></span>
+      </button>
+      <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="KORG_VOLCA_NUBASS" data-hardware-module="CC_BLOCK" data-hardware-class="WXUMidiGuideGenericSynthCCBlock" data-hardware-ref="WXUTimeLineGenericSynthCCBlockView" data-hardware-file="05.png" data-hardware-sha="28b8586a27b0ccb152d1baebdbf3db53a1bebb89" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
+        <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_KORG_VOLCA_NUBASSTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
+        <span class="klang-explorer-caption"><span class="klang-behaviour-name">Korg Volca NuBass</span><span class="klang-behaviour-description">Filter, LFO and accent control.</span></span>
+      </button>
+      <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="BLACK_CORPORATION_DECKARDS_DREAM" data-hardware-module="CC_BLOCK" data-hardware-class="WXUMidiGuideGenericSynthCCBlock" data-hardware-ref="WXUTimeLineGenericSynthCCBlockView" data-hardware-file="06.png" data-hardware-sha="a1ad294a1edfeb28448bcf631738e2f50536f24d" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
+        <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_BLACK_CORPORATION_DECKARDS_DREAMTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
+        <span class="klang-explorer-caption"><span class="klang-behaviour-name">Black Corporation Deckard's Dream</span><span class="klang-behaviour-description">Synth parameter CC control.</span></span>
+      </button>
+      <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="YAMAHA_MU128" data-hardware-module="CC_BLOCK" data-hardware-class="WXUMU128PartSynthCCBlock" data-hardware-ref="WXUTimeLineMU128CCBlockView" data-hardware-file="01.png" data-hardware-sha="397a4636c05e9a7a6cd89263d6e63cd125018542" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
+        <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineMU128CCBlockViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
+        <span class="klang-explorer-caption"><span class="klang-behaviour-name">Yamaha MU128</span><span class="klang-behaviour-description">16-part XG synth parameter and effects control.</span></span>
+      </button>
+      <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="ROLAND_INTEGRA_7" data-hardware-module="CC_BLOCK" data-hardware-class="WXUIntegraSynthCCBlock" data-hardware-ref="WXUTimeLineIntegraSynthCCBlockView" data-hardware-file="01.png" data-hardware-sha="730c2b618cc3d2d165d3820f9b1d6dd44b66ff10" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
+        <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineIntegraSynthCCBlockViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
+        <span class="klang-explorer-caption"><span class="klang-behaviour-name">Roland Integra-7</span><span class="klang-behaviour-description">16-part MIDI CC control.</span></span>
+      </button>
+      <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="ROLAND_TR_08" data-hardware-module="CC_BLOCK" data-hardware-class="WXURolandTR08CCBlock" data-hardware-ref="WXUTimeLineRolandTR08CCBlockView" data-hardware-file="01.png" data-hardware-sha="3469a47121e28da4a66563890c83f4ae2d74e165" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
+        <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineRolandTR08CCBlockViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
+        <span class="klang-explorer-caption"><span class="klang-behaviour-name">Roland TR-08</span><span class="klang-behaviour-description">Drum voice parameter CC control.</span></span>
+      </button>
+      <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="KORG_VOLCA_DRUM" data-hardware-module="CC_BLOCK" data-hardware-class="WXUVolcaDrumPartSynthCCBlock" data-hardware-ref="WXUTimeLineVolcaDrumCCBlockView" data-hardware-file="01.png" data-hardware-sha="b736d2bc9c62d5ed8c1ef9286855b438f3b9b0e9" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
+        <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineVolcaDrumCCBlockViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
+        <span class="klang-explorer-caption"><span class="klang-behaviour-name">Korg Volca Drum</span><span class="klang-behaviour-description">Six-part drum synth parameter CC control.</span></span>
+      </button>
       <div class="klang-synth-list">
         <h3>More instrument profiles</h3>
         <p>Arturia MicroFreak, ASM Hydrasynth, Audiothingies MicroMonsta 2, Behringer DeepMind 12, Black Corporation Deckard’s Dream MK2, Dave Smith Instruments Prophet 12, Dave Smith Instruments Prophet Rev2, IK Multimedia UNO Synth, Korg minilogue xd, Korg monologue, Korg prologue, Moog Minitaur, Moog Sirin, Nord Lead Rack, Nord Lead Rack 2X, Novation Bass Station II, Novation Summit and Peak, Pioneer DJ TORAIZ AS-1, Sequential Prophet-6, Sequential Take 5, Studio Electronics ATC-1, Studio Electronics SE-1X, Twisted Electrons MEGAfm, Twisted Electrons TherapSID, Waldorf Blofeld, Waldorf Rocket, Waldorf Streichfett, Yamaha reface CS.</p>
@@ -826,31 +826,31 @@
         <div class="klang-drum-intro-copy">
           <h2 id="drum-renderers-title">DRUM RENDERERS.</h2>
           <p class="klang-component-gallery-note">General-purpose and instrument-specific MIDI drum renderers.</p>
-          <figure class="klang-behaviour-tile klang-beat-renderer">
-        <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineKlangGeneralMidiDrumPlayerViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption><span class="klang-behaviour-name">MIDI Beat Renderer</span><span class="klang-behaviour-description">General-purpose MIDI drum triggering with named drum sounds.</span></figcaption>
-          </figure>
+          <button type="button" class="klang-behaviour-tile klang-beat-renderer klang-explorer-card" data-hardware-profile="MIDI_BEAT_RENDERER" data-hardware-module="GENERAL" data-hardware-class="WXUGeneralMidiDrumPlayerProcess" data-hardware-ref="WXUTimeLineKlangGeneralMidiDrumPlayerView" data-hardware-file="01.png" data-hardware-sha="0e57e8902976f30670f889a69dab853282c73b7d" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
+        <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineKlangGeneralMidiDrumPlayerViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
+        <span class="klang-explorer-caption"><span class="klang-behaviour-name">MIDI Beat Renderer</span><span class="klang-behaviour-description">General-purpose MIDI drum triggering with named drum sounds.</span></span>
+          </button>
         </div>
         <div class="klang-drum-demo">
         <iframe src="https://www.youtube-nocookie.com/embed/_TnGlIuYeWo" title="KLANG drum renderer demonstration" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </div>
-      <figure class="klang-behaviour-tile">
-        <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineKlangSynthDrumPlayerView_KORG_VOLCA_DRUMTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption><span class="klang-behaviour-name">Korg Volca Drum</span><span class="klang-behaviour-description">Six-part drum synthesis triggering.</span></figcaption>
-      </figure>
-      <figure class="klang-behaviour-tile">
-        <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineKlangSynthDrumPlayerView_ROLAND_TR_08THUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption><span class="klang-behaviour-name">Roland TR-08</span><span class="klang-behaviour-description">Named drum voice triggering and MIDI input monitoring.</span></figcaption>
-      </figure>
-      <figure class="klang-behaviour-tile">
-        <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineKlangSynthDrumPlayerView_ERICA_SYNTHS_LXR_02THUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption><span class="klang-behaviour-name">Erica Synths LXR-02</span><span class="klang-behaviour-description">Six-voice drum synth triggering.</span></figcaption>
-      </figure>
-      <figure class="klang-behaviour-tile">
-        <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineKlangSynthDrumPlayerView_ARTURIA_DRUMBRUTE_IMPACTTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
-        <figcaption><span class="klang-behaviour-name">Arturia DrumBrute Impact</span><span class="klang-behaviour-description">Individual drum voice triggering and MIDI input monitoring.</span></figcaption>
-      </figure>
+      <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="KORG_VOLCA_DRUM" data-hardware-module="DRUM_PLAYER" data-hardware-class="WXUMidiGuideGenericSynthPlayer" data-hardware-ref="WXUTimeLineKlangSynthDrumPlayerView" data-hardware-file="03.png" data-hardware-sha="ff9c82837479f401b2f2b65600ebd1374c61d73a" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
+        <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineKlangSynthDrumPlayerView_KORG_VOLCA_DRUMTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
+        <span class="klang-explorer-caption"><span class="klang-behaviour-name">Korg Volca Drum</span><span class="klang-behaviour-description">Six-part drum synthesis triggering.</span></span>
+      </button>
+      <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="ROLAND_TR_08" data-hardware-module="DRUM_PLAYER" data-hardware-class="WXUMidiGuideGenericSynthPlayer" data-hardware-ref="WXUTimeLineKlangSynthDrumPlayerView" data-hardware-file="01.png" data-hardware-sha="bc519811115ca5df436f517c4535feb65e890a5e" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
+        <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineKlangSynthDrumPlayerView_ROLAND_TR_08THUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
+        <span class="klang-explorer-caption"><span class="klang-behaviour-name">Roland TR-08</span><span class="klang-behaviour-description">Named drum voice triggering and MIDI input monitoring.</span></span>
+      </button>
+      <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="ERICA_SYNTHS_LXR_02" data-hardware-module="DRUM_PLAYER" data-hardware-class="WXUMidiGuideGenericSynthPlayer" data-hardware-ref="WXUTimeLineKlangSynthDrumPlayerView" data-hardware-file="04.png" data-hardware-sha="4a09a8156454f08c6f5a30f5a5ab590064054669" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
+        <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineKlangSynthDrumPlayerView_ERICA_SYNTHS_LXR_02THUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
+        <span class="klang-explorer-caption"><span class="klang-behaviour-name">Erica Synths LXR-02</span><span class="klang-behaviour-description">Six-voice drum synth triggering.</span></span>
+      </button>
+      <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="ARTURIA_DRUMBRUTE_IMPACT" data-hardware-module="DRUM_PLAYER" data-hardware-class="WXUMidiGuideGenericSynthPlayer" data-hardware-ref="WXUTimeLineKlangSynthDrumPlayerView" data-hardware-file="02.png" data-hardware-sha="090d3f9bc1a815c3c96b826a801ab9e337a46fec" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
+        <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineKlangSynthDrumPlayerView_ARTURIA_DRUMBRUTE_IMPACTTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
+        <span class="klang-explorer-caption"><span class="klang-behaviour-name">Arturia DrumBrute Impact</span><span class="klang-behaviour-description">Individual drum voice triggering and MIDI input monitoring.</span></span>
+      </button>
       <div class="klang-synth-list">
         <h3>More drum machine profiles</h3>
         <p>Elektron Analog Rytm MKII, Elektron Digitakt, Elektron Digitakt II, Elektron Machinedrum, Elektron Model:Cycles, Elektron Syntakt, Nord Drum 2, Nord Drum 3P.</p>
@@ -2423,6 +2423,6 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
   else boot();
 })();
 </script>
-<script src="JS/component-explorer.js?v=3" defer></script>
+<script src="JS/component-explorer.js?v=4" defer></script>
 </body>
 </html>

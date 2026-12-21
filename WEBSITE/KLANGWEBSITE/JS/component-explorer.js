@@ -10,7 +10,8 @@
   const filters = root.querySelector("[data-explorer-filters]");
   const count = root.querySelector("[data-explorer-count]");
   const more = root.querySelector("[data-explorer-more]");
-  const dialog = root.querySelector("dialog");
+  const dialog = document.getElementById("klang-explorer-dialog");
+  if (!dialog) return;
   const detailName = dialog.querySelector("[data-explorer-title]");
   const detailCopy = dialog.querySelector("[data-explorer-description]");
   const detailCategory = dialog.querySelector("[data-explorer-category]");
@@ -80,7 +81,7 @@
     return histories.get(ref);
   }
   function usable(c, row) {
-    return c.registeredClass === row.cls && !c.hardwareProfileId && fileOK(c.filename) && c.displayMode === "DARK_MODE" &&
+    return c.registeredClass === row.cls && (row.hardwareProfileId ? c.hardwareProfileId === row.hardwareProfileId : !c.hardwareProfileId) && fileOK(c.filename) && c.displayMode === "DARK_MODE" &&
       c.qualityStatus !== "NEEDS_CLEAN_CAPTURE" && !/^(FULL|INSPECTOR|MENU)/i.test(c.filename);
   }
   function validVariant(v, kind) {
@@ -151,10 +152,11 @@
     // HOST MIRROR first. FIT retains the optimized MEDIUM pipeline.
     let sources=original?originalSources(row.ref,original.filename,original.gitBlobSha):
       v&&mode==="full"?[...originalSources(row.ref,row.master.sourcePath.split("/").pop(),row.master.sourceGitBlobSha),...variantSources(v)]:
-      v?[...variantSources(v),...row.sources]:row.sources;
+      v?[...variantSources(v),...row.sources]:
+      row.primary?[...originalSources(row.ref,row.primary.filename,row.primary.gitBlobSha),...(mode==="fit"?row.sources:[])]:row.sources;
     fitButton.setAttribute("aria-pressed",String(mode==="fit"));
     fullButton.setAttribute("aria-pressed",String(mode==="full"));
-    fullButton.disabled=!v&&!original;
+    fullButton.disabled=!v&&!original&&!row.primary;
     detailImages.classList.toggle("is-native",mode==="full");
     detailStatus.textContent="Loading image…";
     const img=makeImage(sources,row.name,
@@ -176,7 +178,17 @@
     renderDetail();
     const h = await history(row.ref);
     if (gen !== detailGeneration || active !== row || !dialog.open || !h) return;
-    const primary=row.master?.sourcePath.split("/").pop();
+    // Current hardware MASTERs may supersede a reviewed primary capture,
+    // but only when the registered class and exact hardware profile agree.
+    if(row.primary){
+      const promoted=row.hardwareProfileId?h.mastersByHardwareProfileAndStyle?.[row.hardwareProfileId]?.DARK_MODE:
+        h.mastersByComponentAndStyle?.[row.cls]?.DARK_MODE;
+      const exact=(h.captures||[]).find(c=>usable(c,row)&&c.filename===promoted?.filename&&c.gitBlobSha===promoted?.gitBlobSha);
+      if(exact&&exact.filename!==row.primary.filename){
+        row.primary={filename:exact.filename,gitBlobSha:exact.gitBlobSha};renderDetail();
+      }
+    }
+    const primary=row.primary?.filename||row.master?.sourcePath.split("/").pop();
     captures=(h.captures||[]).filter(c=>usable(c,row)&&c.filename!==primary);
     const seen = new Set();
     captures=captures.filter(c=>!seen.has(c.filename)&&seen.add(c.filename));
@@ -184,6 +196,24 @@
       for(const [i,c] of captures.entries())viewSelect.append(new Option(["Circle","XY Lissajous"].includes(c.variant)?c.variant:"View "+(i+2),c.filename));
       detailViews.hidden=false;
     }
+  }
+  // The pictured hardware cards use the same dialog, not a separate viewer.
+  // Their exact profile/module/class/ref/capture bindings were derived from
+  // SUPPORTED_SYNTHS.json; the pinned reviewed image works without metadata fetch.
+  for(const tile of document.querySelectorAll("[data-hardware-profile]")){
+    const d=tile.dataset, image=tile.querySelector("img");
+    if(!refOK(d.hardwareProfile)||!refOK(d.hardwareClass)||!refOK(d.hardwareRef)||
+       !fileOK(d.hardwareFile)||!/^[a-f0-9]{40}$/.test(d.hardwareSha||"")||
+       !["CC_BLOCK","DRUM_PLAYER","GENERAL"].includes(d.hardwareModule))continue;
+    tile.addEventListener("click",()=>openDetail({
+      cls:d.hardwareClass,ref:d.hardwareRef,
+      hardwareProfileId:d.hardwareModule==="GENERAL"?null:d.hardwareProfile,
+      category:d.hardwareModule==="CC_BLOCK"?"Supported Synths":"Drum Renderers",
+      name:tile.querySelector(".klang-behaviour-name")?.textContent||"",
+      description:tile.querySelector(".klang-behaviour-description")?.textContent||"",
+      primary:{filename:d.hardwareFile,gitBlobSha:d.hardwareSha},
+      sources:[image?.getAttribute("src")].filter(Boolean)
+    }));
   }
   viewSelect.addEventListener("change",()=>{selectedView=viewSelect.value;mode="fit";renderDetail()});
   fitButton.addEventListener("click",()=>{if(mode!=="fit"){mode="fit";renderDetail()}});
