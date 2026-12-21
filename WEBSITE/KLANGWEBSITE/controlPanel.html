@@ -42,6 +42,37 @@ article.component { cursor:default; }
 .sem-notice { margin:16px 0; padding:14px; color:var(--muted); background:#1e1e1e; border-radius:5px; }
 @media(max-width:650px) { .sem-io { grid-template-columns:1fr; gap:0; } .sem-coverage { grid-template-columns:repeat(2,minmax(0,1fr)); } .sem-tabs { gap:16px; padding-inline:14px; } #sem-body { padding:14px; } #sem-load-status { padding-inline:14px; } }
 
+
+/* Machinic agent concept visualisation — decorative only; not a live learning indicator. */
+.sem-head-actions { display:flex; align-items:center; gap:17px; flex-wrap:wrap; justify-content:flex-end; }
+.sem-agent { display:flex; align-items:center; gap:11px; min-width:0; white-space:nowrap; }
+.sem-agent-title,.sem-agent-active,.sem-agent-sim { display:block; line-height:1.4; }
+.sem-agent-title { font-size:10px; letter-spacing:.09em; color:#ddd; }
+.sem-agent-active { font-size:11px; letter-spacing:.1em; color:var(--accent); }
+.sem-agent-sim { font-size:9px; color:var(--muted); }
+.sem-orb { position:relative; width:46px; height:46px; flex:none; perspective:110px; }
+.sem-orb i { position:absolute; inset:4px; border:1px solid #b96b31; border-radius:50%; transform-origin:center; animation:sem-orbit 2.9s linear infinite; }
+.sem-orb i::after { content:""; width:4px; height:4px; border-radius:50%; background:#ffbd75; position:absolute; top:2px; left:6px; box-shadow:0 0 6px #e98950; }
+.sem-orb i:nth-child(2) { inset:7px; border-color:#e2a16d; animation-name:sem-orbit-alt; animation-duration:4.2s; }
+.sem-orb i:nth-child(3) { inset:1px; border-color:#755036; animation-name:sem-orbit-other; animation-duration:6s; }
+.sem-orb b { position:absolute; inset:19px; border-radius:50%; background:#ffb163; box-shadow:0 0 10px #ff7c32; animation:sem-pulse 2s ease-in-out infinite; }
+@keyframes sem-orbit { from{transform:rotateZ(0deg) rotateX(65deg)} to{transform:rotateZ(360deg) rotateX(65deg)} }
+@keyframes sem-orbit-alt { from{transform:rotateY(60deg) rotateZ(0deg)} to{transform:rotateY(60deg) rotateZ(-360deg)} }
+@keyframes sem-orbit-other { from{transform:rotateZ(0deg) rotateY(55deg)} to{transform:rotateZ(-360deg) rotateY(55deg)} }
+@keyframes sem-pulse { 0%,100%{opacity:.65;transform:scale(.8)} 50%{opacity:1;transform:scale(1.25)} }
+.sem-overview-hero { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:24px; align-items:start; margin-top:16px; }
+.sem-overview-image .imagewell { aspect-ratio:4/3; width:100%; }
+.sem-overview-image .imagewell img { padding:14px; }
+.sem-overview-image .sub { margin-top:7px; }
+.sem-overview-copy .sem-section:first-child { margin-top:0; }
+.sem-overview-copy .sem-section:last-child { margin-bottom:0; }
+.sem-overview-grid { margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.sem-overview-grid .sem-section { border:1px solid var(--line); border-radius:7px; background:#191919; padding:15px; margin:0; min-width:0; }
+.sem-source-links { display:flex; flex-wrap:wrap; gap:12px 18px; margin:15px 0; font-size:12px; }
+@media(max-width:720px){.sem-head-actions{gap:8px;}.sem-agent{gap:5px;}.sem-orb{width:36px;height:36px;}.sem-orb b{inset:15px;}.sem-agent-title,.sem-agent-active{font-size:9px;}.sem-agent-sim{font-size:8px;}.sem-overview-hero,.sem-overview-grid{grid-template-columns:1fr;}.sem-overview-hero{gap:15px;}.sem-head-actions{justify-content:flex-start;}}
+@media(max-width:500px){#sem-dialog .detail-head{flex-direction:column;align-items:stretch;}.sem-head-actions{justify-content:space-between;}}
+@media(prefers-reduced-motion:reduce){.sem-orb i,.sem-orb b{animation:none;}.sem-orb i:nth-child(1){transform:rotateX(60deg) rotateZ(40deg);}.sem-orb i:nth-child(2){transform:rotateY(55deg) rotateZ(30deg);}.sem-orb i:nth-child(3){transform:rotateZ(-40deg) rotateY(55deg);}}
+
 </style>
 </head>
 <body>
@@ -70,7 +101,7 @@ article.component { cursor:default; }
 </main>
 <dialog id="detail" aria-labelledby="detail-title"><div class="detail-head"><div><h2 id="detail-title"></h2><p id="detail-class" class="class-name"></p></div><button id="close-detail" aria-label="Close component details">Close ×</button></div><div id="detail-body"></div></dialog>
 <dialog id="sem-dialog" aria-labelledby="sem-name">
-  <div class="detail-head"><div><p class="sem-kicker">KLANG / COMPONENT KNOWLEDGE ( in progress )</p><h2 id="sem-name"></h2><p id="sem-class" class="class-name"></p></div><button id="sem-close" aria-label="Close component knowledge">Close ×</button></div>
+  <div class="detail-head"><div><p class="sem-kicker">KLANG / COMPONENT KNOWLEDGE</p><h2 id="sem-name"></h2><p id="sem-class" class="class-name"></p></div><div class="sem-head-actions"><div class="sem-agent" aria-label="Self-learning agent concept visualization, not a live learning process"><div class="sem-orb" aria-hidden="true"><i></i><i></i><i></i><b></b></div><div><span class="sem-agent-title">SELF-LEARNING AGENT</span><span class="sem-agent-active">IN OPERATION</span><span class="sem-agent-sim">Concept visualisation</span></div></div><button id="sem-close" aria-label="Close component knowledge">Close ×</button></div></div>
   <div id="sem-tabs" class="sem-tabs" aria-label="Knowledge views"><button type="button" data-tab="overview" aria-pressed="true">Overview</button><button type="button" data-tab="interface" aria-pressed="false">Interface</button><button type="button" data-tab="md" aria-pressed="false">MD</button><button type="button" data-tab="json" aria-pressed="false">JSON</button></div>
   <p id="sem-load-status" role="status" aria-live="polite"></p><div id="sem-body"></div>
 </dialog>
@@ -248,21 +279,40 @@ function semNotice(record,file){
 }
 function semSourceLink(file){return link("View "+file+" ↗",url(knowledgePath(semState.row,file)))}
 function semOverview(target){
- const rec=semState.records.get("SEMANTIC.json"),d=rec?.value?.data;
- const tags=el("div","badges");tags.append(semBadge(semStatus(rec)));
+ const row=semState.row,rec=semState.records.get("SEMANTIC.json"),d=rec?.value?.data,ifaceRec=semState.records.get("INTERFACE.json"),i=ifaceRec?.value?.data,p=preview(row);
+ const tags=el("div","badges");tags.append(badge(row.type),semBadge(semStatus(rec)));
  if(d?.behaviourStatus)tags.append(badge("BEHAVIOUR: "+d.behaviourStatus,d.behaviourStatus==="PARTIAL"?"shared":""));
  if(d?.examplesStatus)tags.append(badge("EXAMPLES: "+d.examplesStatus,d.examplesStatus==="PENDING"?"shared":""));
  target.append(tags);
- if(!d){target.append(semNotice(rec,"SEMANTIC.json"));return}
- semSection("PURPOSE",d.purpose,target);
- semSection("BEHAVIOUR",d.behaviour,target);
- if(d.musicalApplications)semSection("MUSICAL APPLICATIONS",d.musicalApplications,target);
- if(d.examples)semSection("EXAMPLES",d.examples,target);
- semSection("KNOWLEDGE LIMITATIONS",d.limitations,target,"No limitations are recorded in this file.");
- if(d.scope)semSection("EVIDENCE & SCOPE",d.scope,target);
- target.append(semSourceLink("SEMANTIC.json"));
+ const hero=el("div","sem-overview-hero"),image=el("div","sem-overview-image"),copy=el("div","sem-overview-copy");
+ image.append(p?imageWell(p.ref,p.filename,row.name,true):placeholder("No indexed image reference"));
+ if(p)image.append(el("p","sub",(row.direct?"Component capture":"Shared family reference")+(p.master?" · MASTER":"")+(p.displayMode?" · "+p.displayMode:"")));
+ hero.append(image,copy);target.append(hero);
+ if(d){semSection("PURPOSE",d.purpose,copy);semSection("BEHAVIOUR",d.behaviour,copy);}
+ else {copy.append(semNotice(rec,"SEMANTIC.json"));}
+ const grid=el("div","sem-overview-grid");
+ semSection("INPUTS",i?.inputs,grid,"No input knowledge recorded yet.");
+ semSection("OUTPUTS",i?.outputs,grid,"No output knowledge recorded yet.");
+ semSection("CONTROLS & PROPERTIES",i?.controls,grid,"No control knowledge recorded yet.");
+ semSection("INITIAL STATE",i?.initialState,grid,"Initial state not documented yet.");
+ target.append(grid);
+ if(d?.musicalApplications)semSection("MUSICAL APPLICATIONS",d.musicalApplications,target);
+ if(d?.examples)semSection("EXAMPLES",d.examples,target);
+ const ex=semState.records.get("EXAMPLES.md");
+ if(ex?.status==="ok"){
+  const exText=String(ex.value).replace(/^\s*#\s+Examples\s*\n+/i,"").trim();
+  if(exText)semSection("MUSICAL EXAMPLES",exText,target);
+ } else if(ex)semSection("MUSICAL EXAMPLES",null,target,ex.status==="absent"?"No examples file yet.":"Examples file could not be loaded.");
+ const limitations=[...new Set([...(Array.isArray(d?.limitations)?d.limitations:[]),...(Array.isArray(i?.limitations)?i.limitations:[])])];
+ if(limitations.length)semSection("KNOWLEDGE LIMITATIONS",limitations,target);
+ const scope=[...new Set([d?.scope,i?.scope,i?.evidence].filter(Boolean))];
+ if(scope.length)semSection("EVIDENCE & SCOPE",scope,target);
+ const style=semState.records.get("STYLE.json")?.value?.data;
+ if(style?.observableLayout)semSection("VISUAL STRUCTURE",style.observableLayout,target);
  const status=semState.records.get("KNOWLEDGE_STATUS.json")?.value;
- if(status){const section=el("section","sem-section");section.append(el("h3","sem-heading","KNOWLEDGE COVERAGE"));const grid=el("div","sem-coverage");for(const [key,val] of Object.entries(status)){if(typeof val!=="string")continue;const item=el("div","sem-coverage-item");item.append(el("span","sub",key.replaceAll("_"," ")),semBadge(val));grid.append(item)}section.append(grid);target.append(section)}
+ if(status){const section=el("section","sem-section");section.append(el("h3","sem-heading","KNOWLEDGE COVERAGE"));const coverage=el("div","sem-coverage");for(const [key,val] of Object.entries(status)){if(typeof val!=="string")continue;const item=el("div","sem-coverage-item");item.append(el("span","sub",key.replaceAll("_"," ")),semBadge(val));coverage.append(item)}section.append(coverage);target.append(section)}
+ const links=el("div","sem-source-links");for(const file of ["SEMANTIC.json","INTERFACE.json","COMPONENT.md","EXAMPLES.md"])if(semState.records.get(file)?.status==="ok")links.append(semSourceLink(file));
+ if(typeof i?.commonInterfaceRef==="string"&&/^KLANG_FAMILIES\/[A-Za-z0-9_/-]+\.md$/.test(i.commonInterfaceRef))links.append(link("Shared component interface ↗",url(i.commonInterfaceRef)));target.append(links);
 }
 function semInterface(target){
  const rec=semState.records.get("INTERFACE.json"),d=rec?.value?.data;target.append(semBadge(semStatus(rec)));
