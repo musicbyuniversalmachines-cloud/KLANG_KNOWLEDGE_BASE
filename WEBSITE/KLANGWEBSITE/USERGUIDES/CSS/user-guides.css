@@ -70,3 +70,11 @@
 .ug-guide-row--pending:hover h3 { color:var(--fg); }
 .ug-guide-row > .ug-guide-pending { color:var(--muted); font-size:12px; line-height:1.4; text-align:right; }
 @media(max-width:600px) { .ug-guide-row > .ug-guide-pending { font-size:10px; max-width:58px; } }
+
+/* Component groups, with a compact jump index above the first group. */
+.ug-index-navigation { padding:0 0 32px; gap:12px 26px; }
+.ug-index-navigation a { color:var(--muted); text-decoration:none; letter-spacing:.08em; border-bottom:1px solid var(--line); padding:0 0 8px; }
+.ug-index-navigation a:hover,.ug-index-navigation a:focus-visible { color:var(--ug-accent); border-bottom-color:var(--ug-accent); }
+.ug-guide-group { scroll-margin-top:24px; }
+.ug-guide-group + .ug-guide-group { margin-top:clamp(40px,6vw,80px); }
+.ug-guide-group h2 { color:var(--ug-accent); font-size:clamp(18px,2.1vw,28px); font-weight:400; letter-spacing:.065em; margin:0 0 16px; }
