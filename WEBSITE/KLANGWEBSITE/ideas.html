@@ -13,11 +13,6 @@
 .ideas-particle-image [role="status"] { color:#aaa; font:13px/1.5 monospace; margin:12px 0 0; }
 .ideas-particle-image [role="status"]:empty { display:none; }
 
-/* Temporarily hide the IDEAS banner and reclaim its layout space. */
-#ideas .page-intro { grid-template-columns:1fr; }
-#ideas .page-intro-banner { display:none; }
-#ideas .page-intro .placeholder::before { width:100%; }
-
 /* IDEAS / independent editorial feed */
 .ideas-masthead {border-top:1px solid #555;border-bottom:1px solid #555;padding:12px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:12px/1.5 monospace;letter-spacing:.12em;color:#aaa}
 .ideas-feed {margin:clamp(40px,7vw,100px) 0;color:#eee}
@@ -64,13 +59,8 @@
 </header>
 <main>
 <section class="page" id="ideas">
-  <div class="page-intro">
-    <div class="page-intro-copy">
-      <h1 class="page-heading">IDEAS</h1>
-      <div class="ideas-masthead"><span>KLANG / IDEA ART MAGAZINE</span><span>THOUGHTS · THEORY · EXPERIMENTS</span></div>
-    </div>
-    <img class="page-intro-banner" src="IMAGES_BANNERS/bannerIdeas_CROPPED.png" alt="KLANG ideas banner">
-  </div>
+  <h1 class="page-heading">IDEAS</h1>
+  <div class="ideas-masthead"><span>KLANG / IDEA ART MAGAZINE</span><span>THOUGHTS · THEORY · EXPERIMENTS</span></div>
   <!-- IDEAS PARTICLE EXPERIMENT | WEBGL WOBBLE PASS 1 | SOURCE: LIGHTBULB IMAGE -->
   <figure class="ideas-particle-image">
     <canvas id="ideas-particles" width="726" height="626" role="img" aria-label="A glowing amber lightbulb rendered as thousands of small circular coloured particles."></canvas>

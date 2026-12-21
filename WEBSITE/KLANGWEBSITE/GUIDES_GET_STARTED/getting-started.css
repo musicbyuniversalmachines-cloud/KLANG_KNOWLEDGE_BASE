@@ -1,5 +1,4 @@
 /* Shared visual treatment for the Getting Started pages. */
-#getting-started .page-heading { font-size:clamp(32px,7vw,100px); }
 .gs-intro { max-width:66ch; margin:0 0 clamp(42px,5vw,72px); color:#ccc; font-size:clamp(17px,1.6vw,21px); line-height:1.6; }
 .gs-section { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:start; gap:clamp(24px,5vw,76px); border-top:1px solid #777; padding:clamp(30px,4vw,60px) 0; }
 .gs-section:last-child { border-bottom:1px solid #777; }
