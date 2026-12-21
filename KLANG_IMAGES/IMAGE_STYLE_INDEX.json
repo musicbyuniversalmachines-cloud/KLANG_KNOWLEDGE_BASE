@@ -1388,6 +1388,18 @@
     "WXUTimeLineKlangMetalView/01.png": {
       "displayMode": "DARK_MODE",
       "gitBlobSha": "6f9d32e856a4522e04b141b86a0a02e2742c9abe"
+    },
+    "WXUTimeLineMU128EffectSendView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "f550e11f0196d360d496ea179285e70e44c228ec"
+    },
+    "WXUTimeLineMU128EqSendView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "51244e24f67c1bc32e1716a57e3242362b1aa45d"
+    },
+    "WXUTimeLineKlangMU128VoiceView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "5957d28839f205acb14fc8fd2b264708163eb13b"
     }
   }
 }

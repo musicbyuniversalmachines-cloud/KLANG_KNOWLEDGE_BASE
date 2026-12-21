@@ -2098,7 +2098,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMU128EqSendBlock": {
@@ -2110,7 +2110,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUMU128PartSynthVOICEBlock": {
@@ -2122,7 +2122,7 @@
       "behaviour": "PENDING",
       "semantic": "PENDING",
       "style": "PENDING",
-      "images": "NOT_FOUND",
+      "images": "REFERENCED",
       "examples": "PENDING"
     },
     "WXUYamahaFB01CCBlock": {

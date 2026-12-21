@@ -61,7 +61,96 @@
           "captureKind": "GENERAL"
         }
       ],
-      "mastersByStyle": {}
+      "mastersByStyle": {},
+      "modules": {
+        "SYSEX_FX": {
+          "moduleType": "SYSEX_FX",
+          "registeredClass": "WXUMU128EffectSendBlock",
+          "visualClass": "WXUTimeLineMU128EffectSendView",
+          "knowledgeRef": "WXUMU128EffectSendBlock",
+          "imageRef": "WXUTimeLineMU128EffectSendView",
+          "historyRef": "WXUTimeLineMU128EffectSendView/IMAGE_HISTORY.json",
+          "bindingProvenance": "DECLARED_PROCESS_VIEW",
+          "bindingConfirmedDate": "2026-12-21",
+          "captures": [
+            {
+              "imageRef": "WXUTimeLineMU128EffectSendView/01.png",
+              "gitBlobSha": "f550e11f0196d360d496ea179285e70e44c228ec",
+              "displayMode": "DARK_MODE",
+              "captureKind": "AS_ADDED"
+            }
+          ],
+          "mastersByStyle": {
+            "DARK_MODE": {
+              "imageRef": "WXUTimeLineMU128EffectSendView/01.png",
+              "gitBlobSha": "f550e11f0196d360d496ea179285e70e44c228ec",
+              "displayMode": "DARK_MODE",
+              "captureKind": "AS_ADDED",
+              "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+              "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+              "masterConfirmedDate": "2026-12-21"
+            }
+          }
+        },
+        "SYSEX_EQ": {
+          "moduleType": "SYSEX_EQ",
+          "registeredClass": "WXUMU128EqSendBlock",
+          "visualClass": "WXUTimeLineMU128EqSendView",
+          "knowledgeRef": "WXUMU128EqSendBlock",
+          "imageRef": "WXUTimeLineMU128EqSendView",
+          "historyRef": "WXUTimeLineMU128EqSendView/IMAGE_HISTORY.json",
+          "bindingProvenance": "DECLARED_PROCESS_VIEW",
+          "bindingConfirmedDate": "2026-12-21",
+          "captures": [
+            {
+              "imageRef": "WXUTimeLineMU128EqSendView/01.png",
+              "gitBlobSha": "51244e24f67c1bc32e1716a57e3242362b1aa45d",
+              "displayMode": "DARK_MODE",
+              "captureKind": "AS_ADDED"
+            }
+          ],
+          "mastersByStyle": {
+            "DARK_MODE": {
+              "imageRef": "WXUTimeLineMU128EqSendView/01.png",
+              "gitBlobSha": "51244e24f67c1bc32e1716a57e3242362b1aa45d",
+              "displayMode": "DARK_MODE",
+              "captureKind": "AS_ADDED",
+              "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+              "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+              "masterConfirmedDate": "2026-12-21"
+            }
+          }
+        },
+        "SYSEX_VOICE": {
+          "moduleType": "SYSEX_VOICE",
+          "registeredClass": "WXUMU128PartSynthVOICEBlock",
+          "visualClass": "WXUTimeLineKlangMU128VoiceView",
+          "knowledgeRef": "WXUMU128PartSynthVOICEBlock",
+          "imageRef": "WXUTimeLineKlangMU128VoiceView",
+          "historyRef": "WXUTimeLineKlangMU128VoiceView/IMAGE_HISTORY.json",
+          "bindingProvenance": "DECLARED_PROCESS_VIEW",
+          "bindingConfirmedDate": "2026-12-21",
+          "captures": [
+            {
+              "imageRef": "WXUTimeLineKlangMU128VoiceView/01.png",
+              "gitBlobSha": "5957d28839f205acb14fc8fd2b264708163eb13b",
+              "displayMode": "DARK_MODE",
+              "captureKind": "AS_ADDED"
+            }
+          ],
+          "mastersByStyle": {
+            "DARK_MODE": {
+              "imageRef": "WXUTimeLineKlangMU128VoiceView/01.png",
+              "gitBlobSha": "5957d28839f205acb14fc8fd2b264708163eb13b",
+              "displayMode": "DARK_MODE",
+              "captureKind": "AS_ADDED",
+              "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+              "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+              "masterConfirmedDate": "2026-12-21"
+            }
+          }
+        }
+      }
     },
     "ROLAND_INTEGRA_7": {
       "manufacturer": "Roland",

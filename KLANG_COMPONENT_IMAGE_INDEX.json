@@ -832,15 +832,15 @@
       "sharedImageRefs": []
     },
     "WXUMU128EffectSendBlock": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineMU128EffectSendView",
       "sharedImageRefs": []
     },
     "WXUMU128EqSendBlock": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineMU128EqSendView",
       "sharedImageRefs": []
     },
     "WXUMU128PartSynthVOICEBlock": {
-      "imageRef": null,
+      "imageRef": "WXUTimeLineKlangMU128VoiceView",
       "sharedImageRefs": []
     },
     "WXUYamahaFB01CCBlock": {

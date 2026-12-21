@@ -4843,7 +4843,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUTimeLineMU128EffectSendView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -4873,7 +4873,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUTimeLineMU128EqSendView",
       "sharedImageRefs": [],
       "registrations": [
         {
@@ -4903,7 +4903,7 @@
       "sourceFamily": null,
       "sourceFamilies": [],
       "knowledgeStatus": "PLACEHOLDER",
-      "imageRef": null,
+      "imageRef": "WXUTimeLineKlangMU128VoiceView",
       "sharedImageRefs": [],
       "registrations": [
         {

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineMU128EffectSendView",
+  "latestCapture": "01.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUMU128EffectSendBlock",
+      "hardwareProfileId": "YAMAHA_MU128",
+      "moduleType": "SYSEX_FX",
+      "visibleTitle": "MU128 FX",
+      "captureDate": "2026-12-21T21:44:09",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 21.44.09(1).png",
+      "sourceDimensions": [
+        1526,
+        660
+      ],
+      "cropRectangle": {
+        "x": 173,
+        "y": 144,
+        "width": 381,
+        "height": 393
+      },
+      "dimensions": [
+        381,
+        393
+      ],
+      "variant": "Type Reverb; effect No Effect",
+      "sha256": "7efbcd7c0f6180206e7fb94c2c19e1fc5612de2a6359cb7d5fccd6894de7db09",
+      "gitBlobSha": "f550e11f0196d360d496ea179285e70e44c228ec",
+      "captureGroup": "09a11cb51c511c9cdc69c2a55a3e039f3a543c763bd553fb9c746fb9fe089011",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUMU128EffectSendBlock": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "f550e11f0196d360d496ea179285e70e44c228ec",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T21:44:09",
+        "ingestionDate": "2026-12-21",
+        "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUMU128EffectSendBlock",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "f550e11f0196d360d496ea179285e70e44c228ec",
+      "masterBasis": "OWNER_DECLARED_NEW_UPDATE",
+      "promotionDate": "2026-12-21"
+    }
+  ]
+}
