@@ -173,20 +173,22 @@
 .klang-synth-list h3 { margin:0 0 12px; color:var(--fg); font:400 clamp(16px,1.6vw,24px)/1.2 Arial,Helvetica,sans-serif; }
 .klang-synth-list p { margin:0; color:var(--muted); font:400 clamp(14px,1.35vw,20px)/1.5 Arial,Helvetica,sans-serif; overflow-wrap:break-word; }
 @media(max-width:1000px) { .klang-synth-list { grid-column:1/-1; } }
-#drum-renderers .klang-synth-list { grid-column:1/-1; }
-.klang-drum-intro { grid-column:1/-1; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(18px,2.3vw,34px); align-items:start; }
-.klang-drum-intro-copy { min-width:0; }
-.klang-drum-intro .klang-beat-renderer { width:calc((100% - clamp(18px,2.3vw,34px)) / 2); }
-.klang-drum-demo { min-width:0; align-self:start; }
-.klang-drum-demo iframe { display:block; width:100%; aspect-ratio:16/9; border:0; border-radius:12px; background:#171717; }
-.klang-drum-demo-controls { display:flex; justify-content:center; align-items:center; gap:4px; padding:8px 0 0; }
-.klang-drum-demo-controls button { display:grid; place-items:center; width:28px; height:28px; padding:0; border:0; background:transparent; cursor:pointer; }
-.klang-drum-demo-controls button::before { content:""; display:block; width:10px; height:10px; border:1px solid #777; border-radius:50%; background:transparent; }
-.klang-drum-demo-controls button:hover::before { border-color:#e98950; }
-.klang-drum-demo-controls button[aria-current="true"]::before { background:#e98950; border-color:#e98950; }
-.klang-drum-demo-controls button:focus-visible { outline:1px solid #e98950; outline-offset:1px; }
-@media(max-width:1000px) { .klang-drum-intro .klang-beat-renderer { width:100%; max-width:340px; } }
-@media(max-width:650px) { .klang-drum-intro { grid-template-columns:minmax(0,1fr); } }
+#drum-renderers .klang-synth-list, #supported-instruments .klang-synth-list { grid-column:1/-1; }
+.klang-cc-intro-cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(18px,2.3vw,34px); }
+@media(min-width:651px) and (max-width:850px) { #supported-instruments .klang-video-intro { grid-template-columns:minmax(0,1fr); } }
+.klang-video-intro { grid-column:1/-1; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(18px,2.3vw,34px); align-items:start; }
+.klang-video-intro-copy { min-width:0; }
+.klang-video-intro .klang-beat-renderer { width:calc((100% - clamp(18px,2.3vw,34px)) / 2); }
+.klang-video-demo { min-width:0; align-self:start; }
+.klang-video-demo iframe { display:block; width:100%; aspect-ratio:16/9; border:0; border-radius:12px; background:#171717; }
+.klang-video-demo-controls { display:flex; justify-content:center; align-items:center; gap:4px; padding:8px 0 0; }
+.klang-video-demo-controls button { display:grid; place-items:center; width:28px; height:28px; padding:0; border:0; background:transparent; cursor:pointer; }
+.klang-video-demo-controls button::before { content:""; display:block; width:10px; height:10px; border:1px solid #777; border-radius:50%; background:transparent; }
+.klang-video-demo-controls button:hover::before { border-color:#e98950; }
+.klang-video-demo-controls button[aria-current="true"]::before { background:#e98950; border-color:#e98950; }
+.klang-video-demo-controls button:focus-visible { outline:1px solid #e98950; outline-offset:1px; }
+@media(max-width:1000px) { .klang-video-intro .klang-beat-renderer { width:100%; max-width:340px; } }
+@media(max-width:650px) { .klang-video-intro { grid-template-columns:minmax(0,1fr); } }
 
 #classic-support .klang-classic-featured { grid-column:span 2; }
 @media(max-width:650px) { #classic-support .klang-classic-featured { grid-column:1/-1; } }
@@ -844,17 +846,31 @@
     </script>
   </section>
   <section class="klang-component-gallery" id="supported-instruments" aria-labelledby="klang-supported-instruments-title">
-    <h2 id="klang-supported-instruments-title">SUPPORTED SYNTHS — CC CONTROL.</h2>
-    <p class="klang-component-gallery-note">Instrument-specific MIDI CC controllers. Work in progress — not all supported instruments are shown.</p>
     <div class="klang-behaviour-grid" aria-label="Supported synth CC blocks">
-      <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="ERICA_SYNTHS_LXR_02" data-hardware-module="CC_BLOCK" data-hardware-class="WXUMidiGuideGenericSynthCCBlock" data-hardware-ref="WXUTimeLineGenericSynthCCBlockView" data-hardware-file="01.png" data-hardware-sha="33bcd24d15a5a45129a1b318749cb388f8f7ee5d" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
-        <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_ERICA_SYNTHS_LXR_02THUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
-        <span class="klang-explorer-caption"><span class="klang-behaviour-name">Erica Synths LXR-02</span><span class="klang-behaviour-description">Six-part MIDI CC control.</span></span>
-      </button>
-      <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="DREADBOX_NYMPHES" data-hardware-module="CC_BLOCK" data-hardware-class="WXUMidiGuideGenericSynthCCBlock" data-hardware-ref="WXUTimeLineGenericSynthCCBlockView" data-hardware-file="02.png" data-hardware-sha="710dc8a90427ab5e97ea2c91c4966faba8904603" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
-        <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_DREADBOX_NYMPHESTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
-        <span class="klang-explorer-caption"><span class="klang-behaviour-name">Dreadbox Nymphes</span><span class="klang-behaviour-description">Synth parameter CC control.</span></span>
-      </button>
+      <div class="klang-video-intro">
+        <div class="klang-video-intro-copy">
+          <h2 id="klang-supported-instruments-title">CC RENDERERS.</h2>
+          <p class="klang-component-gallery-note">Instrument-specific MIDI CC controllers. Work in progress — not all supported instruments are shown.</p>
+          <div class="klang-cc-intro-cards">
+            <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="ERICA_SYNTHS_LXR_02" data-hardware-module="CC_BLOCK" data-hardware-class="WXUMidiGuideGenericSynthCCBlock" data-hardware-ref="WXUTimeLineGenericSynthCCBlockView" data-hardware-file="01.png" data-hardware-sha="33bcd24d15a5a45129a1b318749cb388f8f7ee5d" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
+              <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_ERICA_SYNTHS_LXR_02THUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
+              <span class="klang-explorer-caption"><span class="klang-behaviour-name">Erica Synths LXR-02</span><span class="klang-behaviour-description">Six-part MIDI CC control.</span></span>
+            </button>
+            <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="DREADBOX_NYMPHES" data-hardware-module="CC_BLOCK" data-hardware-class="WXUMidiGuideGenericSynthCCBlock" data-hardware-ref="WXUTimeLineGenericSynthCCBlockView" data-hardware-file="02.png" data-hardware-sha="710dc8a90427ab5e97ea2c91c4966faba8904603" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
+              <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_DREADBOX_NYMPHESTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
+              <span class="klang-explorer-caption"><span class="klang-behaviour-name">Dreadbox Nymphes</span><span class="klang-behaviour-description">Synth parameter CC control.</span></span>
+            </button>
+          </div>
+        </div>
+        <div class="klang-video-demo" data-video-title="KLANG CC renderer demonstration">
+          <iframe src="https://www.youtube-nocookie.com/embed/EETLkm1v1nw" title="KLANG CC renderer demonstration 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <div class="klang-video-demo-controls" role="group" aria-label="Select CC renderer demonstration">
+            <button type="button" data-video-id="EETLkm1v1nw" aria-label="Video 1" aria-current="true"></button>
+            <button type="button" data-video-id="fuM7aV-L4O0" aria-label="Video 2" aria-current="false"></button>
+            <button type="button" data-video-id="mPEx9cARq44" aria-label="Video 3" aria-current="false"></button>
+          </div>
+        </div>
+      </div>
       <button type="button" class="klang-behaviour-tile klang-explorer-card" data-hardware-profile="DREADBOX_TYPHON" data-hardware-module="CC_BLOCK" data-hardware-class="WXUMidiGuideGenericSynthCCBlock" data-hardware-ref="WXUTimeLineGenericSynthCCBlockView" data-hardware-file="03.png" data-hardware-sha="58530fec42f56e323ac3e46117688473ba25b128" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
         <span class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineGenericSynthCCBlockView_DREADBOX_TYPHONTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></span>
         <span class="klang-explorer-caption"><span class="klang-behaviour-name">Dreadbox Typhon</span><span class="klang-behaviour-description">MIDI CC control — firmware 4.2+.</span></span>
@@ -895,8 +911,8 @@
   </section>
   <section class="klang-component-gallery" id="drum-renderers" aria-labelledby="drum-renderers-title">
     <div class="klang-behaviour-grid" aria-label="Drum renderers">
-      <div class="klang-drum-intro">
-        <div class="klang-drum-intro-copy">
+      <div class="klang-video-intro">
+        <div class="klang-video-intro-copy">
           <h2 id="drum-renderers-title">DRUM RENDERERS.</h2>
           <p class="klang-component-gallery-note">General-purpose and instrument-specific MIDI drum renderers.</p>
           <button type="button" class="klang-behaviour-tile klang-beat-renderer klang-explorer-card" data-hardware-profile="MIDI_BEAT_RENDERER" data-hardware-module="GENERAL" data-hardware-class="WXUGeneralMidiDrumPlayerProcess" data-hardware-ref="WXUTimeLineKlangGeneralMidiDrumPlayerView" data-hardware-file="01.png" data-hardware-sha="0e57e8902976f30670f889a69dab853282c73b7d" aria-haspopup="dialog" aria-controls="klang-explorer-dialog">
@@ -904,9 +920,9 @@
         <span class="klang-explorer-caption"><span class="klang-behaviour-name">MIDI Beat Renderer</span><span class="klang-behaviour-description">General-purpose MIDI drum triggering with named drum sounds.</span></span>
           </button>
         </div>
-        <div class="klang-drum-demo">
+        <div class="klang-video-demo" data-video-title="KLANG drum renderer demonstration">
         <iframe src="https://www.youtube-nocookie.com/embed/_TnGlIuYeWo" title="KLANG drum renderer demonstration 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          <div class="klang-drum-demo-controls" role="group" aria-label="Select drum renderer demonstration">
+          <div class="klang-video-demo-controls" role="group" aria-label="Select drum renderer demonstration">
             <button type="button" data-video-id="_TnGlIuYeWo" aria-label="Video 1" aria-current="true"></button>
             <button type="button" data-video-id="kpHItcgxhiU" aria-label="Video 2" aria-current="false"></button>
             <button type="button" data-video-id="Ivk12jx47YM" aria-label="Video 3" aria-current="false"></button>
@@ -2522,15 +2538,17 @@ document.querySelectorAll('.klang-more summary').forEach(summary => {
 </script>
 <script>
 (() => {
-  const player = document.querySelector("#drum-renderers .klang-drum-demo iframe");
-  const controls = document.querySelectorAll("#drum-renderers .klang-drum-demo-controls button");
-  if (!player || !controls.length) return;
-  controls.forEach((button, index) => {
-    button.addEventListener("click", () => {
-      if (button.getAttribute("aria-current") === "true") return;
-      controls.forEach(control => control.setAttribute("aria-current", String(control === button)));
-      player.src = "https://www.youtube-nocookie.com/embed/" + button.dataset.videoId;
-      player.title = "KLANG drum renderer demonstration " + (index + 1);
+  document.querySelectorAll(".klang-video-demo").forEach(demo => {
+    const player = demo.querySelector("iframe");
+    const controls = demo.querySelectorAll(".klang-video-demo-controls button");
+    if (!player || !controls.length) return;
+    controls.forEach((button, index) => {
+      button.addEventListener("click", () => {
+        if (button.getAttribute("aria-current") === "true") return;
+        controls.forEach(control => control.setAttribute("aria-current", String(control === button)));
+        player.src = "https://www.youtube-nocookie.com/embed/" + button.dataset.videoId;
+        player.title = demo.dataset.videoTitle + " " + (index + 1);
+      });
     });
   });
 })();
