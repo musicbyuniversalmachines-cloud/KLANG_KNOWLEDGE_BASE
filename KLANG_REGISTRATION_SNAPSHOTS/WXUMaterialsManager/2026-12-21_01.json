@@ -1,0 +1,1974 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "2026-12-21_01",
+  "receivedDate": "2026-12-21",
+  "sourceRevisionDate": null,
+  "sourceFiles": [
+    {
+      "name": "WXUMaterialsManager.m",
+      "sha256": "0cbc80eadf899bbf8e242206203fc56934775524819ff266f9a8ef55f1523d80"
+    },
+    {
+      "name": "WXUMaterialsManager.h",
+      "sha256": "9246691f819661e0f1bd16d4586ca126424a357a045963d14ecf7fe89503351d"
+    }
+  ],
+  "scope": "Static registration declarations from supplied manager, excluding comments, separators and help entries. Includes conditional declarations; runtime availability is not asserted. Dynamic user-saved KLANG entries are excluded. Null processView means no explicit declaration, not proof of absent view.",
+  "registrationCount": 216,
+  "uniqueRegisteredClassCount": 216,
+  "typeCounts": {
+    "KLANG": 1,
+    "SURFACE": 147,
+    "EVENT": 5,
+    "PROCESS": 13,
+    "SYNTH": 19,
+    "MODULE_EVENT": 5,
+    "MORPHER": 26
+  },
+  "registrations": [
+    {
+      "sourceMethod": "klangArray",
+      "group": "KLANG",
+      "name": "Klang",
+      "registeredClass": "WXUKlangTimeMorpherBasic",
+      "type": "KLANG",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Triggers",
+      "name": "Simple Trigger",
+      "registeredClass": "WXUMiniSimpleTimerTriggerSurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Triggers",
+      "name": "Simple Pulse",
+      "registeredClass": "WXUMiniSimplePPQTriggerSurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Triggers",
+      "name": "Countdown",
+      "registeredClass": "WXUMiniCountDownTriggerSurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Triggers",
+      "name": "Big Bang Trigger",
+      "registeredClass": "WXUMiniBigBangButtonSurface",
+      "type": "SURFACE",
+      "library": "PATTERN",
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Patterns",
+      "name": "Multi Pattern Trigger",
+      "registeredClass": "WXUMiniMultiTriggerPatternTriggerView",
+      "type": "SURFACE",
+      "library": "PATTERN",
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Patterns",
+      "name": "Drum Pattern Matrix",
+      "registeredClass": "WXUMiniDrumPatternView",
+      "type": "SURFACE",
+      "library": "DRUMS",
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Patterns",
+      "name": "Mono Sequencer",
+      "registeredClass": "WXUMiniMonophonicSequenceEditorView",
+      "type": "SURFACE",
+      "library": "NOTES",
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Modifiable Generators",
+      "name": "Generator Surface",
+      "registeredClass": "WXUMiniCalculatorSurfaceView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Modifiable Generators",
+      "name": "Equation Surface",
+      "registeredClass": "WXUMiniEquationSurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Modifiable Generators",
+      "name": "Responder Surface",
+      "registeredClass": "WXUMiniEventProcessorView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Modifiable Generators",
+      "name": "Yamaha FB01 Extension",
+      "registeredClass": "WXUMiniSynthFB01SpectralGestureSurfaceView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Modifiable Generators",
+      "name": "Slow Wave Table",
+      "registeredClass": "WXUMiniUserPlotTriggerSurface",
+      "type": "SURFACE",
+      "library": "PLOTS",
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Modifiable Generators",
+      "name": "Multi-Stage EG Surface",
+      "registeredClass": "WXUMiniADSRTriggerSurface",
+      "type": "SURFACE",
+      "library": "ADSR",
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Modifiable Generators",
+      "name": "Box Slider Surface",
+      "registeredClass": "WXUMiniSliderTriggerSurface",
+      "type": "SURFACE",
+      "library": "NUMBERS",
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Generators",
+      "name": "Tracker Sequencer",
+      "registeredClass": "WXUMiniTrackerSequencerView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Generators",
+      "name": "Number Surface",
+      "registeredClass": "WXUMiniTextFieldNumberTriggerView",
+      "type": "SURFACE",
+      "library": "NUMBERS",
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Generators",
+      "name": "Text Surface",
+      "registeredClass": "WXUMiniTextFieldPatternTriggerView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Generators",
+      "name": "Wool",
+      "registeredClass": "WXUMiniWoolView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Generators",
+      "name": "Clocks",
+      "registeredClass": "WXUMiniClockNumbersView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Generators",
+      "name": "Texture Sequencer",
+      "registeredClass": "WXUMiniMetalTextureSequencerView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Generators",
+      "name": "Linear Surface",
+      "registeredClass": "WXUMiniEventLinearVisualiserView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Generators",
+      "name": "Events Surface",
+      "registeredClass": "WXUMiniEventVisualiserView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Generators",
+      "name": "Radial Surface",
+      "registeredClass": "WXUMiniEventRadialVisualiserView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Generators",
+      "name": "Data Visualiser",
+      "registeredClass": "WXUMiniVisualiserView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Generators",
+      "name": "Image Processor",
+      "registeredClass": "WXUMiniImageProcessingVisualiserView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Generators",
+      "name": "Parametrix Visualiser",
+      "registeredClass": "WXUMiniParametrixVisualiser",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Materials",
+      "name": "Material Store",
+      "registeredClass": "WXUMiniMaterialResourceView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Materials",
+      "name": "Snapshot Store",
+      "registeredClass": "WXUMiniSnapShotView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Materials",
+      "name": "Parametrix Store and Ping",
+      "registeredClass": "WXUMiniParametrixSnapShotsView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesArray",
+      "group": "Materials",
+      "name": "Annotate",
+      "registeredClass": "WXUMiniAnnotationView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Modifiers (non-destructive)",
+      "name": "Wavetable Skew",
+      "registeredClass": "WXUMiniWavetableSkewSurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Modifiers (non-destructive)",
+      "name": "Shuffler",
+      "registeredClass": "WXUMiniMaterialMutateWaveShuffler",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Modifiers (non-destructive)",
+      "name": "Stutter",
+      "registeredClass": "WXUMiniMaterialMutateWaveStutter",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Modifiers (non-destructive)",
+      "name": "Reverse Chunks",
+      "registeredClass": "WXUMiniMaterialMutateWaveReverseChunk",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Modifiers (non-destructive)",
+      "name": "Mirror Chunks",
+      "registeredClass": "WXUMiniMaterialMutateWaveMirrorChunk",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Modifiers (non-destructive)",
+      "name": "Chunk Shuffle",
+      "registeredClass": "WXUMiniMaterialMutateWaveChunk",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Modifiers (non-destructive)",
+      "name": "Attack",
+      "registeredClass": "WXUMiniMaterialTransformerWavePercussive",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Modifiers (non-destructive)",
+      "name": "Organic",
+      "registeredClass": "WXUMiniMaterialTransformerWaveOrganic",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Modifiers (non-destructive)",
+      "name": "Elastic",
+      "registeredClass": "WXUMiniMaterialTransformerWaveElastic",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Modifiers (non-destructive)",
+      "name": "Snappy",
+      "registeredClass": "WXUMiniMaterialTransformerWaveSnappy",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Modifiers (non-destructive)",
+      "name": "Swell",
+      "registeredClass": "WXUMiniMaterialTransformerWaveSwell",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Modifiers (non-destructive)",
+      "name": "Ring",
+      "registeredClass": "WXUMiniMaterialTransformerWaveRing",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Modifiers (non-destructive)",
+      "name": "Hold",
+      "registeredClass": "WXUMiniMaterialTransformerWaveHold",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Modifiers (non-destructive)",
+      "name": "Fade",
+      "registeredClass": "WXUMiniMaterialTransformerWaveFade",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Modifiers (non-destructive)",
+      "name": "Quantize",
+      "registeredClass": "WXUMiniMaterialTransformerWaveQuantizer",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Modifiers (non-destructive)",
+      "name": "Ranges",
+      "registeredClass": "WXUMiniMaterialTransformerWaveRanger",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Material Modifiers",
+      "name": "Wave Table Mix Generator",
+      "registeredClass": "WXUMiniWaveMixerView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Wavetable Material Modifiers",
+      "name": "Wave Table Sequencer",
+      "registeredClass": "WXUMiniWaveSequencerView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Drum Patterns",
+      "name": "Drum Pattern Filler",
+      "registeredClass": "WXUMiniMaterialTransformerDrumPatternFillIn",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Drum Patterns",
+      "name": "Drum Pattern Thinner",
+      "registeredClass": "WXUMiniMaterialTransformerDrumPatternThinOut",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Drum Patterns",
+      "name": "Drum Pattern Ornamentor",
+      "registeredClass": "WXUMiniMaterialTransformerDrumPatternOrnaments",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Drum Patterns",
+      "name": "Drum Pattern Shifter",
+      "registeredClass": "WXUMiniMaterialTransformerDrumPatternShifter",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Text Numbers",
+      "name": "Text Insert Span",
+      "registeredClass": "WXUMiniMaterialTransformerTextNumbersNumbersInsertSpan",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Text Numbers",
+      "name": "Text Repeat Span",
+      "registeredClass": "WXUMiniMaterialTransformerTextNumbersNumbersRepeatSpan",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Text Numbers",
+      "name": "Text Swap Spans",
+      "registeredClass": "WXUMiniMaterialTransformerTextNumbersNumbersSwapSpans",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Text Numbers",
+      "name": "Text Mirror Insert",
+      "registeredClass": "WXUMiniMaterialTransformerTextNumbersNumbersMirrorInsert",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Text Numbers",
+      "name": "Text Smooth Insert",
+      "registeredClass": "WXUMiniMaterialTransformerTextNumbersNumbersSmoothInsert",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Text Numbers",
+      "name": "Text Collapse Gradient",
+      "registeredClass": "WXUMiniMaterialTransformerTextNumbersNumbersCollapseGradient",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Text Numbers",
+      "name": "Text Value Substitute",
+      "registeredClass": "WXUMiniMaterialTransformerTextNumbersNumbersValueSubstitute",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Text Numbers",
+      "name": "Text Compress Vocabulary",
+      "registeredClass": "WXUMiniMaterialTransformerTextNumbersNumbersCompressVocabulary",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Text Numbers",
+      "name": "Text Remove Repeats",
+      "registeredClass": "WXUMiniMaterialTransformerTextNumbersRemoveRepeats",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Apply / Reset",
+      "name": "Apply",
+      "registeredClass": "WXUMiniMaterialMutateWaveApply",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesMaterialsArray",
+      "group": "Apply / Reset",
+      "name": "Reset",
+      "registeredClass": "WXUMiniMaterialMutateWaveReset",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesExternalsArray",
+      "group": "MIDI In CC Controls",
+      "name": "4x4 Knob Grid : Midi In Controller",
+      "registeredClass": "WXUGridKnobDisplay",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesExternalsArray",
+      "group": "MIDI In CC Controls",
+      "name": "4x4 Button Grid : Midi In Controller",
+      "registeredClass": "WXUGridButtonDisplay",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesExternalsArray",
+      "group": "MIDI Keyboard In",
+      "name": "MIDI Keyboard In (Mono)",
+      "registeredClass": "WXMusicPianoPlayView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesExternalsArray",
+      "group": "MIDI Keyboard In",
+      "name": "MIDI Keyboard In (Chord)",
+      "registeredClass": "WXUMiniChordPianoView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesControlsArray",
+      "group": "CONTROLS",
+      "name": "On / Off",
+      "registeredClass": "WXUMiniBigOnOffButtonSurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesControlsArray",
+      "group": "CONTROLS",
+      "name": "Switcher - Active",
+      "registeredClass": "WXUMiniBigOnOffSwitcherButtonSurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesControlsArray",
+      "group": "Controls -> Inputs",
+      "name": "Slider + Mapper",
+      "registeredClass": "WXUMiniSINGLESliderWithMappersView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesControlsArray",
+      "group": "Controls -> Inputs",
+      "name": "Slider Macro",
+      "registeredClass": "WXUMiniSliderWithMappersView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesControlsArray",
+      "group": "Controls -> Inputs",
+      "name": "Tap Assigner : Value to Property",
+      "registeredClass": "WXUMiniButtonAssignView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesControlsArray",
+      "group": "Surface Extension Controls",
+      "name": "Fine Range Control",
+      "registeredClass": "WXUMiniFineRangeControlSurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesControlsArray",
+      "group": "Surface Extension Controls",
+      "name": "Slider Connex Properties",
+      "registeredClass": "WXUMiniSliderConnectorView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesControlsArray",
+      "group": "Surface Extension Controls",
+      "name": "Dial Connex Properties",
+      "registeredClass": "WXUMiniDialConnectorView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesControlsArray",
+      "group": "Surface Modifiers",
+      "name": "Activation Matrix - Patterns",
+      "registeredClass": "WXUMiniPropertyActivationSurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesControlsArray",
+      "group": "Parametrix Extension Controls",
+      "name": "Parametrix Range Control",
+      "registeredClass": "WXUMiniParametrixControlConnectorView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesControlsArray",
+      "group": "Parametrix Extension Controls",
+      "name": "Parametrix Active Control",
+      "registeredClass": "WXUMiniParametrixActiveConnectorView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesGlitchExtensionArray",
+      "group": "Behaviour Glitchers",
+      "name": "Extension: Trigger Glitcher",
+      "registeredClass": "WXUMini_Extension_TriggerSurpressor",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesGlitchExtensionArray",
+      "group": "Behaviour Glitchers",
+      "name": "Extension: Duration Glitcher",
+      "registeredClass": "WXUMini_Extension_DurationHacker",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesGlitchExtensionArray",
+      "group": "Behaviour Glitchers",
+      "name": "Extension: Timepoint Glitcher",
+      "registeredClass": "WXUMini_Extension_Timepoint_Glitcher",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesGlitchExtensionArray",
+      "group": "Behaviour Glitchers",
+      "name": "Extension: Range Glitcher",
+      "registeredClass": "WXUMini_Extension_RangeHacker",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesGlitchExtensionArray",
+      "group": "Behaviour Glitchers",
+      "name": "Extension: Velocity Glitcher",
+      "registeredClass": "WXUMini_Extension_VelocityHacker",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Noise",
+      "registeredClass": "WXUMini_Extension_Signal_Noise",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Vibrato",
+      "registeredClass": "WXUMini_Extension_Signal_Vibrato",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Modulate",
+      "registeredClass": "WXUMini_Extension_Signal_Modulate",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Drift",
+      "registeredClass": "WXUMini_Extension_Signal_Drift",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Flutter",
+      "registeredClass": "WXUMini_Extension_Signal_Flutter",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Momentum",
+      "registeredClass": "WXUMini_Extension_Signal_Momentum",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Grain",
+      "registeredClass": "WXUMini_Extension_Signal_Grain",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Crackle",
+      "registeredClass": "WXUMini_Extension_Signal_Crackle",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Pulse Pops",
+      "registeredClass": "WXUMini_Extension_Signal_Pulse",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Transpose",
+      "registeredClass": "WXUMini_Extension_Signal_Transpose",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal S&H",
+      "registeredClass": "WXUMini_Extension_Signal_SampleAndHold",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Compression",
+      "registeredClass": "WXUMini_Extension_Signal_Compression",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Randoms",
+      "registeredClass": "WXUMini_Extension_Signal_RandomDistribututions",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Fractalizer",
+      "registeredClass": "WXUMini_Extension_Signal_Fractalise",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Time Warp",
+      "registeredClass": "WXUMini_Extension_Signal_TimeWarp",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Reverb Echos",
+      "registeredClass": "WXUMini_Extension_Signal_ReverbEchos",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Soft Clip",
+      "registeredClass": "WXUMini_Extension_Signal_SoftClip",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Hard Clip",
+      "registeredClass": "WXUMini_Extension_Signal_HardClip",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Wave Fold",
+      "registeredClass": "WXUMini_Extension_Signal_WaveFold",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Wrap",
+      "registeredClass": "WXUMini_Extension_Signal_Wrap",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Dead Zone",
+      "registeredClass": "WXUMini_Extension_Signal_DeadZone",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Quantise",
+      "registeredClass": "WXUMini_Extension_Signal_Quantise",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Rectify",
+      "registeredClass": "WXUMini_Extension_Signal_Rectify",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Invert",
+      "registeredClass": "WXUMini_Extension_Signal_Invert",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Exponential",
+      "registeredClass": "WXUMini_Extension_Signal_Exponential",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Window Gate",
+      "registeredClass": "WXUMini_Extension_Signal_WindowGate",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Sign",
+      "registeredClass": "WXUMini_Extension_Signal_Sign",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Mirror",
+      "registeredClass": "WXUMini_Extension_Signal_Mirror",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Hysteresis",
+      "registeredClass": "WXUMini_Extension_Signal_Hysteresis",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Slew",
+      "registeredClass": "WXUMini_Extension_Signal_Slew",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Sample & Hold",
+      "registeredClass": "WXUMini_Extension_Signal_SampleHold",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Bit Crush",
+      "registeredClass": "WXUMini_Extension_Signal_BitCrush",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Feedback",
+      "registeredClass": "WXUMini_Extension_Signal_Feedback",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal Velocity",
+      "registeredClass": "WXUMini_Extension_Signal_MidiVelocity",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesSignalExtensionArray",
+      "group": "Signal Extensions",
+      "name": "Extension: Signal 1V/Oct",
+      "registeredClass": "WXUMini_Extension_Signal_OneVoltOct",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Surface Trigger Extensions",
+      "name": "Trigger Meta: Midi Clusters",
+      "registeredClass": "WXUMini_TriggerExtension_Cluster",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Surface Trigger Extensions",
+      "name": "Trigger Meta: Midi Chord",
+      "registeredClass": "WXUMini_TriggerExtension_Chord",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Surface Trigger Extensions",
+      "name": "Trigger Meta: Midi Arpeg",
+      "registeredClass": "WXUMini_TriggerExtension_ArpegChord",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Surface Trigger Extensions",
+      "name": "Trigger Meta: MIDI Fill / Rachet",
+      "registeredClass": "WXUMiniDrumPatternRachetMakerView",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Surface Trigger Extensions",
+      "name": "Trigger Meta: MIDI Trill",
+      "registeredClass": "WXUMini_TriggerExtension_Trill",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Surface Trigger Extensions",
+      "name": "Trigger Meta: MIDI Mordent",
+      "registeredClass": "WXUMini_TriggerExtension_Mordent",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Surface Trigger Extensions",
+      "name": "Trigger Meta: MIDI Turn",
+      "registeredClass": "WXUMini_TriggerExtension_Turn",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Surface Trigger Extensions",
+      "name": "Trigger Meta: Linears",
+      "registeredClass": "WXUMini_TriggerExtension_Linear",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Surface Trigger Extensions",
+      "name": "Trigger Meta: Echo",
+      "registeredClass": "WXUMini_TriggerExtension_Echo",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Surface Trigger Extensions",
+      "name": "Trigger Meta: Fan",
+      "registeredClass": "WXUMini_TriggerExtension_Fan",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Surface Trigger Extensions",
+      "name": "Trigger Meta: Spiral",
+      "registeredClass": "WXUMini_TriggerExtension_Spiral",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Surface Trigger Extensions",
+      "name": "Trigger Meta: Scatter",
+      "registeredClass": "WXUMini_TriggerExtension_Scatter",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Klang Mutators",
+      "name": "Klang Structure Mutator",
+      "registeredClass": "WXUMiniKlangMutatorRandomSurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Klang Mutators",
+      "name": "Klang Structure Shuffle",
+      "registeredClass": "WXUMiniKlangMutatorShuffleSurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Klang Mutators",
+      "name": "Klang Structure Remix",
+      "registeredClass": "WXUMiniKlangMutatorDurationShuffleSurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Klang Mutators",
+      "name": "Klang Structure Bag",
+      "registeredClass": "WXUMiniKlangMutatorBagDurationShuffleSurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Klang Mutators",
+      "name": "Klang Structure Pull-Morphing",
+      "registeredClass": "WXUMiniKlangMutatorTimeClockSkewSurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Morpher Parameter Modifiers",
+      "name": "Reset",
+      "registeredClass": "WXUMiniMorpherResetSurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Morpher Parameter Modifiers",
+      "name": "Mutate",
+      "registeredClass": "WXUMiniDiceRandomSurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Morpher Parameter Modifiers",
+      "name": "Widen",
+      "registeredClass": "WXUMiniWidenPropertyModifySurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Morpher Parameter Modifiers",
+      "name": "Narrow",
+      "registeredClass": "WXUMiniNarrowPropertyModifySurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Morpher Parameter Modifiers",
+      "name": "Flip",
+      "registeredClass": "WXUMiniFlipPropertyModifySurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Morpher Parameter Modifiers",
+      "name": "Shift",
+      "registeredClass": "WXUMiniShiftPropertyModifySurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Morpher Parameter Modifiers",
+      "name": "Slower",
+      "registeredClass": "WXUMiniSlowerPropertyModifySurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Morpher Parameter Modifiers",
+      "name": "Faster",
+      "registeredClass": "WXUMiniFasterPropertyModifySurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Morpher Parameter Modifiers",
+      "name": "Range Mutate",
+      "registeredClass": "WXUMiniPropertyRangeSurface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Time-based Morpher Parameter Modifiers",
+      "name": "Drifter Modify",
+      "registeredClass": "WXUMini_Drift_Behaviour_Modify_Surface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Time-based Morpher Parameter Modifiers",
+      "name": "Glitch Pulses Modify",
+      "registeredClass": "WXUMini_GlitchPulses_Behaviour_Modify_Surface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "surfacesModifiersArray",
+      "group": "Time-based Morpher Parameter Modifiers",
+      "name": "Beat Glitch Modify",
+      "registeredClass": "WXUMini_BeatGlitch_Behaviour_Modify_Surface",
+      "type": "SURFACE",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "eventProcesses",
+      "group": "Module 1V/Oct Events",
+      "name": "Note 1V/Oct",
+      "registeredClass": "WXUKlangModuleNoteOnEvent",
+      "type": "EVENT",
+      "library": null,
+      "processView": "WXUTimeLineModuleNoteOnEventView"
+    },
+    {
+      "sourceMethod": "eventProcesses",
+      "group": "Module 1V/Oct Events",
+      "name": "Micro Note 1V/Oct",
+      "registeredClass": "WXUKlangModuleMicroToneNoteOnEvent",
+      "type": "EVENT",
+      "library": null,
+      "processView": "WXUTimeLineModuleMicroToneNoteOnEventView"
+    },
+    {
+      "sourceMethod": "eventProcesses",
+      "group": "Module 1V/Oct Events",
+      "name": "Slew 1V/Oct",
+      "registeredClass": "WXUKlangModuleSlewedNoteOnEvent",
+      "type": "EVENT",
+      "library": null,
+      "processView": "WXUTimeLineModuleSlewedNoteOnEventView"
+    },
+    {
+      "sourceMethod": "eventProcesses",
+      "group": "Module 1V/Oct Events",
+      "name": "Note 1V/OCT + VCA",
+      "registeredClass": "WXUGangBangOneVoltVCAMidiProcess",
+      "type": "PROCESS",
+      "library": null,
+      "processView": "WXUTimeLineOneVoltVCAView"
+    },
+    {
+      "sourceMethod": "semiModularProcesses",
+      "group": "SEMI MODULARS",
+      "name": "Black Cooperation ISE-NIN + Breakout",
+      "registeredClass": "WXUGangBangSemiModularBlackCorpVoiceBreak",
+      "type": "PROCESS",
+      "library": null,
+      "processView": "WXUSemiModularBlackCorpVoiceBreakView"
+    },
+    {
+      "sourceMethod": "semiModularProcesses",
+      "group": "SEMI MODULARS",
+      "name": "Moog DFAM",
+      "registeredClass": "WXUGangBangSemiModularDFAM",
+      "type": "PROCESS",
+      "library": null,
+      "processView": "WXUSemiModularDFAMView"
+    },
+    {
+      "sourceMethod": "semiModularProcesses",
+      "group": "SEMI MODULARS",
+      "name": "Moog Mother",
+      "registeredClass": "WXUGangBangSemiModularMother",
+      "type": "PROCESS",
+      "library": null,
+      "processView": "WXUSemiModularMotherView"
+    },
+    {
+      "sourceMethod": "semiModularProcesses",
+      "group": "SEMI MODULARS",
+      "name": "Moog Subharmonicon",
+      "registeredClass": "WXUGangBangSemiModularSubharmonicon",
+      "type": "PROCESS",
+      "library": null,
+      "processView": "WXUSemiModularSubharmoniconView"
+    },
+    {
+      "sourceMethod": "utilityProcesses",
+      "group": "Utilities",
+      "name": "Mixer",
+      "registeredClass": "WXUGangKlangMIXER",
+      "type": "PROCESS",
+      "library": null,
+      "processView": "WXUTimeLineMixerProcessView"
+    },
+    {
+      "sourceMethod": "utilityProcesses",
+      "group": "Utilities",
+      "name": "Trigger Delay",
+      "registeredClass": "WXUGangBangDELAY",
+      "type": "PROCESS",
+      "library": null,
+      "processView": "WXUTimeLineDELAYProcessView"
+    },
+    {
+      "sourceMethod": "utilityProcesses",
+      "group": "Utilities",
+      "name": "BPM",
+      "registeredClass": "WXUGangBangBPM",
+      "type": "PROCESS",
+      "library": null,
+      "processView": "WXUTimeLineBPMProcessView"
+    },
+    {
+      "sourceMethod": "bangProcesses",
+      "group": "PROCESSES",
+      "name": "Wavetable Process",
+      "registeredClass": "WXUGangKlangUserPlotProcess",
+      "type": "PROCESS",
+      "library": "PLOTS",
+      "processView": "WXUTimeLineUserPlotProcessView"
+    },
+    {
+      "sourceMethod": "bangProcesses",
+      "group": "PROCESSES",
+      "name": "ADSR Process",
+      "registeredClass": "WXUGangBangADSRProcess",
+      "type": "PROCESS",
+      "library": "ADSR",
+      "processView": "WXUTimeLineADSRProcessView"
+    },
+    {
+      "sourceMethod": "bangProcesses",
+      "group": "PROCESSES",
+      "name": "1V/OCT ADSR",
+      "registeredClass": "WXUGangBangOneVoltADSRVCAMidiProcess",
+      "type": "PROCESS",
+      "library": "PROCESS",
+      "processView": "WXUTimeLineOneVoltADSRProcessView"
+    },
+    {
+      "sourceMethod": "bangProcesses",
+      "group": "Excitables",
+      "name": "Impulse",
+      "registeredClass": "WXUGangKlangImpulseProcess",
+      "type": "PROCESS",
+      "library": "ADSR",
+      "processView": "WXUTimeLineImpulseProcessView"
+    },
+    {
+      "sourceMethod": "bangProcesses",
+      "group": "Excitables",
+      "name": "Impulse Turbulent",
+      "registeredClass": "WXUGangKlangBopImpulseProcess",
+      "type": "PROCESS",
+      "library": "ADSR",
+      "processView": "WXUTimeLineBopImpulseProcessView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "Synth Midi Players",
+      "name": "Synth Midi Renderer",
+      "registeredClass": "WXUMidiSynthRenderMidiProcess",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineMidiNotePlayerView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "Synth Midi Players",
+      "name": "Synth NoteOn/Off Responder",
+      "registeredClass": "WXUNoteOnOffMidiSynthProcess",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineMidiMonoNotePlayerView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "Synth Midi Players",
+      "name": "Midi Beat Renderer",
+      "registeredClass": "WXUGeneralMidiDrumPlayerProcess",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineKlangGeneralMidiDrumPlayerView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "Synth Midi Players",
+      "name": "Mono Seq Midi Gen",
+      "registeredClass": "WXUKlangSynthMonoSeqEvent",
+      "type": "EVENT",
+      "library": "NOTES",
+      "processView": "WXUTimeLineKlangMonoSeqEventView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "Synth Midi Monitors",
+      "name": "GM Voices",
+      "registeredClass": "WXUGeneralMidiSynthVOICEBlock",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineKlangGeneralMidiVoiceView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "Synth Midi Monitors",
+      "name": "Synth Midi Monitors (CC / Clock)",
+      "registeredClass": "WXUClockMonitorSynthProcess",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineKlangSynthMonitorView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "KORG VOLCA",
+      "name": "Volca Drum CC Block",
+      "registeredClass": "WXUVolcaDrumPartSynthCCBlock",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineVolcaDrumCCBlockView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "KORG VOLCA",
+      "name": "Volca Drum Player",
+      "registeredClass": "WXUVolcaDrumSynthProcess",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineVolcaDrumPlayerView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "KORG VOLCA",
+      "name": "Volca FM CC Block",
+      "registeredClass": "WXUVolcaFMPartSynthCCBlock",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineVolcaFMCCBlockView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "YAMAHA",
+      "name": "MU128 CC Block",
+      "registeredClass": "WXUMU128PartSynthCCBlock",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineMU128CCBlockView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "YAMAHA",
+      "name": "MU128 FX",
+      "registeredClass": "WXUMU128EffectSendBlock",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineMU128EffectSendView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "YAMAHA",
+      "name": "MU128 MASTER EQ",
+      "registeredClass": "WXUMU128EqSendBlock",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineMU128EqSendView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "YAMAHA",
+      "name": "MU128 VOICES",
+      "registeredClass": "WXUMU128PartSynthVOICEBlock",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineKlangMU128VoiceView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "YAMAHA",
+      "name": "FB01 CC Block",
+      "registeredClass": "WXUYamahaFB01CCBlock",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineYamahaFB01CCBlockView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "YAMAHA",
+      "name": "FB01 FM Block",
+      "registeredClass": "WXUYamahaFB01FMBlock",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineYamahaFB01FMBlockView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "ARTURIA",
+      "name": "ARTURIA DRUM BRUTE Player & MIDI-IN",
+      "registeredClass": "WXUArturiaDrumBruteSynthProcess",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineArturiaDrumBrutePlayerView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "ROLAND",
+      "name": "ROLAND TR08 CC Block",
+      "registeredClass": "WXURolandTR08CCBlock",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineRolandTR08CCBlockView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "ROLAND",
+      "name": "ROLAND TR08 Drum Player",
+      "registeredClass": "WXURolandTR08SynthProcess",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineRolandTR08PlayerView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "ROLAND",
+      "name": "ROLAND SOUND CANVAS CC Block",
+      "registeredClass": "WXUSoundCanvasCCBlock",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineSoundCanvasCCBlockView"
+    },
+    {
+      "sourceMethod": "synthProcesses",
+      "group": "ROLAND",
+      "name": "INTEGRA-7 CC Block",
+      "registeredClass": "WXUIntegraSynthCCBlock",
+      "type": "SYNTH",
+      "library": null,
+      "processView": "WXUTimeLineIntegraSynthCCBlockView"
+    },
+    {
+      "sourceMethod": "moduleEventsArray",
+      "group": null,
+      "name": "Module-CV Event Algo 1",
+      "registeredClass": "WXFH214BitEvent",
+      "type": "MODULE_EVENT",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "moduleEventsArray",
+      "group": null,
+      "name": "Module-CV Event + Release Algo 1",
+      "registeredClass": "WXFH214BitReleaseEvent",
+      "type": "MODULE_EVENT",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "moduleEventsArray",
+      "group": null,
+      "name": "Module-CV Event Algorithm 2",
+      "registeredClass": "WXFH214BitModuleEvent",
+      "type": "MODULE_EVENT",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "moduleEventsArray",
+      "group": null,
+      "name": "Module-CV Event Smoothing Algo 3",
+      "registeredClass": "WXFH214BitAttackSlewEvent",
+      "type": "MODULE_EVENT",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "moduleEventsArray",
+      "group": null,
+      "name": "Module-CV Event Smoothing Algo 4",
+      "registeredClass": "WXFH214BitSlewReleaseEvent",
+      "type": "MODULE_EVENT",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "MORPHERS",
+      "name": "Sine Wave",
+      "registeredClass": "WXCalculatorSineWave",
+      "type": "EVENT",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "MORPHERS",
+      "name": "Cosine Wave",
+      "registeredClass": "WXCalculatorCosineWave",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "MORPHERS",
+      "name": "Saw Wave",
+      "registeredClass": "WXCalculatorSawWave",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "MORPHERS",
+      "name": "Square Wave",
+      "registeredClass": "WXCalculatorSquareWave",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "MORPHERS",
+      "name": "Ramp Wave",
+      "registeredClass": "WXCalculatorRampWave",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "MORPHERS",
+      "name": "Warped Sine",
+      "registeredClass": "WXCalculatorSmoothSine",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Noise",
+      "name": "Noise",
+      "registeredClass": "WXUCalculatorNoise",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Noise",
+      "name": "Chunky Noise",
+      "registeredClass": "WXUCalculatorGrainNoise",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Noise",
+      "name": "Pink Noise",
+      "registeredClass": "WXCalculatorsPINKNOISE",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Noise",
+      "name": "Random Walk",
+      "registeredClass": "WXCalculatorRandomWalk",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Extended",
+      "name": "Plot Morpher",
+      "registeredClass": "WXUCalculatorPlotter",
+      "type": "MORPHER",
+      "library": "NONE",
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Exponentials",
+      "name": "Exponential",
+      "registeredClass": "WXCalculatorExponential",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Exponentials",
+      "name": "Exponential Mirror",
+      "registeredClass": "WXCalculatorExponentialMirror",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Exponentials",
+      "name": "Log",
+      "registeredClass": "WXCalculatorLog",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Exponentials",
+      "name": "Log Mirror",
+      "registeredClass": "WXCalculatorLogMirror",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Exponentials",
+      "name": "Exp-Log Shaper",
+      "registeredClass": "WXUCalculatorExpLogShaper",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Exponentials",
+      "name": "Log-Exp Shaper",
+      "registeredClass": "WXUCalculatorLogExpShaper",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "4 Parts",
+      "name": "Four Sine",
+      "registeredClass": "WXUCalculatorFourSine",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "4 Parts",
+      "name": "Four Part Ramp",
+      "registeredClass": "WXUCalculator4PartRamp",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "4 Parts",
+      "name": "Four Part Exponential",
+      "registeredClass": "WXUCalculator4PartExponential",
+      "type": "MORPHER",
+      "library": "NONE",
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Attack Decay Release",
+      "name": "ADR Ramp",
+      "registeredClass": "WXUCalculatorADRRamp",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Attack Decay Release",
+      "name": "ADR Exponential",
+      "registeredClass": "WXUCalculatorADRExponential",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Other",
+      "name": "Random Lines",
+      "registeredClass": "WXCalculatorRandomLines",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Other",
+      "name": "Verhurst",
+      "registeredClass": "WXCalculatorVerhurst",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Other",
+      "name": "Waver",
+      "registeredClass": "WXCalculatorModulatedWaver",
+      "type": "MORPHER",
+      "library": null,
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Other",
+      "name": "Release",
+      "registeredClass": "WXUCalculatorRelease",
+      "type": "MORPHER",
+      "library": "NONE",
+      "processView": null
+    },
+    {
+      "sourceMethod": "morphersArray",
+      "group": "Other",
+      "name": "Exp-Release 􁘳",
+      "registeredClass": "WXUCalculatorExpRelease",
+      "type": "MORPHER",
+      "library": "NONE",
+      "processView": null
+    }
+  ]
+}

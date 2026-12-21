@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "latestSnapshot": "2026-12-21_01.json",
+  "receivedDate": "2026-12-21",
+  "sourceRevisionDate": null,
+  "registrationCount": 216,
+  "sourceFiles": [
+    {
+      "name": "WXUMaterialsManager.m",
+      "sha256": "0cbc80eadf899bbf8e242206203fc56934775524819ff266f9a8ef55f1523d80"
+    },
+    {
+      "name": "WXUMaterialsManager.h",
+      "sha256": "9246691f819661e0f1bd16d4586ca126424a357a045963d14ecf7fe89503351d"
+    }
+  ]
+}
