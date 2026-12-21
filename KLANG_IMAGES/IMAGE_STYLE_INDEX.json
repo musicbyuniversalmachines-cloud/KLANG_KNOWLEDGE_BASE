@@ -1016,6 +1016,22 @@
     "WXUTimeLineKlangGeneralMidiDrumPlayerView/01.png": {
       "displayMode": "DARK_MODE",
       "gitBlobSha": "0e57e8902976f30670f889a69dab853282c73b7d"
+    },
+    "WXUTimeLineKlangSynthDrumPlayerView/01.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "bc519811115ca5df436f517c4535feb65e890a5e"
+    },
+    "WXUTimeLineKlangSynthDrumPlayerView/02.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "090d3f9bc1a815c3c96b826a801ab9e337a46fec"
+    },
+    "WXUTimeLineKlangSynthDrumPlayerView/03.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "ff9c82837479f401b2f2b65600ebd1374c61d73a"
+    },
+    "WXUTimeLineKlangSynthDrumPlayerView/04.png": {
+      "displayMode": "DARK_MODE",
+      "gitBlobSha": "4a09a8156454f08c6f5a30f5a5ab590064054669"
     }
   }
 }

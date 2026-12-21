@@ -2604,6 +2604,18 @@
       "style": "PENDING",
       "images": "REFERENCED",
       "examples": "PENDING"
+    },
+    "WXUMidiGuideGenericSynthPlayer": {
+      "registration": "EXTRACTED",
+      "inheritance": "PENDING",
+      "family": "PENDING",
+      "interface": "PENDING",
+      "properties": "PENDING",
+      "behaviour": "PENDING",
+      "semantic": "PENDING",
+      "style": "PENDING",
+      "images": "REFERENCED",
+      "examples": "PENDING"
     }
   }
 }

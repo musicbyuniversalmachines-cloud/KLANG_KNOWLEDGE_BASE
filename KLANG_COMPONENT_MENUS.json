@@ -1813,6 +1813,21 @@
         "registrationKey": "__CLASS",
         "knowledgeRef": "WXUMidiGuideGenericSynthCCBlock",
         "visualClass": "WXUTimeLineGenericSynthCCBlockView"
+      },
+      {
+        "class": "WXUMidiGuideGenericSynthPlayer",
+        "name": "SUB_Midi_Synth_PLAYER_Block",
+        "menu": "synthProcesses",
+        "menuGroup": "SYNTHS & CCs",
+        "type": "SYNTH",
+        "library": null,
+        "sourceMethod": "synthProcesses",
+        "processView": "WXUTimeLineKlangSynthDrumPlayerView",
+        "registrationKind": "DYNAMIC_TEMPLATE",
+        "registrationKey": "__CLASS",
+        "bindingProvenance": "OWNER_CONFIRMED_CURRENT_MODEL_AND_VIEW",
+        "knowledgeRef": "WXUMidiGuideGenericSynthPlayer",
+        "visualClass": "WXUTimeLineKlangSynthDrumPlayerView"
       }
     ],
     "moduleEventsArray": [

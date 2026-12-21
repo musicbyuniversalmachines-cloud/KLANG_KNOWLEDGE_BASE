@@ -1002,6 +1002,10 @@
     "WXUMidiGuideGenericSynthCCBlock": {
       "imageRef": "WXUTimeLineGenericSynthCCBlockView",
       "sharedImageRefs": []
+    },
+    "WXUMidiGuideGenericSynthPlayer": {
+      "imageRef": "WXUTimeLineKlangSynthDrumPlayerView",
+      "sharedImageRefs": []
     }
   }
 }

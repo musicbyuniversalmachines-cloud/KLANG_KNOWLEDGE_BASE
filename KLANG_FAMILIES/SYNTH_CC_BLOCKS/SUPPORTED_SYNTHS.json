@@ -22,7 +22,28 @@
           "captureKind": "GENERAL"
         }
       ],
-      "mastersByStyle": {}
+      "mastersByStyle": {},
+      "modules": {
+        "DRUM_PLAYER": {
+          "moduleType": "DRUM_PLAYER",
+          "registeredClass": "WXUMidiGuideGenericSynthPlayer",
+          "visualClass": "WXUTimeLineKlangSynthDrumPlayerView",
+          "knowledgeRef": "WXUMidiGuideGenericSynthPlayer",
+          "imageRef": "WXUTimeLineKlangSynthDrumPlayerView",
+          "historyRef": "WXUTimeLineKlangSynthDrumPlayerView/IMAGE_HISTORY.json",
+          "bindingProvenance": "OWNER_CONFIRMED_GENERIC_PLAYER",
+          "bindingConfirmedDate": "2026-12-21",
+          "captures": [
+            {
+              "imageRef": "WXUTimeLineKlangSynthDrumPlayerView/03.png",
+              "gitBlobSha": "ff9c82837479f401b2f2b65600ebd1374c61d73a",
+              "displayMode": "DARK_MODE",
+              "captureKind": "GENERAL"
+            }
+          ],
+          "mastersByStyle": {}
+        }
+      }
     },
     "YAMAHA_MU128": {
       "manufacturer": "Yamaha",
@@ -76,7 +97,30 @@
           "captureKind": "GENERAL"
         }
       ],
-      "mastersByStyle": {}
+      "mastersByStyle": {},
+      "modules": {
+        "DRUM_PLAYER": {
+          "moduleType": "DRUM_PLAYER",
+          "registeredClass": "WXUMidiGuideGenericSynthPlayer",
+          "visualClass": "WXUTimeLineKlangSynthDrumPlayerView",
+          "knowledgeRef": "WXUMidiGuideGenericSynthPlayer",
+          "imageRef": "WXUTimeLineKlangSynthDrumPlayerView",
+          "historyRef": "WXUTimeLineKlangSynthDrumPlayerView/IMAGE_HISTORY.json",
+          "bindingProvenance": "OWNER_CONFIRMED_GENERIC_PLAYER",
+          "bindingConfirmedDate": "2026-12-21",
+          "visibleHardwareAlias": "TR80",
+          "aliasProvenance": "OWNER_CONFIRMED_SAME_TR_08_HARDWARE",
+          "captures": [
+            {
+              "imageRef": "WXUTimeLineKlangSynthDrumPlayerView/01.png",
+              "gitBlobSha": "bc519811115ca5df436f517c4535feb65e890a5e",
+              "displayMode": "DARK_MODE",
+              "captureKind": "GENERAL"
+            }
+          ],
+          "mastersByStyle": {}
+        }
+      }
     },
     "ERICA_SYNTHS_LXR_02": {
       "manufacturer": "Erica Synths",
@@ -96,7 +140,28 @@
           "captureKind": "GENERAL"
         }
       ],
-      "mastersByStyle": {}
+      "mastersByStyle": {},
+      "modules": {
+        "DRUM_PLAYER": {
+          "moduleType": "DRUM_PLAYER",
+          "registeredClass": "WXUMidiGuideGenericSynthPlayer",
+          "visualClass": "WXUTimeLineKlangSynthDrumPlayerView",
+          "knowledgeRef": "WXUMidiGuideGenericSynthPlayer",
+          "imageRef": "WXUTimeLineKlangSynthDrumPlayerView",
+          "historyRef": "WXUTimeLineKlangSynthDrumPlayerView/IMAGE_HISTORY.json",
+          "bindingProvenance": "OWNER_CONFIRMED_GENERIC_PLAYER",
+          "bindingConfirmedDate": "2026-12-21",
+          "captures": [
+            {
+              "imageRef": "WXUTimeLineKlangSynthDrumPlayerView/04.png",
+              "gitBlobSha": "4a09a8156454f08c6f5a30f5a5ab590064054669",
+              "displayMode": "DARK_MODE",
+              "captureKind": "GENERAL"
+            }
+          ],
+          "mastersByStyle": {}
+        }
+      }
     },
     "DREADBOX_NYMPHES": {
       "manufacturer": "Dreadbox",
@@ -222,6 +287,38 @@
         }
       ],
       "mastersByStyle": {}
+    },
+    "ARTURIA_DRUMBRUTE_IMPACT": {
+      "manufacturer": "Arturia",
+      "model": "DrumBrute Impact",
+      "registeredClass": null,
+      "visualClass": null,
+      "knowledgeRef": null,
+      "imageRef": null,
+      "historyRef": null,
+      "captures": [],
+      "mastersByStyle": {},
+      "modules": {
+        "DRUM_PLAYER": {
+          "moduleType": "DRUM_PLAYER",
+          "registeredClass": "WXUMidiGuideGenericSynthPlayer",
+          "visualClass": "WXUTimeLineKlangSynthDrumPlayerView",
+          "knowledgeRef": "WXUMidiGuideGenericSynthPlayer",
+          "imageRef": "WXUTimeLineKlangSynthDrumPlayerView",
+          "historyRef": "WXUTimeLineKlangSynthDrumPlayerView/IMAGE_HISTORY.json",
+          "bindingProvenance": "OWNER_CONFIRMED_GENERIC_PLAYER",
+          "bindingConfirmedDate": "2026-12-21",
+          "captures": [
+            {
+              "imageRef": "WXUTimeLineKlangSynthDrumPlayerView/02.png",
+              "gitBlobSha": "090d3f9bc1a815c3c96b826a801ab9e337a46fec",
+              "displayMode": "DARK_MODE",
+              "captureKind": "GENERAL"
+            }
+          ],
+          "mastersByStyle": {}
+        }
+      }
     }
   },
   "moduleConvention": {

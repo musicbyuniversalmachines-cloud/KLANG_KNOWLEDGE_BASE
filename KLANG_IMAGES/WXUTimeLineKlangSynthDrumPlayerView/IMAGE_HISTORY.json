@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "visualClass": "WXUTimeLineKlangSynthDrumPlayerView",
+  "latestCapture": "04.png",
+  "latestBasis": "captureDate",
+  "captures": [
+    {
+      "filename": "01.png",
+      "registeredClass": "WXUMidiGuideGenericSynthPlayer",
+      "hardwareProfileId": "ROLAND_TR_08",
+      "moduleType": "DRUM_PLAYER",
+      "visibleTitle": "ROLAND TR80 MIDI-IN MONITOR",
+      "identityProvenance": "OWNER_CONFIRMED_GENERIC_PLAYER",
+      "identityConfirmedDate": "2026-12-21",
+      "visibleHardwareAlias": "TR80",
+      "aliasProvenance": "OWNER_CONFIRMED_SAME_TR_08_HARDWARE",
+      "captureDate": "2026-12-21T18:05:00",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 18.05.00.png",
+      "sourceDimensions": [
+        2048,
+        1317
+      ],
+      "cropRectangle": {
+        "x": 804,
+        "y": 184,
+        "width": 497,
+        "height": 370
+      },
+      "dimensions": [
+        497,
+        370
+      ],
+      "variant": "Sixteen visible drum labels",
+      "sha256": "3a247712435f87afa69152f13c8d954f8a3263744ba6ffc012740601c7a740e9",
+      "gitBlobSha": "bc519811115ca5df436f517c4535feb65e890a5e",
+      "captureGroup": "921414a402c2efc31867a91aed43b46350824a92bfa86eff5f627d61f55b8019",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "GENERAL",
+      "captureKindProvenance": "OWNER_SELECTED_GENERAL",
+      "captureKindConfirmedDate": "2026-12-21"
+    },
+    {
+      "filename": "02.png",
+      "registeredClass": "WXUMidiGuideGenericSynthPlayer",
+      "hardwareProfileId": "ARTURIA_DRUMBRUTE_IMPACT",
+      "moduleType": "DRUM_PLAYER",
+      "visibleTitle": "DRUM BRUTE IMPACT PLAYER & MIDI-IN MONITOR",
+      "identityProvenance": "OWNER_CONFIRMED_GENERIC_PLAYER",
+      "identityConfirmedDate": "2026-12-21",
+      "captureDate": "2026-12-21T18:05:00",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 18.05.00.png",
+      "sourceDimensions": [
+        2048,
+        1317
+      ],
+      "cropRectangle": {
+        "x": 1443,
+        "y": 186,
+        "width": 498,
+        "height": 275
+      },
+      "dimensions": [
+        498,
+        275
+      ],
+      "variant": "Ten visible drum labels",
+      "sha256": "b38331c7abbcedf46b571c2af450775481e7ecc897bdd81f95325120588d0150",
+      "gitBlobSha": "090d3f9bc1a815c3c96b826a801ab9e337a46fec",
+      "captureGroup": "921414a402c2efc31867a91aed43b46350824a92bfa86eff5f627d61f55b8019",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "GENERAL",
+      "captureKindProvenance": "OWNER_SELECTED_GENERAL",
+      "captureKindConfirmedDate": "2026-12-21"
+    },
+    {
+      "filename": "03.png",
+      "registeredClass": "WXUMidiGuideGenericSynthPlayer",
+      "hardwareProfileId": "KORG_VOLCA_DRUM",
+      "moduleType": "DRUM_PLAYER",
+      "visibleTitle": "VOLCA DRUM PLAYER",
+      "identityProvenance": "OWNER_CONFIRMED_GENERIC_PLAYER",
+      "identityConfirmedDate": "2026-12-21",
+      "captureDate": "2026-12-21T18:05:00",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 18.05.00.png",
+      "sourceDimensions": [
+        2048,
+        1317
+      ],
+      "cropRectangle": {
+        "x": 822,
+        "y": 620,
+        "width": 391,
+        "height": 232
+      },
+      "dimensions": [
+        391,
+        232
+      ],
+      "variant": "Six part labels",
+      "sha256": "b3ee310a935383edcdfee1c17f644d66b9aff41f20e4af3dcaf4a7288d56de07",
+      "gitBlobSha": "ff9c82837479f401b2f2b65600ebd1374c61d73a",
+      "captureGroup": "921414a402c2efc31867a91aed43b46350824a92bfa86eff5f627d61f55b8019",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "GENERAL",
+      "captureKindProvenance": "OWNER_SELECTED_GENERAL",
+      "captureKindConfirmedDate": "2026-12-21"
+    },
+    {
+      "filename": "04.png",
+      "registeredClass": "WXUMidiGuideGenericSynthPlayer",
+      "hardwareProfileId": "ERICA_SYNTHS_LXR_02",
+      "moduleType": "DRUM_PLAYER",
+      "visibleTitle": "ERICA SYNTHS LXR-02 DRUM SYNTH PLAYER",
+      "identityProvenance": "OWNER_CONFIRMED_GENERIC_PLAYER",
+      "identityConfirmedDate": "2026-12-21",
+      "captureDate": "2026-12-21T18:05:00",
+      "captureDateEvidence": "source filename (local time; timezone not encoded)",
+      "ingestionDate": "2026-12-21",
+      "sourceFilename": "Screenshot 2026-12-21 at 18.05.00.png",
+      "sourceDimensions": [
+        2048,
+        1317
+      ],
+      "cropRectangle": {
+        "x": 809,
+        "y": 901,
+        "width": 497,
+        "height": 243
+      },
+      "dimensions": [
+        497,
+        243
+      ],
+      "variant": "Eight visible voice/engine labels",
+      "sha256": "8c8a4d743dd3adb84f2c77fbf135206c527e15687fe76292725ecff81ed206ec",
+      "gitBlobSha": "4a09a8156454f08c6f5a30f5a5ab590064054669",
+      "captureGroup": "921414a402c2efc31867a91aed43b46350824a92bfa86eff5f627d61f55b8019",
+      "displayMode": "DARK_MODE",
+      "displayModeProvenance": "OWNER_DECLARED",
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "GENERAL",
+      "captureKindProvenance": "OWNER_SELECTED_GENERAL",
+      "captureKindConfirmedDate": "2026-12-21"
+    }
+  ],
+  "latestAsAddedCapture": null,
+  "latestAsAddedBasis": null,
+  "mastersByComponentAndStyle": {},
+  "mastersByHardwareProfileAndStyle": {},
+  "masterPromotionHistory": []
+}
