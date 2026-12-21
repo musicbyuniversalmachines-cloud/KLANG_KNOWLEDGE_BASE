@@ -78,3 +78,17 @@
 .ug-guide-group { scroll-margin-top:24px; }
 .ug-guide-group + .ug-guide-group { margin-top:clamp(40px,6vw,80px); }
 .ug-guide-group h2 { color:var(--ug-accent); font-size:clamp(18px,2.1vw,28px); font-weight:400; letter-spacing:.065em; margin:0 0 16px; }
+
+/* Searchable component-guide index. The list remains usable without JavaScript. */
+.ug-search { max-width:640px; margin:0 0 24px; }
+.ug-search label { display:block; color:var(--fg); font-size:14px; margin:0 0 10px; }
+.ug-search-controls { display:flex; gap:10px; }
+.ug-search-controls input { min-width:0; flex:1; background:#101010; border:1px solid #555; border-radius:4px; color:var(--fg); font:inherit; font-size:16px; padding:12px 14px; }
+.ug-search-controls input::placeholder { color:#999; }
+.ug-search-controls input:focus-visible,.ug-search-controls button:focus-visible { outline:2px solid var(--ug-accent); outline-offset:2px; }
+.ug-search-controls button { background:transparent; border:1px solid #555; border-radius:4px; color:var(--fg); font:inherit; font-size:13px; padding:0 16px; cursor:pointer; }
+.ug-search-controls button:hover:not(:disabled) { border-color:var(--ug-accent); color:var(--ug-accent); }
+.ug-search-controls button:disabled { opacity:.45; cursor:default; }
+.ug-search-results { font-size:12px; color:var(--muted); margin:10px 0 0; min-height:1.3em; }
+.ug-no-results { color:var(--muted); margin:24px 0; font-size:16px; }
+.ug-search[hidden],.ug-no-results[hidden],.ug-guide-group[hidden],.ug-guide-row[hidden],.ug-index-navigation a[hidden],.ug-index-navigation[hidden] { display:none !important; }
