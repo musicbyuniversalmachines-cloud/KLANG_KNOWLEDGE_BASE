@@ -45,3 +45,20 @@
 .ug-note { color:var(--muted); border-top:1px solid var(--line); font-size:14px; line-height:1.6; padding:20px 0 30px; max-width:85ch; }
 @media(max-width:500px) { .ug-controls > div { grid-template-columns:1fr; gap:6px; } .ug-contents { gap:10px 16px; } }
 @media print { .ug-contents { display:none; } .ug-hero-figure { background:#fff; } .ug-lead p,.ug-lead .ug-summary,.ug-controls dt,.ug-controls dd,.ug-steps,.ug-note,.ug-figure figcaption { color:#111; } }
+
+/* Component thumbnail on guide index rows. */
+.ug-guide-thumb { flex:0 0 clamp(112px,13vw,176px); aspect-ratio:1.55; display:grid; place-items:center; background:#101010; border:1px solid var(--line); border-radius:5px; padding:7px; overflow:hidden; }
+.ug-guide-thumb img { display:block; width:100%; height:100%; object-fit:contain; }
+.ug-guide-copy { flex:1; min-width:0; }
+.ug-guide-row > span { flex:0 0 auto; }
+@media(max-width:600px) {
+  .ug-guide-row { gap:12px; padding:20px 0; }
+  .ug-guide-thumb { flex-basis:94px; padding:4px; }
+  .ug-guide-row h3 { font-size:clamp(20px,5vw,30px); }
+  .ug-guide-row p { font-size:13px; }
+  .ug-guide-row > span { font-size:24px; }
+}
+@media(max-width:350px) {
+  .ug-guide-thumb { flex-basis:72px; }
+  .ug-guide-row { gap:8px; }
+}
