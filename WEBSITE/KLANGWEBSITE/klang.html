@@ -117,13 +117,13 @@
 .klang-synth-list p { margin:0; color:var(--muted); font:400 clamp(14px,1.35vw,20px)/1.5 Arial,Helvetica,sans-serif; overflow-wrap:break-word; }
 @media(max-width:1000px) { .klang-synth-list { grid-column:1/-1; } }
 #drum-renderers .klang-synth-list { grid-column:1/-1; }
-.klang-drum-demo { grid-column:span 3; min-width:0; align-self:start; }
+.klang-drum-intro { grid-column:1/-1; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(18px,2.3vw,34px); align-items:start; }
+.klang-drum-intro-copy { min-width:0; }
+.klang-drum-intro .klang-beat-renderer { width:calc((100% - clamp(18px,2.3vw,34px)) / 2); }
+.klang-drum-demo { min-width:0; align-self:start; }
 .klang-drum-demo iframe { display:block; width:100%; aspect-ratio:16/9; border:0; border-radius:12px; background:#171717; }
-@media(max-width:1000px) { .klang-drum-demo { grid-column:span 2; } }
-@media(max-width:650px) {
-  #drum-renderers .klang-beat-renderer { grid-column:1/-1; width:100%; max-width:340px; }
-  .klang-drum-demo { grid-column:1/-1; }
-}
+@media(max-width:1000px) { .klang-drum-intro .klang-beat-renderer { width:100%; max-width:340px; } }
+@media(max-width:650px) { .klang-drum-intro { grid-template-columns:minmax(0,1fr); } }
 
 /* Supported instruments use the same gallery tiles and responsive layout. */
 .klang-instrument-group + .klang-instrument-group { margin-top:clamp(36px,5vw,64px); }
@@ -750,15 +750,19 @@
     </div>
   </section>
   <section class="klang-component-gallery" id="drum-renderers" aria-labelledby="drum-renderers-title">
-    <h2 id="drum-renderers-title">DRUM RENDERERS.</h2>
-    <p class="klang-component-gallery-note">General-purpose and instrument-specific MIDI drum renderers.</p>
     <div class="klang-behaviour-grid" aria-label="Drum renderers">
-      <figure class="klang-behaviour-tile klang-beat-renderer">
+      <div class="klang-drum-intro">
+        <div class="klang-drum-intro-copy">
+          <h2 id="drum-renderers-title">DRUM RENDERERS.</h2>
+          <p class="klang-component-gallery-note">General-purpose and instrument-specific MIDI drum renderers.</p>
+          <figure class="klang-behaviour-tile klang-beat-renderer">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineKlangGeneralMidiDrumPlayerViewTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
         <figcaption><span class="klang-behaviour-name">MIDI Beat Renderer</span><span class="klang-behaviour-description">General-purpose MIDI drum triggering with named drum sounds.</span></figcaption>
-      </figure>
-      <div class="klang-drum-demo">
+          </figure>
+        </div>
+        <div class="klang-drum-demo">
         <iframe src="https://www.youtube-nocookie.com/embed/_TnGlIuYeWo" title="KLANG drum renderer demonstration" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
       </div>
       <figure class="klang-behaviour-tile">
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineKlangSynthDrumPlayerView_KORG_VOLCA_DRUMTHUMB.png" width="320" height="220" alt="" loading="lazy" decoding="async"></div>
