@@ -103,8 +103,8 @@
 .klang-component-gallery-note { margin:0 0 clamp(24px,4vw,48px); color:var(--muted); font:400 clamp(14px,1.3vw,18px)/1.5 Arial,Helvetica,sans-serif; }
 .klang-behaviour-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); column-gap:clamp(18px,2.3vw,34px); row-gap:clamp(28px,3.3vw,48px); width:100%; }
 .klang-behaviour-tile { margin:0; min-width:0; }
-.klang-behaviour-image { background:#171717; border:0; border-radius:12px; padding:clamp(5px,.65vw,10px); overflow:hidden; aspect-ratio:320/220; }
-.klang-behaviour-image img { display:block; width:100%; height:100%; object-fit:contain; }
+.klang-behaviour-image { --thumb-inset:clamp(5px,.65vw,10px); position:relative; background:#171717; border:0; border-radius:12px; overflow:hidden; aspect-ratio:320/220; }
+.klang-behaviour-image img { position:absolute; display:block; inset:var(--thumb-inset); width:calc(100% - 2 * var(--thumb-inset)); height:calc(100% - 2 * var(--thumb-inset)); object-fit:contain; object-position:center center; }
 .klang-behaviour-tile figcaption { margin:12px 0 0; font-family:Arial,Helvetica,sans-serif; overflow-wrap:anywhere; }
 .klang-behaviour-name { display:block; color:var(--fg); font-size:clamp(16px,1.6vw,24px); line-height:1.2; }
 .klang-behaviour-description { display:block; color:var(--muted); font-size:clamp(12px,1.15vw,16px); margin-top:5px; line-height:1.45; }
