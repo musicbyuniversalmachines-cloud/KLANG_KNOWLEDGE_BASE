@@ -33,9 +33,39 @@
       "gitBlobSha": "ae5535560f1eb0d13c718832962c04ef0d7e3cc8",
       "displayMode": "DARK_MODE",
       "displayModeProvenance": "OWNER_DECLARED",
-      "displayModeConfirmedDate": "2026-12-21"
+      "displayModeConfirmedDate": "2026-12-21",
+      "captureKind": "AS_ADDED",
+      "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+      "captureKindConfirmedDate": "2026-12-21"
     }
   ],
-  "latestAsAddedCapture": null,
-  "latestAsAddedBasis": null
+  "latestAsAddedCapture": "01.png",
+  "latestAsAddedBasis": "captureDate",
+  "mastersByComponentAndStyle": {
+    "WXUMiniBigBangButtonSurface": {
+      "DARK_MODE": {
+        "filename": "01.png",
+        "gitBlobSha": "ae5535560f1eb0d13c718832962c04ef0d7e3cc8",
+        "captureKind": "AS_ADDED",
+        "captureKindProvenance": "OWNER_DECLARED_AS_ADDED",
+        "displayMode": "DARK_MODE",
+        "captureDate": "2026-12-21T12:23:03",
+        "ingestionDate": "2026-12-21",
+        "ingestionTime": "2026-12-21T12:42:46Z",
+        "masterBasis": "OWNER_DECLARED_RETROSPECTIVE_CONFIRMATION",
+        "masterConfirmedDate": "2026-12-21"
+      }
+    }
+  },
+  "masterPromotionHistory": [
+    {
+      "registeredClass": "WXUMiniBigBangButtonSurface",
+      "displayMode": "DARK_MODE",
+      "previousFilename": null,
+      "newFilename": "01.png",
+      "gitBlobSha": "ae5535560f1eb0d13c718832962c04ef0d7e3cc8",
+      "masterBasis": "OWNER_DECLARED_RETROSPECTIVE_CONFIRMATION",
+      "promotionDate": "2026-12-21"
+    }
+  ]
 }
