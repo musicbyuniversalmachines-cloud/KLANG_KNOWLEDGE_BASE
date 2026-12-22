@@ -97,7 +97,7 @@
 }
 @media(prefers-reduced-motion:reduce) { .klang-carousel-track { transition:none; } }
 
-/* Standalone component gallery below the carousel. */
+/* Standalone component gallery. */
 .klang-component-gallery { margin-top:clamp(40px,6vw,90px); padding-top:clamp(20px,3vw,36px); border-top:1px solid var(--line); }
 .klang-component-gallery h2 { margin:0 0 14px; color:var(--fg); font:800 clamp(32px,5vw,72px)/.98 Arial,Helvetica,sans-serif; letter-spacing:-.055em; }
 .klang-component-gallery-note { margin:0 0 clamp(24px,4vw,48px); color:var(--muted); font:400 clamp(14px,1.3vw,18px)/1.5 Arial,Helvetica,sans-serif; }
@@ -654,41 +654,6 @@
       </div>
     </section>
   </div>
-  <section class="klang-carousel" aria-label="About KLANG highlights" aria-roledescription="carousel">
-    <div class="klang-carousel-viewport">
-      <div class="klang-carousel-track" id="klang-carousel-track">
-        <article class="klang-slide" aria-roledescription="slide" aria-label="1 of 3">
-          <div class="klang-slide-copy">
-            <h2>BUILD<br>MACHINES.</h2>
-            <p>Build your own musical machines from a collection of interconnected components.</p>
-            <p>Bring hardware and software together as a single instrument.</p>
-          </div>
-          <div class="klang-slide-media" aria-hidden="true">IMAGE</div>
-        </article>
-        <article class="klang-slide" aria-roledescription="slide" aria-label="2 of 3">
-          <div class="klang-slide-copy">
-            <h2>EXTENDED<br>MIDI.</h2>
-            <p>Explore new ways to work with the machines you already own.</p>
-            <p>Use MIDI and control voltage as materials for experimentation and performance.</p>
-          </div>
-          <div class="klang-slide-media" aria-hidden="true">IMAGE</div>
-        </article>
-        <article class="klang-slide" aria-roledescription="slide" aria-label="3 of 3">
-          <div class="klang-slide-copy">
-            <h2>MUSICAL<br>BEHAVIOURS.</h2>
-            <p>Construct musical processes that evolve, interact and change over time.</p>
-            <p>Design the behaviour of a room full of machines.</p>
-          </div>
-          <div class="klang-slide-media" aria-hidden="true">IMAGE</div>
-        </article>
-      </div>
-    </div>
-    <div class="klang-carousel-controls" role="group" aria-label="Choose carousel page">
-      <button type="button" aria-label="Slide 1 of 3" aria-current="true" aria-controls="klang-carousel-track"></button>
-      <button type="button" aria-label="Slide 2 of 3" aria-current="false" aria-controls="klang-carousel-track"></button>
-      <button type="button" aria-label="Slide 3 of 3" aria-current="false" aria-controls="klang-carousel-track"></button>
-    </div>
-  </section>
   <section class="klang-component-gallery" id="klang-components" aria-labelledby="klang-component-gallery-title">
     <h2 id="klang-component-gallery-title">COMPONENT EXPLORER.</h2>
     <p class="klang-component-gallery-note">Explore a selection of KLANG components. This initial collection shows components in their default, unconfigured states. Further images of components in use will be added as the collection develops.</p>
@@ -978,6 +943,41 @@
         <div class="klang-behaviour-image"><img src="IMAGES_KLANG/WXUTimeLineYamahaFB01CCBlockViewDETAIL.png" width="960" height="660" alt="" loading="lazy" decoding="async"></div>
         <figcaption><span class="klang-behaviour-name">Yamaha FB-01 FM Block</span><span class="klang-behaviour-description">Four-operator FM control — in development.</span></figcaption>
       </figure>
+    </div>
+  </section>
+  <section class="klang-carousel" aria-label="About KLANG highlights" aria-roledescription="carousel">
+    <div class="klang-carousel-viewport">
+      <div class="klang-carousel-track" id="klang-carousel-track">
+        <article class="klang-slide" aria-roledescription="slide" aria-label="1 of 3">
+          <div class="klang-slide-copy">
+            <h2>BUILD<br>MACHINES.</h2>
+            <p>Build your own musical machines from a collection of interconnected components.</p>
+            <p>Bring hardware and software together as a single instrument.</p>
+          </div>
+          <div class="klang-slide-media" aria-hidden="true">IMAGE</div>
+        </article>
+        <article class="klang-slide" aria-roledescription="slide" aria-label="2 of 3">
+          <div class="klang-slide-copy">
+            <h2>EXTENDED<br>MIDI.</h2>
+            <p>Explore new ways to work with the machines you already own.</p>
+            <p>Use MIDI and control voltage as materials for experimentation and performance.</p>
+          </div>
+          <div class="klang-slide-media" aria-hidden="true">IMAGE</div>
+        </article>
+        <article class="klang-slide" aria-roledescription="slide" aria-label="3 of 3">
+          <div class="klang-slide-copy">
+            <h2>MUSICAL<br>BEHAVIOURS.</h2>
+            <p>Construct musical processes that evolve, interact and change over time.</p>
+            <p>Design the behaviour of a room full of machines.</p>
+          </div>
+          <div class="klang-slide-media" aria-hidden="true">IMAGE</div>
+        </article>
+      </div>
+    </div>
+    <div class="klang-carousel-controls" role="group" aria-label="Choose carousel page">
+      <button type="button" aria-label="Slide 1 of 3" aria-current="true" aria-controls="klang-carousel-track"></button>
+      <button type="button" aria-label="Slide 2 of 3" aria-current="false" aria-controls="klang-carousel-track"></button>
+      <button type="button" aria-label="Slide 3 of 3" aria-current="false" aria-controls="klang-carousel-track"></button>
     </div>
   </section>
   </section>
