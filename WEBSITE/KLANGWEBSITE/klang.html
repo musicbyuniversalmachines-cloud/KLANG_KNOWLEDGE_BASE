@@ -569,16 +569,20 @@
           <button type="button" role="tab" id="augmenting-tab-examples" aria-controls="augmenting-panel-examples" aria-selected="false" tabindex="-1">EXAMPLES</button>
         </div>
         <div class="journey-panel" id="augmenting-panel-what" role="tabpanel" aria-labelledby="augmenting-tab-what" tabindex="0">
-          <div class="klang-retro-layout klang-retro" data-retro-layers data-retro-src="RETRO.json" data-initial-name="Yamaha FB-01">
+          <!-- RETRO experiment temporarily disabled: restore the original wrapper and unwrap the two inert templates to re-enable. -->
+          <!-- Original wrapper: <div class="klang-retro-layout klang-retro" data-retro-layers data-retro-src="RETRO.json" data-initial-name="Yamaha FB-01"> -->
+          <div class="klang-retro-disabled">
+            <template id="retro-disabled-background">
             <!-- Layer 1: full-area animated photograph. -->
             <div class="klang-retro-stage" aria-hidden="true">
                 <img class="klang-retro-photo" src="https://upload.wikimedia.org/wikipedia/commons/2/28/Yamaha_FB-01_%28low_resolution%29.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">
               </div>
             <!-- Layer 3: ambient synthetic SysEx hexadecimal streams. -->
             <div class="klang-retro-data-layer" aria-hidden="true"></div>
+            </template>
             <!-- Layer 4: editorial text. -->
-            <div class="klang-retro-copy">
-              <div class="klang-editorial-copy">
+            <div>
+              <div class="klang-editorial-copy klang-copy-wide">
         <p>Contemporary computation. Existing machines. New behaviours.</p>
         <p>KLANG extends the creative possibilities of classic MIDI synthesisers and analogue modular systems. Rather than replacing your instruments, it introduces new ways to control, connect and compose with them.</p>
       </div>
@@ -591,6 +595,7 @@
           <p>All without modifying the original hardware.</p>
           </div>
             </div>
+            <template id="retro-disabled-network">
             <!-- Layer 2: evolving synthesiser network. -->
             <figure class="klang-retro-nodes" data-retro-nodes data-retro-src="RETRO.json" aria-label="RETRO — animated synthesiser network">
               <div class="retro-nodes-stage">
@@ -620,6 +625,7 @@
                 <button class="retro-nodes-pause" type="button" aria-pressed="false" aria-label="Pause or resume RETRO animations" hidden>PAUSE</button>
               </figcaption>
             </figure>
+            </template>
           </div>
         </div>
         <div class="journey-panel" id="augmenting-panel-how" role="tabpanel" aria-labelledby="augmenting-tab-how" tabindex="0" hidden>
