@@ -109,6 +109,37 @@ article.component { cursor:default; }
 #panel-go:hover{background:#d90025;border-color:#d90025;color:white}
 #panel-login-feedback{min-height:1.4em;color:#ff415e;font-size:12px;letter-spacing:.04em}
 @media(max-width:480px){.panel-login-card{padding:24px}}
+
+/* Read-only Metal audit dashboard. Only public projection fields are displayed. */
+#metal-view[hidden],#status[hidden]{display:none!important}
+#metal-view .metal-title{margin:0 0 10px}
+#metal-view .metal-stats{grid-template-columns:repeat(5,minmax(0,1fr));margin:14px 0 0}
+#metal-view .metal-stats .stat{min-height:105px}
+#metal-view .metal-stats .num{font-size:clamp(27px,3vw,42px)}
+#metal-view .metal-pass{color:#8bc69a}
+#metal-view .metal-fixed{color:#76b3dc}
+#metal-view .metal-deferred{color:#e5b26d}
+#metal-view .metal-partial{color:#b2b2b2}
+#metal-view .metal-bar{height:6px;margin:10px 0 24px;background:#272727;border-radius:3px;display:flex;overflow:hidden}
+#metal-view .metal-bar .metal-pass{background:#8bc69a}
+#metal-view .metal-bar .metal-fixed{background:#76b3dc}
+#metal-view .metal-bar .metal-deferred{background:#e5b26d}
+#metal-view .metal-bar .metal-partial{background:#8a8a8a}
+#metal-view .metal-bar .metal-other{background:#686868}
+#metal-view .metal-filters{margin:18px 0 10px}
+#metal-view .metal-table{margin-top:0}
+#metal-view .metal-table th,#metal-view .metal-table td{text-align:left;white-space:normal;padding:12px 14px}
+#metal-view .metal-table td:first-child{font:13px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}
+#metal-view .metal-table td:last-child,#metal-view .metal-table th:last-child{text-align:right;white-space:nowrap}
+#metal-view .metal-table tbody tr:hover{background:#151515}
+#metal-view .metal-table-wrap{border:1px solid var(--line);border-radius:6px}
+#metal-view .metal-pill{display:inline-block;padding:3px 7px;border:1px solid currentColor;border-radius:4px;font-size:11px;letter-spacing:.035em}
+#metal-view .metal-jira{display:inline-block;border:1px solid #65503e;border-radius:4px;padding:4px 8px;white-space:nowrap}
+#metal-view .metal-jira:hover{background:#211a15;text-decoration:none}
+#metal-view .metal-empty{padding:24px;text-align:center;color:var(--muted)}
+.tabs{flex-wrap:wrap}
+@media(max-width:850px){#metal-view .metal-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:540px){#metal-view .metal-stats{grid-template-columns:repeat(2,minmax(0,1fr))}#metal-view .metal-stats .stat:first-child{grid-column:span 2}#metal-view .metal-table th,#metal-view .metal-table td{padding:10px 7px}#metal-view .metal-table td:first-child{font-size:11px}#metal-view .metal-pill{font-size:10px;padding:2px 4px}#metal-view .metal-jira{padding:3px 5px;font-size:11px}}
 </style>
 </head>
 <body>
@@ -127,7 +158,7 @@ article.component { cursor:default; }
 <main id="panel-content" hidden>
 <header><div><h1>KLANG / CONTROL PANEL</h1><p class="sub">Knowledge base · read-only inspection</p></div><div class="toolbar"><button id="refresh">Refresh data</button><button id="panel-logout" type="button">LOG OUT</button></div></header>
 <div id="status" class="status" role="status" aria-live="polite">Loading the component registry…</div>
-<div class="tabs" aria-label="Control panel views"><button id="tab-components" aria-pressed="true">COMPONENTS &amp; IMAGES</button><button id="tab-recent" aria-pressed="false">RECENT CAPTURES</button></div>
+<div class="tabs" aria-label="Control panel views"><button id="tab-components" aria-pressed="true">COMPONENTS &amp; IMAGES</button><button id="tab-recent" aria-pressed="false">RECENT CAPTURES</button><button id="tab-metal" aria-pressed="false">METAL AUDIT</button></div>
 <section id="components-view" hidden>
 <div class="stats" id="stats"></div><div class="coverage-bar" id="coverage-bar" aria-hidden="true"></div>
 <div class="summary">
@@ -146,6 +177,21 @@ article.component { cursor:default; }
 </section>
 <section id="recent-view" hidden class="recent"><div class="panel-head"><h2>RECENT IMAGE ADDITIONS</h2><span id="recent-count" class="sub"></span></div><p class="sub" style="margin:8px 0 16px">Dated IMAGE_HISTORY entries, sorted by recorded ingestion time or date. Unknown dates are not invented.</p><div id="recent-gallery" class="gallery"></div><div class="pager"><button id="more-recent" hidden>Show more</button></div></section>
 <p class="sub footer-note">This page is intentionally unlinked and requests no private Drive data. It is not access-controlled. Images and metadata are read from the public KLANG knowledge base.</p>
+<section id="metal-view" hidden aria-labelledby="metal-heading">
+ <div class="panel-head metal-title"><h2 id="metal-heading">METAL AUDIT</h2><span id="metal-asof" class="sub"></span></div>
+ <div id="metal-stats" class="stats metal-stats" aria-label="Audit progress"></div>
+ <div id="metal-bar" class="metal-bar" aria-hidden="true"></div>
+ <div class="filters metal-filters">
+  <input id="metal-search" type="search" aria-label="Search audited classes" placeholder="Search class name…">
+  <select id="metal-filter" aria-label="Filter audit progress"><option value="">All progress</option></select>
+  <span id="metal-count" class="sub"></span>
+ </div>
+ <p id="metal-status" class="status" role="status" aria-live="polite"></p>
+ <div class="table-wrap metal-table-wrap">
+  <table class="metal-table"><thead><tr><th scope="col">Class name</th><th scope="col">Progress</th><th scope="col">Jira</th></tr></thead><tbody id="metal-rows"></tbody></table>
+  <p id="metal-empty" class="metal-empty" hidden>No matching classes.</p>
+ </div>
+</section>
 </main>
 <dialog id="detail" aria-labelledby="detail-title"><div class="detail-head"><div><h2 id="detail-title"></h2><p id="detail-class" class="class-name"></p></div><button id="close-detail" aria-label="Close component details">Close ×</button></div><div id="detail-body"></div></dialog>
 <dialog id="sem-dialog" aria-labelledby="sem-name">
@@ -279,10 +325,84 @@ function renderRecent(){
  $("recent-gallery").replaceChildren(...all.slice(0,state.recentLimit).map(c=>{const master=c.registeredClass&&mastersFor(c.ref,{cls:c.registeredClass}).some(m=>m.filename===c.filename&&m.displayMode===c.displayMode);const n=captureCard(c.ref,c,master);n.classList.add("component");n.append(el("p","class-name",c.registeredClass||c.ref));n.append(link("Image history ↗",git("KLANG_IMAGES/"+c.ref)));return n}));
  if(!all.length)$("recent-gallery").append(el("p","empty",state.historyComplete?"No recorded ingestion dates available.":"Loading capture histories…"));$("more-recent").hidden=all.length<=state.recentLimit;
 }
-function setTab(tab){state.tab=tab;$("components-view").hidden=tab!=="components"||!state.rows.length;$("recent-view").hidden=tab!=="recent";$("tab-components").setAttribute("aria-pressed",tab==="components");$("tab-recent").setAttribute("aria-pressed",tab==="recent");if(tab==="recent")renderRecent()}
+function setTab(tab){
+ state.tab=tab;
+ $("components-view").hidden=tab!=="components"||!state.rows.length;
+ $("recent-view").hidden=tab!=="recent";
+ $("metal-view").hidden=tab!=="metal";
+ $("status").hidden=tab==="metal";
+ for(const name of ["components","recent","metal"]) $("tab-"+name).setAttribute("aria-pressed",tab===name);
+ if(tab==="recent")renderRecent();
+ if(tab==="metal")loadMetalAudit();
+}
 let refreshTimer;
 function queueRender(gen){clearTimeout(refreshTimer);refreshTimer=setTimeout(()=>{if(state.generation!==gen)return;renderMetrics();renderGallery();if(state.tab==="recent")renderRecent();if($("detail").open&&state.selected)renderDetail(state.selected)},250)}
 async function getJSON(path){const r=await fetch(url(path),{cache:"no-store",credentials:"omit",signal:AbortSignal.timeout(20000)});if(!r.ok){const e=new Error("HTTP "+r.status+" · "+path);e.status=r.status;throw e}return r.json()}
+// Metal audit reads the allowlisted GitHub projection only; no private finding summaries.
+const metalAuditPath="WEBSITE/KLANGWEBSITE/KLANG_METAL_AUDIT_PUBLIC.json";
+const metalLabels={
+ AUDITED_PASS:{text:"PASS",cls:"metal-pass",group:"pass"},
+ AUDITED_DEFERRED:{text:"DEFERRED",cls:"metal-deferred",group:"deferred"},
+ FIX_INTEGRATED_DEFERRED:{text:"FIX INTEGRATED",cls:"metal-fixed",group:"fixed"},
+ PARTIAL_AUDIT:{text:"PARTIAL AUDIT",cls:"metal-partial",group:"partial"},
+ RUNTIME_VERIFIED:{text:"RUNTIME VERIFIED",cls:"metal-pass",group:"pass"},
+ COMPLETE:{text:"COMPLETE",cls:"metal-pass",group:"pass"}
+};
+const metalState={rows:[],lastUpdated:"",loaded:false,pending:false};
+function metalStatusInfo(progress){return Object.hasOwn(metalLabels,progress)?metalLabels[progress]:{text:"UNKNOWN",cls:"metal-other",group:"other"}}
+function metalSafeJira(value){return typeof value==="string"&&/^https:\/\/paulfexia\.atlassian\.net\/browse\/MUS-\d+$/.test(value)?value:null}
+function parseMetalAudit(data){
+ if(!Array.isArray(data?.classes))throw Error("Unexpected audit index.");
+ const seen=new Set();
+ const rows=data.classes.map(row=>{
+  if(typeof row?.class_name!=="string"||!row.class_name.trim()||typeof row.progress!=="string"||seen.has(row.class_name))throw Error("Invalid or duplicate class entry.");
+  seen.add(row.class_name);
+  return {class_name:row.class_name,progress:row.progress,jira_link:metalSafeJira(row.jira_link)};
+ });
+ return {rows,lastUpdated:typeof data.last_updated==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(data.last_updated)?data.last_updated:""};
+}
+function renderMetalStats(){
+ const groups={pass:0,fixed:0,deferred:0,partial:0,other:0};
+ for(const row of metalState.rows)groups[metalStatusInfo(row.progress).group]++;
+ const cards=[["CLASSES",metalState.rows.length,""],["PASS / VERIFIED",groups.pass,"metal-pass"],["FIX INTEGRATED",groups.fixed,"metal-fixed"],["DEFERRED",groups.deferred,"metal-deferred"],["PARTIAL",groups.partial,"metal-partial"]];
+ if(groups.other)cards.push(["OTHER",groups.other,"metal-other"]);
+ const nodes=cards.map(([label,count,cls])=>{const node=el("div","stat");node.append(el("span","",label),el("div","num "+cls,String(count)));return node});
+ $("metal-stats").replaceChildren(...nodes);
+ const total=metalState.rows.length;
+ $("metal-bar").replaceChildren(...Object.entries(groups).filter(([k,n])=>n>0&&total>0).map(([k,n])=>{const part=el("span","metal-"+k);part.style.width=(100*n/total)+"%";return part}));
+ $("metal-asof").textContent=metalState.lastUpdated?"INDEX UPDATED · "+metalState.lastUpdated:"";
+}
+function renderMetalRows(){
+ const query=$("metal-search").value.trim().toLowerCase(),selected=$("metal-filter").value;
+ const rows=metalState.rows.filter(r=>r.class_name.toLowerCase().includes(query)&&(!selected||r.progress===selected)).sort((a,b)=>a.class_name.localeCompare(b.class_name));
+ const tr=rows.map(row=>{
+  const node=el("tr"),name=el("td","",row.class_name),progress=el("td"),ticket=el("td"),status=metalStatusInfo(row.progress);
+  progress.append(el("span","metal-pill "+status.cls,status.text));
+  if(row.jira_link){const a=link(row.jira_link.split("/").pop(),row.jira_link);a.className="metal-jira";ticket.append(a)}else ticket.append(el("span","sub","—"));
+  node.append(name,progress,ticket);return node;
+ });
+ $("metal-rows").replaceChildren(...tr);
+ $("metal-empty").hidden=!metalState.loaded||rows.length>0;
+ $("metal-count").textContent=metalState.loaded?rows.length+" / "+metalState.rows.length+" classes":"";
+}
+async function loadMetalAudit(force=false){
+ if(metalState.pending||(!force&&metalState.loaded))return;
+ metalState.pending=true;
+ $("metal-status").className="status";$("metal-status").textContent="Loading Metal audit index…";
+ try{
+  const parsed=parseMetalAudit(await getJSON(metalAuditPath));
+  metalState.rows=parsed.rows;metalState.lastUpdated=parsed.lastUpdated;metalState.loaded=true;
+  const filter=$("metal-filter"),previous=filter.value;
+  const statuses=[...new Set(parsed.rows.map(r=>r.progress))];
+  filter.replaceChildren(new Option("All progress",""),...statuses.map(v=>new Option(metalStatusInfo(v).text,v)));
+  filter.value=statuses.includes(previous)?previous:"";
+  renderMetalStats();renderMetalRows();
+  $("metal-status").textContent="";
+ }catch(e){
+  $("metal-status").className="status error";
+  $("metal-status").textContent="Could not load Metal audit index. Select Refresh data to retry."+ (metalState.loaded?" Previous data retained.":"");
+ }finally{metalState.pending=false}
+}
 async function loadHistories(gen){
  const refs=state.refs.slice();let next=0;
  async function worker(){while(next<refs.length&&gen===state.generation){const ref=refs[next++];let result;try{result={status:"ok",data:await getJSON("KLANG_IMAGES/"+ref+"/IMAGE_HISTORY.json")}}catch(e){result={status:e.status===404?"absent":"failed"}}if(gen!==state.generation)return;state.histories.set(ref,result);queueRender(gen)}}
@@ -300,7 +420,7 @@ async function load(){
  stats();renderGallery();setTab(state.tab);$("status").textContent="GitHub indexes loaded · "+new Date().toLocaleString()+" · "+state.rows.length+" registered classes";loadHistories(gen);
  }catch(e){if(gen!==state.generation)return;$("status").className="status error";$("status").textContent="Could not load current GitHub data: "+e.message+(state.rows.length?". Previous loaded data retained.":". Check network access and try Refresh data.");}finally{if(gen===state.generation)$("refresh").disabled=false}
 }
-$("refresh").addEventListener("click",load);$("tab-components").addEventListener("click",()=>setTab("components"));$("tab-recent").addEventListener("click",()=>setTab("recent"));for(const id of ["search","type-filter","image-filter","sort"]){$(id).addEventListener(id==="search"?"input":"change",()=>{state.limit=48;renderGallery()})}
+$("refresh").addEventListener("click",()=>state.tab==="metal"?loadMetalAudit(true):load());$("tab-metal").addEventListener("click",()=>setTab("metal"));$("metal-search").addEventListener("input",renderMetalRows);$("metal-filter").addEventListener("change",renderMetalRows);$("tab-components").addEventListener("click",()=>setTab("components"));$("tab-recent").addEventListener("click",()=>setTab("recent"));for(const id of ["search","type-filter","image-filter","sort"]){$(id).addEventListener(id==="search"?"input":"change",()=>{state.limit=48;renderGallery()})}
 $("reset").addEventListener("click",()=>{$("search").value="";$("type-filter").value="";$("image-filter").value="";$("sort").value="images";state.limit=48;renderGallery()});
 $("more").addEventListener("click",()=>{state.limit+=48;renderGallery()});$("more-recent").addEventListener("click",()=>{state.recentLimit+=48;renderRecent()});$("close-detail").addEventListener("click",()=>$("detail").close());$("detail").addEventListener("close",()=>{state.selected=null});
 /* Component knowledge browser — read the current public component records only. */
