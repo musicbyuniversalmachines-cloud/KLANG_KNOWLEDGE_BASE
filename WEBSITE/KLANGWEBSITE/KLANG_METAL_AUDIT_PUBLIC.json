@@ -96,6 +96,11 @@
       "class_name": "WXUMultiMiniMapperMetalView",
       "progress": "AUDITED_DEFERRED",
       "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6749"
+    },
+    {
+      "class_name": "WXUColorPalettes",
+      "progress": "AUDITED_DEFERRED",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6753"
     }
   ]
 }
