@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "last_updated": "2026-12-23",
+  "classes": [
+    {
+      "class_name": "WXUTImeLineElementCompositeBasicView",
+      "progress": "AUDITED_DEFERRED",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6737"
+    },
+    {
+      "class_name": "WXUTimeLineProcessMorphBaseView",
+      "progress": "AUDITED_DEFERRED",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6738"
+    },
+    {
+      "class_name": "WXRenderLabel",
+      "progress": "PARTIAL_AUDIT",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6739"
+    },
+    {
+      "class_name": "WXADSRDesignerMetalView",
+      "progress": "FIX_INTEGRATED_DEFERRED",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6736"
+    },
+    {
+      "class_name": "WXUMiniBoxSliderMetalView",
+      "progress": "AUDITED_DEFERRED",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6740"
+    },
+    {
+      "class_name": "WXUMiniDrumPatternMetalView",
+      "progress": "AUDITED_PASS",
+      "jira_link": null
+    },
+    {
+      "class_name": "WXUMonoSequencerMetalView",
+      "progress": "AUDITED_DEFERRED",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6741"
+    },
+    {
+      "class_name": "WXUMultiPatternTriggerMetalView",
+      "progress": "AUDITED_DEFERRED",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6745"
+    },
+    {
+      "class_name": "WXUTrackerMetalView",
+      "progress": "AUDITED_DEFERRED",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6742"
+    },
+    {
+      "class_name": "WXUTrackerMetalRowView",
+      "progress": "AUDITED_DEFERRED",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6743"
+    },
+    {
+      "class_name": "WXUWoolMetalView",
+      "progress": "AUDITED_DEFERRED",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6746"
+    },
+    {
+      "class_name": "WXUMiniCalculatorSurfaceView",
+      "progress": "PARTIAL_AUDIT",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6744"
+    },
+    {
+      "class_name": "WXUMiniUserPlotTriggerSurface",
+      "progress": "PARTIAL_AUDIT",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6747"
+    }
+  ]
+}
