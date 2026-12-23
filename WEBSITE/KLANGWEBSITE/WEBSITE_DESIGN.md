@@ -8,9 +8,19 @@ The Robot Software website is an evolving editorial space for KLANG. It should i
 
 ## Public naming and wordmark — 23 December 2026
 
-Use **KLANG Studio** as a public website/search identity where disambiguation from other products named KLANG is helpful. KLANG remains the primary application name, everyday editorial name and dominant visual wordmark. Do not rename the application, navigation, component names or existing product references wholesale.
+**OBSOLETE // KLANG** is the full public-facing product and website identity. It expresses the existing philosophy of augmenting obsolete machines. **OBSOLETE** or **KLANG** may be used as contextual shorthand after establishing the full name. The earlier KLANG Studio brand and its two-scale wordmark study are superseded; they are historical design references, not current branding guidance.
 
-HOME (`index.html`): retain the monumental cream KLANG wordmark and place **Studio** directly beneath it, in title case, regular weight and approximately 20% of the KLANG font size, aligned to the existing text inset. Keep the hero description, image sequence and App Store action unchanged. The homepage HTML title is `KLANG Studio — Robot Software`. Use the combined name selectively in future website search metadata and identifying contexts; do not promise search-engine ranking or indexing changes. In continuous editorial text, write KLANG Studio in the same font size and weight as the surrounding text, with a normal word space. Reserve the two-scale typography for the hero wordmark.
+### Public presentation
+
+- HOME (`index.html`): use the existing monumental editorial hero wordmark with the full text **OBSOLETE // KLANG**. The HTML title is `OBSOLETE // KLANG — Robot Software`. Introduce the product with the full name in the opening editorial copy. Preserve the existing dark palette, typography, images, layout and App Store action.
+- The product navigation label is **OBSOLETE // KLANG**, retaining the same `klang.html` destination. The about page (`klang.html`) uses the full name in its heading and title. Use the full name in public product introductions, identifying metadata and footer labels; use shorthand naturally in subsequent editorial copy where the identity is clear. Avoid forced repetition or claims of guaranteed search indexing.
+- Preserve historical release references and quotations where meaningful. Retain the established visual language and responsive layout; verify readability of the longer name rather than introducing an unrelated visual treatment.
+
+### Internal identity and URL continuity
+
+- **KLANG** remains the underlying system, architecture and knowledge-base identity. Preserve existing component/class names, repository and directory names, schema/data identifiers, documentation history and established user terminology such as **KLANG Folder** and “Set up your KLANG Folder”. Do not perform a wholesale search-and-replace of KLANG.
+- Keep existing URLs, page filenames (including `index.html` and `klang.html`), fragment IDs, asset paths, navigation destinations and download links unchanged. Branding is a public naming change, not a change of routing, data model or application compatibility.
+- Existing Robot Software website and KB repository remain authoritative at their current addresses. The branding in HOME and the about page source was verified in GitHub on 23 December 2026. A Git commit does not constitute live host deployment; verify deployed presentation and responsive behaviour separately when authorised.
 
 ## Reusable component: JOURNEY TABS
 
