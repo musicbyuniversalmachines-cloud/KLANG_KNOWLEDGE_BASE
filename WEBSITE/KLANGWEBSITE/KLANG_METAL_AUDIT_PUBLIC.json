@@ -66,6 +66,36 @@
       "class_name": "WXUMiniUserPlotTriggerSurface",
       "progress": "PARTIAL_AUDIT",
       "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6747"
+    },
+    {
+      "class_name": "WXUExcitorMetalView",
+      "progress": "AUDITED_DEFERRED",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6748"
+    },
+    {
+      "class_name": "WXUExcitorEnergyFieldMetalView",
+      "progress": "AUDITED_DEFERRED",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6752"
+    },
+    {
+      "class_name": "WXUExcitorLorenzMetalView",
+      "progress": "AUDITED_DEFERRED",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6750"
+    },
+    {
+      "class_name": "WXUExcitorMembraneMetalView",
+      "progress": "AUDITED_PASS",
+      "jira_link": null
+    },
+    {
+      "class_name": "WXUPlotterEditorMetalView",
+      "progress": "AUDITED_DEFERRED",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6751"
+    },
+    {
+      "class_name": "WXUMultiMiniMapperMetalView",
+      "progress": "AUDITED_DEFERRED",
+      "jira_link": "https://paulfexia.atlassian.net/browse/MUS-6749"
     }
   ]
 }
