@@ -91,11 +91,41 @@ article.component { cursor:default; }
 @media(max-width:650px){.agent-telemetry{padding:9px 14px;gap:8px;flex-wrap:wrap;}.agent-telemetry-window{flex-basis:100%;order:3;}.agent-telemetry-scan{margin-left:auto;}.agent-telemetry-message{font-size:11px;}}
 @media(prefers-reduced-motion:reduce){.agent-telemetry-dot,.agent-telemetry-message,.agent-telemetry-message.agent-tick,.agent-telemetry-message.agent-scroll,.agent-telemetry-scan i{animation:none;}.agent-telemetry-message{white-space:normal;width:auto;min-width:0;}.agent-telemetry-scan i{left:24px;}}
 
+
+/* Temporary theatrical demo gate only — not access control. */
+#panel-login[hidden],main[hidden]{display:none!important}
+#panel-login{min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:24px}
+.panel-login-card{width:min(100%,400px);background:#101010;border:1px solid #252525;padding:32px;display:grid;gap:20px}
+.panel-login-brand{text-align:center;font-size:36px;line-height:1;letter-spacing:-.065em;font-weight:500}
+.panel-login-sub{text-align:center;font-size:11px;letter-spacing:.16em;color:#999}
+.panel-decoy{border-top:1px solid #333;border-bottom:1px solid #333;background:#151515;padding:12px 10px}
+.panel-decoy-label{color:#ff002b;font:11px/1.3 Arial,Helvetica,sans-serif;letter-spacing:.09em;margin-bottom:6px}
+#panel-decoy-code{font:11px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.035em;color:#777;overflow-wrap:anywhere;word-break:break-all}
+#panel-login-form{display:grid;gap:10px}
+#panel-login-form label{font-size:11px;letter-spacing:.09em;color:#aaa}
+#panel-password{width:100%;border-radius:0;border-color:#454545;min-height:44px}
+#panel-password:focus-visible,#panel-go:focus-visible{outline:2px solid #ff002b;outline-offset:3px}
+#panel-go{background:#ff002b;border:1px solid #ff002b;border-radius:0;color:#fff;font-size:13px;letter-spacing:.12em;font-weight:600;min-height:44px}
+#panel-go:hover{background:#d90025;border-color:#d90025;color:white}
+#panel-login-feedback{min-height:1.4em;color:#ff415e;font-size:12px;letter-spacing:.04em}
+@media(max-width:480px){.panel-login-card{padding:24px}}
 </style>
 </head>
 <body>
-<main>
-<header><div><h1>KLANG / CONTROL PANEL</h1><p class="sub">Knowledge base · read-only inspection</p></div><div class="toolbar"><button id="refresh">Refresh data</button></div></header>
+<section id="panel-login" aria-labelledby="panel-login-title">
+ <div class="panel-login-card">
+  <div><h1 class="panel-login-brand" id="panel-login-title">KLANG</h1><p class="panel-login-sub">CONTROL PANEL</p></div>
+  <div class="panel-decoy" aria-hidden="true"><div class="panel-decoy-label">ENCRYPTED ACCESS</div><div id="panel-decoy-code"></div></div>
+  <form id="panel-login-form">
+   <label for="panel-password">ENTER PASSWORD</label>
+   <input id="panel-password" type="password" autocomplete="off" required placeholder="Password">
+   <button id="panel-go" type="submit">GO</button>
+   <p id="panel-login-feedback" role="status" aria-live="polite"></p>
+  </form>
+ </div>
+</section>
+<main id="panel-content" hidden>
+<header><div><h1>KLANG / CONTROL PANEL</h1><p class="sub">Knowledge base · read-only inspection</p></div><div class="toolbar"><button id="refresh">Refresh data</button><button id="panel-logout" type="button">LOG OUT</button></div></header>
 <div id="status" class="status" role="status" aria-live="polite">Loading the component registry…</div>
 <div class="tabs" aria-label="Control panel views"><button id="tab-components" aria-pressed="true">COMPONENTS &amp; IMAGES</button><button id="tab-recent" aria-pressed="false">RECENT CAPTURES</button></div>
 <section id="components-view" hidden>
@@ -415,7 +445,43 @@ $("sem-tabs").addEventListener("click",e=>{const tab=e.target.closest("button[da
 $("sem-close").addEventListener("click",()=>$("sem-dialog").close());
 $("sem-dialog").addEventListener("close",()=>{semState.generation++;semState.row=null;stopAgentTicker()});
 
-load();
+// Temporary demo only. All existing panel assets are public; this is not
+// security or authorisation. Keep private audit JSON off this deployment.
+const panelSessionKey="klang.controlPanel.demoAccess.v1";
+const panelDemoHash="18d63be10ad544a04a22c944dee01d6d864ec69b797a58edae92e6a44ad8fdbf";
+function panelHex(bytes){return Array.from(bytes,b=>b.toString(16).padStart(2,"0")).join("")}
+function panelNewDecoy(){
+ const bytes=new Uint8Array(32);
+ window.crypto.getRandomValues(bytes);
+ $("panel-decoy-code").textContent=panelHex(bytes);
+}
+function panelUnlock(){
+ $("panel-login").hidden=true;
+ $("panel-content").hidden=false;
+ $("panel-password").value="";
+ $("panel-login-feedback").textContent="";
+ load();
+}
+function panelRemember(){try{sessionStorage.setItem(panelSessionKey,"1")}catch(e){}}
+function panelRemembered(){try{return sessionStorage.getItem(panelSessionKey)==="1"}catch(e){return false}}
+$("panel-login-form").addEventListener("submit",async event=>{
+ event.preventDefault();
+ const field=$("panel-password"),button=$("panel-go"),feedback=$("panel-login-feedback");
+ button.disabled=true;
+ try{
+  const digest=await window.crypto.subtle.digest("SHA-256",new TextEncoder().encode(field.value));
+  if(panelHex(new Uint8Array(digest))===panelDemoHash){panelRemember();panelUnlock()}
+  else{feedback.textContent="ACCESS DENIED";field.value="";field.focus()}
+ }catch(e){feedback.textContent="Demo requires HTTPS or localhost."}
+ finally{button.disabled=false}
+});
+$("panel-logout").addEventListener("click",()=>{
+ try{sessionStorage.removeItem(panelSessionKey)}catch(e){}
+ window.location.reload();
+});
+panelNewDecoy();
+if(panelRemembered())panelUnlock();
+else $("panel-password").focus();
 </script>
 </body>
 </html>
