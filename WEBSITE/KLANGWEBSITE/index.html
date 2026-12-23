@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HOME — Robot Software / KLANG</title>
+<title>KLANG Studio — Robot Software</title>
 <link rel="stylesheet" href="CSS/website.css?v=10">
 <style>
 /* Shared website style. Local CSS custom properties override defaults. */
@@ -71,6 +71,7 @@ body > header nav a:hover, body > header nav a:focus-visible, body > header nav 
 .home-hero-caption.is-visible { opacity:1; }
 .home-hero-caption.identity { --hero-wordmark-size:min(15.5vw,26svh); --hero-ink-inset:calc(var(--hero-wordmark-size) * .075); top:50%; bottom:auto; right:auto; width:min(55vw,1100px); transform:translateY(-42%); font-weight:400; letter-spacing:normal; line-height:normal; }
 .home-hero-caption.identity .hero-wordmark { font-size:var(--hero-wordmark-size); font-weight:700; line-height:.86; letter-spacing:-.05em; white-space:nowrap; margin:0 0 clamp(14px,2.3vw,40px); }
+.home-hero-caption.identity .hero-studio { display:block; font-size:.20em; font-weight:400; line-height:1.1; letter-spacing:-.035em; margin:.24em 0 0 .375em; color:inherit; }
 .home-hero-caption.identity .hero-description { font-size:clamp(21px,2.3vw,44px); font-weight:400; line-height:1.2; letter-spacing:-.025em; color:#f1eee3; margin:0 0 clamp(12px,1.6vw,28px) var(--hero-ink-inset); max-width:35ch; text-shadow:0 1px 14px #000; }
 .home-hero-caption.identity .hero-tagline { font-size:clamp(16px,1.65vw,32px); line-height:1.3; font-weight:400; letter-spacing:-.015em; color:#bdb9b0; margin:0 0 0 var(--hero-ink-inset); text-shadow:0 1px 14px #000; }
 @media(max-width:800px) {
@@ -485,7 +486,7 @@ body { --home-font:Arial,Helvetica,sans-serif; }
   <div class="home-hero-video" id="home-hero-video" aria-hidden="true"><div id="home-youtube-player"></div></div>
   <div class="home-hero-text" id="home-hero-text">
     <div class="home-hero-caption identity is-visible" data-slide="0">
-      <div class="hero-wordmark">KLANG</div>
+      <div class="hero-wordmark">KLANG <span class="hero-studio">Studio</span></div>
       <p class="hero-description">A visual environment for building and performing hybrid music systems.</p>
       <p class="hero-tagline">Analogue and Retro Synth Augmentation.</p>
       <div class="hero-store-row">
