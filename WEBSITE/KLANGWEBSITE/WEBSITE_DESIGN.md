@@ -1,10 +1,16 @@
 # KLANG WEBSITE DESIGN
 
-Updated: 21 December 2026
+Updated: 23 December 2026
 
 ## Purpose
 
 The Robot Software website is an evolving editorial space for KLANG. It should introduce complex musical and technical possibilities progressively rather than overwhelm the visitor with one long page. Retain the established dark aesthetic, monumental editorial headings, cream/grey text and restrained orange accents. Preserve the individual composition styles of each page.
+
+## Public naming and wordmark — 23 December 2026
+
+Use **KLANG Studio** as a public website/search identity where disambiguation from other products named KLANG is helpful. KLANG remains the primary application name, everyday editorial name and dominant visual wordmark. Do not rename the application, navigation, component names or existing product references wholesale.
+
+HOME (`index.html`): retain the monumental cream KLANG wordmark and place **Studio** directly beneath it, in title case, regular weight and approximately 20% of the KLANG font size, aligned to the existing text inset. Keep the hero description, image sequence and App Store action unchanged. The homepage HTML title is `KLANG Studio — Robot Software`. Use the combined name selectively in future website search metadata and identifying contexts; do not promise search-engine ranking or indexing changes.
 
 ## Reusable component: JOURNEY TABS
 
