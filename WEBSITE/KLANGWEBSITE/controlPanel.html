@@ -95,7 +95,7 @@ article.component { cursor:default; }
 /* Temporary theatrical demo gate only — not access control. */
 #panel-login[hidden],main[hidden]{display:none!important}
 #panel-login{min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:24px}
-.panel-login-card{width:min(100%,400px);background:#101010;border:1px solid #252525;padding:32px;display:grid;gap:20px}
+.panel-login-card{width:min(100%,760px);background:#101010;border:1px solid #252525;padding:32px;display:grid;gap:20px}
 .panel-login-brand{text-align:center;font-size:36px;line-height:1;letter-spacing:-.065em;font-weight:500}
 .panel-login-sub{text-align:center;font-size:11px;letter-spacing:.16em;color:#999}
 .panel-decoy{border-top:1px solid #333;border-bottom:1px solid #333;background:#151515;padding:12px 10px}
@@ -103,7 +103,7 @@ article.component { cursor:default; }
 #panel-decoy-code{font:11px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.035em;color:#777;overflow-wrap:anywhere;word-break:break-all}
 #panel-login-form{display:grid;gap:10px}
 #panel-login-form label{font-size:11px;letter-spacing:.09em;color:#aaa}
-#panel-password{width:100%;border-radius:0;border-color:#454545;min-height:44px}
+#panel-password{width:100%;border-radius:0;border-color:#454545;min-height:44px;font:14px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.035em}
 #panel-password:focus-visible,#panel-go:focus-visible{outline:2px solid #ff002b;outline-offset:3px}
 #panel-go{background:#ff002b;border:1px solid #ff002b;border-radius:0;color:#fff;font-size:13px;letter-spacing:.12em;font-weight:600;min-height:44px}
 #panel-go:hover{background:#d90025;border-color:#d90025;color:white}
@@ -118,7 +118,7 @@ article.component { cursor:default; }
   <div class="panel-decoy" aria-hidden="true"><div class="panel-decoy-label">ENCRYPTED ACCESS</div><div id="panel-decoy-code"></div></div>
   <form id="panel-login-form">
    <label for="panel-password">ENTER PASSWORD</label>
-   <input id="panel-password" type="password" autocomplete="off" required placeholder="Password">
+   <input id="panel-password" type="password" autocomplete="off" required placeholder="Enter at least 64 characters" size="64">
    <button id="panel-go" type="submit">GO</button>
    <p id="panel-login-feedback" role="status" aria-live="polite"></p>
   </form>
