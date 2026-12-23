@@ -10,7 +10,7 @@ The Robot Software website is an evolving editorial space for KLANG. It should i
 
 Use **KLANG Studio** as a public website/search identity where disambiguation from other products named KLANG is helpful. KLANG remains the primary application name, everyday editorial name and dominant visual wordmark. Do not rename the application, navigation, component names or existing product references wholesale.
 
-HOME (`index.html`): retain the monumental cream KLANG wordmark and place **Studio** directly beneath it, in title case, regular weight and approximately 20% of the KLANG font size, aligned to the existing text inset. Keep the hero description, image sequence and App Store action unchanged. The homepage HTML title is `KLANG Studio — Robot Software`. Use the combined name selectively in future website search metadata and identifying contexts; do not promise search-engine ranking or indexing changes.
+HOME (`index.html`): retain the monumental cream KLANG wordmark and place **Studio** directly beneath it, in title case, regular weight and approximately 20% of the KLANG font size, aligned to the existing text inset. Keep the hero description, image sequence and App Store action unchanged. The homepage HTML title is `KLANG Studio — Robot Software`. Use the combined name selectively in future website search metadata and identifying contexts; do not promise search-engine ranking or indexing changes. In large editorial text, render Studio inline on the KLANG baseline in regular weight at approximately 25% of the surrounding type size, with a 12px minimum for readability. Keep KLANG Studio together as one phrase; do not apply the tiny qualifier to normal-size body copy where it would be illegible.
 
 ## Reusable component: JOURNEY TABS
 
