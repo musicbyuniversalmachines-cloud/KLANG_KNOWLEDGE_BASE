@@ -1,20 +1,28 @@
 # KLANG WEBSITE DESIGN
 
-Updated: 23 December 2026
+Updated: 24 December 2026
 
 ## Purpose
 
 The Robot Software website is an evolving editorial space for KLANG. It should introduce complex musical and technical possibilities progressively rather than overwhelm the visitor with one long page. Retain the established dark aesthetic, monumental editorial headings, cream/grey text and restrained orange accents. Preserve the individual composition styles of each page.
 
-## Public naming and wordmark — 23 December 2026
+## Public naming and wordmark — 24 December 2026
 
 **OBSOLETE // KLANG** is the full public-facing product and website identity. It expresses the existing philosophy of augmenting obsolete machines. **OBSOLETE** or **KLANG** may be used as contextual shorthand after establishing the full name. The earlier KLANG Studio brand and its two-scale wordmark study are superseded; they are historical design references, not current branding guidance.
 
-### Public presentation
+### Website wordmark — OBSOLETE /<i>kLANG</i> (24 December 2026)
 
-- HOME (`index.html`): use the existing monumental editorial hero wordmark with the full text **OBSOLETE // KLANG**. The HTML title is `OBSOLETE // KLANG — Robot Software`. Introduce the product with the full name in the opening editorial copy. Preserve the existing dark palette, typography, images, layout and App Store action.
-- The product navigation label is **OBSOLETE // KLANG**, retaining the same `klang.html` destination. The about page (`klang.html`) uses the full name in its heading and title. Use the full name in public product introductions, identifying metadata and footer labels; use shorthand naturally in subsequent editorial copy where the identity is clear. Avoid forced repetition or claims of guaranteed search indexing.
-- Preserve historical release references and quotations where meaningful. Retain the established visual language and responsive layout; verify readability of the longer name rather than introducing an unrelated visual treatment.
+Use `OBSOLETE /<i>kLANG</i>` in HTML. In plain text, write `OBSOLETE /kLANG`. Set OBSOLETE upright in capitals, followed by a space and one upright slash. Set the whole of *kLANG* in italics, with a lowercase **k** and uppercase **LANG** snug against the slash.
+
+**LANG as language.** Read *kLANG* as a whole and it still says *Klang*, the German word for sound. The change of case brings **LANG** into view as shorthand for *language*. In a KLANG patch, a musician can connect a trigger to a sequence and use a controller to change how that sequence behaves. Those connections give the musician a visual language for describing what the machines do together.
+
+> A visual language for the machines we already own.
+
+This is a way to read the wordmark. The line above is a working idea for copy. Keep KLANG as the internal system name.
+
+- Stack the smaller /<i>kLANG</i> beneath OBSOLETE, right-aligned at approximately 45% of the main type size. Keep the existing Arial/Helvetica stack. HOME uses ‘OBSOLETE’ with the second line aligned to the E. The KLANG page uses unquoted OBSOLETE.
+- The HOME opening slide holds for 10 seconds on each cycle. Its description reads “OBSOLETE /<i>kLANG</i> is a visual environment for building and performing hybrid music systems.”
+- Use the inline form in the main menu, page and section footers, and the HOME 0.9.6 journal introduction. Retain the menu link to `klang.html`, active states and existing URLs. Preserve page metadata and historical release names.
 
 ### Internal identity and URL continuity
 
