@@ -372,6 +372,12 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 .home-foreground .news-journal .journal-end .journal-serif { text-align:right; font-size:clamp(24px,3.6vw,64px); margin:12px 0 0; }
 .news-journal .journal-bottom { border-top:1px solid #111; border-bottom:0; padding:16px 0 0; font-weight:400; }
 @media(max-width:680px) { .news-journal .journal-lead,.news-journal .journal-grid { grid-template-columns:1fr; gap:24px; } .news-journal .journal-lead h2 { font-size:clamp(86px,25vw,170px); } .news-journal .journal-grid > div { border-left:0; border-top:1px solid #111; padding:20px 0 0; } .news-journal .journal-grid > div:first-child { border-top:0; padding-top:0; } }
+/* Exosomatic Evolution of the Obsolete — standalone editorial intervention. */
+#home > .obsolete-proposition { box-sizing:border-box; width:calc(100% + var(--home-gutter) + var(--home-gutter)); max-width:none; margin:0 calc(-1 * var(--home-gutter)); padding:clamp(24px,4.3vw,100px); background:#101010; color:#f1eee3; text-align:left; border:0; border-radius:0; container-type:inline-size; }
+#home .obsolete-proposition p { width:auto; max-width:none; margin:0; padding:0; font-size:clamp(22px,9vw,190px); font-size:clamp(22px,9.7cqw,190px); font-weight:900; letter-spacing:-.065em; line-height:.94; text-transform:uppercase; color:inherit; }
+#home .obsolete-proposition p span { display:block; }
+#home .obsolete-proposition .obsolete-denial { display:inline-block; margin-top:clamp(20px,3.6vw,76px); padding:.22em .27em .24em; background:#b71823; color:#fff; }
+@media(max-width:680px) { #home .obsolete-proposition p { font-size:clamp(20px,8.7vw,56px); font-size:clamp(20px,9.5cqw,56px); } }
 /* Unified cream terminal manifesto with enlarged collage. */
 #home > .home-terminal { display:grid; grid-template-columns:minmax(0, 2fr) minmax(0, 1fr); gap:clamp(24px,4vw,64px); align-items:start; background:transparent; color:#f1eee3; padding:clamp(48px,6vw,100px) 0; }
 .home-foreground .home-terminal, .home-foreground .home-terminal * { font-family:Menlo,"Courier New",monospace !important; font-size:clamp(13px,1.15vw,21px); font-weight:400; line-height:1.65; letter-spacing:0; }
@@ -529,6 +535,11 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 <div class="journal-end" style="border-top:1px solid #111;"><h3>THE MACHINE</h3><p class="journal-serif">Exosomatic Evolution of the Obsolete</p></div>
 <div class="journal-masthead journal-bottom"><span>OBSOLETE // KLANG 0.9.6</span><span>ROBOT SOFTWARE / R&amp;D</span></div>
 </article>
+</section>
+
+<section class="obsolete-proposition" aria-label="Exosomatic Evolution of the Obsolete — visual proposition">
+  <p><span>Everything</span><span>is finished.</span></p>
+  <p class="obsolete-denial"><span>Nothing can be</span><span>repurposed.</span></p>
 </section>
 
 <section aria-label="OBSOLETE MACHINES" class="robot-industrial robot-feature-double robot-industrial-dark headline-monumental robot-journey" data-journey style="padding-top:calc(clamp(28px,4vw,56px) + 100px);">
