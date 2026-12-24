@@ -380,7 +380,8 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 #home .obsolete-proposition p { width:auto; max-width:none; margin:0; padding:0; font-size:clamp(22px,9vw,190px); font-size:clamp(22px,9.7cqw,190px); font-weight:900; letter-spacing:-.065em; line-height:.94; text-transform:uppercase; color:inherit; }
 #home .obsolete-proposition p span { display:block; }
 #home .obsolete-proposition .necro-intro { font-size:91.1%; letter-spacing:-.065em; padding-left:.006em; }
-#home .obsolete-proposition .obsolete-denial span:first-child { font-size:65.56%; letter-spacing:-.065em; padding-left:.035em; }
+#home .obsolete-proposition .obsolete-denial > span:first-child { font-size:94.27%; letter-spacing:-.065em; padding-left:.021em; }
+#home .obsolete-proposition .obsolete-denial .denial-verb { display:inline; font-weight:400; }
 #home .obsolete-proposition .obsolete-denial { display:inline-block; margin-top:clamp(20px,3.6vw,76px); padding:.22em .27em .24em; background:#b71823; color:#fff; }
 @media(max-width:680px) { #home .obsolete-proposition p { font-size:clamp(20px,8.7vw,56px); font-size:clamp(20px,9.5cqw,56px); } }
 /* Unified cream terminal manifesto with enlarged collage. */
@@ -544,7 +545,7 @@ body { --home-font:Arial,Helvetica,sans-serif; }
 
 <section class="obsolete-proposition" aria-label="Exosomatic Evolution of the Obsolete — visual proposition">
   <p><span class="necro-intro">IN THE AGE OF </span><span>NECRO TECH</span></p>
-  <p class="obsolete-denial"><span>Everything will be</span><span>repurposed</span></p>
+  <p class="obsolete-denial"><span>Everything will</span><span><span class="denial-verb">be </span>repurposed</span></p>
 </section>
 
 <section aria-label="OBSOLETE MACHINES" class="robot-industrial robot-feature-double robot-industrial-dark headline-monumental robot-journey" data-journey style="padding-top:calc(clamp(28px,4vw,56px) + 100px);">
