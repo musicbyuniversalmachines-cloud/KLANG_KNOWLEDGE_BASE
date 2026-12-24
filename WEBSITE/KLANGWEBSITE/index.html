@@ -1011,6 +1011,7 @@ body { --home-font:Arial,Helvetica,sans-serif; }
   const layers=document.querySelectorAll("#home-hero .home-hero-layer");
   const reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
   let active=0,index=0,videoAttempted=false;
+  function scheduleSlide(){ setTimeout(next, index===0 ? HOLD_MS*2 : HOLD_MS); }
   const captions=document.querySelectorAll("#home-hero-text .home-hero-caption");
   function showCaption(slide){
     captions.forEach(caption=>{
@@ -1039,7 +1040,7 @@ body { --home-font:Arial,Helvetica,sans-serif; }
     setTimeout(()=>{
       try{player.pauseVideo();}catch(e){}
       showCaption(1);
-      setTimeout(next,HOLD_MS);
+      scheduleSlide();
     },FADE_MS);
   }
   function startVideo(){
@@ -1109,11 +1110,11 @@ body { --home-font:Arial,Helvetica,sans-serif; }
         incoming.alt="KLANG";
         active=1-active;index=target;if(index===0)videoAttempted=false;
         showCaption(index);
-        setTimeout(next,HOLD_MS);
+        scheduleSlide();
       },FADE_MS);
     }));
   }
-  setTimeout(next,HOLD_MS);
+  scheduleSlide();
 })();
 </script>
 <script>
