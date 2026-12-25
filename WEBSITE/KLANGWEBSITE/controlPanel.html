@@ -140,6 +140,13 @@ article.component { cursor:default; }
 .tabs{flex-wrap:wrap}
 @media(max-width:850px){#metal-view .metal-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:540px){#metal-view .metal-stats{grid-template-columns:repeat(2,minmax(0,1fr))}#metal-view .metal-stats .stat:first-child{grid-column:span 2}#metal-view .metal-table th,#metal-view .metal-table td{padding:10px 7px}#metal-view .metal-table td:first-child{font-size:11px}#metal-view .metal-pill{font-size:10px;padding:2px 4px}#metal-view .metal-jira{padding:3px 5px;font-size:11px}}
+#rd-view{padding:22px 0;border-top:1px solid var(--line)}
+#rd-view article{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:26px 0;border-bottom:1px solid var(--line)}
+#rd-view h2{color:var(--accent);font:13px monospace;letter-spacing:.1em}
+#rd-view h3{font-size:clamp(26px,4vw,42px);margin:0;line-height:1.2}
+#rd-view p{max-width:58ch;color:var(--muted);font-size:16px;margin:12px 0}
+#rd-view a{display:inline-block;background:var(--accent);border-radius:4px;padding:12px 20px;color:#121212;font-weight:bold}
+#rd-view small{display:block;color:var(--muted);margin-top:10px}
 </style>
 </head>
 <body>
@@ -158,7 +165,14 @@ article.component { cursor:default; }
 <main id="panel-content" hidden>
 <header><div><h1>KLANG / CONTROL PANEL</h1><p class="sub">Knowledge base · read-only inspection</p></div><div class="toolbar"><button id="refresh">Refresh data</button><button id="panel-logout" type="button">LOG OUT</button></div></header>
 <div id="status" class="status" role="status" aria-live="polite">Loading the component registry…</div>
-<div class="tabs" aria-label="Control panel views"><button id="tab-components" aria-pressed="true">COMPONENTS &amp; IMAGES</button><button id="tab-recent" aria-pressed="false">RECENT CAPTURES</button><button id="tab-metal" aria-pressed="false">METAL AUDIT</button></div>
+<div class="tabs" aria-label="Control panel views"><button id="tab-components" aria-pressed="true">COMPONENTS &amp; IMAGES</button><button id="tab-recent" aria-pressed="false">RECENT CAPTURES</button><button id="tab-metal" aria-pressed="false">METAL AUDIT</button><button id="tab-rd" aria-controls="rd-view" aria-pressed="false">R&amp;D</button></div>
+<section id="rd-view" hidden aria-labelledby="rd-title">
+<h2 id="rd-title">RESEARCH &amp; DEVELOPMENT</h2>
+<article><div><h3>Rapid Dev</h3>
+<p><strong>A machine for making musical machines.</strong> How quickly can we turn a borrowed idea into a playable experiment? From Frond Grid to SPRING and REPULSION, explore how one gesture can move a room full of machines.</p>
+<small>25 DEC 2026 &nbsp; / &nbsp; 4 PAGES &nbsp; / &nbsp; PDF</small></div>
+<div><a href="https://drive.google.com/file/d/1k-ooUG5b-1pgzcggTCFFXQLBXKKj2Av-/view" target="_blank" rel="noopener noreferrer" aria-label="Open Rapid Dev PDF in a new tab">OPEN PDF ↗</a><small>Private Drive · New tab</small></div></article>
+</section>
 <section id="components-view" hidden>
 <div class="stats" id="stats"></div><div class="coverage-bar" id="coverage-bar" aria-hidden="true"></div>
 <div class="summary">
@@ -330,8 +344,10 @@ function setTab(tab){
  $("components-view").hidden=tab!=="components"||!state.rows.length;
  $("recent-view").hidden=tab!=="recent";
  $("metal-view").hidden=tab!=="metal";
- $("status").hidden=tab==="metal";
- for(const name of ["components","recent","metal"]) $("tab-"+name).setAttribute("aria-pressed",tab===name);
+ $("rd-view").hidden=tab!=="rd";
+ $("refresh").hidden=tab==="rd";
+ $("status").hidden=tab==="metal"||tab==="rd";
+ for(const name of ["components","recent","metal","rd"]) $("tab-"+name).setAttribute("aria-pressed",tab===name);
  if(tab==="recent")renderRecent();
  if(tab==="metal")loadMetalAudit();
 }
@@ -420,7 +436,7 @@ async function load(){
  stats();renderGallery();setTab(state.tab);$("status").textContent="GitHub indexes loaded · "+new Date().toLocaleString()+" · "+state.rows.length+" registered classes";loadHistories(gen);
  }catch(e){if(gen!==state.generation)return;$("status").className="status error";$("status").textContent="Could not load current GitHub data: "+e.message+(state.rows.length?". Previous loaded data retained.":". Check network access and try Refresh data.");}finally{if(gen===state.generation)$("refresh").disabled=false}
 }
-$("refresh").addEventListener("click",()=>state.tab==="metal"?loadMetalAudit(true):load());$("tab-metal").addEventListener("click",()=>setTab("metal"));$("metal-search").addEventListener("input",renderMetalRows);$("metal-filter").addEventListener("change",renderMetalRows);$("tab-components").addEventListener("click",()=>setTab("components"));$("tab-recent").addEventListener("click",()=>setTab("recent"));for(const id of ["search","type-filter","image-filter","sort"]){$(id).addEventListener(id==="search"?"input":"change",()=>{state.limit=48;renderGallery()})}
+$("refresh").addEventListener("click",()=>state.tab==="metal"?loadMetalAudit(true):load());$("tab-rd").addEventListener("click",()=>setTab("rd"));$("tab-metal").addEventListener("click",()=>setTab("metal"));$("metal-search").addEventListener("input",renderMetalRows);$("metal-filter").addEventListener("change",renderMetalRows);$("tab-components").addEventListener("click",()=>setTab("components"));$("tab-recent").addEventListener("click",()=>setTab("recent"));for(const id of ["search","type-filter","image-filter","sort"]){$(id).addEventListener(id==="search"?"input":"change",()=>{state.limit=48;renderGallery()})}
 $("reset").addEventListener("click",()=>{$("search").value="";$("type-filter").value="";$("image-filter").value="";$("sort").value="images";state.limit=48;renderGallery()});
 $("more").addEventListener("click",()=>{state.limit+=48;renderGallery()});$("more-recent").addEventListener("click",()=>{state.recentLimit+=48;renderRecent()});$("close-detail").addEventListener("click",()=>$("detail").close());$("detail").addEventListener("close",()=>{state.selected=null});
 /* Component knowledge browser — read the current public component records only. */
@@ -605,3 +621,4 @@ else $("panel-password").focus();
 </script>
 </body>
 </html>
+
