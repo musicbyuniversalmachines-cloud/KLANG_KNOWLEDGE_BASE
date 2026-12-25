@@ -470,8 +470,32 @@ body { --home-font:Arial,Helvetica,sans-serif; }
   .home-hero-caption.identity .hero-store-link { min-height:44px; padding:6px 12px; }
 }
 </style>
+<style>
+.home-phone { display:none; }
+@media (pointer:coarse) and (max-width:600px), (pointer:coarse) and (max-height:500px) and (max-width:1000px) {
+  body > :not(.home-phone) { display:none !important; }
+  body { margin:0; background:#000; }
+  .home-phone {
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    min-height:100vh; min-height:100dvh; padding:5vmin; gap:5vmin;
+    text-align:center; color:white;
+  }
+  .home-phone img { width:72vmin; height:auto; max-height:57svh; object-fit:contain; }
+  .home-phone h1 { margin:0; font:900 14vmin/.91 Arial,Helvetica,sans-serif; letter-spacing:-.065em; }
+  .home-phone span { display:block; margin-top:.08em; background:#b71823; padding:.05em .16em .1em; }
+}
+@media (pointer:coarse) and (max-height:500px) and (max-width:1000px) and (orientation:landscape) {
+  .home-phone { flex-direction:row; }
+  .home-phone img { width:34vw; max-height:80svh; }
+  .home-phone h1 { font-size:min(14vmin,9vw); }
+}
+</style>
 </head>
 <body>
+<div class="home-phone" role="main">
+  <img src="IMAGES/biug_smaller.png" alt="Smiling tape machine">
+  <h1>WE DON’T<span>DO MOBILE!!</span></h1>
+</div>
 <header>
 <nav aria-label="Main navigation">
 <div class="menu">
