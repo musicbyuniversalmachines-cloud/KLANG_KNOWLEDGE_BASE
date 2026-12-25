@@ -147,6 +147,85 @@ article.component { cursor:default; }
 #rd-view p{max-width:58ch;color:var(--muted);font-size:16px;margin:12px 0}
 #rd-view a{display:inline-block;background:var(--accent);border-radius:4px;padding:12px 20px;color:#121212;font-weight:bold}
 #rd-view small{display:block;color:var(--muted);margin-top:10px}
+/* ROADMAP — fixed release plan, independent of live component data. */
+#roadmap-view{--rm-grid:#262626;--rm-mark:#2a1b11;--rm-step:44px}
+#roadmap-view .rm-paper{display:none}
+.rm-releases{display:grid;grid-template-columns:28% 25% 27% 20%;list-style:none;margin:0;padding:28px 0 30px 10px;border-bottom:1px solid var(--line)}
+.rm-releases li{position:relative;padding:26px 12px 0 0;font-size:clamp(15px,1.5vw,21px)}
+.rm-releases li:not(:last-child){border-top:2px dashed var(--line)}
+.rm-releases li:before{content:"";position:absolute;left:-7px;top:-8px;width:11px;height:11px;background:var(--bg);border:2px solid var(--muted);border-radius:50%}
+.rm-releases li:first-child:before{background:var(--accent);border-color:var(--accent);outline:2px solid var(--accent);outline-offset:4px}
+.rm-releases strong{font-size:clamp(29px,2.9vw,39px);letter-spacing:-.04em;line-height:1.2}
+.rm-releases span,.rm-heading p,.rm-months,.rm-days,.rm-task a,.rm-notes{font:14px/1.4 ui-monospace,Menlo,monospace;color:var(--muted)}
+.rm-releases span{margin-left:15px;white-space:nowrap}
+.rm-releases li:first-child :is(strong,span),.rm-heading p,.rm-heading b{color:var(--accent)}
+.rm-releases li:not(:first-child){color:var(--muted)}
+.rm-releases strong{color:var(--ink)}
+.rm-heading,.rm-foot,.rm-task,.rm-paper{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.rm-heading{margin:26px 0;flex-wrap:wrap}
+.rm-heading h2{font-size:26px;letter-spacing:0}
+.rm-heading b{margin-right:16px}
+.rm-heading p{font-size:16px}
+.rm-scroll{overflow:auto}
+.rm-chart{min-width:880px;display:grid;grid-template-columns:clamp(280px,24vw,330px) 1fr}
+.rm-work,.rm-months,.rm-days,.rm-task,.rm-track{border-bottom:1px solid var(--line)}
+.rm-work{grid-row:1/3;display:flex;align-items:center;color:var(--muted);font:14px monospace}
+.rm-months,.rm-days,.rm-track{display:grid;grid-template-columns:repeat(17,minmax(0,1fr));align-items:center}
+.rm-months span{grid-column:span 7;padding:7px}.rm-months span+span{grid-column:span 10}
+.rm-days span{padding:9px 0;text-align:center;color:var(--ink);border-left:1px solid var(--rm-grid)}
+.rm-days :is(:nth-child(10),:last-child){background:var(--rm-mark);color:var(--accent);font-weight:bold}
+.rm-task{padding-right:16px;font-size:16px}
+.rm-task a{font-size:13px;white-space:nowrap}
+.rm-task a:hover{color:var(--accent)}
+.rm-track{position:relative;height:var(--rm-step);background:repeating-linear-gradient(90deg,var(--rm-grid) 0 1px,transparent 1px calc(100% / 17))}
+.rm-track:before,.rm-track:after{content:"";grid-row:1;grid-column:10;height:100%;background:var(--rm-mark);border-right:1px dashed var(--accent)}
+.rm-track:after{grid-column:17;border:0}
+.rm-track i{grid-row:1;z-index:1;margin:0 4px;border-top:17px solid var(--accent);border-radius:3px}
+.rm-track.qa i{border-color:var(--green)}
+.rm-track:last-child:after{background:var(--accent);height:13px;width:13px;justify-self:center;transform:rotate(45deg)}
+.rm-foot{color:var(--muted);margin-top:20px;flex-wrap:wrap}
+@media screen and (max-width:950px){
+ .rm-releases{grid-template-columns:1fr;padding-top:15px}
+ .rm-releases li,.rm-releases li:not(:last-child){border-top:0;padding:0 0 22px 24px}
+ .rm-releases li:not(:last-child){border-left:2px dashed var(--line)}
+ .rm-releases li:before{top:10px;left:-8px}
+ .rm-releases li:last-child{padding-bottom:0}
+ .rm-heading p{font-size:clamp(10px,3vw,13px)}
+ .rm-task,.rm-work{position:sticky;left:0;z-index:2;background:var(--bg)}
+ .rm-chart{grid-template-columns:165px 1fr;min-width:775px}
+ .rm-task{display:block;padding:4px;font-size:13px;line-height:1.3}
+ .rm-task a{display:block;font-size:11px}
+}
+@media print{
+ @page roadmap{size:A4 landscape;margin:11mm}
+ body:has(#roadmap-view:not([hidden])){page:roadmap;color-scheme:light;--bg:#fff;--ink:#141414;--line:#bbb;--muted:#434343;--accent:#a43908;--green:#145b40;background:white;color:black}
+ #panel-content:has(#roadmap-view:not([hidden])){padding:0;max-width:none}
+ #panel-content:has(#roadmap-view:not([hidden]))>:not(#roadmap-view){display:none!important}
+ #roadmap-view{--rm-grid:#ddd;--rm-mark:#faecdf;--rm-step:9mm;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ #roadmap-view .rm-paper{display:flex}
+ .rm-paper h2{font-weight:bold;font-size:28px;letter-spacing:-.03em}
+ .rm-releases{padding:7mm 0 4mm 3mm}
+ .rm-releases li{padding-top:4mm;font-size:15px}
+ .rm-releases strong{font-size:27px}
+ .rm-releases span{font-size:12px}
+ .rm-heading{margin:4mm 0}
+ .rm-heading h2{font-size:21px}
+ .rm-heading p{font-size:14px}
+ .rm-scroll{overflow:visible}
+ .rm-chart{min-width:0;grid-template-columns:270px 1fr}
+ .rm-task{justify-content:flex-start;font-size:14px;gap:7px}
+ .rm-task:before{content:"";width:12px;height:12px;border:1px solid #555}
+ .rm-task a{margin-left:auto;font-size:11px}
+ .rm-track{background:none}
+ .rm-days span{position:relative}
+ .rm-days span:after{content:"";position:absolute;top:100%;left:-1px;height:calc(6 * var(--rm-step));border-left:1px solid var(--rm-grid)}
+ .rm-track i{border-top-width:13px}
+ .rm-foot{margin-top:3mm;font-size:12px}
+ .rm-foot a{display:none}
+ #roadmap-view .rm-notes{display:block;margin-top:5mm}
+ .rm-notes div{height:9mm;border-bottom:1px solid #aaa}
+}
+.rm-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 </style>
 </head>
 <body>
@@ -163,9 +242,40 @@ article.component { cursor:default; }
  </div>
 </section>
 <main id="panel-content" hidden>
-<header><div><h1>KLANG / CONTROL PANEL</h1><p class="sub">Knowledge base · read-only inspection</p></div><div class="toolbar"><button id="refresh">Refresh data</button><button id="panel-logout" type="button">LOG OUT</button></div></header>
+<header><div><h1>KLANG / CONTROL PANEL</h1><p class="sub">Knowledge base · read-only inspection</p></div><div class="toolbar"><button id="refresh">Refresh data</button><button type="button" id="print-roadmap" hidden>Print roadmap</button><button id="panel-logout" type="button">LOG OUT</button></div></header>
 <div id="status" class="status" role="status" aria-live="polite">Loading the component registry…</div>
-<div class="tabs" aria-label="Control panel views"><button id="tab-components" aria-pressed="true">COMPONENTS &amp; IMAGES</button><button id="tab-recent" aria-pressed="false">RECENT CAPTURES</button><button id="tab-metal" aria-pressed="false">METAL AUDIT</button><button id="tab-rd" aria-controls="rd-view" aria-pressed="false">R&amp;D</button></div>
+<div class="tabs" aria-label="Control panel views"><button id="tab-components" aria-pressed="true">COMPONENTS &amp; IMAGES</button><button id="tab-recent" aria-pressed="false">RECENT CAPTURES</button><button id="tab-metal" aria-pressed="false">METAL AUDIT</button><button id="tab-rd" aria-controls="rd-view" aria-pressed="false">R&amp;D</button><button type="button" id="tab-roadmap" aria-controls="roadmap-view" aria-pressed="false">ROADMAP</button></div>
+<section id="roadmap-view" hidden aria-label="Roadmap to 1.0">
+ <div class="rm-paper"><h2>KLANG / ROADMAP TO 1.0</h2><time datetime="2026-12-25">25 DEC 2026</time></div>
+ <ol class="rm-releases" aria-label="Release sequence">
+  <li><strong>0.9.7</strong><span>CURRENT</span><br>Drums, Plundering &amp; Stability</li>
+  <li><strong>0.9.8</strong><span>PROPOSED</span><br>Behaviour / Responders</li>
+  <li><strong>0.9.9</strong><span>PROPOSED</span><br>Agency / Agents</li>
+  <li><strong>1.0</strong><span>DATE OPEN</span><br>Launch</li>
+ </ol>
+ <div class="rm-heading"><h2><b>0.9.7</b>Release plan</h2><p>FEATURE FREEZE 03&nbsp;JAN &nbsp;/&nbsp; SUBMIT ~10&nbsp;JAN</p></div>
+ <div class="rm-scroll" role="region" tabindex="0" aria-label="Schedule, December 2026 to January 2027">
+  <div class="rm-chart">
+   <div class="rm-work">WORK</div>
+   <div class="rm-months" aria-hidden="true"><span>DEC 2026</span><span>JAN 2027</span></div>
+   <div class="rm-days" aria-hidden="true"><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span></div>
+   <div class="rm-task" title="25–28 Dec"><span>MOSAIC / Plundering<span class="rm-sr"> · 25–28 Dec</span></span><a href="https://paulfexia.atlassian.net/browse/MUS-6765" target="_blank" rel="noopener noreferrer">MUS-6765</a></div>
+   <div class="rm-track" aria-hidden="true"><i style="grid-column:1/span 4"></i></div>
+   <div class="rm-task" title="29–31 Dec"><span>Drum Extension<span class="rm-sr"> · 29–31 Dec</span></span><a href="https://paulfexia.atlassian.net/browse/MUS-6763" target="_blank" rel="noopener noreferrer">MUS-6763</a></div>
+   <div class="rm-track" aria-hidden="true"><i style="grid-column:5/span 3"></i></div>
+   <div class="rm-task" title="1–3 Jan"><span>Drum Generators<span class="rm-sr"> · 1–3 Jan</span></span><a href="https://paulfexia.atlassian.net/browse/MUS-6764" target="_blank" rel="noopener noreferrer">MUS-6764</a></div>
+   <div class="rm-track" aria-hidden="true"><i style="grid-column:8/span 3"></i></div>
+   <div class="rm-task" title="4–6 Jan"><span>QA + Metal<span class="rm-sr"> · 4–6 Jan</span></span></div>
+   <div class="rm-track qa" aria-hidden="true"><i style="grid-column:11/span 3"></i></div>
+   <div class="rm-task" title="7–8 Jan"><span>Regression &amp; hardware QA<span class="rm-sr"> · 7–8 Jan</span></span></div>
+   <div class="rm-track qa" aria-hidden="true"><i style="grid-column:14/span 2"></i></div>
+   <div class="rm-task" title="9 Jan"><span>Final QA<span class="rm-sr"> · 9 Jan</span></span></div>
+   <div class="rm-track qa" aria-hidden="true"><i style="grid-column:16/span 1"></i></div>
+  </div>
+ </div>
+ <div class="rm-foot"><p>App Store submission depends on final QA. Later releases have no fixed dates.</p><a href="https://docs.google.com/document/d/1ik-uPlxwtJg8ZpTZ0GHMt44QGwcjNQc9/edit" target="_blank" rel="noopener noreferrer">ROADMAP.md <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 11L11 1M3 1H11V9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
+ <div class="rm-paper rm-notes">NOTES<div></div><div></div><div></div></div>
+</section>
 <section id="rd-view" hidden aria-labelledby="rd-title">
 <h2 id="rd-title">RESEARCH &amp; DEVELOPMENT</h2>
 <article><div><h3>Rapid Dev</h3>
@@ -345,9 +455,11 @@ function setTab(tab){
  $("recent-view").hidden=tab!=="recent";
  $("metal-view").hidden=tab!=="metal";
  $("rd-view").hidden=tab!=="rd";
- $("refresh").hidden=tab==="rd";
- $("status").hidden=tab==="metal"||tab==="rd";
- for(const name of ["components","recent","metal","rd"]) $("tab-"+name).setAttribute("aria-pressed",tab===name);
+ $("roadmap-view").hidden=tab!=="roadmap";
+ $("print-roadmap").hidden=tab!=="roadmap";
+ $("refresh").hidden=tab==="rd"||tab==="roadmap";
+ $("status").hidden=tab==="metal"||tab==="rd"||tab==="roadmap";
+ for(const name of ["components","recent","metal","rd","roadmap"]) $("tab-"+name).setAttribute("aria-pressed",tab===name);
  if(tab==="recent")renderRecent();
  if(tab==="metal")loadMetalAudit();
 }
@@ -436,6 +548,8 @@ async function load(){
  stats();renderGallery();setTab(state.tab);$("status").textContent="GitHub indexes loaded · "+new Date().toLocaleString()+" · "+state.rows.length+" registered classes";loadHistories(gen);
  }catch(e){if(gen!==state.generation)return;$("status").className="status error";$("status").textContent="Could not load current GitHub data: "+e.message+(state.rows.length?". Previous loaded data retained.":". Check network access and try Refresh data.");}finally{if(gen===state.generation)$("refresh").disabled=false}
 }
+$("tab-roadmap").addEventListener("click",()=>setTab("roadmap"));
+$("print-roadmap").addEventListener("click",()=>window.print());
 $("refresh").addEventListener("click",()=>state.tab==="metal"?loadMetalAudit(true):load());$("tab-rd").addEventListener("click",()=>setTab("rd"));$("tab-metal").addEventListener("click",()=>setTab("metal"));$("metal-search").addEventListener("input",renderMetalRows);$("metal-filter").addEventListener("change",renderMetalRows);$("tab-components").addEventListener("click",()=>setTab("components"));$("tab-recent").addEventListener("click",()=>setTab("recent"));for(const id of ["search","type-filter","image-filter","sort"]){$(id).addEventListener(id==="search"?"input":"change",()=>{state.limit=48;renderGallery()})}
 $("reset").addEventListener("click",()=>{$("search").value="";$("type-filter").value="";$("image-filter").value="";$("sort").value="images";state.limit=48;renderGallery()});
 $("more").addEventListener("click",()=>{state.limit+=48;renderGallery()});$("more-recent").addEventListener("click",()=>{state.recentLimit+=48;renderRecent()});$("close-detail").addEventListener("click",()=>$("detail").close());$("detail").addEventListener("close",()=>{state.selected=null});
