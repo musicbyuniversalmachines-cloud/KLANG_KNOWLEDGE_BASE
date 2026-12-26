@@ -147,7 +147,7 @@ article.component { cursor:default; }
 #rd-view p{max-width:58ch;color:var(--muted);font-size:16px;margin:12px 0}
 #rd-view a{display:inline-block;background:var(--accent);border-radius:4px;padding:12px 20px;color:#121212;font-weight:bold}
 #rd-view small{display:block;color:var(--muted);margin-top:10px}
-/* ROADMAP — fixed release plan, independent of live component data. */
+/* ROADMAP — fixed planning dates; current work is a small public GitHub JSON projection. */
 #roadmap-view{--rm-grid:#262626;--rm-mark:#2a1b11;--rm-step:44px}
 #roadmap-view .rm-paper{display:none}
 .rm-releases{display:grid;grid-template-columns:28% 25% 27% 20%;list-style:none;margin:0;padding:28px 0 30px 10px;border-bottom:1px solid var(--line)}
@@ -177,6 +177,14 @@ article.component { cursor:default; }
 .rm-task{padding-right:16px;font-size:16px}
 .rm-task a{font-size:13px;white-space:nowrap}
 .rm-task a:hover{color:var(--accent)}
+.rm-focus{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:11px 14px;margin:0 0 16px;border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--panel);font-size:14px}
+.rm-focus-label{font:12px ui-monospace,Menlo,monospace;color:var(--accent);letter-spacing:.035em}
+.rm-focus strong{font-size:16px;font-weight:600}
+.rm-focus time{margin-left:auto;color:var(--muted);font:12px ui-monospace,Menlo,monospace}
+.rm-task[data-current="true"]{color:var(--accent);font-weight:bold}
+.rm-task[data-current="true"] a{color:var(--accent)}
+.rm-track[data-current="true"] i{outline:2px solid var(--accent);outline-offset:4px}
+@media print{.rm-focus{background:#fff;padding:2mm 3mm;margin-bottom:3mm}.rm-focus strong{font-size:14px}.rm-track[data-current="true"] i{outline-offset:2px}}
 .rm-track{position:relative;height:var(--rm-step);background:repeating-linear-gradient(90deg,var(--rm-grid) 0 1px,transparent 1px calc(100% / 17))}
 .rm-track:before,.rm-track:after{content:"";grid-row:1;grid-column:10;height:100%;background:var(--rm-mark);border-right:1px dashed var(--accent)}
 .rm-track:after{grid-column:17;border:0}
@@ -254,23 +262,24 @@ article.component { cursor:default; }
   <li><strong>1.0</strong><span>DATE OPEN</span><br>Launch</li>
  </ol>
  <div class="rm-heading"><h2><b>0.9.7</b>Release plan</h2><p>FEATURE FREEZE 03&nbsp;JAN &nbsp;/&nbsp; SUBMIT ~10&nbsp;JAN</p></div>
+ <div id="roadmap-focus" class="rm-focus" role="status" aria-live="polite"><span class="rm-focus-label">CURRENT WORK</span><strong id="roadmap-focus-name">Loading…</strong><time id="roadmap-focus-date" hidden></time></div>
  <div class="rm-scroll" role="region" tabindex="0" aria-label="Schedule, December 2026 to January 2027">
   <div class="rm-chart">
    <div class="rm-work">WORK</div>
    <div class="rm-months" aria-hidden="true"><span>DEC 2026</span><span>JAN 2027</span></div>
    <div class="rm-days" aria-hidden="true"><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span></div>
-   <div class="rm-task" title="25–28 Dec"><span>MOSAIC / Plundering<span class="rm-sr"> · 25–28 Dec</span></span><a href="https://paulfexia.atlassian.net/browse/MUS-6765" target="_blank" rel="noopener noreferrer">MUS-6765</a></div>
-   <div class="rm-track" aria-hidden="true"><i style="grid-column:1/span 4"></i></div>
-   <div class="rm-task" title="29–31 Dec"><span>Drum Extension<span class="rm-sr"> · 29–31 Dec</span></span><a href="https://paulfexia.atlassian.net/browse/MUS-6763" target="_blank" rel="noopener noreferrer">MUS-6763</a></div>
-   <div class="rm-track" aria-hidden="true"><i style="grid-column:5/span 3"></i></div>
-   <div class="rm-task" title="1–3 Jan"><span>Drum Generators<span class="rm-sr"> · 1–3 Jan</span></span><a href="https://paulfexia.atlassian.net/browse/MUS-6764" target="_blank" rel="noopener noreferrer">MUS-6764</a></div>
-   <div class="rm-track" aria-hidden="true"><i style="grid-column:8/span 3"></i></div>
-   <div class="rm-task" title="4–6 Jan"><span>QA + Metal<span class="rm-sr"> · 4–6 Jan</span></span></div>
-   <div class="rm-track qa" aria-hidden="true"><i style="grid-column:11/span 3"></i></div>
-   <div class="rm-task" title="7–8 Jan"><span>Regression &amp; hardware QA<span class="rm-sr"> · 7–8 Jan</span></span></div>
-   <div class="rm-track qa" aria-hidden="true"><i style="grid-column:14/span 2"></i></div>
-   <div class="rm-task" title="9 Jan"><span>Final QA<span class="rm-sr"> · 9 Jan</span></span></div>
-   <div class="rm-track qa" aria-hidden="true"><i style="grid-column:16/span 1"></i></div>
+   <div class="rm-task" title="25–28 Dec" data-roadmap-work="mosaic-plundering" data-roadmap-label="MOSAIC / Plundering"><span>MOSAIC / Plundering<span class="rm-sr"> · 25–28 Dec</span></span><a href="https://paulfexia.atlassian.net/browse/MUS-6765" target="_blank" rel="noopener noreferrer">MUS-6765</a></div>
+   <div class="rm-track" data-roadmap-work="mosaic-plundering" aria-hidden="true"><i style="grid-column:1/span 4"></i></div>
+   <div class="rm-task" title="29–31 Dec" data-roadmap-work="drum-extension" data-roadmap-label="Drum Machine Extension"><span>Drum Machine Extension<span class="rm-sr"> · 29–31 Dec</span></span><a href="https://paulfexia.atlassian.net/browse/MUS-6763" target="_blank" rel="noopener noreferrer">MUS-6763</a></div>
+   <div class="rm-track" data-roadmap-work="drum-extension" aria-hidden="true"><i style="grid-column:5/span 3"></i></div>
+   <div class="rm-task" title="1–3 Jan" data-roadmap-work="drum-generators" data-roadmap-label="Drum Generators"><span>Drum Generators<span class="rm-sr"> · 1–3 Jan</span></span><a href="https://paulfexia.atlassian.net/browse/MUS-6764" target="_blank" rel="noopener noreferrer">MUS-6764</a></div>
+   <div class="rm-track" data-roadmap-work="drum-generators" aria-hidden="true"><i style="grid-column:8/span 3"></i></div>
+   <div class="rm-task" title="4–6 Jan" data-roadmap-work="qa-metal" data-roadmap-label="QA + Metal"><span>QA + Metal<span class="rm-sr"> · 4–6 Jan</span></span></div>
+   <div class="rm-track qa" data-roadmap-work="qa-metal" aria-hidden="true"><i style="grid-column:11/span 3"></i></div>
+   <div class="rm-task" title="7–8 Jan" data-roadmap-work="regression-hardware-qa" data-roadmap-label="Regression &amp; hardware QA"><span>Regression &amp; hardware QA<span class="rm-sr"> · 7–8 Jan</span></span></div>
+   <div class="rm-track qa" data-roadmap-work="regression-hardware-qa" aria-hidden="true"><i style="grid-column:14/span 2"></i></div>
+   <div class="rm-task" title="9 Jan" data-roadmap-work="final-qa" data-roadmap-label="Final QA"><span>Final QA<span class="rm-sr"> · 9 Jan</span></span></div>
+   <div class="rm-track qa" data-roadmap-work="final-qa" aria-hidden="true"><i style="grid-column:16/span 1"></i></div>
   </div>
  </div>
  <div class="rm-foot"><p>App Store submission depends on final QA. Later releases have no fixed dates.</p><a href="https://docs.google.com/document/d/1ik-uPlxwtJg8ZpTZ0GHMt44QGwcjNQc9/edit" target="_blank" rel="noopener noreferrer">ROADMAP.md <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 11L11 1M3 1H11V9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
@@ -457,15 +466,39 @@ function setTab(tab){
  $("rd-view").hidden=tab!=="rd";
  $("roadmap-view").hidden=tab!=="roadmap";
  $("print-roadmap").hidden=tab!=="roadmap";
- $("refresh").hidden=tab==="rd"||tab==="roadmap";
+ $("refresh").hidden=tab==="rd";
  $("status").hidden=tab==="metal"||tab==="rd"||tab==="roadmap";
  for(const name of ["components","recent","metal","rd","roadmap"]) $("tab-"+name).setAttribute("aria-pressed",tab===name);
  if(tab==="recent")renderRecent();
  if(tab==="metal")loadMetalAudit();
+ if(tab==="roadmap")loadRoadmapStatus();
 }
 let refreshTimer;
 function queueRender(gen){clearTimeout(refreshTimer);refreshTimer=setTimeout(()=>{if(state.generation!==gen)return;renderMetrics();renderGallery();if(state.tab==="recent")renderRecent();if($("detail").open&&state.selected)renderDetail(state.selected)},250)}
 async function getJSON(path){const r=await fetch(url(path),{cache:"no-store",credentials:"omit",signal:AbortSignal.timeout(20000)});if(!r.ok){const e=new Error("HTTP "+r.status+" · "+path);e.status=r.status;throw e}return r.json()}
+// The public roadmap status contains only an allowlisted work key and date, not Jira data.
+const roadmapStatusPath="WEBSITE/KLANGWEBSITE/KLANG_ROADMAP_STATUS_PUBLIC.json";
+let roadmapGeneration=0;
+async function loadRoadmapStatus(){
+ const gen=++roadmapGeneration;
+ const name=$("roadmap-focus-name"),date=$("roadmap-focus-date");
+ const work=[...document.querySelectorAll("#roadmap-view [data-roadmap-work]")];
+ const labels=work.filter(n=>n.classList.contains("rm-task"));
+ for(const n of work){n.removeAttribute("data-current");n.removeAttribute("aria-current")}
+ name.textContent="Loading…";date.hidden=true;date.removeAttribute("datetime");date.textContent="";
+ try{
+  const data=await getJSON(roadmapStatusPath);
+  if(gen!==roadmapGeneration)return;
+  const selected=labels.find(n=>n.dataset.roadmapWork===data?.current_work);
+  const d=typeof data?.updated==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(data.updated)?new Date(data.updated+"T00:00:00Z"):null;
+  if(data?.schema_version!==1||data.release!=="0.9.7"||!selected||!d||!Number.isFinite(d.getTime())||d.toISOString().slice(0,10)!==data.updated)throw new Error("Unexpected roadmap status");
+  for(const n of work)if(n.dataset.roadmapWork===data.current_work){n.dataset.current="true";if(n.classList.contains("rm-task"))n.setAttribute("aria-current","step")}
+  name.textContent=selected.dataset.roadmapLabel;
+  date.dateTime=data.updated;
+  date.textContent="UPDATED "+new Intl.DateTimeFormat("en-GB",{day:"2-digit",month:"short",year:"numeric",timeZone:"UTC"}).format(d).toUpperCase();
+  date.hidden=false;
+ }catch(e){if(gen===roadmapGeneration)name.textContent="Unavailable — refresh to retry"}
+}
 // Metal audit reads the allowlisted GitHub projection only; no private finding summaries.
 const metalAuditPath="WEBSITE/KLANGWEBSITE/KLANG_METAL_AUDIT_PUBLIC.json";
 const metalLabels={
@@ -550,7 +583,7 @@ async function load(){
 }
 $("tab-roadmap").addEventListener("click",()=>setTab("roadmap"));
 $("print-roadmap").addEventListener("click",()=>window.print());
-$("refresh").addEventListener("click",()=>state.tab==="metal"?loadMetalAudit(true):load());$("tab-rd").addEventListener("click",()=>setTab("rd"));$("tab-metal").addEventListener("click",()=>setTab("metal"));$("metal-search").addEventListener("input",renderMetalRows);$("metal-filter").addEventListener("change",renderMetalRows);$("tab-components").addEventListener("click",()=>setTab("components"));$("tab-recent").addEventListener("click",()=>setTab("recent"));for(const id of ["search","type-filter","image-filter","sort"]){$(id).addEventListener(id==="search"?"input":"change",()=>{state.limit=48;renderGallery()})}
+$("refresh").addEventListener("click",()=>state.tab==="roadmap"?loadRoadmapStatus():state.tab==="metal"?loadMetalAudit(true):load());$("tab-rd").addEventListener("click",()=>setTab("rd"));$("tab-metal").addEventListener("click",()=>setTab("metal"));$("metal-search").addEventListener("input",renderMetalRows);$("metal-filter").addEventListener("change",renderMetalRows);$("tab-components").addEventListener("click",()=>setTab("components"));$("tab-recent").addEventListener("click",()=>setTab("recent"));for(const id of ["search","type-filter","image-filter","sort"]){$(id).addEventListener(id==="search"?"input":"change",()=>{state.limit=48;renderGallery()})}
 $("reset").addEventListener("click",()=>{$("search").value="";$("type-filter").value="";$("image-filter").value="";$("sort").value="images";state.limit=48;renderGallery()});
 $("more").addEventListener("click",()=>{state.limit+=48;renderGallery()});$("more-recent").addEventListener("click",()=>{state.recentLimit+=48;renderRecent()});$("close-detail").addEventListener("click",()=>$("detail").close());$("detail").addEventListener("close",()=>{state.selected=null});
 /* Component knowledge browser — read the current public component records only. */
