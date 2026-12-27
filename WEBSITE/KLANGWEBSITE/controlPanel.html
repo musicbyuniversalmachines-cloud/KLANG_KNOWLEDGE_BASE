@@ -141,10 +141,16 @@ article.component { cursor:default; }
 @media(max-width:850px){#metal-view .metal-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:540px){#metal-view .metal-stats{grid-template-columns:repeat(2,minmax(0,1fr))}#metal-view .metal-stats .stat:first-child{grid-column:span 2}#metal-view .metal-table th,#metal-view .metal-table td{padding:10px 7px}#metal-view .metal-table td:first-child{font-size:11px}#metal-view .metal-pill{font-size:10px;padding:2px 4px}#metal-view .metal-jira{padding:3px 5px;font-size:11px}}
 #rd-view{padding:22px 0;border-top:1px solid var(--line)}
-#rd-view article{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:26px 0;border-bottom:1px solid var(--line)}
+#rd-view article{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding:20px 0;border-bottom:1px solid var(--line)}
 #rd-view h2{color:var(--accent);font:13px monospace;letter-spacing:.1em}
-#rd-view h3{font-size:clamp(26px,4vw,42px);margin:0;line-height:1.2}
-#rd-view p{max-width:58ch;color:var(--muted);font-size:16px;margin:12px 0}
+#rd-view .rd-copy{flex:1 1 480px;min-width:0}
+#rd-view .rd-heading{display:flex;align-items:baseline;gap:8px 22px;flex-wrap:wrap}
+#rd-view .rd-dates{color:var(--muted);font:12px/1.6 monospace;text-transform:uppercase}
+#rd-view .rd-dates span{white-space:nowrap}
+#rd-view .rd-dates time{color:var(--text,inherit)}
+#rd-view a.rd-note{color:var(--accent);background:transparent;padding:0;font-size:14px}
+#rd-view h3{font-size:clamp(22px,3vw,36px);overflow-wrap:anywhere;margin:0;line-height:1.2}
+#rd-view p{max-width:min(74ch,100%);color:var(--muted);font-size:16px;margin:12px 0}
 #rd-view a{display:inline-block;background:var(--accent);border-radius:4px;padding:12px 20px;color:#121212;font-weight:bold}
 #rd-view small{display:block;color:var(--muted);margin-top:10px}
 /* ROADMAP — fixed planning dates; current work is a small public GitHub JSON projection. */
@@ -287,10 +293,38 @@ article.component { cursor:default; }
 </section>
 <section id="rd-view" hidden aria-labelledby="rd-title">
 <h2 id="rd-title">RESEARCH &amp; DEVELOPMENT</h2>
-<article><div><h3>Rapid Dev</h3>
-<p><strong>A machine for making musical machines.</strong> How quickly can we turn a borrowed idea into a playable experiment? From Frond Grid to SPRING and REPULSION, explore how one gesture can move a room full of machines.</p>
-<small>25 DEC 2026 &nbsp; / &nbsp; PDF</small></div>
-<div><a href="https://drive.google.com/file/d/1k-ooUG5b-1pgzcggTCFFXQLBXKKj2Av-/view" target="_blank" rel="noopener noreferrer" aria-label="Open Rapid Dev PDF in a new tab">OPEN PDF ↗</a><small>Private Drive · New tab</small></div></article>
+<!-- PDF dates from Drive. Refresh these with each document revision. -->
+<article>
+  <div class="rd-copy">
+    <div class="rd-heading">
+      <h3>AI_PROTOTYPING_01</h3>
+      <div class="rd-dates"><span>Created <time datetime="2026-12-27">27 DEC 2026</time></span> | <span>Last updated <time datetime="2026-12-27">27 DEC 2026</time></span></div>
+    </div>
+    <p><strong>The Rock Star Drummer.</strong> The 26 December experiment follows a drummer from its first extra hit to coordinating fills, grooves and musical memory.</p>
+  </div>
+  <div><a href="https://drive.google.com/file/d/1OD8fiFgRU2K-NqRnmkpucE2NHGY8fj9q/view" target="_blank" rel="noopener noreferrer" aria-label="Open AI_PROTOTYPING_01 PDF in a new tab">OPEN PDF ↗</a><small>Private Drive · New tab</small></div>
+</article>
+<article>
+  <div class="rd-copy">
+    <div class="rd-heading">
+      <h3>AI_PROTOTYPING_02</h3>
+      <div class="rd-dates"><span>Created <time datetime="2026-12-27">27 DEC 2026</time></span> | <span>Last updated <time datetime="2026-12-27">27 DEC 2026</time></span></div>
+    </div>
+    <p><strong>Composing the drummer.</strong> Change how the drummer plays a roll, then change how it decides when to play one.</p>
+    <a class="rd-note" href="https://drive.google.com/file/d/1wkCiIIUnFD-lnu584WrfokgjC-pJ-Hvn/view" target="_blank" rel="noopener noreferrer">Agent Architecture · MD ↗</a>
+  </div>
+  <div><a href="https://drive.google.com/file/d/11g3owl8RTsWBv9O1Sgh_4dzgVn8kjYuh/view" target="_blank" rel="noopener noreferrer" aria-label="Open AI_PROTOTYPING_02 PDF in a new tab">OPEN PDF ↗</a><small>Private Drive · New tab</small></div>
+</article>
+<article>
+  <div class="rd-copy">
+    <div class="rd-heading">
+      <h3>Rapid Dev</h3>
+      <div class="rd-dates"><span>Created <time datetime="2026-12-25">25 DEC 2026</time></span> | <span>Last updated <time datetime="2026-12-27">27 DEC 2026</time></span></div>
+    </div>
+    <p><strong>A machine for making musical machines.</strong> How quickly can a borrowed idea become a playable experiment? Follow MOSAIC, PlunderOne and MIDI Fucker.</p>
+  </div>
+  <div><a href="https://drive.google.com/file/d/1k-ooUG5b-1pgzcggTCFFXQLBXKKj2Av-/view" target="_blank" rel="noopener noreferrer" aria-label="Open Rapid Dev PDF in a new tab">OPEN PDF ↗</a><small>Private Drive · New tab</small></div>
+</article>
 </section>
 <section id="components-view" hidden>
 <div class="stats" id="stats"></div><div class="coverage-bar" id="coverage-bar" aria-hidden="true"></div>
